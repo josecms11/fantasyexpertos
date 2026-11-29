@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-11-29T07:13:18.643Z",
+  "actualizado": "2026-11-29T16:19:22.721Z",
   "ultimaIA": "2026-11-29T00:04:03.990Z",
   "semana": 12,
   "semanaStats": 12,
@@ -220,16 +220,16 @@
       "estatus": "Fuera"
     },
     {
+      "id": "13346",
+      "estatus": "Duda"
+    },
+    {
       "id": "13276",
       "estatus": "Fuera"
     },
     {
       "id": "6806",
       "estatus": "Fuera"
-    },
-    {
-      "id": "13346",
-      "estatus": "Duda"
     },
     {
       "id": "8121",
@@ -268,28 +268,28 @@
     "10219",
     "12773",
     "13322",
-    "11631",
     "13394",
     "4017",
+    "11631",
     "5947",
+    "2505",
     "1373",
     "9480",
-    "11557",
-    "2505",
-    "12496",
     "NE",
-    "12540",
+    "12496",
+    "9482",
+    "11557",
     "11565",
+    "12540",
     "4177",
     "4147",
-    "13269",
     "12533",
-    "9482",
+    "13269",
     "12545",
-    "12718",
-    "1166",
-    "4943",
-    "12469"
+    "12469",
+    "11647",
+    "10218",
+    "4943"
   ],
   "soltados": [
     "9482",
@@ -301,29 +301,29 @@
     "3271",
     "9502",
     "5995",
-    "11625",
     "12499",
+    "11625",
+    "4017",
+    "12472",
     "10218",
     "12540",
     "2505",
     "4066",
-    "11563",
-    "11631",
-    "4017",
     "12491",
     "4035",
-    "9493",
-    "12472",
+    "11631",
+    "13269",
     "6819",
     "13286",
-    "6130"
+    "6130",
+    "9493"
   ],
   "duelo": {
     "a": "Joe Burrow",
     "b": "Dak Prescott",
-    "veredicto": "Arranca a Joe Burrow sobre Dak Prescott en la semana 12. Burrow lidera las proyecciones con 22.4 pts PPR frente a los 20.6 pts de Prescott, ofreciendo un techo más alto en juegos de alto puntaje."
+    "veredicto": "Arranca a Joe Burrow sobre Dak Prescott en la semana 12. Burrow ostenta una proyección de 22.3 pts PPR frente a los 20.6 pts de Prescott, respaldado por un techo explosivo en el juego aéreo."
   },
-  "dueloFecha": "2026-11-28T10:56:19.966Z",
+  "dueloFecha": "2026-11-29T16:19:22.721Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
