@@ -1,22 +1,22 @@
 {
-  "fecha": "2026-11-29T00:12:00.720Z",
+  "fecha": "2026-11-29T07:15:28.858Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.3s] YouTube: 15 nuevos, 30 en total",
+    "[0.2s] YouTube: 15 nuevos, 30 en total",
     "[1.0s] Sleeper: 3234 activos, semana 12 · proyecciones S12: 9422",
-    "[2.2s] ESPN: lesiones 799 · noticias 50",
-    "[2.2s] Modelo FX v4 : 451 proyecciones propias para la semana 12",
-    "[2.5s] Fuentes nuevas: 7 · horario pico · toca IA: true",
-    "[2.6s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[143.9s] IA OK con gemini-3.8-flash",
-    "[143.9s] Noticias nuevas verificadas: 2",
-    "[292.2s] IA OK con gemini-3.8-flash",
-    "[292.2s] Resumen semana 12",
-    "[296.4s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[367.1s] IA OK con gemini-3.7-flash",
-    "[367.1s] Blog: ¿Vale la pena agregar a DJ Uiagalelei en la semana 12? / Should you pick up DJ Uiagalelei in Week 12?",
-    "[478.9s] IA OK con gemini-3.8-flash",
-    "[478.9s] Blog: ¿Arrancar o sentar a Jakobi Meyers en la semana 12? / Should you start Jakobi Meyers in Week 12?",
-    "[479.0s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 599 · semana de juego 12 · IA usada hoy 4/40"
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[3.5s] Auto-ajuste FX: {\"hl\":8,\"mEf\":40,\"mTd\":160,\"aPrev\":0.3} error 4.716 → 4.716 · mezcla {\"QB\":0.45,\"RB\":0.1,\"WR\":0.45,\"TE\":0.05,\"K\":0.1,\"DEF\":0} {\"n\":1514,\"fx\":4.667,\"ref\":4.545,\"mix\":4.517}",
+    "[3.5s] Modelo FX v4 : 451 proyecciones propias para la semana 12",
+    "[4.4s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[5.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[11.2s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[13.1s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[41.0s] IA OK con gemini-3.6-flash",
+    "[41.0s] Blog: ¿Vale la pena agregar a Josh Cameron en la semana 12? / Should you pick up Josh Cameron in Week 12?",
+    "[106.0s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[107.5s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[133.7s] IA OK con gemini-3.6-flash",
+    "[133.7s] Blog: ¿Juega DeVonta Smith en la Semana 12? Lesión y Fantasy / DeVonta Smith Injury Update: Will He Play Week 12? Fantasy Impact",
+    "[133.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 599 · semana de juego 12 · IA usada hoy 6/40"
   ]
 }
