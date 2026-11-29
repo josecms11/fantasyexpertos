@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-11-28T18:43:00.348Z",
-  "ultimaIA": "2026-11-28T18:43:00.348Z",
+  "actualizado": "2026-11-29T00:04:03.990Z",
+  "ultimaIA": "2026-11-29T00:04:03.990Z",
   "semana": 12,
   "semanaStats": 12,
   "temporada": "2026",
@@ -14,95 +14,89 @@
   ],
   "noticias": [
     {
-      "id": "n20261128184300",
-      "fecha": "2026-11-28T18:43:00.348Z",
+      "id": "n20261129000400",
+      "fecha": "2026-11-29T00:04:03.990Z",
       "semana": 12,
-      "titulo": "Falcons enfocarán su ofensiva terrestre en Bijan Robinson",
+      "titulo": "A.J. Brown va a IR y sacude New England",
       "claves": [
-        "Atlanta ajustará su plan para alimentar constantemente a Bijan Robinson.",
-        "Con Brian Robinson Jr. en IR, Bijan absorberá todo el volumen.",
-        "El modelo FX proyecta 19.5 pts PPR para semana 12."
+        "Brown a la reserva de lesionados por al menos 4 partidos.",
+        "El receptor estrella de Patriots queda fuera de circulación fantasy.",
+        "Golpe demoledor para quienes contaban con él en postemporada."
       ],
-      "contexto": "El cuerpo técnico de Atlanta admitió públicamente que alejarse del ataque terrestre afectó directamente sus resultados recientes. Por ello, el equipo prometió cambios inmediatos en su plan de juego para darle el ovoide a Bijan Robinson de forma prioritaria en semana 12. La consigna dentro de la organización es clara: el éxito del ataque depende del volumen que reciba su corredor estelar en cada serie ofensiva.",
-      "fantasy": "Bijan Robinson se consolida como un RB1 de élite incuestionable en formatos PPR, estándar y ligas dinastía. Con un pronóstico de 19.5 pts por el modelo FX, el corredor de 23 años ofrece un techo altísimo frente a cualquier defensiva. Sin competencia real tras la baja de Brian Robinson Jr., su cuota de acarreos y recepciones garantiza números sólidos para pelear el liderato de puntos en la semana 12.",
-      "equipo_impacto": "La ofensiva de Falcons reducirá la carga aérea para proteger el balón y controlar el reloj. Los receptores verán menos volumen bruto, pero Robinson abrirá espacios gracias a la atención de los apoyadores rivales.",
-      "accion": "Alinea a Bijan Robinson como tu RB1 titular indiscutible en semana 12.",
+      "contexto": "Los New England Patriots colocaron al estelar receptor A.J. Brown en la lista de lesionados este sábado debido a una persistente molestia de isquiotibial. Con esta designación oficial en los registros del equipo, Brown se perderá de forma obligatoria un mínimo de 4 partidos en el tramo definitivo del calendario regular. La franquicia se queda sin su mejor arma aérea en un momento completamente crítico de la temporada 2024 de la NFL.",
+      "fantasy": "Baja sensible e inmediata en formatos redraft y dinastía. Tienes que moverlo hoy a la casilla de IR en tu plataforma para liberar un espacio en la banca. No lo puedes alinear bajo ninguna circunstancia por su estatus de lesionado. Su ausencia obliga a buscar alternativas directas en la agencia libre para llenar el hueco de WR en ligas de 10 y 12 equipos con miras a la semana 12 y playoffs.",
+      "equipo_impacto": "El esquema aéreo de New England pierde a su principal referente por las bandas. Sin Brown en el emparrillado, el mariscal de campo Tommy DeVito tendrá que repartir envíos entre sus opciones secundarias mientras la ofensiva dependerá más de jugadas cortas y control del reloj terrestre.",
+      "accion": "Mueve de inmediato a Brown a la casilla IR y busca receptores en waivers.",
       "en": {
-        "titulo": "Falcons Focus Offensive Gameplan On Feeding Bijan Robinson",
+        "titulo": "A.J. Brown hits injured reserve for Patriots",
         "claves": [
-          "Atlanta commits to prioritizing Bijan Robinson with consistent touches.",
-          "Brian Robinson Jr. on IR leaves Robinson with uncontested backfield volume.",
-          "FX model projects Bijan Robinson for 19.5 PPR pts."
+          "Brown will miss at least the next 4 games.",
+          "Massive blow for fantasy managers entering the playoff push.",
+          "Patriots place their star wide receiver on injured reserve."
         ],
-        "contexto": "Atlanta's coaching staff publicly acknowledged that abandoning their rushing attack negatively impacted recent results. Consequently, the team vowed immediate adjustments to prioritize feeding Bijan Robinson in Week 12. The organizational message is clear: Atlanta's offensive success hinges directly on getting the ball into their star running back's hands early and often to reestablish control and dictate game tempo against opponents.",
-        "fantasy": "Bijan Robinson cements his status as an elite RB1 across PPR, standard, and dynasty formats. Projected for 19.5 pts by the FX model in Week 12, the young back possesses matchup-winning upside. Without backfield competition following Brian Robinson Jr.'s placement on IR, his high snap share and pass-catching involvement ensure a massive weekly floor and ceiling.",
-        "equipo_impacto": "Atlanta's offense will lean heavily into the ground game to protect possessions and control time of possession. While target volume takes a slight hit for wideouts, defenses stacking the box will face favorable spacing.",
-        "accion": "Lock Bijan Robinson into your RB1 starting spot for Week 12."
+        "contexto": "The New England Patriots officially placed star wide receiver A.J. Brown on injured reserve on Saturday due to a hamstring setback. Under league rules, this move guarantees Brown will sit out at least the next 4 games before having any chance to return. It represents a massive blow for the New England passing attack right as the team navigates a pivotal stretch of the season with critical games approaching fast.",
+        "fantasy": "Brown is an immediate downgrade to zero production for fantasy managers. Move him straight into your IR slot to open up a critical bench spot for waiver additions. He cannot be started under any circumstances while on injured reserve. In 10-team and 12-team leagues, you must urgently secure target-heavy wide receivers on the wire to withstand losing an elite WR talent during the playoff hunt.",
+        "equipo_impacto": "New England loses its premier downfield threat and primary target earner. With Brown sidelined, quarterback Tommy DeVito will be forced to lean on secondary weapons, likely shrinking the passing volume and forcing the Patriots to rely heavily on a conservative offensive game plan.",
+        "accion": "Move Brown immediately into your league IR slot and target waiver wire receivers."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "ATL",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NE",
       "equipos": [
-        "ATL"
+        "NE"
       ],
       "jugadores": [
-        "9509",
-        "8154"
+        "5859"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50614599/falcons-focus-bijan-robinson",
-          "t": "'Give him the ball': Falcons focus on feeding Bijan Robinson"
+          "u": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
+          "t": "Patriots star WR A.J. Brown placed on IR in latest setback"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261128184302",
-      "fecha": "2026-11-28T18:43:00.348Z",
+      "id": "n20261129000401",
+      "fecha": "2026-11-29T00:04:03.990Z",
       "semana": 12,
-      "titulo": "Falcons cortan al mariscal de campo Tua Tagovailoa",
+      "titulo": "Andrei Iosivas regresa de IR con Bengals",
       "claves": [
-        "Atlanta acuerda separar caminos con Tua Tagovailoa tras 9 meses.",
-        "El quarterback firmó un contrato por 1 año en marzo.",
-        "Tagovailoa pierde todo su valor inmediato en ligas de redraft."
+        "Cincinnati activa a Iosivas tras perderse 8 partidos completos.",
+        "Refuerzo aéreo clave para el mariscal Joe Burrow.",
+        "Alternativa interesante con Tee Higgins tocado en semana 12."
       ],
-      "contexto": "Los Falcons decidieron poner fin a la breve etapa de Tua Tagovailoa en Atlanta tras menos de 9 meses en la organización. Ambas partes acordaron separar sus caminos, cerrando el ciclo del quarterback que había firmado un contrato de 1 año con la franquicia en marzo. La decisión marca un cambio drástico en la rotación de mariscales del equipo antes de encarar la recta final de la campaña.",
-      "fantasy": "Tua Tagovailoa debe ser cortado de inmediato en todos los formatos de redraft y ligas de 1 QB o 2QB, ya que no cuenta con equipo ni puntos proyectados en semana 12. En ligas dinastía con plantillas profundas, únicamente vale la pena retenerlo si cuentas con espacios de reserva, a la espera de ver si firma como suplente en otra franquicia antes de los playoffs.",
-      "equipo_impacto": "La salida de Tagovailoa elimina cualquier duda sobre la jerarquía en el vestidor de Atlanta, consolidando el plan ofensivo centrado en correr el balón. El equipo simplifica su estructura aérea para concentrar responsabilidades en su mariscal activo.",
-      "accion": "Corta a Tua Tagovailoa en cualquier formato de fantasy redraft de inmediato.",
+      "contexto": "Los Cincinnati Bengals activaron oficialmente al receptor Andrei Iosivas de la lista de lesionados este sábado, confirmó el equipo. Iosivas vuelve a estar disponible para el cuerpo técnico tras haber quedado fuera de combate durante 8 partidos consecutivos. Su incorporación le da profundidad inmediata al ataque liderado por Joe Burrow, justo cuando la ofensiva busca variantes para encarar la recta decisiva de la campaña regular y afianzar su juego por pase.",
+      "fantasy": "El valor de Iosivas sube como opción especulativa en ligas profundas de 12 y 14 equipos en formato PPR. Dado que Tee Higgins llega en duda por molestias de isquiotibial, Iosivas podría asumir snaps directos en formaciones de 3 receptores junto a Ja'Marr Chase. Por ahora no es arrancable ciegamente en semana 12 tras 8 partidos ausente, pero amerita monitoreo o ser guardado en la banca como seguro.",
+      "equipo_impacto": "El regreso de Iosivas amplía el abanico de armas para Joe Burrow en zona roja. Su presencia alivia la carga de Ja'Marr Chase contra coberturas dobles y da margen de maniobra en caso de que Tee Higgins limite su participación en el emparrillado.",
+      "accion": "Considera a Iosivas como adición profunda de banca en ligas de 14 equipos.",
       "en": {
-        "titulo": "Falcons And Tua Tagovailoa Part Ways In Atlanta",
+        "titulo": "Bengals activate Andrei Iosivas from injured reserve",
         "claves": [
-          "Atlanta and Tua Tagovailoa mutually agreed to part ways.",
-          "The quarterback joined the Falcons on a 1-year deal in March.",
-          "Tagovailoa loses all immediate fantasy value across redraft formats."
+          "Iosivas returns to the roster after missing 8 games.",
+          "Timely reinforcement for quarterback Joe Burrow and the offense.",
+          "Potential target boost with Tee Higgins nursing a hamstring."
         ],
-        "contexto": "The Falcons decided to end Tua Tagovailoa's brief tenure in Atlanta after less than 9 months with the franchise. Both sides agreed to part ways, concluding the quarterback's stint after signing a 1-year contract back in March. The move represents a notable shift in Atlanta's quarterback room as the organization reorganizes its roster heading into the final stretch of the season.",
-        "fantasy": "Tua Tagovailoa should be dropped immediately in all redraft formats, including 1QB and 2QB leagues, as he holds zero Week 12 value without a team. In deep dynasty formats, managers can hold him on deep benches to see if another franchise claims or signs him for depth ahead of the fantasy playoffs.",
-        "equipo_impacto": "Tagovailoa's departure clears up the quarterback depth chart in Atlanta and reinforces their commitment to a ground-heavy offensive identity. The coaching staff now operates with total clarity under center.",
-        "accion": "Drop Tua Tagovailoa in all redraft fantasy leagues today."
+        "contexto": "The Cincinnati Bengals officially activated wide receiver Andrei Iosivas from injured reserve on Saturday, the team announced. Iosivas missed 8 games while recovering, leaving Cincinnati thin on depth out wide during that prolonged stretch. His timely return provides an immediate reinforcement for quarterback Joe Burrow and the passing attack as Cincinnati looks to strengthen its offensive rotation heading into a crucial Week 12 matchup and the late-season push.",
+        "fantasy": "Iosivas gains speculative value in deep 12-team and 14-team PPR leagues. With Tee Higgins listed as questionable due to a hamstring injury, Iosivas could step straight into 3-receiver sets alongside Ja'Marr Chase. Do not rush to start him in Week 12 after an 8-game absence, but add him to your watch list or stash him on deep benches as high-upside insurance in a prolific offense.",
+        "equipo_impacto": "Burrow gets another tall red-zone target back in the huddle. Iosivas' presence creates better spacing across the field, takes minor defensive attention away from Chase, and provides a dependable contingency plan if Higgins is limited or ruled out.",
+        "accion": "Stash Iosivas as a deep bench speculative add in 14-team leagues."
       },
       "etiqueta": "WAIVER",
-      "impacto": "BAJA",
-      "equipo": "ATL",
+      "impacto": "SUBE",
+      "equipo": "CIN",
       "equipos": [
-        "ATL"
+        "CIN"
       ],
       "jugadores": [
-        "6768"
+        "10226"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
-          "t": "Sources: Falcons to part with Tua Tagovailoa, ending QB's brief Atlanta stint"
-        },
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/breaking-news/article/tua-tagovailoa-falcons-reportedly-agree-to-part-ways-183309714.html",
-          "t": "Tua Tagovailoa, Falcons reportedly agree to part ways"
+          "u": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
+          "t": "Bengals activate WR Andrei Iosivas from IR after missing 8 games"
         }
       ],
       "menciona": []
@@ -277,52 +271,52 @@
     "4017",
     "13322",
     "13394",
-    "1373",
     "5947",
-    "11565",
+    "1373",
     "11557",
     "9480",
-    "13269",
-    "12545",
+    "11565",
     "NE",
-    "1166",
-    "7527",
-    "4147",
-    "12540",
+    "13269",
     "12496",
+    "12545",
+    "12540",
+    "2505",
+    "1166",
+    "4147",
+    "7527",
     "12533",
     "4943",
-    "2505",
-    "5995",
-    "9758",
-    "12469"
+    "4177",
+    "12718",
+    "9758"
   ],
   "soltados": [
     "9482",
+    "96",
     "11783",
     "13276",
-    "96",
     "13424",
-    "9502",
     "5012",
+    "9502",
     "3271",
-    "10218",
     "5995",
+    "10218",
     "11625",
     "12499",
     "11563",
     "2505",
     "12540",
-    "12492",
     "4066",
     "4035",
     "12491",
     "6819",
     "11631",
-    "9756",
+    "5045",
+    "4017",
     "11637",
-    "13286",
-    "13414"
+    "9493",
+    "13286"
   ],
   "duelo": {
     "a": "Joe Burrow",
