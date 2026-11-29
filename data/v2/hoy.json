@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-11-29T16:19:22.721Z",
-  "ultimaIA": "2026-11-29T00:04:03.990Z",
+  "actualizado": "2026-11-29T22:45:24.353Z",
+  "ultimaIA": "2026-11-29T22:45:24.353Z",
   "semana": 12,
   "semanaStats": 12,
   "temporada": "2026",
@@ -14,89 +14,143 @@
   ],
   "noticias": [
     {
-      "id": "n20261129000400",
-      "fecha": "2026-11-29T00:04:03.990Z",
+      "id": "n20261129224500",
+      "fecha": "2026-11-29T22:45:24.353Z",
       "semana": 12,
-      "titulo": "A.J. Brown va a IR y sacude New England",
+      "titulo": "Joe Burrow minimiza molestia de tobillo tras ganar",
       "claves": [
-        "Brown a la reserva de lesionados por al menos 4 partidos.",
-        "El receptor estrella de Patriots queda fuera de circulación fantasy.",
-        "Golpe demoledor para quienes contaban con él en postemporada."
+        "Joe Burrow restó importancia a su problema de tobillo tras victoria 19-9.",
+        "El pasador registró 1 TD por aire y 1 TD por tierra.",
+        "Mantiene estatus cuestionable pero proyecta 22.2 pts en semana 12."
       ],
-      "contexto": "Los New England Patriots colocaron al estelar receptor A.J. Brown en la lista de lesionados este sábado debido a una persistente molestia de isquiotibial. Con esta designación oficial en los registros del equipo, Brown se perderá de forma obligatoria un mínimo de 4 partidos en el tramo definitivo del calendario regular. La franquicia se queda sin su mejor arma aérea en un momento completamente crítico de la temporada 2024 de la NFL.",
-      "fantasy": "Baja sensible e inmediata en formatos redraft y dinastía. Tienes que moverlo hoy a la casilla de IR en tu plataforma para liberar un espacio en la banca. No lo puedes alinear bajo ninguna circunstancia por su estatus de lesionado. Su ausencia obliga a buscar alternativas directas en la agencia libre para llenar el hueco de WR en ligas de 10 y 12 equipos con miras a la semana 12 y playoffs.",
-      "equipo_impacto": "El esquema aéreo de New England pierde a su principal referente por las bandas. Sin Brown en el emparrillado, el mariscal de campo Tommy DeVito tendrá que repartir envíos entre sus opciones secundarias mientras la ofensiva dependerá más de jugadas cortas y control del reloj terrestre.",
-      "accion": "Mueve de inmediato a Brown a la casilla IR y busca receptores en waivers.",
+      "contexto": "Joe Burrow restó importancia a la molestia en el tobillo que sufrió en los minutos finales del triunfo 19-9 de Bengals sobre Saints. En el encuentro, Burrow lanzó 1 TD y sumó 1 anotación por tierra para guiar la victoria de Cincinnati. A pesar del golpe al cierre del partido, el mariscal de campo confía en estar listo para su siguiente compromiso sin mayores complicaciones.",
+      "fantasy": "Burrow figura como cuestionable en el reporte oficial, pero las proyecciones FX lo ubican como el QB1 de la semana 12 con 22.2 pts. En ligas de 10 y 12 equipos PPR o Standard, mantén a Burrow como titular si entrena sin restricciones. Su capacidad de producir por aire y tierra sostiene su valor alto en cualquier formato fantasy.",
+      "equipo_impacto": "La ofensiva de Cincinnati depende totalmente de Burrow. Con Tee Higgins fuera por lesión de isquiotibial, la presencia de Burrow es vital para mantener a Ja'Marr Chase en el rango de WR1 elite semanal.",
+      "accion": "Monitorea los reportes de práctica pero mantén a Joe Burrow como tu mariscal titular.",
       "en": {
-        "titulo": "A.J. Brown hits injured reserve for Patriots",
+        "titulo": "Joe Burrow downplays ankle injury after Week 12 win",
         "claves": [
-          "Brown will miss at least the next 4 games.",
-          "Massive blow for fantasy managers entering the playoff push.",
-          "Patriots place their star wide receiver on injured reserve."
+          "Joe Burrow played down his ankle issue after 19-9 victory.",
+          "Quarterback logged 1 passing TD and 1 rushing TD.",
+          "Remains Questionable but projects for 22.2 pts in Week 12."
         ],
-        "contexto": "The New England Patriots officially placed star wide receiver A.J. Brown on injured reserve on Saturday due to a hamstring setback. Under league rules, this move guarantees Brown will sit out at least the next 4 games before having any chance to return. It represents a massive blow for the New England passing attack right as the team navigates a pivotal stretch of the season with critical games approaching fast.",
-        "fantasy": "Brown is an immediate downgrade to zero production for fantasy managers. Move him straight into your IR slot to open up a critical bench spot for waiver additions. He cannot be started under any circumstances while on injured reserve. In 10-team and 12-team leagues, you must urgently secure target-heavy wide receivers on the wire to withstand losing an elite WR talent during the playoff hunt.",
-        "equipo_impacto": "New England loses its premier downfield threat and primary target earner. With Brown sidelined, quarterback Tommy DeVito will be forced to lean on secondary weapons, likely shrinking the passing volume and forcing the Patriots to rely heavily on a conservative offensive game plan.",
-        "accion": "Move Brown immediately into your league IR slot and target waiver wire receivers."
+        "contexto": "Joe Burrow downplayed a potential ankle injury sustained late in the Bengals' 19-9 victory over the Saints. Burrow threw for 1 TD and added 1 rushing TD to guide Cincinnati. Despite suffering the knock in the closing minutes, the signal-caller expressed optimism about his availability moving forward.",
+        "fantasy": "Burrow is currently listed as Questionable on the official injury report, but FX projections rate him as the QB1 for Week 12 with 22.2 pts. In 10 or 12-team PPR and Standard leagues, keep him locked as your starting QB if active. His rushing upside bolsters his weekly fantasy floor and ceiling.",
+        "equipo_impacto": "The Bengals offense relies heavily on Burrow's presence under center. With Tee Higgins out, Burrow's availability ensures Ja'Marr Chase remains an elite WR1 target monster.",
+        "accion": "Keep Joe Burrow in your starting lineup while monitoring mid-week practice participation."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "NE",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "CIN",
       "equipos": [
-        "NE"
+        "CIN",
+        "NO"
       ],
       "jugadores": [
-        "5859"
+        "6770"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
-          "t": "Patriots star WR A.J. Brown placed on IR in latest setback"
+          "u": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
+          "t": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints"
+        },
+        {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873087",
+          "t": "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261129000401",
-      "fecha": "2026-11-29T00:04:03.990Z",
+      "id": "n20261129224501",
+      "fecha": "2026-11-29T22:45:24.353Z",
       "semana": 12,
-      "titulo": "Andrei Iosivas regresa de IR con Bengals",
+      "titulo": "Ka'imi Fairbairn decide triunfo de Texans en tiempo extra",
       "claves": [
-        "Cincinnati activa a Iosivas tras perderse 8 partidos completos.",
-        "Refuerzo aéreo clave para el mariscal Joe Burrow.",
-        "Alternativa interesante con Tee Higgins tocado en semana 12."
+        "Ka'imi Fairbairn conectó gol de campo de 57 yardas en tiempo extra.",
+        "C.J. Stroud acumuló 346 yardas y 2 TD en la remontada.",
+        "Fairbairn lidera las proyecciones de pateadores con 9.4 pts."
       ],
-      "contexto": "Los Cincinnati Bengals activaron oficialmente al receptor Andrei Iosivas de la lista de lesionados este sábado, confirmó el equipo. Iosivas vuelve a estar disponible para el cuerpo técnico tras haber quedado fuera de combate durante 8 partidos consecutivos. Su incorporación le da profundidad inmediata al ataque liderado por Joe Burrow, justo cuando la ofensiva busca variantes para encarar la recta decisiva de la campaña regular y afianzar su juego por pase.",
-      "fantasy": "El valor de Iosivas sube como opción especulativa en ligas profundas de 12 y 14 equipos en formato PPR. Dado que Tee Higgins llega en duda por molestias de isquiotibial, Iosivas podría asumir snaps directos en formaciones de 3 receptores junto a Ja'Marr Chase. Por ahora no es arrancable ciegamente en semana 12 tras 8 partidos ausente, pero amerita monitoreo o ser guardado en la banca como seguro.",
-      "equipo_impacto": "El regreso de Iosivas amplía el abanico de armas para Joe Burrow en zona roja. Su presencia alivia la carga de Ja'Marr Chase contra coberturas dobles y da margen de maniobra en caso de que Tee Higgins limite su participación en el emparrillado.",
-      "accion": "Considera a Iosivas como adición profunda de banca en ligas de 14 equipos.",
+      "contexto": "Ka'imi Fairbairn convirtió un gol de campo de 57 yardas en tiempo extra para sellar el triunfo 26-23 de Texans sobre Ravens. Houston remontó una desventaja de 10 puntos impulsado por C.J. Stroud, quien acumuló 346 yardas por aire y 2 TD. La precisión de Fairbairn aseguró la victoria tras un duelo de alta exigencia.",
+      "fantasy": "Fairbairn se consolida como una opción estelar en la posición de pateador. El modelo FX lo coloca como el K1 de la semana 12 con 9.4 pts. Su potencia en intentos lejanos y la capacidad de Houston para mover el balón generan oportunidades constantes. Es titular seguro en todo tipo de ligas de 10 o 12 equipos.",
+      "equipo_impacto": "La consistencia de Fairbairn le brinda tranquilidad a Houston en series ofensivas largas. Además, el gran nivel de C.J. Stroud mantiene a Nico Collins como un WR1 confiable.",
+      "accion": "Asegura a Ka'imi Fairbairn en tu alineación titular como un pateador top 3.",
       "en": {
-        "titulo": "Bengals activate Andrei Iosivas from injured reserve",
+        "titulo": "Ka'imi Fairbairn seals Texans overtime victory over Ravens",
         "claves": [
-          "Iosivas returns to the roster after missing 8 games.",
-          "Timely reinforcement for quarterback Joe Burrow and the offense.",
-          "Potential target boost with Tee Higgins nursing a hamstring."
+          "Ka'imi Fairbairn kicked 57-yard game-winning field goal in overtime.",
+          "C.J. Stroud threw for 346 yards and 2 TD in comeback.",
+          "Fairbairn leads kicker projections with 9.4 pts in Week 12."
         ],
-        "contexto": "The Cincinnati Bengals officially activated wide receiver Andrei Iosivas from injured reserve on Saturday, the team announced. Iosivas missed 8 games while recovering, leaving Cincinnati thin on depth out wide during that prolonged stretch. His timely return provides an immediate reinforcement for quarterback Joe Burrow and the passing attack as Cincinnati looks to strengthen its offensive rotation heading into a crucial Week 12 matchup and the late-season push.",
-        "fantasy": "Iosivas gains speculative value in deep 12-team and 14-team PPR leagues. With Tee Higgins listed as questionable due to a hamstring injury, Iosivas could step straight into 3-receiver sets alongside Ja'Marr Chase. Do not rush to start him in Week 12 after an 8-game absence, but add him to your watch list or stash him on deep benches as high-upside insurance in a prolific offense.",
-        "equipo_impacto": "Burrow gets another tall red-zone target back in the huddle. Iosivas' presence creates better spacing across the field, takes minor defensive attention away from Chase, and provides a dependable contingency plan if Higgins is limited or ruled out.",
-        "accion": "Stash Iosivas as a deep bench speculative add in 14-team leagues."
+        "contexto": "Ka'imi Fairbairn drilled a 57-yard field goal in overtime to lift the Houston Texans to a 26-23 victory against the Baltimore Ravens. Houston erased a 10-point deficit led by C.J. Stroud, who recorded 346 passing yards and 2 TD. Fairbairn's clutch kick capped off the fourth-quarter rally.",
+        "fantasy": "Fairbairn solidifies his spot as an elite fantasy kicker option. The FX model ranks him as the K1 for Week 12 with 9.4 projected pts. His long-distance accuracy coupled with Houston's move-the-chains offense creates high-volume scoring chances. Start him confidently across all 10-team and 12-team formats.",
+        "equipo_impacto": "Fairbairn's reliability elevates Houston's offensive floor near the red zone. C.J. Stroud's strong play keeps receiver Nico Collins in high-end fantasy territory.",
+        "accion": "Lock Ka'imi Fairbairn into your starting lineup as a premier kicker option."
       },
-      "etiqueta": "WAIVER",
+      "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "CIN",
+      "equipo": "HOU",
       "equipos": [
-        "CIN"
+        "HOU",
+        "BAL"
       ],
       "jugadores": [
-        "10226"
+        "3451",
+        "9758"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
-          "t": "Bengals activate WR Andrei Iosivas from IR after missing 8 games"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873085",
+          "t": "Ka'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to beat the Ravens 26-23"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261129224502",
+      "fecha": "2026-11-29T22:45:24.353Z",
+      "semana": 12,
+      "titulo": "Chiefs sientan a Harrison Butker y firman a Justin Tucker",
+      "claves": [
+        "Andy Reid confirmó el cambio de pateador titular en Chiefs.",
+        "Justin Tucker pateará el jueves por la noche contra Rams.",
+        "Harrison Butker queda relegado a la banca tras bache de rendimiento."
+      ],
+      "contexto": "El entrenador Andy Reid confirmó que Kansas City realizará un cambio en la posición de pateador para el duelo del jueves por la noche ante Rams. Justin Tucker tomará el puesto titular en lugar de Harrison Butker, quien ha sufrido inconsistencias recientes. La decisión busca brindar estabilidad al equipo en jugadas clave de especialidad.",
+      "fantasy": "Este movimiento impacta directo las ligas fantasy. Harrison Butker pierde todo valor fantasy y debe ser cortado en formatos de 10 o 12 equipos. Por su parte, Justin Tucker se convierte en una adición atractiva en waivers, beneficiándose de una ofensiva de alto volumen capaz de generar múltiples intentos de gol de campo semana a semana.",
+      "equipo_impacto": "La llegada de Tucker busca asegurar puntos en series ofensivas profundas. La ofensiva liderada por Patrick Mahomes mantendrá su dinamismo, sabiendo que cuenta con efectividad renovada en patadas.",
+      "accion": "Reclama a Justin Tucker en la agencia libre y corta inmediatamente a Harrison Butker.",
+      "en": {
+        "titulo": "Chiefs bench Harrison Butker in favor of Justin Tucker",
+        "claves": [
+          "Andy Reid announced starting kicker change for Thursday night game.",
+          "Justin Tucker will kick against the Rams in Week 12.",
+          "Harrison Butker benched following recent field goal struggles."
+        ],
+        "contexto": "Chiefs head coach Andy Reid announced that Kansas City is making a change at kicker for Thursday night's matchup against the Rams. Justin Tucker will kick instead of Harrison Butker, who has struggled in recent weeks. The coaching staff made the move to stabilize the kicking game within their high-scoring offense.",
+        "fantasy": "This move immediately reshapes the kicker landscape in fantasy football. Harrison Butker drops to zero fantasy value and should be dropped in all 10-team and 12-team leagues. Justin Tucker becomes a top waiver wire target for teams seeking a high-upside kicker tied to a potent Kansas City offense.",
+        "equipo_impacto": "The transition brings added stability to Kansas City's scoring chances. A reliable kicker protects drive value for an offense aiming to capitalize on every red-zone opportunity.",
+        "accion": "Pick up Justin Tucker on waivers and cut Harrison Butker immediately."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "KC",
+      "equipos": [
+        "KC",
+        "LAR"
+      ],
+      "jugadores": [
+        "1264",
+        "4227"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50634772/chiefs-benching-struggling-kicker-butker-favor-tucker",
+          "t": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker"
         }
       ],
       "menciona": []
@@ -120,6 +174,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "6801",
+      "estatus": "Fuera"
+    },
+    {
       "id": "9493",
       "estatus": "Fuera"
     },
@@ -130,6 +188,10 @@
     {
       "id": "12490",
       "estatus": "Fuera"
+    },
+    {
+      "id": "6770",
+      "estatus": "Duda"
     },
     {
       "id": "6797",
@@ -152,19 +214,27 @@
       "estatus": "Fuera"
     },
     {
+      "id": "12545",
+      "estatus": "Duda"
+    },
+    {
+      "id": "11610",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "9480",
+      "estatus": "Fuera"
+    },
+    {
       "id": "12517",
       "estatus": "Fuera"
     },
     {
-      "id": "6801",
+      "id": "11604",
       "estatus": "Duda"
     },
     {
       "id": "4866",
-      "estatus": "Duda"
-    },
-    {
-      "id": "11604",
       "estatus": "Duda"
     },
     {
@@ -192,12 +262,16 @@
       "estatus": "Fuera"
     },
     {
-      "id": "2216",
-      "estatus": "Duda"
-    },
-    {
       "id": "9504",
       "estatus": "Fuera"
+    },
+    {
+      "id": "11435",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "12495",
+      "estatus": "Duda"
     },
     {
       "id": "8119",
@@ -232,91 +306,71 @@
       "estatus": "Fuera"
     },
     {
+      "id": "9753",
+      "estatus": "Duda"
+    },
+    {
       "id": "8121",
       "estatus": "Fuera"
     },
     {
       "id": "7083",
       "estatus": "Fuera"
-    },
-    {
-      "id": "8110",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9756",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "13287",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9486",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8154",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "4454",
-      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "10219",
-    "12773",
-    "13322",
-    "13394",
-    "4017",
-    "11631",
-    "5947",
     "2505",
-    "1373",
-    "9480",
-    "NE",
-    "12496",
     "9482",
-    "11557",
-    "11565",
-    "12540",
+    "4017",
+    "12773",
+    "13394",
+    "5947",
+    "13322",
+    "9480",
+    "11631",
+    "NE",
+    "1373",
     "4177",
-    "4147",
+    "12496",
+    "10226",
+    "11557",
+    "11603",
+    "13285",
+    "3214",
+    "13264",
+    "12540",
     "12533",
-    "13269",
-    "12545",
-    "12469",
-    "11647",
-    "10218",
-    "4943"
+    "6783",
+    "11625",
+    "4147"
   ],
   "soltados": [
     "9482",
     "96",
     "11783",
     "13276",
-    "13424",
     "5012",
+    "10218",
+    "13424",
+    "11631",
+    "2505",
     "3271",
+    "12545",
+    "4035",
+    "4017",
+    "12540",
     "9502",
+    "12491",
+    "13286",
     "5995",
     "12499",
+    "11610",
+    "11637",
     "11625",
-    "4017",
-    "12472",
-    "10218",
-    "12540",
-    "2505",
-    "4066",
-    "12491",
-    "4035",
-    "11631",
     "13269",
-    "6819",
-    "13286",
-    "6130",
-    "9493"
+    "8136",
+    "6819"
   ],
   "duelo": {
     "a": "Joe Burrow",
