@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-11-30T03:46:49.938Z",
-  "ultimaIA": "2026-11-30T03:46:49.938Z",
+  "actualizado": "2026-11-30T14:36:40.153Z",
+  "ultimaIA": "2026-11-30T14:36:40.153Z",
   "semana": 12,
   "semanaStats": 12,
   "temporada": "2026",
@@ -14,189 +14,52 @@
   ],
   "noticias": [
     {
-      "id": "n20261130034600",
-      "fecha": "2026-11-30T03:46:49.938Z",
+      "id": "n20261130143600",
+      "fecha": "2026-11-30T14:36:40.153Z",
       "semana": 12,
-      "titulo": "Rhamondre Stevenson explota con 4 TD ante Chargers",
+      "titulo": "Deshaun Watson sufre lesión seria de rodilla",
       "claves": [
-        "Rhamondre Stevenson anotó 4 TD por tierra",
-        "New England venció 35-10 a Chargers",
-        "Dominio absoluto del juego terrestre de Patriots"
+        "Deshaun Watson salió en carrito al final del juego",
+        "El coach Todd Monken calificó el daño como significativo",
+        "Cleveland busca opciones en el mercado de mariscales"
       ],
-      "contexto": "Rhamondre Stevenson ofreció una actuación estelar en la victoria 35-10 de New England sobre Chargers. El corredor asumió la carga ofensiva para apoyar al mariscal de campo suplente Tommy DeVito, anotando 4 TD por tierra. New England controló el ritmo del partido desde el suelo, castigando a la defensiva rival y quitándole presión a su ataque aéreo golpeado por múltiples bajas durante la semana 12.",
-      "fantasy": "Con 4 TD en la semana 12, Stevenson demuestra valor de RB1 estelar en formatos PPR y estándar. Ante la ausencia del titular Drake Maye por lesión de tobillo, la ofensiva dependerá masivamente de su volumen por acarreo. Sube drásticamente como una opción segura para alinear semanalmente en cualquier tipo de liga de fantasy football de cara a playoffs.",
-      "equipo_impacto": "La línea ofensiva de Patriots lució dominante abriendo huecos en el frente defensivo rival. Tommy DeVito tuvo un partido bastante tranquilo administrando el juego gracias al fuerte respaldo del ataque terrestre comandado por Stevenson.",
-      "accion": "Mantén a Rhamondre Stevenson amarrado en tu alineación titular como un RB1 confiable.",
+      "contexto": "En los minutos finales de la derrota dominical frente a Las Vegas, el mariscal de campo Deshaun Watson sufrió una aparente hiperextensión en la rodilla izquierda que requirió su salida en carrito del campo. El entrenador Todd Monken confirmó que se someterá a estudios, aunque el cuerpo técnico teme que se trate de un problema grave.",
+      "fantasy": "Impacto negativo total en fantasy para ligas superflex y de una sola liga. Deshaun Watson queda descartado para los siguientes encuentros de la temporada, obligando a los managers a buscar reemplazos de emergencia en la agencia libre o confiar en otras piezas de Cleveland.",
+      "equipo_impacto": "La ofensiva de los Browns pierde estabilidad absoluta tras la baja de su mariscal titular. Las opciones del equipo se reducen drásticamente y el valor del resto de los receptores y corredores sufre una devaluación inmediata.",
+      "accion": "Manda a Deshaun Watson a la banca o búscale reemplazo urgente en el mercado de waivers.",
       "en": {
-        "titulo": "Rhamondre Stevenson explodes for 4 TDs against Chargers",
+        "titulo": "Deshaun Watson suffers significant knee injury",
         "claves": [
-          "Rhamondre Stevenson scored 4 rushing TDs",
-          "New England defeated Chargers 35-10",
-          "Absolute dominance by Patriots ground attack"
+          "Deshaun Watson carted off late against Raiders",
+          "Coach Todd Monken fears significant damage",
+          "Cleveland exploring alternative quarterback options"
         ],
-        "contexto": "Rhamondre Stevenson delivered a stellar performance in New England's 35-10 victory over Chargers. The running back took on the offensive workload to support backup quarterback Tommy DeVito, scoring 4 rushing TDs in the game. New England controlled the tempo from the ground, punishing the opponent's defense and taking pressure off their depleted passing attack.",
-        "fantasy": "With 4 TDs in Week 12, Stevenson shows elite RB1 value in PPR and standard formats. With starter Drake Maye out due to an ankle injury, the offense will rely heavily on his rushing volume. He rises significantly as a locked-in weekly starter across all fantasy football leagues heading into the playoffs.",
-        "equipo_impacto": "Patriots' offensive line looked dominant creating lanes in the opponent's defensive front. Tommy DeVito had a smooth game managing the offense thanks to strong ground support led by Stevenson.",
-        "accion": "Keep Rhamondre Stevenson locked into your starting lineup as a reliable RB1."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "NE",
-      "equipos": [
-        "NE",
-        "LAC"
-      ],
-      "jugadores": [
-        "7611",
-        "11292"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873093",
-          "t": "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261130034601",
-      "fecha": "2026-11-30T03:46:49.938Z",
-      "semana": 12,
-      "titulo": "Tyler Shough sufre molestia en el hombro lanzador",
-      "claves": [
-        "Tyler Shough se lesionó el hombro lanzador",
-        "Reporta dolor tras la derrota de Saints",
-        "Estatus para la semana 12 en duda"
-      ],
-      "contexto": "El mariscal de campo de New Orleans Saints, Tyler Shough, terminó adolorido tras lesionarse el hombro de lanzar a inicios del 3er cuarto en la derrota del domingo. Aunque Shough declaró sentirse bien en general pese al dolor persistente, su estado físico genera bastante incertidumbre de cara a los próximos compromisos del equipo en la recta final.",
-      "fantasy": "Con un estatus oficial de Questionable por lesión de hombro, Shough representa un riesgo elevado en ligas Superflex o de 2 QB. Su molestia física podría reducir la eficiencia de pases hacia receptores principales como Chris Olave, quien tiene proyectados 16.2 pts en semana 12. Evita arriesgar con Shough en tu alineación titular hoy mismo.",
-      "equipo_impacto": "La ofensiva aérea de Saints pierde estabilidad si Shough limita sus repeticiones en las prácticas semanales. Chris Olave mantendrá su volumen habitual de objetivos, pero la precisión general del ataque aéreo podría sufrir un retroceso severo.",
-      "accion": "Busca alternativas en el waiver wire si dependías de Tyler Shough en ligas Superflex.",
-      "en": {
-        "titulo": "Tyler Shough sore after throwing shoulder injury",
-        "claves": [
-          "Tyler Shough injured his throwing shoulder",
-          "Reports soreness after Saints loss",
-          "Week 12 status remains uncertain"
-        ],
-        "contexto": "New Orleans Saints quarterback Tyler Shough was left sore after injuring his throwing shoulder early in the 3rd quarter of Sunday's loss. Although Shough stated he feels generally OK despite the persistent soreness, his physical status creates uncertainty ahead of the team's upcoming games.",
-        "fantasy": "Holding an official Questionable tag due to a shoulder injury, Shough poses high risk in Superflex or 2-QB formats. His physical ailment could lower passing efficiency toward top receivers like Chris Olave, who is projected for 16.2 PPR pts in Week 12. Avoid starting Shough until his health status improves.",
-        "equipo_impacto": "The Saints' passing offense loses stability if Shough is limited in practice reps. Chris Olave will maintain his usual target volume, but overall passing accuracy could take a severe hit.",
-        "accion": "Look for waiver wire alternatives if you relied on Tyler Shough in Superflex leagues."
+        "contexto": "In the closing minutes of Sunday's loss to Las Vegas, quarterback Deshaun Watson suffered an apparent left knee hyperextension that forced him to be carted off the field. Coach Todd Monken stated that testing is pending, but the team believes the injury is significant.",
+        "fantasy": "Total negative fantasy impact for superflex and single-qb formats. Deshaun Watson is sidelined for upcoming games, forcing managers to scour the waiver wire for emergency replacements.",
+        "equipo_impacto": "The Browns offense loses absolute stability with their starting signal-caller out, immediately tanking the fantasy ceiling of supporting playmakers.",
+        "accion": "Bench Deshaun Watson and secure a replacement immediately on waivers."
       },
       "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "NO",
+      "equipo": "CLE",
       "equipos": [
-        "NO"
+        "CLE",
+        "LV"
       ],
       "jugadores": [
-        "12545",
-        "8144"
+        "4017",
+        "13269"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
-          "t": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261130034602",
-      "fecha": "2026-11-30T03:46:49.938Z",
-      "semana": 12,
-      "titulo": "Anthony Richardson Sr. da chispa a los Colts",
-      "claves": [
-        "Richardson Sr. realizó su 1ª apertura del año",
-        "Lideró ataque de 30 puntos ante Giants",
-        "Opción atractiva de waiver para semana 12"
-      ],
-      "contexto": "En su 1ª apertura de la temporada, el mariscal de campo Anthony Richardson Sr. brindó la mayor chispa ofensiva de Indianapolis en semanas. Los Colts empataron su marca máxima de la campaña al anotar 30 puntos en la caída 34-30 frente a Giants, mostrando una cara mucho más explosiva y dinámica tanto por aire como por tierra.",
-      "fantasy": "Richardson Sr. emerge como una adición prioritaria en el waiver wire para gerentes necesitados de QB. Su capacidad de generar puntos por tierra eleva su techo fantasy de forma inmediata. Con Jonathan Taylor rindiendo a alto nivel con 19 pts proyectados, Richardson se convierte en una opción de streaming válida en formatos de 1 QB y titular en Superflex.",
-      "equipo_impacto": "El ataque de Colts lució renovado con mayor ritmo y agresividad en pase profundo. Jonathan Taylor se beneficia directamente del espacio adicional que genera la constante amenaza terrestre de Richardson en la zona roja rival.",
-      "accion": "Agrega a Anthony Richardson Sr. desde el waiver wire si necesitas ayuda en la posición de QB.",
-      "en": {
-        "titulo": "Anthony Richardson Sr. provides spark for Colts",
-        "claves": [
-          "Richardson Sr. made first start of season",
-          "Led 30-point offensive effort vs Giants",
-          "Intriguing waiver target for Week 12"
-        ],
-        "contexto": "In his first start of the season, quarterback Anthony Richardson Sr. provided Indianapolis with its biggest offensive spark in weeks. The Colts tied their season-high by scoring 30 points in a 34-30 loss to the Giants, displaying a much more explosive and dynamic attack through the air and on the ground.",
-        "fantasy": "Richardson Sr. emerges as a top waiver wire addition for managers needing QB help. His rushing ability instantly boosts his fantasy ceiling. With Jonathan Taylor performing at a high level with 19 projected pts, Richardson becomes a viable streaming option in 1-QB leagues and a high-upside start in Superflex.",
-        "equipo_impacto": "The Colts' offense looked rejuvenated with faster tempo and downfield aggression. Jonathan Taylor directly benefits from the extra room created by Richardson's constant rushing threat inside the red zone.",
-        "accion": "Target Anthony Richardson Sr. on the waiver wire if you need quarterback help."
-      },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "IND",
-      "equipos": [
-        "IND",
-        "NYG"
-      ],
-      "jugadores": [
-        "9229",
-        "6813"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-          "t": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss"
+          "u": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
+          "t": "Deshaun Watson suffers 'significant' knee injury in closing minutes of Browns' loss"
         },
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50639092/is-anthony-richardson-underrated-fantasy-pickup",
-          "t": "Is Anthony Richardson an underrated fantasy pickup?"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261130034603",
-      "fecha": "2026-11-30T03:46:49.938Z",
-      "semana": 12,
-      "titulo": "Antonio Williams se someterá a resonancia en rodilla",
-      "claves": [
-        "Antonio Williams sufrirá estudio de resonancia magnética",
-        "Lesión en rodilla derecha abre dudas",
-        "Estatus oficialmente Questionable para semana 12"
-      ],
-      "contexto": "El receptor de Washington Commanders, Antonio Williams, se someterá a una resonancia magnética en su rodilla derecha este lunes tras finalizar el partido del domingo. La evaluación médica determinará la gravedad de la lesión que sufrió durante el enfrentamiento ante Arizona, dejando en el aire su disponibilidad inmediata para la ofensiva del equipo.",
-      "fantasy": "Williams está oficialmente listado como Questionable por lesión de rodilla. Con Terry McLaurin en reserva de lesionados (IR), la baja o limitación de Williams dejaría el cuerpo de receptores de Washington golpeado. Evita alinearlo en cualquier formato fantasy hasta conocer el resultado de los estudios de laboratorio y su nivel de participación en los entrenamientos.",
-      "equipo_impacto": "El mariscal Jayden Daniels, proyectado con 20.5 pts fantasy, podría verse obligado a concentrar sus pases en alas cerradas y corredores si Williams queda totalmente fuera de circulación para los siguientes compromisos.",
-      "accion": "Deja a Antonio Williams en la banca y busca receptores saludables en la agencia libre.",
-      "en": {
-        "titulo": "Antonio Williams set for knee MRI exam",
-        "claves": [
-          "Antonio Williams undergoing MRI on right knee",
-          "Knee injury creates Week 12 uncertainty",
-          "Officially listed as Questionable"
-        ],
-        "contexto": "Washington Commanders WR Antonio Williams is set to undergo an MRI on his right knee on Monday following Sunday's game. The medical evaluation will determine the severity of the injury he sustained during the matchup against Arizona, leaving his immediate availability up in the air.",
-        "fantasy": "Williams is officially listed as Questionable with a knee injury. With Terry McLaurin on IR, any potential absence or limitation for Williams leaves Washington's receiving corps depleted. Avoid starting him in any fantasy format until MRI results and practice participation levels are officially reported.",
-        "equipo_impacto": "Quarterback Jayden Daniels, projected for 20.5 fantasy pts, might be forced to target tight ends and running backs more frequently if Williams is sidelined for upcoming games.",
-        "accion": "Bench Antonio Williams and target healthy wide receivers on the waiver wire."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "WAS",
-      "equipos": [
-        "WAS",
-        "ARI"
-      ],
-      "jugadores": [
-        "13301",
-        "11566"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
-          "t": "Commanders' Antonio Williams set for MRI on right knee"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
+          "t": "\n                        Deshaun Watson injury: Browns quarterback suffered &#039;significant&#039; knee injury\n                    "
         }
       ],
       "menciona": []
@@ -264,6 +127,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "4017",
+      "estatus": "Duda"
+    },
+    {
       "id": "2133",
       "estatus": "Fuera"
     },
@@ -280,12 +147,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12517",
-      "estatus": "Fuera"
-    },
-    {
       "id": "12481",
       "estatus": "Duda"
+    },
+    {
+      "id": "12517",
+      "estatus": "Fuera"
     },
     {
       "id": "4866",
@@ -316,16 +183,16 @@
       "estatus": "Fuera"
     },
     {
+      "id": "12495",
+      "estatus": "Duda"
+    },
+    {
       "id": "9504",
       "estatus": "Fuera"
     },
     {
       "id": "11435",
       "estatus": "Fuera"
-    },
-    {
-      "id": "12495",
-      "estatus": "Duda"
     },
     {
       "id": "8119",
@@ -358,10 +225,6 @@
     {
       "id": "9753",
       "estatus": "Duda"
-    },
-    {
-      "id": "13301",
-      "estatus": "Duda"
     }
   ],
   "agregados": [
@@ -369,54 +232,54 @@
     "9482",
     "10219",
     "4017",
-    "12773",
-    "13322",
-    "13394",
-    "5947",
     "6783",
+    "13322",
     "13285",
-    "9480",
     "11557",
-    "11631",
-    "NE",
-    "10226",
-    "4177",
+    "12773",
+    "5947",
+    "13394",
+    "12524",
+    "9480",
     "12533",
-    "1373",
+    "10226",
+    "11631",
     "11603",
-    "12496",
+    "NE",
     "8111",
     "3214",
-    "12469",
-    "13264",
-    "11625"
+    "4177",
+    "4943",
+    "5995",
+    "11625",
+    "1373"
   ],
   "soltados": [
+    "4017",
     "9482",
     "11783",
     "96",
     "10218",
-    "13276",
     "5012",
+    "13276",
     "11631",
+    "11610",
     "13424",
     "3271",
     "12545",
     "2505",
-    "11610",
     "4035",
-    "4017",
-    "12491",
     "13269",
-    "12540",
+    "12491",
     "11637",
-    "13286",
     "10213",
-    "4066",
+    "13286",
+    "12540",
     "9480",
-    "9502",
-    "7567",
-    "13296"
+    "11563",
+    "5045",
+    "4066",
+    "JAX"
   ],
   "duelo": {
     "a": "Joe Burrow",
