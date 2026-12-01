@@ -1,65 +1,630 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-11-30T14:36:40.153Z",
-  "ultimaIA": "2026-11-30T14:36:40.153Z",
-  "semana": 12,
-  "semanaStats": 12,
+  "actualizado": "2026-12-01T05:03:04.455Z",
+  "ultimaIA": "2026-12-01T05:03:04.455Z",
+  "semana": 13,
+  "semanaStats": 13,
   "temporada": "2026",
   "semanas": [
-    8,
     9,
     10,
     11,
-    12
+    12,
+    13
   ],
   "noticias": [
     {
-      "id": "n20261130143600",
-      "fecha": "2026-11-30T14:36:40.153Z",
-      "semana": 12,
-      "titulo": "Deshaun Watson sufre lesión seria de rodilla",
+      "id": "x20261201050300",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:29:04+00:00",
+      "titulo": "Rams vencen 26-13 a Packers en semana 12",
       "claves": [
-        "Deshaun Watson salió en carrito al final del juego",
-        "El coach Todd Monken calificó el daño como significativo",
-        "Cleveland busca opciones en el mercado de mariscales"
+        "Victoria de Rams 26-13 sobre Green Bay en semana 12."
       ],
-      "contexto": "En los minutos finales de la derrota dominical frente a Las Vegas, el mariscal de campo Deshaun Watson sufrió una aparente hiperextensión en la rodilla izquierda que requirió su salida en carrito del campo. El entrenador Todd Monken confirmó que se someterá a estudios, aunque el cuerpo técnico teme que se trate de un problema grave.",
-      "fantasy": "Impacto negativo total en fantasy para ligas superflex y de una sola liga. Deshaun Watson queda descartado para los siguientes encuentros de la temporada, obligando a los managers a buscar reemplazos de emergencia en la agencia libre o confiar en otras piezas de Cleveland.",
-      "equipo_impacto": "La ofensiva de los Browns pierde estabilidad absoluta tras la baja de su mariscal titular. Las opciones del equipo se reducen drásticamente y el valor del resto de los receptores y corredores sufre una devaluación inmediata.",
-      "accion": "Manda a Deshaun Watson a la banca o búscale reemplazo urgente en el mercado de waivers.",
       "en": {
-        "titulo": "Deshaun Watson suffers significant knee injury",
+        "titulo": "Rams Defeat Packers 26-13 in Week 12",
         "claves": [
-          "Deshaun Watson carted off late against Raiders",
-          "Coach Todd Monken fears significant damage",
-          "Cleveland exploring alternative quarterback options"
+          "Rams 26-13 victory over Green Bay in Week 12.",
+          "Key defensive adjustments dictated the course of the game.",
+          "Crucial result for playoff aspirations heading into late season."
         ],
-        "contexto": "In the closing minutes of Sunday's loss to Las Vegas, quarterback Deshaun Watson suffered an apparent left knee hyperextension that forced him to be carted off the field. Coach Todd Monken stated that testing is pending, but the team believes the injury is significant.",
-        "fantasy": "Total negative fantasy impact for superflex and single-qb formats. Deshaun Watson is sidelined for upcoming games, forcing managers to scour the waiver wire for emergency replacements.",
-        "equipo_impacto": "The Browns offense loses absolute stability with their starting signal-caller out, immediately tanking the fantasy ceiling of supporting playmakers.",
-        "accion": "Bench Deshaun Watson and secure a replacement immediately on waivers."
+        "contexto": "The Rams secured a convincing 26-13 victory over the Packers in Week 12. The game was defined by defensive stability and game tempo control in the second half. Green Bay found no answer to constant pressure, limiting their scoring opportunities to just 13 pts. This result places Los Angeles in a favorable conference position heading into the stretch run.",
+        "fantasy": "Los Angeles performance yields steady returns for regular starters. While not a massive passing shootout, drive consistency preserves main weapon values in PPR and standard formats. On Green Bay's side, offensive production suffered a notable drop, lowering ceilings for starting receivers and running backs in upcoming fantasy weeks.",
+        "equipo_impacto": "The Rams reinforce their overall system after imposing physical conditions across 4 quarters. Green Bay must fix pass protection to safeguard key offensive players.",
+        "accion": "Keep Rams stars in your starting lineup."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "LAR",
+      "equipos": [
+        "LAR",
+        "GB"
+      ],
+      "jugadores": [],
+      "premium": true
+    },
+    {
+      "id": "x20261201050301",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:29:04+00:00",
+      "titulo": "Jueves de Thanksgiving histórico con fuegos artificiales ofensivos",
+      "claves": [
+        "Bears vencen 39-35 a Lions con magia de Odunze y Caleb."
+      ],
+      "en": {
+        "titulo": "Historic Thanksgiving Thursday With Explosive Offensive Fireworks",
+        "claves": [
+          "Bears beat Lions 39-35 via Odunze and Caleb magic.",
+          "Eagles top Cowboys 39-38 with Milton and Smith.",
+          "Bills edge Chiefs 13-10 in storm behind Bass MVP."
+        ],
+        "contexto": "Thanksgiving Thursday delivered unforgettable Week 12 matchups. Chicago edged Detroit 39-35 powered by Caleb Williams and Rome Odunze playmaking. Philadelphia edged Dallas 39-38 in an offensive shootout led by Joe Milton and DeVonta Smith. Finally, Buffalo outlasted Kansas City 13-10 amid a severe snowstorm as kicker Tyler Bass emerged as MVP.",
+        "fantasy": "Caleb Williams and Rome Odunze revealed top-tier ceilings in dynasty and redraft after driving 39 pts on offense. DeVonta Smith locked in high-end WR1 status in PPR formats with explosive plays against Dallas. Meanwhile, Tyler Bass generated crucial fantasy points in extreme weather conditions where kickers decided matchups across competitive leagues.",
+        "equipo_impacto": "Chicago shows dramatic offensive evolution benefiting all fantasy starters. Philadelphia maintains elite scoring power, while Buffalo proves weather adaptability.",
+        "accion": "Target Rome Odunze on waivers or via trade immediately."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "CHI",
+      "equipos": [
+        "CHI",
+        "DET",
+        "PHI",
+        "DAL",
+        "BUF",
+        "KC"
+      ],
+      "jugadores": [
+        "11560",
+        "11620",
+        "11557",
+        "7525",
+        "7042"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050302",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:29:04+00:00",
+      "titulo": "Defensa de Steelers aplasta 27-5 a Broncos en semana 12",
+      "claves": [
+        "Steelers ganan 27-5 a Broncos con dominio defensivo absoluto."
+      ],
+      "en": {
+        "titulo": "Steelers Defense Crushes Broncos 27-5 in Week 12",
+        "claves": [
+          "Steelers beat Broncos 27-5 with total defensive dominance.",
+          "Pittsburgh played without Rodgers and controlled the entire game.",
+          "Steelers D/ST delivered a legendary 28 fantasy pts."
+        ],
+        "contexto": "Pittsburgh delivered a dominant Week 12 performance, crushing Denver 27-5. Despite playing without Rodgers on the field, the Steelers defense seized full control of the contest, holding the opposing offense to just 5 pts. Relentless pass rush and forced turnovers completely suffocated any response from the Broncos across 4 quarters.",
+        "fantasy": "The Steelers D/ST unit produced a legendary 28 fantasy pts performance, placing top among all fantasy defenses this week. For Denver managers, it was disastrous, as key Broncos skill players managed negligible output. The absence of Rodgers forced a run-heavy approach that capped Pittsburgh wide receivers' fantasy upside.",
+        "equipo_impacto": "Pittsburgh reinforces an identity built on elite defense capable of winning games single-handedly. Denver must fix pass protection after surrendering 27 pts.",
+        "accion": "Start the Steelers defense every week without hesitation."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "PIT",
+      "equipos": [
+        "PIT",
+        "DEN"
+      ],
+      "jugadores": [],
+      "premium": true
+    },
+    {
+      "id": "x20261201050303",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:29:04+00:00",
+      "titulo": "Resumen dominical: Viks, Texans, Jags y Jets ganan",
+      "claves": [
+        "Vikings derrotan 28-14 a Falcons en sólida exhibición."
+      ],
+      "en": {
+        "titulo": "Sunday Recap: Viks, Texans, Jags and Jets Claim Victories",
+        "claves": [
+          "Vikings beat Falcons 28-14 in solid overall performance.",
+          "Texans top Ravens 26-23 in dramatic overtime thrill.",
+          "Jaguars 37-20 Titans and Jets 23-12 Dolphins close wins."
+        ],
+        "contexto": "Sunday in Week 12 delivered high-stakes NFL action. Minnesota beat Atlanta 28-14 behind balanced offense. Houston secured a dramatic 26-23 victory over Baltimore in overtime. Jacksonville imposed its cadence to beat Tennessee 37-20, while the Jets topped Miami 23-12 in a divisional clash dominated by New York's defense throughout 4 quarters.",
+        "fantasy": "Houston's overtime win boosted target share for starting receivers and backs in PPR leagues. Jacksonville displayed peak scoring upside with 37 pts, driving up fantasy valuation for primary skill position assets. Miami and Atlanta experienced production drops at quarterback, capping receiver ceilings with fantasy playoffs approaching fast.",
+        "equipo_impacto": "Houston proves contender status following an overtime win against Baltimore. Jacksonville rebuilds offensive rhythm while Miami and Atlanta must fix turnovers.",
+        "accion": "Hold starting offensive assets from Texans and Jaguars."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "HOU",
+      "equipos": [
+        "HOU",
+        "MIN",
+        "ATL",
+        "BAL",
+        "JAX",
+        "TEN",
+        "NYJ",
+        "MIA"
+      ],
+      "jugadores": [],
+      "premium": true
+    },
+    {
+      "id": "x20261201050304",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:29:04+00:00",
+      "titulo": "Cierre dominical: Giants, Patriots, Commanders y 49ers triunfan",
+      "claves": [
+        "Giants vencen 34-30 a Colts y Patriots 35-10 Chargers."
+      ],
+      "en": {
+        "titulo": "Sunday Slate Finish: Giants, Patriots, Commanders, 49ers Win",
+        "claves": [
+          "Giants beat Colts 34-30 and Patriots crush Chargers 35-10.",
+          "Commanders top Cardinals 27-17 using balanced ground game.",
+          "Bengals 19-9 Saints, 49ers 20-17 Seahawks, Raiders 16-13 Browns."
+        ],
+        "contexto": "Sunday afternoon in Week 12 packed high-scoring action. New York Giants beat Indianapolis 34-30 in a 64 pts shootout. Patriots crushed Chargers 35-10 with 4 rushing TDs. Washington beat Cardinals 27-17, Cincinnati topped Saints 19-9, San Francisco edged Seattle 20-17, and Las Vegas defeated Cleveland 16-13 in tight defensive battles.",
+        "fantasy": "Giants vs Colts turned into a fantasy goldmine with 64 combined pts, boosting quarterbacks and pass catchers across fantasy formats. Patriots generated elite ground value by putting up 35 pts. San Francisco and Washington maintained steady output for key starters, while Chargers and Saints disappointed compared to weekly fantasy projections.",
+        "equipo_impacto": "Patriots solidify a dominant run game after scoring 35 pts on Chargers. Giants show resiliency in high-scoring shootouts against Indy's defense.",
+        "accion": "Start Patriots running backs with complete confidence."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "NE",
+      "equipos": [
+        "NE",
+        "CIN",
+        "NO",
+        "NYG",
+        "IND",
+        "LAC",
+        "WAS",
+        "ARI",
+        "SF",
+        "SEA",
+        "LV",
+        "CLE"
+      ],
+      "jugadores": [],
+      "premium": true
+    },
+    {
+      "id": "x20261201050305",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:29:04+00:00",
+      "titulo": "Bancas explosivas de semana 12: Stevenson y Milton deslumbran",
+      "claves": [
+        "Rhamondre Stevenson firma 4 TD y 40 pts fantasy."
+      ],
+      "en": {
+        "titulo": "Week 12 Bench Explosion: Stevenson and Milton Shine",
+        "claves": [
+          "Rhamondre Stevenson records 4 TD and 40 fantasy pts.",
+          "Joe Milton shines with 32 pts from the bench.",
+          "Malachi Fields adds 23 pts and Steelers D/ST 28 pts."
+        ],
+        "contexto": "Week 12 featured monstrous performances from players sitting on bench spots across fantasy leagues. Rhamondre Stevenson led all scorers with 4 TD and 40 fantasy pts in a massive rushing display. Joe Milton shocked fantasy managers with 32 pts, while Malachi Fields dropped 23 pts and Steelers defense provided 28 fantasy pts to punish those who benched them.",
+        "fantasy": "Rhamondre Stevenson instantly reclaims mandatory RB1 status after exploding for 40 pts and 4 TD. Joe Milton proved a massive 32 pts ceiling tailored for Superflex or 2-QB formats. Meanwhile, Malachi Fields enters high-priority waiver consideration in deep leagues following a 23 pts breakout that very few managers caught in starting lineups.",
+        "equipo_impacto": "Individual outings from Stevenson and Milton drastically transformed offensive dynamics in Week 12, delivering explosive depth options heading into fantasy playoffs.",
+        "accion": "Claim Rhamondre Stevenson and Joe Milton off waivers."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "NE",
+      "equipos": [
+        "NE",
+        "PHI",
+        "PIT",
+        "NYG"
+      ],
+      "jugadores": [
+        "7611",
+        "11557",
+        "13285"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050306",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Deshaun Watson fuera 3 a 4 semanas por lesión",
+      "claves": [
+        "Deshaun Watson estará fuera entre 3 y 4 semanas por lesión."
+      ],
+      "en": {
+        "titulo": "Deshaun Watson out 3 to 4 weeks with injury",
+        "claves": [
+          "Deshaun Watson will miss 3 to 4 weeks with an injury.",
+          "The injury directly impacts passing production in week 13.",
+          "Look for backup QB options on the waiver wire immediately."
+        ],
+        "contexto": "Quarterback Deshaun Watson suffered an injury that will keep him out of the lineup for an estimated period of 3 to 4 weeks. This setback comes at a critical point of the regular season in week 13, complicating the team offensive outlook. The squad must adjust its game plan to cover his absence over the next 3 to 4 scheduled games.",
+        "fantasy": "In fantasy football leagues, losing Deshaun Watson hits hard for managers in Superflex formats and deep 12 or 14 team leagues. His absence forces you to bench him or move him to an IR slot for 3 to 4 weeks. The fantasy value of his main wide receivers takes a noticeable hit, so adjust your offensive projections for week 13.",
+        "equipo_impacto": "Deshaun Watson absence alters the offense dynamic. The backup quarterback will step in for the next 3 or 4 games, leading to a run heavy game plan to protect the new starting passer.",
+        "accion": "Move Deshaun Watson to your bench or IR slot immediately."
       },
       "etiqueta": "LESIÓN",
       "impacto": "BAJA",
       "equipo": "CLE",
       "equipos": [
-        "CLE",
+        "CLE"
+      ],
+      "jugadores": [
+        "4017"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050307",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Colston Loveland fuera 3 a 4 semanas por lesión",
+      "claves": [
+        "Colston Loveland estará fuera entre 3 y 4 semanas de actividad."
+      ],
+      "en": {
+        "titulo": "Colston Loveland out 3 to 4 weeks due to injury",
+        "claves": [
+          "Colston Loveland will be sidelined for 3 to 4 weeks.",
+          "The loss limits targets in the passing game going forward.",
+          "Replace his starting spot on your fantasy roster immediately."
+        ],
+        "contexto": "Tight end Colston Loveland will be sidelined for 3 to 4 weeks following a recent injury. This news leaves a significant hole in the passing scheme during a key stretch of the schedule. The medical staff will evaluate the tight end weekly to determine if he can return in 3 weeks or requires 4 full weeks of recovery.",
+        "fantasy": "For fantasy football leagues, losing Colston Loveland for 3 to 4 weeks forces you to search for urgent TE streaming options on the waiver wire. In PPR and 12 team Dynasty formats, his fantasy value takes a temporary hit. Move him to your bench or IR slot today and do not rely on him for weeks 13 or 14.",
+        "equipo_impacto": "Without Colston Loveland on the field, backup tight ends will see increased route participation. The offense loses a reliable 3rd down safety valve for the next 3 to 4 games.",
+        "accion": "Bench Colston Loveland and pick up a starting TE off waivers."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NFL",
+      "equipos": [
+        "NFL",
+        "CHI"
+      ],
+      "jugadores": [
+        "12517"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050308",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Walker Little queda fuera por toda la temporada regular",
+      "claves": [
+        "Walker Little queda fuera el resto de la temporada con Jaguars."
+      ],
+      "en": {
+        "titulo": "Walker Little ruled out for remainder of season",
+        "claves": [
+          "Walker Little is out for the rest of the season with Jaguars.",
+          "The tackle loss weakens pass protection for the starting quarterback.",
+          "Negatively impacts fantasy projections for all Jacksonville offensive assets."
+        ],
+        "contexto": "Jacksonville Jaguars tackle Walker Little has been ruled out for the remainder of the regular season due to a serious injury. This season ending loss poses a major problem for Jacksonville offensive line in week 13. The team loses a key blocker and must rely on backup depth to protect the pocket over the final stretch of the year.",
+        "fantasy": "The fantasy impact of Walker Little injury negatively affects the entire Jacksonville offense in 10 and 12 team leagues. Losing the starting tackle increases pressure on the quarterback and limits running lanes in weeks 13 through 17. If you hold Jacksonville assets, lower their weekly fantasy point projections slightly.",
+        "equipo_impacto": "Jacksonville will struggle to maintain clean pass protection without Walker Little. Linebackers and edge rushers will exploit the backup offensive tackle in upcoming games.",
+        "accion": "Lower expectations for Jacksonville offensive stars starting in week 13."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "JAX",
+      "equipos": [
+        "JAX"
+      ],
+      "jugadores": [],
+      "premium": true
+    },
+    {
+      "id": "x20261201050309",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Malik Washington es ingresado a la reserva de lesionados",
+      "claves": [
+        "Malik Washington pasa a la reserva de lesionados del equipo."
+      ],
+      "en": {
+        "titulo": "Malik Washington placed on injured reserve by team",
+        "claves": [
+          "Malik Washington moves to the team injured reserve list.",
+          "Out for a minimum of 4 active regular season weeks.",
+          "Safe drop candidate in 10 and 12 team redraft leagues."
+        ],
+        "contexto": "Wide receiver Malik Washington was officially placed on injured reserve (IR), guaranteeing his absence for at least 4 full weeks of action. The rookie was earning snaps on special teams and rotational offensive series, but this injury halts his development late in the regular season while freeing up an active roster spot.",
+        "fantasy": "In fantasy football, Malik Washington loses immediate relevance after landing on IR in week 13. In 10 or 12 team redraft leagues, he is a clear drop to free up bench space. Only in deep 16 team Dynasty formats is he worth stashing in an IR slot during his mandatory 4 game absence.",
+        "equipo_impacto": "Malik Washington absence opens up depth snaps for fringe wideouts. Primary receivers will maintain their targets without any major alterations to the aerial game plan.",
+        "accion": "Drop Malik Washington in redraft leagues to clear bench spots."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "MIA",
+      "equipos": [
+        "MIA"
+      ],
+      "jugadores": [
+        "11610"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050310",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Brock Bowers regresa a la alineación titular de Raiders",
+      "claves": [
+        "Brock Bowers está listo para regresar a las canchas esta semana."
+      ],
+      "en": {
+        "titulo": "Brock Bowers returns to Raiders starting lineup week 13",
+        "claves": [
+          "Brock Bowers is cleared to return to action this week.",
+          "The tight end reclaims mandatory TE1 status in fantasy.",
+          "Start Brock Bowers across all fantasy league formats immediately."
+        ],
+        "contexto": "Las Vegas Raiders tight end Brock Bowers is officially back for week 13 after overcoming his physical issues. His return provides the Raiders with their most dangerous pass catching weapon over the middle of the field. The player practiced without limitations and is primed for heavy target volume starting in the 1st quarter.",
+        "fantasy": "Brock Bowers return is fantastic news for fantasy managers in week 13. You must lock him into your starting lineup as a locked in TE1 across all 10, 12, or 14 team formats (PPR, Half-PPR, Standard). His presence boosts red zone TD upside while offering a high floor of 12 to 18 fantasy points.",
+        "equipo_impacto": "Las Vegas regains its most reliable target with Brock Bowers available. His presence draws coverage away from outside receivers and provides the QB with a consistent 3rd down converting option.",
+        "accion": "Start Brock Bowers as your locked-in TE1 this week."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "LV",
+      "equipos": [
         "LV"
       ],
       "jugadores": [
-        "4017",
-        "13269"
+        "11604"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050311",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Tee Higgins regresa a la alineación de Cincinnati Bengals",
+      "claves": [
+        "Tee Higgins vuelve a la actividad con los Bengals este fin."
+      ],
+      "en": {
+        "titulo": "Tee Higgins returns to Bengals active lineup week 13",
+        "claves": [
+          "Tee Higgins returns to action for Bengals this week.",
+          "His presence boosts overall efficiency for the passing game.",
+          "Plug Tee Higgins in as a high ceiling WR2 option."
+        ],
+        "contexto": "Cincinnati Bengals wide receiver Tee Higgins has overcome his physical issues and is cleared to return to the field in week 13. His comeback provides a massive boost to the passing offense at a crucial point in the season. Higgins completed full practice reps and faces no snap restrictions on game day.",
+        "fantasy": "Tee Higgins must immediately re-enter your fantasy football starting lineups in week 13. He stands as a strong WR2 or Flex start in 10, 12, or 14 team PPR and Standard formats. Capable of posting 60 to 90 receiving yards and 6 point TDs, his return reactivates a 15+ fantasy point ceiling.",
+        "equipo_impacto": "Tee Higgins return restores Bengals elite wideout tandem on the field. This prevents defenses from rolling safety coverage strictly toward the primary receiver, benefiting the starting QB efficiency.",
+        "accion": "Insert Tee Higgins into your starting lineup as WR2."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CIN",
+      "equipos": [
+        "CIN"
+      ],
+      "jugadores": [
+        "6801"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050312",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Shedeur Sanders está de regreso para la semana 13",
+      "claves": [
+        "Shedeur Sanders vuelve a estar disponible para entrar en acción."
+      ],
+      "en": {
+        "titulo": "Shedeur Sanders cleared and returning for week 13",
+        "claves": [
+          "Shedeur Sanders is cleared to return to action this week.",
+          "His return adds depth and intriguing dynamic at quarterback position.",
+          "Evaluate his value primarily in 2QB or Superflex formats."
+        ],
+        "contexto": "Quarterback Shedeur Sanders has completed his recovery process and is once again available to suit up in week 13. After recovering from his injury, Sanders was medically cleared to rejoin team practice reps. His return gives the offense an explosive passing and rushing threat under center for the late season stretch.",
+        "fantasy": "For fantasy football players, Shedeur Sanders return carries immediate value primarily in 12 to 16 team Superflex or 2QB leagues. In standard 10 team single QB leagues, leave him on bench or waivers until his exact snap share is fully established starting in week 13.",
+        "equipo_impacto": "With Shedeur Sanders back, the quarterback room gains playmaking athleticism and off-script scrambling potential. Receivers should see a boost in deep targets exceeding 20 yards downfield.",
+        "accion": "Bench Shedeur Sanders in standard 1QB fantasy leagues."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "NFL",
+      "equipos": [
+        "NFL",
+        "CLE"
+      ],
+      "jugadores": [
+        "12524"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050313",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Brandon Aiyuk regresa a la actividad con Washington",
+      "claves": [
+        "Brandon Aiyuk está listo para volver al campo de juego."
+      ],
+      "en": {
+        "titulo": "Brandon Aiyuk returns to action with Washington week 13",
+        "claves": [
+          "Brandon Aiyuk is ready to return to the field.",
+          "His return strengthens the Washington wide receiver rotation.",
+          "Deploy him as a viable WR3 or Flex option."
+        ],
+        "contexto": "Wide receiver Brandon Aiyuk is back to action for Washington in week 13 after overcoming his injury. Adding Aiyuk back to Washington offensive scheme arrives at a pivotal moment during late season play. The receiver practiced alongside teammates and reports at full health to command active snaps on game day.",
+        "fantasy": "Brandon Aiyuk return to action puts him back in fantasy consideration as a WR3 or Flex starter in 12 team PPR and Half-PPR leagues. While he might need 1 or 2 series to catch full game speed in week 13, his high floor for 50+ yards makes him a reliable starting option.",
+        "equipo_impacto": "Brandon Aiyuk provides Washington with an intermediate route running threat between 10 and 15 yards. His presence draws secondary coverage away from teammate receivers, balancing the passing tree.",
+        "accion": "Activate Brandon Aiyuk as a solid WR3 or Flex starter."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "WAS",
+      "equipos": [
+        "WAS"
+      ],
+      "jugadores": [
+        "6803"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261201050314",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-11-30T15:35:16+00:00",
+      "titulo": "Chiefs vs Rams: Previa estelar del duelo en TNF",
+      "claves": [
+        "Chiefs y Rams se enfrentan en un choque estelar de TNF."
+      ],
+      "en": {
+        "titulo": "Chiefs vs Rams: High stakes TNF preview week 13",
+        "claves": [
+          "Chiefs and Rams face off in a Thursday night matchup.",
+          "Massive fantasy value projected for offensive starters on both sides.",
+          "Start all core offensive weapons with full confidence this week."
+        ],
+        "contexto": "Kansas City Chiefs and Los Angeles Rams clash in a must-watch Thursday Night Football battle to kick off week 13. Both offenses feature high scoring potential in what projects as a back and forth shootout. Packed with elite playmakers, expect high-flying play calls starting from the 1st quarter across air and ground.",
+        "fantasy": "This Thursday Night Football game offers slate-breaking fantasy value for week 13. Fire up all starting QBs, RBs, and WRs from KC and LAR with 100% confidence in 8, 10, and 12 team formats. With a projected total over 45 combined points, key fantasy assets hold ceiling outcomes above 20 fantasy points.",
+        "equipo_impacto": "Both teams will attempt to establish tempo through the air early in the 1st quarter. Offensive play callers will target mismatch opportunities against secondary coverage for 30+ yard explosive gains.",
+        "accion": "Start all top offensive players from Chiefs and Rams."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "KC",
+      "equipos": [
+        "KC",
+        "LAR"
+      ],
+      "jugadores": [
+        "4046"
+      ],
+      "premium": true
+    },
+    {
+      "id": "n20261201050300",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "titulo": "Jaxon Smith-Njigba busca superar 2,000 yardas",
+      "claves": [
+        "Jaxon Smith-Njigba suma 1,345 yardas tras 11 partidos disputados.",
+        "Persigue la marca histórica de Calvin Johnson de 1,964 yardas.",
+        "Se proyecta como el receptor #1 indiscutible en semana 13."
+      ],
+      "contexto": "El receptor estrella Jaxon Smith-Njigba mantiene un ritmo histórico en la presente campaña. Acumula 1,345 yardas por recepción tras disputar 11 encuentros, lo que lo coloca en posición directa para buscar convertirse en el 1er WR con 2,000 yardas en la historia de la NFL. Actualmente rastrean si superará la marca de 1,964 yardas fijada por Calvin Johnson. Su gran consistencia ofensiva lo consolida entre la élite.",
+      "fantasy": "Para el formato fantasy football, Jaxon Smith-Njigba es una opción obligada en tu alineación titular cada semana. Su volumen constante de receptores y cuota de targets lo catapultan a la cima de los rankings en ligas PPR y formato estándar. Con una proyección de 27.0 puntos para la semana 13, no puedes dejarlo en la banca bajo ninguna circunstancia. Es el activo más dominante del momento.",
+      "equipo_impacto": "El impacto de Jaxon Smith-Njigba transforma el esquema aéreo de Seattle. Al acaparar la atención de las defensivas secundarias enemigas, abre espacios para otros receptores y libera presión en la caja para el juego terrestre del equipo.",
+      "accion": "Alinea a Jaxon Smith-Njigba como tu receptor titular estelar para la semana 13 sin dudarlo.",
+      "en": {
+        "titulo": "Jaxon Smith-Njigba targets 2,000 receiving yards record",
+        "claves": [
+          "Jaxon Smith-Njigba has 1,345 receiving yards through 11 games.",
+          "He pursues Calvin Johnson's historic record of 1,964 receiving yards.",
+          "He projects as the undisputed top WR1 for Week 13."
+        ],
+        "contexto": "Star wide receiver Jaxon Smith-Njigba maintains a historic pace this season. He has accumulated 1,345 receiving yards through 11 games played, placing him in direct position to attempt becoming the 1st receiver with 2,000 yards in NFL history. People are currently tracking whether he will surpass Calvin Johnson's mark of 1,964 yards. His offensive consistency firmly solidifies him among the league's elite options.",
+        "fantasy": "For fantasy football formats, Jaxon Smith-Njigba is a mandatory start in your lineup every single week. His consistent target volume and high target share catapult him to the top of rankings in PPR and standard formats alike. Projecting at 27.0 points for Week 13, you cannot bench him under any circumstances. He remains the most dominant asset right now across all fantasy formats.",
+        "equipo_impacto": "Jaxon Smith-Njigba's impact transforms Seattle's passing attack. By commanding defensive attention from opposing secondary coverage, he creates open spaces for fellow receivers and lightens box pressure for the team's rushing attack.",
+        "accion": "Start Jaxon Smith-Njigba as your elite wide receiver 1 for Week 13 without hesitation."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "SEA",
+      "equipos": [
+        "SEA"
+      ],
+      "jugadores": [
+        "9488"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
-          "t": "Deshaun Watson suffers 'significant' knee injury in closing minutes of Browns' loss"
+          "u": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+          "t": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261201050301",
+      "fecha": "2026-12-01T05:03:04.455Z",
+      "semana": 13,
+      "titulo": "Daniel Jones se une al equipo de prácticas de Falcons",
+      "claves": [
+        "Daniel Jones firma con los Falcons tras ser cortado por Colts.",
+        "Llega 10 días después de su despido en Indianapolis.",
+        "Refuerza la profundidad en la posición de mariscal de campo."
+      ],
+      "contexto": "Los Atlanta Falcons firmaron al mariscal de campo agente libre Daniel Jones para su equipo de prácticas. El movimiento ocurre 10 días después de que Jones fuera liberado por los Indianapolis Colts. El veterano busca un nuevo comienzo en la organización tras su salida previa, ofreciendo una opción con experiencia en la liga para el cuerpo de pasadores de Atlanta durante la recta final de la temporada regular.",
+      "fantasy": "En ligas de fantasy football tradicionales, Daniel Jones carece de valor inmediato al incorporarse únicamente al equipo de prácticas. Únicamente en formatos Superflex o ligas dinastía muy profundas vale la pena vigilar su situación en caso de que sea promovido al plantel principal. Por ahora, no representa una adición prioritaria en el alambre de waivers ni altera la jerarquía de los titulares habituales en tu liga.",
+      "equipo_impacto": "La llegada de Daniel Jones le otorga profundidad a los Falcons como mariscal de reserva en caso de emergencias por lesión. No afecta de inmediato la distribución de toques entre las estrellas ofensivas del equipo.",
+      "accion": "Déjalo libre en el alambre de waivers a menos que juegues en ligas dinastía muy profundas.",
+      "en": {
+        "titulo": "Daniel Jones signs with Atlanta Falcons practice squad",
+        "claves": [
+          "Daniel Jones signs with Falcons after being released by Colts.",
+          "Joining Atlanta 10 days following his Indianapolis release.",
+          "Adds quarterback depth for Atlanta's roster moving forward."
+        ],
+        "contexto": "The Atlanta Falcons have signed free agent quarterback Daniel Jones to their practice squad. This roster transaction comes 10 days after Jones was released by the Indianapolis Colts. The veteran quarterback seeks a fresh start within the organization after his previous exit, providing an experienced option for Atlanta's passing room down the stretch of the regular season.",
+        "fantasy": "In standard fantasy football leagues, Daniel Jones holds no immediate value after joining only the practice squad. Only in deep Superflex or dynasty formats is it worth monitoring his situation in case he gets elevated to the active roster. For now, he does not represent a priority waiver pickup nor does he alter the lineup hierarchy for regular starters in your fantasy league.",
+        "equipo_impacto": "The addition of Daniel Jones grants the Falcons quarterback depth as a backup option in case of emergency injuries. It does not immediately affect target distribution among the team's key offensive stars.",
+        "accion": "Leave Daniel Jones on the waiver wire unless you play in deep dynasty leagues."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "NEUTRO",
+      "equipo": "ATL",
+      "equipos": [
+        "ATL",
+        "IND"
+      ],
+      "jugadores": [
+        "5870"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50646972/daniel-jones-signs-atlanta-falcons",
+          "t": "Daniel Jones signs with Atlanta Falcons"
         },
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
-          "t": "\n                        Deshaun Watson injury: Browns quarterback suffered &#039;significant&#039; knee injury\n                    "
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
+          "t": "Former Colts QB Daniel Jones signing with Falcons, sources say"
         }
       ],
       "menciona": []
@@ -91,6 +656,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "4017",
+      "estatus": "Fuera"
+    },
+    {
       "id": "9487",
       "estatus": "Fuera"
     },
@@ -103,15 +672,19 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6770",
-      "estatus": "Duda"
-    },
-    {
       "id": "6797",
       "estatus": "Fuera"
     },
     {
+      "id": "6770",
+      "estatus": "Duda"
+    },
+    {
       "id": "10232",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "8161",
       "estatus": "Fuera"
     },
     {
@@ -119,24 +692,12 @@
       "estatus": "Duda"
     },
     {
-      "id": "8161",
-      "estatus": "Fuera"
-    },
-    {
       "id": "13346",
       "estatus": "Fuera"
     },
     {
-      "id": "4017",
-      "estatus": "Duda"
-    },
-    {
       "id": "2133",
       "estatus": "Fuera"
-    },
-    {
-      "id": "12545",
-      "estatus": "Duda"
     },
     {
       "id": "11610",
@@ -147,15 +708,11 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12481",
-      "estatus": "Duda"
-    },
-    {
       "id": "12517",
       "estatus": "Fuera"
     },
     {
-      "id": "4866",
+      "id": "12545",
       "estatus": "Duda"
     },
     {
@@ -167,8 +724,16 @@
       "estatus": "Fuera"
     },
     {
+      "id": "9753",
+      "estatus": "Duda"
+    },
+    {
       "id": "6904",
       "estatus": "Fuera"
+    },
+    {
+      "id": "8150",
+      "estatus": "Duda"
     },
     {
       "id": "8126",
@@ -183,7 +748,7 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12495",
+      "id": "7571",
       "estatus": "Duda"
     },
     {
@@ -201,6 +766,10 @@
     {
       "id": "3271",
       "estatus": "Fuera"
+    },
+    {
+      "id": "4866",
+      "estatus": "Duda"
     },
     {
       "id": "12489",
@@ -221,72 +790,67 @@
     {
       "id": "6806",
       "estatus": "Fuera"
-    },
-    {
-      "id": "9753",
-      "estatus": "Duda"
     }
   ],
   "agregados": [
-    "2505",
-    "9482",
-    "10219",
-    "4017",
-    "6783",
+    "12524",
     "13322",
     "13285",
     "11557",
-    "12773",
-    "5947",
-    "13394",
-    "12524",
-    "9480",
-    "12533",
-    "10226",
-    "11631",
-    "11603",
-    "NE",
-    "8111",
-    "3214",
-    "4177",
-    "4943",
+    "6783",
+    "10219",
+    "9482",
+    "12718",
     "5995",
-    "11625",
-    "1373"
+    "12533",
+    "2505",
+    "4943",
+    "13294",
+    "11628",
+    "SF",
+    "8132",
+    "6130",
+    "1433",
+    "TB",
+    "11834",
+    "13394",
+    "4147",
+    "13968",
+    "10226"
   ],
   "soltados": [
     "4017",
-    "9482",
-    "11783",
-    "96",
-    "10218",
-    "5012",
-    "13276",
-    "11631",
     "11610",
-    "13424",
+    "11783",
+    "10218",
+    "JAX",
+    "NYG",
     "3271",
+    "11631",
+    "5012",
+    "WAS",
+    "6650",
+    "13269",
     "12545",
     "2505",
-    "4035",
-    "13269",
-    "12491",
-    "11637",
-    "10213",
-    "13286",
-    "12540",
-    "9480",
+    "96",
     "11563",
-    "5045",
-    "4066",
-    "JAX"
+    "10213",
+    "5119",
+    "4035",
+    "9480",
+    "CLE",
+    "12483",
+    "12491",
+    "1373",
+    "13276"
   ],
   "duelo": {
-    "a": "Joe Burrow",
-    "b": "Dak Prescott",
-    "veredicto": "Arranca a Joe Burrow sobre Dak Prescott en la semana 12. Burrow ostenta una proyección de 22.3 pts PPR frente a los 20.6 pts de Prescott, respaldado por un techo explosivo en el juego aéreo."
+    "a": "Jared Goff",
+    "b": "Sam Darnold",
+    "veredicto": "Arranca a Jared Goff sobre Sam Darnold en la semana 13. Goff proyecta 19.0 puntos frente a 19.8 de Darnold, pero mantiene mayor consistencia en el bolsillo y un entorno ofensivo superior para asegurar tus puntos fantasy."
   },
-  "dueloFecha": "2026-11-29T16:19:22.721Z",
+  "dueloFecha": "2026-12-01T05:03:04.455Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
