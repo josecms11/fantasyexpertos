@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-01T23:43:30.437Z",
-  "ultimaIA": "2026-12-01T23:43:30.437Z",
+  "actualizado": "2026-12-02T18:33:41.201Z",
+  "ultimaIA": "2026-12-02T18:33:41.201Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,433 +14,99 @@
   ],
   "noticias": [
     {
-      "id": "x20261201234300",
-      "fecha": "2026-12-01T23:43:30.437Z",
+      "id": "n20261202183300",
+      "fecha": "2026-12-02T18:33:41.201Z",
       "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Chuba Hubbard explota con 42 pts de fantasy",
+      "titulo": "Rome Odunze perfila gran semana 13 en fantasy",
       "claves": [
-        "Chuba Hubbard consigue 42 pts de fantasy en la semana 13."
+        "Enfrentamiento muy favorable en semana 13",
+        "Opción sólida para alineaciones titulares",
+        "Volumen alto en el juego aéreo"
       ],
+      "contexto": "Rome Odunze llega a la semana 13 como una de las opciones más atractivas para arrancar en fantasy football. Con un enfrentamiento sumamente favorable y la confianza del cuerpo técnico, el receptor de los Bears ha demostrado gran consistencia. Su capacidad para generar yardas tras la recepción lo convierte en una pieza clave para asegurar la victoria en este cierre de temporada regular.",
+      "fantasy": "Odunze sube a rango de WR2 alto o FLEX de lujo para la semana 13 en formatos PPR y estándar. Con Caleb Williams cuestionable por molestias no reveladas, el volumen de pases hacia Odunze se mantendrá elevado frente a una secundaria permisiva. Es un elemento vital para ligas de 10 y 12 equipos que buscan amarrar postemporada.",
+      "equipo_impacto": "Chicago necesita involucrar a Odunze temprano para facilitar las cosas a su mariscal. Su presencia aligera la carga sobre el juego terrestre y abre espacios en la zona intermedia para sus compañeros.",
+      "accion": "Pon a Rome Odunze en tu alineación titular como WR2 o FLEX en la semana 13.",
       "en": {
-        "titulo": "Chuba Hubbard explodes for 42 fantasy pts",
+        "titulo": "Rome Odunze primed for big Week 13 fantasy",
         "claves": [
-          "Chuba Hubbard scores 42 fantasy pts in week 13.",
-          "Panthers dominate the game with a 38-20 final score.",
-          "Career performance for the starting running back on Monday."
+          "Favorable matchup for Week 13",
+          "Solid option for starting lineups",
+          "High volume in passing attack"
         ],
-        "contexto": "Panthers dominated 38-20 on Monday Night Football with a historic performance on the field. Chuba Hubbard delivered a memorable day by recording 42 fantasy pts, establishing himself as the offense's primary motor. The ground attack worked to perfection across all 4 quarters of the game, completely overwhelming the opposing defense throughout the night.",
-        "fantasy": "This 42 pts performance positions Chuba Hubbard as a solid RB1 for the stretch run of the season. In PPR and Redraft leagues, his touch volume is untouchable weekly. If he is on your roster, you are enjoying elite production right in time to chase a fantasy football championship this year.",
-        "equipo_impacto": "The Panthers offense finds its clear identity through the heavy ground game. Passing targets might see slightly reduced volume, but overall collective efficiency improves significantly across the board.",
-        "accion": "Start Chuba Hubbard as a clear RB1 in your lineup."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CAR",
-      "equipos": [
-        "CAR"
-      ],
-      "jugadores": [
-        "7594"
-      ],
-      "premium": true
-    },
-    {
-      "id": "x20261201234301",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Tua Tagovailoa a waivers mientras Daniel Jones sube",
-      "claves": [
-        "Daniel Jones asume la función de QB2 en los Falcons."
-      ],
-      "en": {
-        "titulo": "Tua Tagovailoa to waivers as Daniel Jones moves",
-        "claves": [
-          "Daniel Jones assumes QB2 duties for the Falcons.",
-          "Tua Tagovailoa is dropped straight to the waiver wire.",
-          "Total reshuffling at the quarterback position across the league."
-        ],
-        "contexto": "Drastic moves at quarterback shake up the league's landscape. Daniel Jones takes over QB2 duties with the Falcons, while Tua Tagovailoa drops sharply on the depth chart and lands straight on the waiver wire. These adjustments stem from recent performance and urgent tactical needs for both franchises entering the final stretch.",
-        "fantasy": "Tua Tagovailoa must be dropped immediately in 1 QB, 12-team leagues. His fantasy value dropped to 0 pts of real utility. Daniel Jones only deserves consideration in Superflex or 2 QB formats as deep depth. Avoid starting either of the 2 quarterbacks in your starting lineups for week 13.",
-        "equipo_impacto": "Falcons secure quarterback depth with Daniel Jones added to the roster. Miami searches for offensive answers after demoting Tua Tagovailoa within their active passing rotation.",
-        "accion": "Drop Tua Tagovailoa to waivers today without hesitation."
-      },
-      "etiqueta": "WAIVER",
-      "impacto": "BAJA",
-      "equipo": "MIA",
-      "equipos": [
-        "MIA",
-        "ATL"
-      ],
-      "jugadores": [
-        "6768",
-        "5870"
-      ],
-      "premium": true
-    },
-    {
-      "id": "x20261201234302",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Sam Darnold mantiene la titularidad en la semana 13",
-      "claves": [
-        "Sam Darnold no va a la banca en la semana 13."
-      ],
-      "en": {
-        "titulo": "Sam Darnold remains starter for week 13 game",
-        "claves": [
-          "Sam Darnold will not be benched for week 13.",
-          "Quarterback retains the full backing of the coaching staff.",
-          "Key opportunity to stabilize the team's passing attack."
-        ],
-        "contexto": "Despite rumors and speculation regarding a potential quarterback change, the coaching staff confirmed that Sam Darnold is not going to the bench yet. The quarterback will maintain control of the starting offense for the upcoming matchup, receiving a crucial vote of confidence to try and stabilize the team's passing attack on the field.",
-        "fantasy": "Sam Darnold remains a low-end QB2 option for 12-team or deeper leagues and Superflex formats. His fantasy ceiling remains capped after modest outputs over the last 3 weeks. He is not a reliable starter in 1 QB leagues, but retains baseline value purely by holding onto starting pass attempts.",
-        "equipo_impacto": "Primary wide receivers maintain target stability with Sam Darnold under center, though the overall downfield passing volume remains under heavy daily scrutiny from coaches.",
-        "accion": "Hold Sam Darnold exclusively on benches in Superflex leagues."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "MIN",
-      "equipos": [
-        "MIN",
-        "SEA"
-      ],
-      "jugadores": [
-        "4943"
-      ],
-      "premium": true
-    },
-    {
-      "id": "x20261201234303",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Kenneth Walker III regresa al ataque para semana 13",
-      "claves": [
-        "Kenneth Walker III está completamente listo para volver al campo."
-      ],
-      "en": {
-        "titulo": "Kenneth Walker III returns to action for week 13",
-        "claves": [
-          "Kenneth Walker III is fully cleared to return to field.",
-          "Star running back reclaims the main rushing workload today.",
-          "Immediate fantasy value boost for week 13 matchups."
-        ],
-        "contexto": "Great news for the ground attack after confirming the official return of Kenneth Walker III to action. The star running back overcome physical issues and is ready to reclaim the main rushing workload. His presence restores the explosiveness and power between the tackles that the team desperately needed to control game script.",
-        "fantasy": "You must start Kenneth Walker III immediately as an RB2 with RB1 ceiling in all fantasy leagues. Across PPR, Half-PPR, and Standard formats, his guaranteed touch volume in the red zone makes him an indispensable starter. His return eliminates fantasy relevance for backup running backs on the roster.",
-        "equipo_impacto": "The offense regains rushing balance, taking pressure off the quarterback and creating open space against opposing defenses for secondary wide receivers.",
-        "accion": "Start Kenneth Walker III in your fantasy lineup today."
+        "contexto": "Rome Odunze enters Week 13 as one of the most intriguing starting options in fantasy football. With an extremely favorable matchup and coaching trust, the Bears receiver has shown strong consistency. His ability to create yards after the catch makes him a vital piece to secure a win late in the regular season.",
+        "fantasy": "Odunze rises to high WR2 or premium FLEX status for Week 13 in PPR and standard formats. With Caleb Williams questionable due to an undisclosed issue, target volume for Odunze should stay high against a generous secondary. He is a key target for 10 and 12 team leagues pushing for playoffs.",
+        "equipo_impacto": "Chicago needs to involve Odunze early to ease pressure on the quarterback. His presence lightens the load on the ground game and opens intermediate zones for teammates.",
+        "accion": "Insert Rome Odunze into your starting lineup as a WR2 or FLEX in Week 13."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "SEA",
+      "equipo": "CHI",
       "equipos": [
-        "SEA",
-        "KC"
+        "CHI"
       ],
       "jugadores": [
-        "8151"
-      ],
-      "premium": true
-    },
-    {
-      "id": "x20261201234304",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Jauan Jennings se encamina hacia la lista de waivers",
-      "claves": [
-        "Jauan Jennings pierde protagonismo en el esquema ofensivo titular."
-      ],
-      "en": {
-        "titulo": "Jauan Jennings heads to waivers in fantasy leagues",
-        "claves": [
-          "Jauan Jennings loses target share in starting offense.",
-          "Receiver becomes widely available on the waiver wire.",
-          "Significant value drop across 12-team fantasy formats."
-        ],
-        "contexto": "The wide receiver landscape shows notable shifts heading into week 13. Jauan Jennings becomes available directly on the waiver wire in multiple leagues after a sharp decline in offensive involvement. His role in the passing game has been relegated to secondary duty, heavily impacting his overall opportunities on the field.",
-        "fantasy": "Jauan Jennings is no longer a reliable option for starting lineups. If you need bench space for week 13, you can safely drop him to waivers in 10-team and 12-team formats. His target volume is far too low to justify holding a valuable roster spot at this critical juncture.",
-        "equipo_impacto": "Team targets concentrate heavily on primary offensive options, leaving Jauan Jennings with severely limited opportunities and minimal target volume per game going forward.",
-        "accion": "Drop Jauan Jennings to waivers for higher potential targets."
-      },
-      "etiqueta": "WAIVER",
-      "impacto": "BAJA",
-      "equipo": "SF",
-      "equipos": [
-        "SF"
-      ],
-      "jugadores": [
-        "7049"
-      ],
-      "premium": true
-    },
-    {
-      "id": "x20261201234305",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Carson Beck será titular y Jeremiah Love entrena",
-      "claves": [
-        "Carson Beck es confirmado como mariscal de campo titular."
-      ],
-      "en": {
-        "titulo": "Carson Beck named starter as Jeremiah Love practices",
-        "claves": [
-          "Carson Beck is confirmed as the starting quarterback.",
-          "Jeremiah Love resumes active practice sessions on field.",
-          "High-impact news for Dynasty and deep fantasy formats."
-        ],
-        "contexto": "The offensive landscape brings major updates entering the stretch run. Carson Beck takes over the starting quarterback role, assuming direct responsibility for moving the chains. Meanwhile, Jeremiah Love returned to active practice sessions, showing impressive progress in his physical readiness to contribute on the field very soon.",
-        "fantasy": "Carson Beck becomes an intriguing addition for Dynasty and Superflex leagues. Jeremiah Love should be placed on watchlists in deep formats, as his return to practice signals a genuine path toward touch volume. Keep both players on your radar to stay ahead of rival managers in week 13.",
-        "equipo_impacto": "The offense gains fresh dynamism with Carson Beck taking starter snaps and the impending return of Jeremiah Love to the main running back rotation.",
-        "accion": "Monitor Carson Beck and Jeremiah Love in Dynasty formats."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "FA",
-      "equipos": [
-        "FA",
-        "ARI"
-      ],
-      "jugadores": [
-        "13272"
-      ],
-      "premium": true
-    },
-    {
-      "id": "x20261201234306",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Kimani Vidal lesionado abre paso a Omarion Hampton",
-      "claves": [
-        "Kimani Vidal sufre una lesión y queda fuera de acción."
-      ],
-      "en": {
-        "titulo": "Kimani Vidal injured as Omarion Hampton steps up",
-        "claves": [
-          "Kimani Vidal suffers an injury and sits out.",
-          "Omarion Hampton takes over as the power lead back.",
-          "Golden opportunity to claim a high-volume RB2 on waivers."
-        ],
-        "contexto": "Unfortunate news in the running back room following the injury to Kimani Vidal during recent play. However, this setback opens the door completely for Omarion Hampton, who projects as a true power workhorse with his physical style between the tackles to command the team's backfield going forward.",
-        "fantasy": "Omarion Hampton sees a massive bump in fantasy value and turns into a priority RB2 target on waivers to start in week 13. With Kimani Vidal sidelined by injury, Hampton's rushing workload will be substantial. In PPR and Standard formats, he offers a prime opportunity to reinforce your starting lineup.",
-        "equipo_impacto": "The offense will rely heavily on the physical power of Omarion Hampton to control the game clock and sustain ground balance without Kimani Vidal active.",
-        "accion": "Claim and start Omarion Hampton in your fantasy team today."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "SUBE",
-      "equipo": "LAC",
-      "equipos": [
-        "LAC"
-      ],
-      "jugadores": [
-        "12507",
-        "11647"
-      ],
-      "premium": true
-    },
-    {
-      "id": "x20261201234307",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "exclusivo": true,
-      "fuente": "2026-12-01T16:04:04+00:00",
-      "titulo": "Previa de la semana 13 de la NFL",
-      "claves": [
-        "TNF estelar entre Chiefs y Chargers abre la semana 13."
-      ],
-      "en": {
-        "titulo": "NFL Week 13 complete matchup preview and slate",
-        "claves": [
-          "Marquee TNF matchup between Chiefs and Chargers kicks off week 13.",
-          "12 exciting Sunday games headline a decisive week of play.",
-          "Cowboys versus Seahawks MNF battle wraps up the week."
-        ],
-        "contexto": "Week 13 arrives with crucial matchups. Action begins Thursday with Chiefs vs Chargers in a marquee Divisional duel. Sunday features key battles: Commanders vs Titans, Packers vs Saints, 49ers vs Giants, Jaguars vs Bears, Chargers vs Buccaneers, Lions vs Falcons, Bengals vs Browns, Eagles vs Cardinals, Dolphins vs Broncos, Bills vs Patriots, Panthers vs Vikings, and Texans vs Steelers. Concludes Monday with Cowboys vs Seahawks.",
-        "fantasy": "Week 13 will determine fantasy football playoff spots across all formats. Make sure to double-check the injury status of all your starting players before Thursday and Sunday games kick off. Plan your lineups considering tough divisional matchups and leverage favorable fantasy matchups to maximize your total point output.",
-        "equipo_impacto": "Every team across the league is fighting for vital standing positions and playoff seeding as the regular season enters its critical final stretch run.",
-        "accion": "Check week 13 lineups before Thursday kickoff."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "KC",
-      "equipos": [
-        "KC",
-        "LAC",
-        "WAS",
-        "TEN",
-        "GB",
-        "NO",
-        "SF",
-        "NYG",
-        "JAX",
-        "CHI",
-        "TB",
-        "DET",
-        "ATL",
-        "CIN",
-        "CLE",
-        "PHI",
-        "ARI",
-        "MIA",
-        "DEN",
-        "BUF",
-        "NE",
-        "CAR",
-        "MIN",
-        "HOU",
-        "PIT",
-        "DAL",
-        "SEA"
-      ],
-      "jugadores": [],
-      "premium": true
-    },
-    {
-      "id": "n20261201234300",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "titulo": "Bucky Irving se consolida como titular indispensable en semana 13",
-      "claves": [
-        "ESPN cataloga al corredor como titular obligatorio para la semana 13",
-        "Proyecta 20.1 pts en modelo FX dentro del rango élite",
-        "Pieza inamovible para alineaciones titulares de ligas Redraft y DFS"
-      ],
-      "contexto": "ESPN catalogó a Bucky Irving como un titular obligatorio de fantasía para la semana 13. Tras afianzarse como el referente del ataque terrestre de Tampa Bay, el corredor acapara un volumen constante de acarreos y participación activa en jugadas aéreas. Con el cierre de la temporada en disputa, su rol dominante dentro del esquema le otorga plena estabilidad para encarar el momento más decisivo de los calendarios regulares.",
-      "fantasy": "Irving ostenta 20.1 pts proyectados en el modelo FX, situándose como el RB4 global para la semana 13. Sube de inmediato a categoría de RB1 indiscutible en formatos PPR, Medio PPR y Estándar. Ni se te ocurra dejarlo en la banca: arráncalo sin dudar en ligas de 10, 12 y 14 equipos, y utilízalo como ancla prioritaria en tus alineaciones de DFS y ligas de eliminación.",
-      "equipo_impacto": "Tampa Bay volcará su ofensiva terrestre en Irving, lo que ayuda a balancear el ataque, descarga de presión a Baker Mayfield y exige a las defensas rivales cerrar espacios terrestres.",
-      "accion": "Alinea a Bucky Irving como tu corredor titular indiscutible en la semana 13.",
-      "en": {
-        "titulo": "Bucky Irving is a must-start running back in Week 13",
-        "claves": [
-          "ESPN lists the running back as an essential Week 13 start",
-          "Projected for 20.1 pts in the FX fantasy model",
-          "Locked in as an elite option in Redraft and DFS"
-        ],
-        "contexto": "ESPN highlighted Bucky Irving as a must-start fantasy option for Week 13. After establishing himself as the focal point of the Tampa Bay ground attack, the running back commands steady rushing volume alongside consistent receiving usage. With the fantasy regular season winding down, his secure workload provides unmatched stability when managers need decisive production to lock in crucial playoff berths.",
-        "fantasy": "Irving is projected for 20.1 pts by the FX model, ranking as the RB4 overall for Week 13. He rises to clear RB1 territory across PPR, Half-PPR, and Standard scoring formats. Do not bench him under any circumstances: start him confidently in 10, 12, and 14-team leagues, while aggressively prioritizing him in DFS tournaments and knockout formats this week.",
-        "equipo_impacto": "Tampa Bay will center its ground game around Irving, balancing the overall unit, easing pressure on Baker Mayfield, and forcing opposing defenses to keep extra defenders close to the line of scrimmage.",
-        "accion": "Lock Bucky Irving into your fantasy starting lineup as an RB1 for Week 13."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "TB",
-      "equipos": [
-        "TB"
-      ],
-      "jugadores": [
-        "11584"
+        "11620"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50657745/why-bucky-irving-start-fantasy-week",
-          "t": "Why Bucky Irving is a must start in fantasy this week"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261201234301",
-      "fecha": "2026-12-01T23:43:30.437Z",
-      "semana": 13,
-      "titulo": "Spencer Rattler asumirá la titularidad en New Orleans Saints",
-      "claves": [
-        "Tyler Shough sufre separación de hombro y queda fuera indefinidamente",
-        "Spencer Rattler tomará los controles ofensivos bajo centro en Nueva Orleans",
-        "Opción inmediata de waiver para formatos Superflex rumbo a semana 13"
-      ],
-      "contexto": "Fuentes de ESPN reportaron que el mariscal Tyler Shough estará fuera por tiempo indefinido tras sufrir una separación de hombro durante la derrota dominical frente a Bengals. Debido a esta lesión, Spencer Rattler asumirá el mando titular de la ofensiva de Nueva Orleans. El cuerpo de entrenadores de Saints deberá reestructurar sus esquemas ofensivos con Rattler como líder de cara a los próximos partidos.",
-      "fantasy": "Rattler sube de inmediato a prioridad de reclamo en waivers para ligas Superflex y formatos profundos de 2 mariscales, donde cualquier titular disponible es oro molido. En ligas tradicionales de 1 mariscal de 10 o 12 equipos permanece fuera del radar de alineaciones. Su presencia bajo centro genera incertidumbre en el valor semanal de receptores del equipo, disminuyendo ligeramente su potencial techo anotador.",
-      "equipo_impacto": "El ataque de New Orleans requerirá esquemas más protegidos bajo el mando de Rattler, fomentando pases cortos y series terrestres para evitar errores costosos y entregas tempranas de balón.",
-      "accion": "Invierte prioridad de waivers o presupuesto FAAB por Spencer Rattler en ligas Superflex.",
-      "en": {
-        "titulo": "Spencer Rattler to take over as Saints starting quarterback",
-        "claves": [
-          "Tyler Shough is out indefinitely with a separated shoulder injury",
-          "Spencer Rattler steps in as the new starting quarterback",
-          "Top waiver target for Superflex formats heading into Week 13"
-        ],
-        "contexto": "ESPN sources reported that quarterback Tyler Shough is sidelined indefinitely after sustaining a separated shoulder in Sunday's loss against the Bengals. With Shough out, Spencer Rattler is set to take over starting duties under center for New Orleans. The Saints coaching staff must adjust their game plan around Rattler as they prepare for the critical final stretch of the regular season.",
-        "fantasy": "Rattler immediately becomes a top waiver target in Superflex and 2-QB formats where starting quarterbacks carry immense value. In standard 10 or 12-team 1-QB leagues, he can remain on the waiver wire. Meanwhile, his arrival brings temporary volatility and a modest ceiling decrease for the Saints receiving options who must now adapt to a new passer under center.",
-        "equipo_impacto": "New Orleans will likely simplify pass concepts under Rattler, leaning heavier on quick-hitting throws, screens, and ground touches to avoid costly mistakes and keep drives moving forward steadily.",
-        "accion": "Add Spencer Rattler off waivers right away in all Superflex and 2-QB fantasy leagues."
-      },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "NO",
-      "equipos": [
-        "NO"
-      ],
-      "jugadores": [
-        "11562",
-        "12545"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-          "t": "Fantasy football buzz: How Shough injury affects Olave, Tyson and others"
+          "u": "https://www.espn.com/video/clip/_/id/50665686/why-rome-odunze-great-spot-fantasy-week-13",
+          "t": "Why Rome Odunze is in a great spot for fantasy in Week 13"
         },
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
-          "t": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder"
+          "u": "https://www.espn.com/fantasy/football/story/_/id/50663523/facts-feelings-fantasy-advice-week-13",
+          "t": "Facts vs. Feelings: In these guys, we trust? Five you can, two you can't"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50664174/rome-odunze-week-13-fantasy-preview",
+          "t": "Rome Odunze's Week 13 fantasy preview"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261201234302",
-      "fecha": "2026-12-01T23:43:30.437Z",
+      "id": "n20261202183301",
+      "fecha": "2026-12-02T18:33:41.201Z",
       "semana": 13,
-      "titulo": "Baker Mayfield es ratificado como mariscal titular en Buccaneers",
+      "titulo": "Jameis Winston sufre lesión de isquiotibiales menor",
       "claves": [
-        "Todd Bowles descarta modificaciones de mariscal tras derrota de 38-20",
-        "Zac Robinson continuará llamando las jugadas ofensivas de Tampa Bay",
-        "Conserva valor como sólido QB2 en formatos Superflex para semana 13"
+        "Molestia menor en el isquiotibial derecho",
+        "Probabilidad alta de jugar semana 13",
+        "Estatus oficial como cuestionable para jugar"
       ],
-      "contexto": "El entrenador en jefe Todd Bowles confirmó este martes que no evalúa sentar a Baker Mayfield ni realizar modificaciones en las llamadas ofensivas a cargo de Zac Robinson. La ratificación llega apenas 1 día después de sufrir una dolorosa derrota 38-20, dejando en claro que Tampa Bay mantendrá firme el timón con Mayfield para intentar enderezar el rumbo en la semana 13.",
-      "fantasy": "La ratificación ofrece calma y certeza a quienes cuentan con Mayfield como QB2 en ligas Superflex o formatos profundos de 14 equipos. En ligas tradicionales de 1 mariscal sigue siendo una opción límite de streaming condicionado al rival. Su continuidad evita una transición caótica y sostiene la proyección ofensiva de corredores como Bucky Irving y el volumen de pases para sus receptores.",
-      "equipo_impacto": "Tampa Bay preserva la estabilidad de su vestidor y la continuidad del sistema de Zac Robinson, permitiendo que la ofensiva ajuste detalles tácticos sin reiniciar señales ni dinámicas de juego.",
-      "accion": "Mantén a Baker Mayfield como mariscal titular seguro en tus alineaciones de formato Superflex.",
+      "contexto": "El mariscal de campo de los Giants, Jameis Winston, reporta una molestia menor en el isquiotibial. A pesar del contratiempo reportado por fuentes de la liga, existe optimismo interno de que estará disponible si el equipo lo requiere para la semana 13. El veterano se mantiene registrado como cuestionable en el reporte de lesiones oficial.",
+      "fantasy": "Winston representa una opción de alto riesgo en formatos Superflex o ligas de 2 QB por su limitación física. Si salta al campo, su estilo agresivo genera puntos de fantasy, pero la baja movilidad por el isquiotibial castiga su piso. Con Jaxson Dart en IR, la ofensiva depende totalmente de la salud de Winston.",
+      "equipo_impacto": "La ofensiva de los Giants pierde dinamismo si Winston no está al 100%. El ataque terrestre y los receptores sufren un ajuste a la baja en sus proyecciones debido a la incertidumbre.",
+      "accion": "Mantén a Jameis Winston en tu banca y busca un QB de respaldo en waivers.",
       "en": {
-        "titulo": "Baker Mayfield backed as Buccaneers starting quarterback in Week 13",
+        "titulo": "Jameis Winston dealing with minor hamstring injury",
         "claves": [
-          "Todd Bowles ruled out making a quarterback switch after 38-20 loss",
-          "Zac Robinson will remain Tampa Bay primary offensive playcaller",
-          "Holds steady fantasy value as a QB2 in Superflex leagues"
+          "Minor strain in right hamstring",
+          "High likelihood of playing Week 13",
+          "Officially listed as questionable for game"
         ],
-        "contexto": "Buccaneers head coach Todd Bowles announced Tuesday that he is not considering a quarterback benching or altering playcalling duties handled by Zac Robinson. This public backing arrived 1 day after a tough 38-20 loss, confirming Tampa Bay will move forward with Mayfield under center as they look to correct course and compete during Week 13 of the regular season.",
-        "fantasy": "This confirmation brings stability for managers relying on Mayfield as a viable QB2 in Superflex and deep 14-team formats. In traditional 1-QB leagues, he remains a matchup-dependent streamer near the borderline. Keeping Mayfield under center prevents a disruption to the offense, safeguarding the weekly upside of backfield leader Bucky Irving and preserving steady volume for his perimeter weapons.",
-        "equipo_impacto": "Tampa Bay maintains offensive rhythm and continuity within Zac Robinson's scheme, allowing the starting unit to address execution flaws without resetting snap cadence, protection calls, or timing on perimeter routes.",
-        "accion": "Keep Baker Mayfield locked in as a reliable starting QB2 in Superflex fantasy leagues."
+        "contexto": "Giants quarterback Jameis Winston is dealing with a minor hamstring injury. Despite the setback reported by league sources, internal optimism remains high that he will be available if needed for Week 13. The veteran remains listed as questionable on the official injury report.",
+        "fantasy": "Winston is a high-risk option in Superflex or 2 QB leagues given his physical limitation. If he plays, his aggressive style generates fantasy points, but limited mobility lowers his floor. With Jaxson Dart on IR, the offense hinges entirely on Winston's availability.",
+        "equipo_impacto": "The Giants offense loses dynamic capability if Winston is not at 100%. The ground attack and receiving corps take a slight hit in fantasy projections due to QB uncertainty.",
+        "accion": "Keep Jameis Winston on your bench and look for a backup QB on waivers."
       },
-      "etiqueta": "START",
-      "impacto": "NEUTRO",
-      "equipo": "TB",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NYG",
       "equipos": [
-        "TB"
+        "NYG"
       ],
       "jugadores": [
-        "4892"
+        "2306"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50655351/buccaneers-bowles-not-mulling-qb-playcaller-changes",
-          "t": "Todd Bowles backs Baker Mayfield as QB1, Zac Robinson as playcaller"
+          "u": "https://www.espn.com/nfl/story/_/id/50664685/sources-giants-qb-jameis-winston-minor-hamstring-injury",
+          "t": "Sources: Giants QB Jameis Winston has minor hamstring injury, may still play"
         }
       ],
       "menciona": []
@@ -448,27 +114,11 @@
   ],
   "lesionados": [
     {
-      "id": "8183",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8167",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8151",
-      "estatus": "Fuera"
-    },
-    {
       "id": "11564",
       "estatus": "Fuera"
     },
     {
       "id": "12545",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "6801",
       "estatus": "Fuera"
     },
     {
@@ -480,19 +130,7 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9487",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "12490",
-      "estatus": "Fuera"
-    },
-    {
       "id": "11604",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "6797",
       "estatus": "Fuera"
     },
     {
@@ -504,6 +142,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "8183",
+      "estatus": "Duda"
+    },
+    {
       "id": "8161",
       "estatus": "Fuera"
     },
@@ -512,11 +154,11 @@
       "estatus": "Duda"
     },
     {
-      "id": "13346",
+      "id": "2133",
       "estatus": "Fuera"
     },
     {
-      "id": "2133",
+      "id": "13301",
       "estatus": "Fuera"
     },
     {
@@ -524,8 +166,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9480",
-      "estatus": "Fuera"
+      "id": "8167",
+      "estatus": "Duda"
     },
     {
       "id": "7525",
@@ -536,12 +178,16 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9753",
+      "id": "6801",
       "estatus": "Duda"
     },
     {
-      "id": "7002",
-      "estatus": "Fuera"
+      "id": "12490",
+      "estatus": "Duda"
+    },
+    {
+      "id": "9487",
+      "estatus": "Duda"
     },
     {
       "id": "6904",
@@ -552,8 +198,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "5022",
-      "estatus": "Fuera"
+      "id": "6797",
+      "estatus": "Duda"
     },
     {
       "id": "4881",
@@ -564,24 +210,20 @@
       "estatus": "Duda"
     },
     {
-      "id": "9504",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "11435",
-      "estatus": "Fuera"
+      "id": "5850",
+      "estatus": "Duda"
     },
     {
       "id": "8150",
       "estatus": "Duda"
     },
     {
-      "id": "8119",
-      "estatus": "Fuera"
+      "id": "13272",
+      "estatus": "Duda"
     },
     {
-      "id": "3271",
-      "estatus": "Fuera"
+      "id": "12506",
+      "estatus": "Duda"
     },
     {
       "id": "12489",
@@ -604,70 +246,94 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6806",
+      "id": "5854",
       "estatus": "Fuera"
+    },
+    {
+      "id": "13346",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5872",
+      "estatus": "Duda"
+    },
+    {
+      "id": "8121",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "12540",
+      "estatus": "Duda"
+    },
+    {
+      "id": "12481",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5022",
+      "estatus": "Duda"
     }
   ],
   "agregados": [
     "13322",
+    "11562",
     "13285",
     "12524",
     "11557",
-    "11562",
-    "6783",
-    "1433",
-    "12718",
-    "4943",
-    "12533",
-    "TB",
-    "11603",
-    "7553",
     "12540",
-    "8135",
-    "13294",
-    "SF",
-    "8132",
-    "9756",
+    "1433",
+    "6783",
+    "12718",
+    "11603",
+    "4943",
+    "TB",
+    "7553",
+    "12533",
+    "1264",
     "11577",
+    "8135",
+    "13394",
     "4039",
-    "13968",
-    "9482",
+    "9756",
     "11834",
-    "DET"
+    "13294",
+    "DET",
+    "8132",
+    "13968"
   ],
   "soltados": [
+    "12545",
     "4017",
     "11610",
-    "12545",
     "WAS",
     "JAX",
-    "NYG",
     "11783",
-    "2505",
-    "9482",
+    "NYG",
     "10218",
+    "9482",
+    "2505",
     "CLE",
     "5012",
     "5119",
     "3271",
-    "6650",
     "NE",
-    "11631",
-    "1373",
-    "9480",
-    "13269",
     "6083",
-    "13276",
     "4035",
+    "9480",
+    "11631",
     "12491",
-    "HOU"
+    "13276",
+    "13269",
+    "7567",
+    "HOU",
+    "1373"
   ],
   "duelo": {
-    "a": "Jared Goff",
-    "b": "Sam Darnold",
-    "veredicto": "Arranca a Jared Goff sobre Sam Darnold en la semana 13. Goff proyecta 19.0 puntos frente a 19.8 de Darnold, pero mantiene mayor consistencia en el bolsillo y un entorno ofensivo superior para asegurar tus puntos fantasy."
+    "a": "Jahmyr Gibbs",
+    "b": "Bijan Robinson",
+    "veredicto": "Arranca a Jahmyr Gibbs. Con una proyección estelar de 27.6 pts PPR en la semana 13, supera los 21.2 pts de Bijan Robinson por su explosividad en pases y enorme potencial de anotar TD."
   },
-  "dueloFecha": "2026-12-01T05:03:04.455Z",
+  "dueloFecha": "2026-12-02T18:33:41.201Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
