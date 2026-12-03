@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-02T18:33:41.201Z",
-  "ultimaIA": "2026-12-02T18:33:41.201Z",
+  "actualizado": "2026-12-03T19:57:15.078Z",
+  "ultimaIA": "2026-12-03T19:57:15.078Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,99 +14,135 @@
   ],
   "noticias": [
     {
-      "id": "n20261202183300",
-      "fecha": "2026-12-02T18:33:41.201Z",
+      "id": "n20261203195700",
+      "fecha": "2026-12-03T19:57:15.078Z",
       "semana": 13,
-      "titulo": "Rome Odunze perfila gran semana 13 en fantasy",
+      "titulo": "Cam Ward y CeeDee Lamb lideran claves fantasy",
       "claves": [
-        "Enfrentamiento muy favorable en semana 13",
-        "Opción sólida para alineaciones titulares",
-        "Volumen alto en el juego aéreo"
+        "Cam Ward ofrece estadísticas clave para alinear",
+        "CeeDee Lamb encabeza las opciones principales de la semana 13",
+        "Análisis detallado para optimizar alineaciones en fantasy"
       ],
-      "contexto": "Rome Odunze llega a la semana 13 como una de las opciones más atractivas para arrancar en fantasy football. Con un enfrentamiento sumamente favorable y la confianza del cuerpo técnico, el receptor de los Bears ha demostrado gran consistencia. Su capacidad para generar yardas tras la recepción lo convierte en una pieza clave para asegurar la victoria en este cierre de temporada regular.",
-      "fantasy": "Odunze sube a rango de WR2 alto o FLEX de lujo para la semana 13 en formatos PPR y estándar. Con Caleb Williams cuestionable por molestias no reveladas, el volumen de pases hacia Odunze se mantendrá elevado frente a una secundaria permisiva. Es un elemento vital para ligas de 10 y 12 equipos que buscan amarrar postemporada.",
-      "equipo_impacto": "Chicago necesita involucrar a Odunze temprano para facilitar las cosas a su mariscal. Su presencia aligera la carga sobre el juego terrestre y abre espacios en la zona intermedia para sus compañeros.",
-      "accion": "Pon a Rome Odunze en tu alineación titular como WR2 o FLEX en la semana 13.",
+      "contexto": "Con la llegada de la semana 13, los analistas de fantasy football han liberado las 10 estadísticas más relevantes a considerar para armar las alineaciones titulares. Jugadores como Cam Ward y CeeDee Lamb figuran en el centro de las métricas proyectadas por los expertos de ESPN para maximizar el rendimiento ofensivo en este tramo decisivo de la temporada.",
+      "fantasy": "Impacto directo en fantasy: CeeDee Lamb se mantiene como un indiscutible titular en ligas PPR con su proyección de 19 pts, mientras que monitorear las métricas de Cam Ward ayuda a decidir opciones en la posición de mariscal de campo para formatos profundos o ligas de dos quarterbacks.",
+      "equipo_impacto": "Estas piezas ofensivas dictan el ritmo de juego de sus respectivas franquicias, obligando a las defensivas rivales a ajustar coberturas dobles que abren espacios para otros compañeros en el emparrillado.",
+      "accion": "Revisa las métricas clave y asegura que CeeDee Lamb esté alineado como titular indiscutible hoy mismo.",
       "en": {
-        "titulo": "Rome Odunze primed for big Week 13 fantasy",
+        "titulo": "Cam Ward and CeeDee Lamb lead fantasy keys",
         "claves": [
-          "Favorable matchup for Week 13",
-          "Solid option for starting lineups",
-          "High volume in passing attack"
+          "Cam Ward offers key stats for lineup decisions",
+          "CeeDee Lamb highlights top options for week 13",
+          "Detailed analysis to optimize fantasy lineups"
         ],
-        "contexto": "Rome Odunze enters Week 13 as one of the most intriguing starting options in fantasy football. With an extremely favorable matchup and coaching trust, the Bears receiver has shown strong consistency. His ability to create yards after the catch makes him a vital piece to secure a win late in the regular season.",
-        "fantasy": "Odunze rises to high WR2 or premium FLEX status for Week 13 in PPR and standard formats. With Caleb Williams questionable due to an undisclosed issue, target volume for Odunze should stay high against a generous secondary. He is a key target for 10 and 12 team leagues pushing for playoffs.",
-        "equipo_impacto": "Chicago needs to involve Odunze early to ease pressure on the quarterback. His presence lightens the load on the ground game and opens intermediate zones for teammates.",
-        "accion": "Insert Rome Odunze into your starting lineup as a WR2 or FLEX in Week 13."
+        "contexto": "As week 13 arrives, fantasy analysts have released the 10 most relevant statistics to consider when setting starting lineups. Players like Cam Ward and CeeDee Lamb sit at the core of the metrics projected by ESPN experts to maximize offensive output during this crucial stretch of the season.",
+        "fantasy": "Direct fantasy impact: CeeDee Lamb remains a locked-in starter in PPR leagues with his 19 pt projection, while tracking Cam Ward's metrics helps decide quarterback options for deep or superflex formats.",
+        "equipo_impacto": "These offensive focal points dictate the pace for their respective franchises, forcing opposing defenses to deploy double coverages that open up space for teammates on the gridiron.",
+        "accion": "Check the key metrics and make sure CeeDee Lamb is locked into your starting lineup today."
       },
-      "etiqueta": "START",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "CHI",
+      "equipo": "DAL",
       "equipos": [
-        "CHI"
+        "DAL",
+        "TEN"
       ],
       "jugadores": [
-        "11620"
+        "12522",
+        "6786"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50665686/why-rome-odunze-great-spot-fantasy-week-13",
-          "t": "Why Rome Odunze is in a great spot for fantasy in Week 13"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/50663523/facts-feelings-fantasy-advice-week-13",
-          "t": "Facts vs. Feelings: In these guys, we trust? Five you can, two you can't"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50664174/rome-odunze-week-13-fantasy-preview",
-          "t": "Rome Odunze's Week 13 fantasy preview"
+          "u": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+          "t": "Fantasy football buzz: Cam Ward, CeeDee Lamb and the top 10 stats to know"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261202183301",
-      "fecha": "2026-12-02T18:33:41.201Z",
+      "id": "n20261203195701",
+      "fecha": "2026-12-03T19:57:15.078Z",
       "semana": 13,
-      "titulo": "Jameis Winston sufre lesión de isquiotibiales menor",
+      "titulo": "Jared Goff se consolida como titular indiscutible",
       "claves": [
-        "Molestia menor en el isquiotibial derecho",
-        "Probabilidad alta de jugar semana 13",
-        "Estatus oficial como cuestionable para jugar"
+        "Mike Clay lo coloca como opción asegurada",
+        "Proyección sólida de 19.3 pts para semana 13",
+        "Clave para asegurar victorias en la recta final"
       ],
-      "contexto": "El mariscal de campo de los Giants, Jameis Winston, reporta una molestia menor en el isquiotibial. A pesar del contratiempo reportado por fuentes de la liga, existe optimismo interno de que estará disponible si el equipo lo requiere para la semana 13. El veterano se mantiene registrado como cuestionable en el reporte de lesiones oficial.",
-      "fantasy": "Winston representa una opción de alto riesgo en formatos Superflex o ligas de 2 QB por su limitación física. Si salta al campo, su estilo agresivo genera puntos de fantasy, pero la baja movilidad por el isquiotibial castiga su piso. Con Jaxson Dart en IR, la ofensiva depende totalmente de la salud de Winston.",
-      "equipo_impacto": "La ofensiva de los Giants pierde dinamismo si Winston no está al 100%. El ataque terrestre y los receptores sufren un ajuste a la baja en sus proyecciones debido a la incertidumbre.",
-      "accion": "Mantén a Jameis Winston en tu banca y busca un QB de respaldo en waivers.",
+      "contexto": "El analista Mike Clay ha destacado por qué Jared Goff se convierte en una opción segura y obligatoria para alinear en la semana 13 de la NFL. Con base en el esquema ofensivo de los Lions y el enfrentamiento en puerta, el mariscal de campo muestra argumentos sólidos para superar sus proyecciones habituales en el emparrillado.",
+      "fantasy": "Impacto en fantasy: sube de categoría como una opción de alineación fija en ligas de formato estándar y superflex, respaldado por su gran proyección de 19.3 pts que da tranquilidad a los mánagers en la recta final.",
+      "equipo_impacto": "La estabilidad de Jared Goff en el centro del ataque mantiene a todo el cuerpo de receptores de Detroit con un valor sumamente elevado en los fantasy drafts y alineaciones semanales.",
+      "accion": "Asegúrate de colocar a Jared Goff en tu alineación titular sin pensarlo dos veces esta semana.",
       "en": {
-        "titulo": "Jameis Winston dealing with minor hamstring injury",
+        "titulo": "Jared Goff solidifies status as lineup lock",
         "claves": [
-          "Minor strain in right hamstring",
-          "High likelihood of playing Week 13",
-          "Officially listed as questionable for game"
+          "Mike Clay highlights him as a locked-in option",
+          "Solid 19.3 pt projection for week 13",
+          "Key to securing victories down the stretch"
         ],
-        "contexto": "Giants quarterback Jameis Winston is dealing with a minor hamstring injury. Despite the setback reported by league sources, internal optimism remains high that he will be available if needed for Week 13. The veteran remains listed as questionable on the official injury report.",
-        "fantasy": "Winston is a high-risk option in Superflex or 2 QB leagues given his physical limitation. If he plays, his aggressive style generates fantasy points, but limited mobility lowers his floor. With Jaxson Dart on IR, the offense hinges entirely on Winston's availability.",
-        "equipo_impacto": "The Giants offense loses dynamic capability if Winston is not at 100%. The ground attack and receiving corps take a slight hit in fantasy projections due to QB uncertainty.",
-        "accion": "Keep Jameis Winston on your bench and look for a backup QB on waivers."
+        "contexto": "Analyst Mike Clay has detailed why Jared Goff becomes a secure and mandatory starting option for week 13 of the NFL season. Based on the Lions' offensive scheme and upcoming matchup, the quarterback presents strong arguments to exceed his usual projections on the gridiron.",
+        "fantasy": "Fantasy impact: he rises as a locked-in starter option in standard and superflex formats, backed by his strong 19.3 pt projection that brings peace of mind to managers in the final stretch.",
+        "equipo_impacto": "Jared Goff's stability under center keeps Detroit's entire receiving corps at an exceptionally high value for fantasy rosters and weekly lineups.",
+        "accion": "Make sure to lock Jared Goff into your starting lineup without hesitation this week."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "NYG",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "DET",
       "equipos": [
-        "NYG"
+        "DET"
       ],
       "jugadores": [
-        "2306"
+        "3163"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50664685/sources-giants-qb-jameis-winston-minor-hamstring-injury",
-          "t": "Sources: Giants QB Jameis Winston has minor hamstring injury, may still play"
+          "u": "https://www.espn.com/video/clip/_/id/50675685/why-mike-clay-jared-goff-lineup-lock-week-13",
+          "t": "Why Mike Clay has Jared Goff has a lineup lock in Week 13"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261203195703",
+      "fecha": "2026-12-03T19:57:15.078Z",
+      "semana": 13,
+      "titulo": "Justin Herbert regresa a prácticas de forma limitada",
+      "claves": [
+        "Trabajo limitado en la sesión del miércoles",
+        "Sigue pendiente de clearance por conmoción cerebral",
+        "Estatus a monitorear de cara al domingo"
+      ],
+      "contexto": "El mariscal de campo de los Chargers, Justin Herbert, dio un paso al frente al reportarse a los entrenamientos de los Chargers de manera limitada este miércoles, aunque la franquicia confirmó que todavía no ha logrado superar por completo el protocolo de conmoción cerebral de la liga.",
+      "fantasy": "Impacto en fantasy: se mantiene en la cuerda floja para los mánagers; si estás considerando alinearlo, debes tener un plan de respaldo de emergencia en tu plantilla hasta que reciba el alta médica oficial antes del partido.",
+      "equipo_impacto": "Su posible ausencia o presencia condiciona por completo el nivel de efectividad del juego aéreo de los Chargers y el valor de sus receptores principales en el emparrillado.",
+      "accion": "Monitorea su evolución médica de cerca y ten listo un mariscal suplente en tu banca por precaución.",
+      "en": {
+        "titulo": "Justin Herbert returns to limited practice sessions",
+        "claves": [
+          "Limited participation in Wednesday's session",
+          "Still pending clearance from concussion protocol",
+          "Status to monitor closely heading to Sunday"
+        ],
+        "contexto": "Chargers quarterback Justin Herbert took a step forward by returning to practice on a limited basis this Wednesday, though the franchise confirmed he has not yet fully cleared the league's concussion protocol.",
+        "fantasy": "Fantasy impact: he remains on thin ice for managers; if you are considering starting him, keep an emergency backup plan on your roster until he receives official medical clearance before kickoff.",
+        "equipo_impacto": "His potential absence or presence completely conditions the effectiveness of the Chargers' aerial attack and the value of their main pass-catchers on the gridiron.",
+        "accion": "Monitor his medical progress closely and keep a backup quarterback ready on your bench just in case."
+      },
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "LAC",
+      "equipos": [
+        "LAC"
+      ],
+      "jugadores": [
+        "6797"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis",
+          "t": "Chargers QB Justin Herbert returns to practice on limited basis"
         }
       ],
       "menciona": []
@@ -150,10 +186,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11560",
-      "estatus": "Duda"
-    },
-    {
       "id": "2133",
       "estatus": "Fuera"
     },
@@ -178,11 +210,19 @@
       "estatus": "Fuera"
     },
     {
+      "id": "12501",
+      "estatus": "Duda"
+    },
+    {
+      "id": "11632",
+      "estatus": "Duda"
+    },
+    {
       "id": "6801",
       "estatus": "Duda"
     },
     {
-      "id": "12490",
+      "id": "2216",
       "estatus": "Duda"
     },
     {
@@ -194,15 +234,27 @@
       "estatus": "Fuera"
     },
     {
-      "id": "8126",
-      "estatus": "Fuera"
+      "id": "12490",
+      "estatus": "Duda"
     },
     {
       "id": "6797",
       "estatus": "Duda"
     },
     {
+      "id": "8126",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "13279",
+      "estatus": "Duda"
+    },
+    {
       "id": "4881",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "7567",
       "estatus": "Fuera"
     },
     {
@@ -211,14 +263,6 @@
     },
     {
       "id": "5850",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8150",
-      "estatus": "Duda"
-    },
-    {
-      "id": "13272",
       "estatus": "Duda"
     },
     {
@@ -234,8 +278,16 @@
       "estatus": "Fuera"
     },
     {
+      "id": "5947",
+      "estatus": "Duda"
+    },
+    {
       "id": "12711",
       "estatus": "Fuera"
+    },
+    {
+      "id": "13298",
+      "estatus": "Duda"
     },
     {
       "id": "4866",
@@ -250,90 +302,74 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13346",
-      "estatus": "Duda"
-    },
-    {
       "id": "5872",
       "estatus": "Duda"
     },
     {
-      "id": "8121",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "12540",
-      "estatus": "Duda"
-    },
-    {
-      "id": "12481",
-      "estatus": "Duda"
-    },
-    {
-      "id": "5022",
+      "id": "13346",
       "estatus": "Duda"
     }
   ],
   "agregados": [
+    "9506",
     "13322",
-    "11562",
-    "13285",
-    "12524",
-    "11557",
-    "12540",
     "1433",
-    "6783",
-    "12718",
+    "13285",
     "11603",
-    "4943",
-    "TB",
-    "7553",
-    "12533",
+    "12540",
     "1264",
-    "11577",
-    "8135",
-    "13394",
+    "12718",
+    "11562",
+    "TB",
+    "6783",
     "4039",
-    "9756",
-    "11834",
-    "13294",
+    "11557",
+    "7553",
+    "12524",
+    "8135",
     "DET",
-    "8132",
-    "13968"
+    "11834",
+    "4943",
+    "12533",
+    "12489",
+    "9225",
+    "11648",
+    "9756",
+    "WAS"
   ],
   "soltados": [
+    "7567",
     "12545",
-    "4017",
     "11610",
-    "WAS",
+    "4017",
     "JAX",
-    "11783",
-    "NYG",
-    "10218",
     "9482",
+    "11783",
     "2505",
-    "CLE",
+    "6083",
+    "10218",
+    "WAS",
     "5012",
     "5119",
-    "3271",
-    "NE",
-    "6083",
     "4035",
-    "9480",
-    "11631",
-    "12491",
+    "CLE",
+    "NYG",
+    "6130",
+    "NE",
     "13276",
-    "13269",
-    "7567",
-    "HOU",
-    "1373"
+    "9480",
+    "12491",
+    "10213",
+    "13424",
+    "11624",
+    "96"
   ],
   "duelo": {
-    "a": "Jahmyr Gibbs",
-    "b": "Bijan Robinson",
-    "veredicto": "Arranca a Jahmyr Gibbs. Con una proyección estelar de 27.6 pts PPR en la semana 13, supera los 21.2 pts de Bijan Robinson por su explosividad en pases y enorme potencial de anotar TD."
+    "a": "CeeDee Lamb",
+    "b": "Amon-Ra St. Brown",
+    "veredicto": "Arranca a CeeDee Lamb debido a su superior proyección de 19 pts frente a los 20 pts ajustados de Amon-Ra, asegurando un techo ofensivo ligeramente más alto en esta semana 13."
   },
-  "dueloFecha": "2026-12-02T18:33:41.201Z",
+  "dueloFecha": "2026-12-03T19:57:15.078Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
