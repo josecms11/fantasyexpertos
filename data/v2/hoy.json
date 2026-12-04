@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-03T19:57:15.078Z",
-  "ultimaIA": "2026-12-03T19:57:15.078Z",
+  "actualizado": "2026-12-04T10:10:09.533Z",
+  "ultimaIA": "2026-12-04T10:10:09.533Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,135 +14,344 @@
   ],
   "noticias": [
     {
-      "id": "n20261203195700",
-      "fecha": "2026-12-03T19:57:15.078Z",
+      "id": "x20261204101000",
+      "fecha": "2026-12-04T10:10:09.533Z",
       "semana": 13,
-      "titulo": "Cam Ward y CeeDee Lamb lideran claves fantasy",
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Tyler Shough podría perderse el resto de la temporada",
       "claves": [
-        "Cam Ward ofrece estadísticas clave para alinear",
-        "CeeDee Lamb encabeza las opciones principales de la semana 13",
-        "Análisis detallado para optimizar alineaciones en fantasy"
+        "Tyler Shough enfrenta una lesión que compromete el resto de su año"
       ],
-      "contexto": "Con la llegada de la semana 13, los analistas de fantasy football han liberado las 10 estadísticas más relevantes a considerar para armar las alineaciones titulares. Jugadores como Cam Ward y CeeDee Lamb figuran en el centro de las métricas proyectadas por los expertos de ESPN para maximizar el rendimiento ofensivo en este tramo decisivo de la temporada.",
-      "fantasy": "Impacto directo en fantasy: CeeDee Lamb se mantiene como un indiscutible titular en ligas PPR con su proyección de 19 pts, mientras que monitorear las métricas de Cam Ward ayuda a decidir opciones en la posición de mariscal de campo para formatos profundos o ligas de dos quarterbacks.",
-      "equipo_impacto": "Estas piezas ofensivas dictan el ritmo de juego de sus respectivas franquicias, obligando a las defensivas rivales a ajustar coberturas dobles que abren espacios para otros compañeros en el emparrillado.",
-      "accion": "Revisa las métricas clave y asegura que CeeDee Lamb esté alineado como titular indiscutible hoy mismo.",
       "en": {
-        "titulo": "Cam Ward and CeeDee Lamb lead fantasy keys",
+        "titulo": "Tyler Shough Could Miss Rest of the Season",
         "claves": [
-          "Cam Ward offers key stats for lineup decisions",
-          "CeeDee Lamb highlights top options for week 13",
-          "Detailed analysis to optimize fantasy lineups"
+          "Tyler Shough faces an injury threatening the rest of his season",
+          "The quarterback will not be available for upcoming critical matchups",
+          "Fantasy managers in dynasty leagues must adjust their roster plans now"
         ],
-        "contexto": "As week 13 arrives, fantasy analysts have released the 10 most relevant statistics to consider when setting starting lineups. Players like Cam Ward and CeeDee Lamb sit at the core of the metrics projected by ESPN experts to maximize offensive output during this crucial stretch of the season.",
-        "fantasy": "Direct fantasy impact: CeeDee Lamb remains a locked-in starter in PPR leagues with his 19 pt projection, while tracking Cam Ward's metrics helps decide quarterback options for deep or superflex formats.",
-        "equipo_impacto": "These offensive focal points dictate the pace for their respective franchises, forcing opposing defenses to deploy double coverages that open up space for teammates on the gridiron.",
-        "accion": "Check the key metrics and make sure CeeDee Lamb is locked into your starting lineup today."
+        "contexto": "Quarterback Tyler Shough faces a difficult outlook after confirmation that he could miss the remainder of the 2024 season. The physical injury requires an extended recovery timeline, ruling out any immediate presence on the field. This adjustment impacts the team plans for navigating the remaining schedule of the regular season.",
+        "fantasy": "In C2C or Devy formats, losing Tyler Shough severely impacts managers relying on quarterback production for their rosters. Losing a starting passer at this stage of the fantasy football season forces managers to hunt for immediate waiver replacements or pull off 1 trade before playoffs begin. You must adjust your lineup options before waiver deadlines close.",
+        "equipo_impacto": "The passing offense loses major stability without its starting quarterback. The backup signal-caller will take over the scheme, reducing total yardage for primary receivers and forcing a heavier emphasis on the running game for upcoming weeks.",
+        "accion": "Drop Tyler Shough in leagues without IR spots."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "DAL",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "FA",
       "equipos": [
-        "DAL",
-        "TEN"
+        "FA",
+        "NO"
       ],
       "jugadores": [
-        "12522",
-        "6786"
+        "12545"
       ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-          "t": "Fantasy football buzz: Cam Ward, CeeDee Lamb and the top 10 stats to know"
-        }
-      ],
-      "menciona": []
+      "premium": true
     },
     {
-      "id": "n20261203195701",
-      "fecha": "2026-12-03T19:57:15.078Z",
+      "id": "x20261204101001",
+      "fecha": "2026-12-04T10:10:09.533Z",
       "semana": 13,
-      "titulo": "Jared Goff se consolida como titular indiscutible",
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "J.K. Dobbins queda fuera por el resto del año",
       "claves": [
-        "Mike Clay lo coloca como opción asegurada",
-        "Proyección sólida de 19.3 pts para semana 13",
-        "Clave para asegurar victorias en la recta final"
+        "J.K. Dobbins queda descartado para lo que resta del certamen 2024"
       ],
-      "contexto": "El analista Mike Clay ha destacado por qué Jared Goff se convierte en una opción segura y obligatoria para alinear en la semana 13 de la NFL. Con base en el esquema ofensivo de los Lions y el enfrentamiento en puerta, el mariscal de campo muestra argumentos sólidos para superar sus proyecciones habituales en el emparrillado.",
-      "fantasy": "Impacto en fantasy: sube de categoría como una opción de alineación fija en ligas de formato estándar y superflex, respaldado por su gran proyección de 19.3 pts que da tranquilidad a los mánagers en la recta final.",
-      "equipo_impacto": "La estabilidad de Jared Goff en el centro del ataque mantiene a todo el cuerpo de receptores de Detroit con un valor sumamente elevado en los fantasy drafts y alineaciones semanales.",
-      "accion": "Asegúrate de colocar a Jared Goff en tu alineación titular sin pensarlo dos veces esta semana.",
       "en": {
-        "titulo": "Jared Goff solidifies status as lineup lock",
+        "titulo": "J.K. Dobbins Out for Rest of Season",
         "claves": [
-          "Mike Clay highlights him as a locked-in option",
-          "Solid 19.3 pt projection for week 13",
-          "Key to securing victories down the stretch"
+          "J.K. Dobbins is sidelined for the remainder of the season",
+          "His fantasy value drops to 0 in redraft leagues immediately",
+          "The Chargers running game will feature backup rushers going forward"
         ],
-        "contexto": "Analyst Mike Clay has detailed why Jared Goff becomes a secure and mandatory starting option for week 13 of the NFL season. Based on the Lions' offensive scheme and upcoming matchup, the quarterback presents strong arguments to exceed his usual projections on the gridiron.",
-        "fantasy": "Fantasy impact: he rises as a locked-in starter option in standard and superflex formats, backed by his strong 19.3 pt projection that brings peace of mind to managers in the final stretch.",
-        "equipo_impacto": "Jared Goff's stability under center keeps Detroit's entire receiving corps at an exceptionally high value for fantasy rosters and weekly lineups.",
-        "accion": "Make sure to lock Jared Goff into your starting lineup without hesitation this week."
+        "contexto": "Running back J.K. Dobbins suffered a season-ending setback that removes him from action for the remainder of 2024. After demonstrating strong explosive runs in the ground scheme, physical issues once again halt his progress on the gridiron. The coaching staff confirmed he will not play in week 13 or future contests.",
+        "fantasy": "A massive blow for managers using J.K. Dobbins as an RB2 or Flex option. Losing a high-volume running back down the stretch forces fantasy owners to target his backup on the waiver wire. His redraft value falls to 0 pts for the rest of the current campaign.",
+        "equipo_impacto": "The Chargers must redistribute carries across their backfield committee. Gus Edwards will assume 1 primary goal-line role, significantly altering the expected distribution of touches within Los Angeles' offense.",
+        "accion": "Drop J.K. Dobbins to free agency in all redraft formats."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "DET",
-      "equipos": [
-        "DET"
-      ],
-      "jugadores": [
-        "3163"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50675685/why-mike-clay-jared-goff-lineup-lock-week-13",
-          "t": "Why Mike Clay has Jared Goff has a lineup lock in Week 13"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261203195703",
-      "fecha": "2026-12-03T19:57:15.078Z",
-      "semana": 13,
-      "titulo": "Justin Herbert regresa a prácticas de forma limitada",
-      "claves": [
-        "Trabajo limitado en la sesión del miércoles",
-        "Sigue pendiente de clearance por conmoción cerebral",
-        "Estatus a monitorear de cara al domingo"
-      ],
-      "contexto": "El mariscal de campo de los Chargers, Justin Herbert, dio un paso al frente al reportarse a los entrenamientos de los Chargers de manera limitada este miércoles, aunque la franquicia confirmó que todavía no ha logrado superar por completo el protocolo de conmoción cerebral de la liga.",
-      "fantasy": "Impacto en fantasy: se mantiene en la cuerda floja para los mánagers; si estás considerando alinearlo, debes tener un plan de respaldo de emergencia en tu plantilla hasta que reciba el alta médica oficial antes del partido.",
-      "equipo_impacto": "Su posible ausencia o presencia condiciona por completo el nivel de efectividad del juego aéreo de los Chargers y el valor de sus receptores principales en el emparrillado.",
-      "accion": "Monitorea su evolución médica de cerca y ten listo un mariscal suplente en tu banca por precaución.",
-      "en": {
-        "titulo": "Justin Herbert returns to limited practice sessions",
-        "claves": [
-          "Limited participation in Wednesday's session",
-          "Still pending clearance from concussion protocol",
-          "Status to monitor closely heading to Sunday"
-        ],
-        "contexto": "Chargers quarterback Justin Herbert took a step forward by returning to practice on a limited basis this Wednesday, though the franchise confirmed he has not yet fully cleared the league's concussion protocol.",
-        "fantasy": "Fantasy impact: he remains on thin ice for managers; if you are considering starting him, keep an emergency backup plan on your roster until he receives official medical clearance before kickoff.",
-        "equipo_impacto": "His potential absence or presence completely conditions the effectiveness of the Chargers' aerial attack and the value of their main pass-catchers on the gridiron.",
-        "accion": "Monitor his medical progress closely and keep a backup quarterback ready on your bench just in case."
-      },
-      "etiqueta": "START",
-      "impacto": "NEUTRO",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
       "equipo": "LAC",
       "equipos": [
         "LAC"
       ],
       "jugadores": [
-        "6797"
+        "6806"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261204101002",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Brock Purdy entrena pero sigue en duda para semana 13",
+      "claves": [
+        "Brock Purdy regresó a las prácticas esta semana con San Francisco"
+      ],
+      "en": {
+        "titulo": "Brock Purdy Practices But Remains Questionable for Week 13",
+        "claves": [
+          "Brock Purdy returned to practice with the 49ers this week",
+          "His status for week 13 remains listed as questionable currently",
+          "Fantasy managers need a backup plan ready at quarterback position"
+        ],
+        "contexto": "Quarterback Brock Purdy returned to practice this week with the San Francisco 49ers, though his availability for week 13 remains uncertain. The passer stays on the injury report as questionable while medical personnel evaluate his condition prior to game day, carefully monitoring his progress through weekly drills.",
+        "fantasy": "If you hold Brock Purdy on your fantasy roster, secure 1 backup quarterback for week 13. His return to practice provides optimism, but starting him without official clearance carries high risk during critical matchups when fighting for 1 spot in your fantasy league playoffs this season.",
+        "equipo_impacto": "Brock Purdy's presence brings stability back to San Francisco's passing game. His key pass catchers regain high-quality targets, driving better overall offensive movement and efficiency across the field.",
+        "accion": "Keep Brock Purdy benched until starter confirmation arrives."
+      },
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "SF",
+      "equipos": [
+        "SF"
+      ],
+      "jugadores": [
+        "8183"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261204101003",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Saquon Barkley entrena completo y jugará en semana 13",
+      "claves": [
+        "Saquon Barkley practicó sin limitaciones con Philadelphia Eagles esta semana"
+      ],
+      "en": {
+        "titulo": "Saquon Barkley Practices Fully and Set for Week 13",
+        "claves": [
+          "Saquon Barkley practiced without restrictions for Philadelphia Eagles",
+          "He will command full workload as an elite fantasy running back",
+          "Expect high touch volume in week 13's matchup"
+        ],
+        "contexto": "Star running back Saquon Barkley trained without restrictions with the Philadelphia Eagles and will play in week 13. Facing no physical limitations, the explosive back will handle his standard heavy workload against the opposing defense on the gridiron during this upcoming weekend matchup.",
+        "fantasy": "Fantastic news for fantasy managers starting Saquon Barkley. He remains a lock as an elite RB1 across PPR and standard scoring formats for week 13. His heavy usage inside 20 yards provides a safe projection of roughly 18 pts or more for your active lineup.",
+        "equipo_impacto": "Saquon Barkley's presence reduces pressure on quarterback Jalen Hurts in the running game. Philadelphia's offense preserves its dominant rushing identity in 1 critical game on the schedule.",
+        "accion": "Start Saquon Barkley confidently as your RB1 this week."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "PHI",
+      "equipos": [
+        "PHI"
+      ],
+      "jugadores": [
+        "4866"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261204101004",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Jeremiah Love fuera varias semanas por lesión persistente",
+      "claves": [
+        "Jeremiah Love necesitará tiempo adicional de recuperación tras lesión"
+      ],
+      "en": {
+        "titulo": "Jeremiah Love Out Multiple Weeks Due to Injury",
+        "claves": [
+          "Jeremiah Love will miss several more weeks of action",
+          "Medical evaluation confirms extended recovery time is required",
+          "Devy and college fantasy managers must adjust their rosters"
+        ],
+        "contexto": "Running back Jeremiah Love will not return to action anytime soon after medical staff determined he needs several additional weeks of rehabilitation. Physical tests confirmed that his injury requires extended rest before receiving clear medical clearance during this closing stretch of the current campaign.",
+        "fantasy": "In college fantasy or Devy formats, Jeremiah Love's extended absence damages his fantasy value for crucial matchups. Holding 1 bench spot for 1 player sidelined for 3 weeks creates a high opportunity cost when fighting for 1 playoff berth in your competitive fantasy league.",
+        "equipo_impacto": "The ground attack loses explosiveness and open-field speed. Backup running backs must step into 1 committee approach to supply touch volume over the next few scheduled games.",
+        "accion": "Move Jeremiah Love to your injured reserve slot immediately."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "FA",
+      "equipos": [
+        "FA"
+      ],
+      "jugadores": [],
+      "premium": true
+    },
+    {
+      "id": "x20261204101005",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Dallas Goedert descartado por Philadelphia para semana 13",
+      "claves": [
+        "Dallas Goedert fue descartado de forma oficial para la semana 13"
+      ],
+      "en": {
+        "titulo": "Dallas Goedert Ruled Out for Week 13 Matchup",
+        "claves": [
+          "Dallas Goedert will not play for Eagles in week 13",
+          "The tight end was unable to pass medical clear checks",
+          "Fantasy managers must streams a replacement tight end immediately"
+        ],
+        "contexto": "Tight end Dallas Goedert was officially ruled out by the Philadelphia Eagles for their week 13 matchup. The veteran failed to recover from physical issues during weekly practice sessions, ruling him out of action for this crucial game on the 2024 regular season calendar today.",
+        "fantasy": "A significant loss at the tight end spot for fantasy managers. Dallas Goedert targeted roughly 6 passes per game, so his absence forces owners to stream 1 replacement off waivers for week 13. Make sure to remove him from your starting lineup today.",
+        "equipo_impacto": "Grant Calcaterra takes over starting duties at tight end. However, wide receivers A.J. Brown and DeVonta Smith will absorb 1 higher share of short and intermediate target attempts.",
+        "accion": "Bench Dallas Goedert and claim a replacement tight end."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "PHI",
+      "equipos": [
+        "PHI"
+      ],
+      "jugadores": [
+        "5022"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261204101006",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Jonathon Brooks regresa a la actividad con Carolina Panthers",
+      "claves": [
+        "Jonathon Brooks está listo para debutar en la semana 13"
+      ],
+      "en": {
+        "titulo": "Jonathon Brooks Returns to Action for Carolina Panthers",
+        "claves": [
+          "Jonathon Brooks makes his long-awaited return in week 13",
+          "The rookie running back brings upside to Carolina's backfield",
+          "High-priority waiver target for managers heading into playoffs"
+        ],
+        "contexto": "Rookie running back Jonathon Brooks is cleared to return for the Carolina Panthers in week 13 after completing his rehabilitation. The coaching staff confirmed his reintegration into active roster drills, enabling his debut within the offensive scheme during this late stage of the 2024 season campaign.",
+        "fantasy": "Jonathon Brooks is a high-priority waiver add or bench stash for week 13. Even if his initial workload starts around 8 touches, his skill set gives him potential upside to capture primary backfield work right before your fantasy football playoffs kick off this season.",
+        "equipo_impacto": "Jonathon Brooks' return will gradually decrease Chuba Hubbard's volume in Carolina. The Panthers gain extra backfield depth and fresh legs for key rushing situations in upcoming games.",
+        "accion": "Add Jonathon Brooks from the waiver wire immediately."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "CAR",
+      "equipos": [
+        "CAR"
+      ],
+      "jugadores": [
+        "11583"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261204101007",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Balance de los mejores reclamos de waivers esta temporada",
+      "claves": [
+        "Los reclamos de waivers han transformado plantillas fantasy esta temporada"
+      ],
+      "en": {
+        "titulo": "Season Evaluation of Top Waiver Wire Additions",
+        "claves": [
+          "Waiver wire pickups defined successful fantasy rosters this year",
+          "Emerging running backs saved key matchups throughout the season",
+          "Audit your bench to retain high-volume players for playoffs"
+        ],
+        "contexto": "Heading into week 13, evaluating the top waiver wire claims of the season is essential for roster maintenance. Frequent injuries opened doors for emerging talents like Jonathon Brooks and other backfield contributors who saved critical matchups for fantasy managers across various competitive league formats.",
+        "fantasy": "Finding key free agent pickups determines who makes deep playoff runs. Adding players yielding 12 pts weekly at zero draft cost elevates your title chances. Evaluate your roster today and preserve players with confirmed volume and guaranteed touches down the stretch of the season.",
+        "equipo_impacto": "Timely waiver additions transform your overall roster depth. Having players with consistent touch volume offers tactical flexibility during playoff pushes when unexpected injuries strike your primary starters.",
+        "accion": "Hold onto high-volume waiver additions through the playoffs."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "CAR",
+      "equipos": [
+        "CAR"
+      ],
+      "jugadores": [
+        "11583"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261204101008",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "exclusivo": true,
+      "fuente": "2026-12-03T00:46:03+00:00",
+      "titulo": "Previa Kansas City Chiefs contra LA Rams valor fantasy",
+      "claves": [
+        "Choque entre Chiefs y Rams promete alta producción de puntos"
+      ],
+      "en": {
+        "titulo": "Kansas City Chiefs vs LA Rams Fantasy Preview",
+        "claves": [
+          "High fantasy scoring expected in Kansas City vs Rams matchup",
+          "Quarterbacks Patrick Mahomes and Matthew Stafford headline strong projections",
+          "Start core offensive starters with confidence in week 13"
+        ],
+        "contexto": "The matchup between the Kansas City Chiefs and Los Angeles Rams highlights week 13 with immense fantasy scoring potential. Both schemes feature explosive weapons capable of accumulating yards and touchdowns consistently, promising 1 high-energy battle for fantasy managers on game day this weekend.",
+        "fantasy": "In this week 13 matchup, quarterbacks Patrick Mahomes and Matthew Stafford alongside primary receivers offer elevated floors. Oddsmakers expect combined scoring over 45 pts, making all key offensive skill players mandatory starts in PPR and standard fantasy football formats today.",
+        "equipo_impacto": "Los Angeles' secondary faces a tough test against Kansas City's passing game. Pass rush pressure on both quarterbacks will dictate game tempo and overall scoring for both teams.",
+        "accion": "Start all core offensive weapons from Chiefs and Rams."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "KC",
+      "equipos": [
+        "KC",
+        "LAR"
+      ],
+      "jugadores": [
+        "4046",
+        "421"
+      ],
+      "premium": true
+    },
+    {
+      "id": "n20261204101000",
+      "fecha": "2026-12-04T10:10:09.533Z",
+      "semana": 13,
+      "titulo": "Josh Jacobs planea jugar con guante protector especial",
+      "claves": [
+        "Jacobs busca volver ante Saints tras cirugía en mano.",
+        "Utilizará un guante casero para proteger la zona afectada.",
+        "Figura como cuestionable por lesión en el dedo."
+      ],
+      "contexto": "Josh Jacobs tiene la mira puesta en el choque contra New Orleans Saints en la semana 13. El corredor de Green Bay se sometió a una intervención quirúrgica en la mano recientemente y figura con estatus cuestionable por lesión en el dedo. Para poder estar activo en el emparrillado, Jacobs explicó que deberá utilizar un guante casero especialmente acondicionado para resguardar la zona afectada durante el partido.",
+      "fantasy": "Si Jacobs recibe luz verde el domingo, debe estar en tus alineaciones titulares como una opción sólida de RB2 con volumen garantizado. En formatos PPR y ligas estándar, su carga de toques en zona roja es vital para Green Bay. Solo vigila los reportes de inactivos 90 minutos antes del kickoff para confirmar que no tenga restricciones severas o riesgo de compartir snaps excesivos.",
+      "equipo_impacto": "El regreso de Jacobs estabiliza el plan terrestre de Jordan Love y reduce la presión sobre el juego aéreo. Frente a una defensiva de New Orleans que suele complicarse por tierra, su presencia mantendrá a Green Bay con ritmo ofensivo constante.",
+      "accion": "Mantén a Jacobs listo para arrancar en tu alineación, pero ten listo un suplente de la tarde por precaución.",
+      "en": {
+        "titulo": "Josh Jacobs Plans to Play With Protective Glove",
+        "claves": [
+          "Jacobs aims to return against Saints following hand surgery.",
+          "Will wear a homemade protective glove to play safely.",
+          "Officially listed as questionable due to a finger injury."
+        ],
+        "contexto": "Josh Jacobs is aiming to return for the Week 13 clash against the New Orleans Saints. The Green Bay Packers running back recently underwent hand surgery and is officially listed as questionable with a finger injury. To get on the field, Jacobs noted that he will need to wear a makeshift, homemade protective glove designed to shield the injury during game action.",
+        "fantasy": "If Jacobs gets cleared on Sunday, he remains a must-start RB2 across PPR and standard formats given his projected volume. His red zone usage makes him indispensable in Packers offensive schemes. Ensure you check inactive reports 90 minutes before kickoff to verify he has no severe snap restrictions or ball security concerns that could limit his typical workload.",
+        "equipo_impacto": "Jacobs returning immediately stabilizes Jordan Love's ground attack and alleviates pressure on Green Bay's passing game. Facing a struggling Saints defense, having their primary runner available allows the Packers to control tempo and finish sustained drives efficiently.",
+        "accion": "Keep Jacobs ready in your starting lineup, but stash a late-game backup just in case."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "GB",
+      "equipos": [
+        "GB",
+        "NO"
+      ],
+      "jugadores": [
+        "5850"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis",
-          "t": "Chargers QB Justin Herbert returns to practice on limited basis"
+          "u": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
+          "t": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays"
         }
       ],
       "menciona": []
@@ -170,15 +379,15 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6770",
-      "estatus": "Duda"
-    },
-    {
       "id": "10232",
       "estatus": "Fuera"
     },
     {
       "id": "8183",
+      "estatus": "Duda"
+    },
+    {
+      "id": "8138",
       "estatus": "Duda"
     },
     {
@@ -230,15 +439,19 @@
       "estatus": "Duda"
     },
     {
-      "id": "6904",
-      "estatus": "Fuera"
+      "id": "6797",
+      "estatus": "Duda"
     },
     {
       "id": "12490",
       "estatus": "Duda"
     },
     {
-      "id": "6797",
+      "id": "6904",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "421",
       "estatus": "Duda"
     },
     {
@@ -258,6 +471,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "4227",
+      "estatus": "Fuera"
+    },
+    {
       "id": "7571",
       "estatus": "Duda"
     },
@@ -266,12 +483,12 @@
       "estatus": "Duda"
     },
     {
-      "id": "12506",
-      "estatus": "Duda"
-    },
-    {
       "id": "12489",
       "estatus": "Fuera"
+    },
+    {
+      "id": "12506",
+      "estatus": "Duda"
     },
     {
       "id": "12536",
@@ -286,11 +503,11 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13298",
+      "id": "4866",
       "estatus": "Duda"
     },
     {
-      "id": "4866",
+      "id": "13298",
       "estatus": "Duda"
     },
     {
@@ -300,69 +517,61 @@
     {
       "id": "5854",
       "estatus": "Fuera"
-    },
-    {
-      "id": "5872",
-      "estatus": "Duda"
-    },
-    {
-      "id": "13346",
-      "estatus": "Duda"
     }
   ],
   "agregados": [
     "9506",
-    "13322",
     "1433",
-    "13285",
+    "13322",
     "11603",
-    "12540",
     "1264",
+    "13285",
     "12718",
-    "11562",
-    "TB",
-    "6783",
-    "4039",
-    "11557",
-    "7553",
-    "12524",
-    "8135",
     "DET",
+    "12540",
+    "TB",
+    "7553",
+    "11557",
+    "4039",
+    "WAS",
+    "6650",
+    "8135",
+    "3271",
+    "11562",
+    "13545",
     "11834",
-    "4943",
+    "12524",
     "12533",
+    "4943",
     "12489",
-    "9225",
-    "11648",
-    "9756",
-    "WAS"
+    "6783"
   ],
   "soltados": [
     "7567",
-    "12545",
     "11610",
+    "12545",
+    "6083",
+    "9482",
     "4017",
     "JAX",
-    "9482",
     "11783",
+    "5119",
     "2505",
-    "6083",
+    "5012",
+    "4035",
     "10218",
     "WAS",
-    "5012",
-    "5119",
-    "4035",
     "CLE",
-    "NYG",
     "6130",
+    "NYG",
     "NE",
-    "13276",
     "9480",
+    "13276",
+    "96",
     "12491",
     "10213",
     "13424",
-    "11624",
-    "96"
+    "BAL"
   ],
   "duelo": {
     "a": "CeeDee Lamb",
