@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-05T01:44:30.602Z",
-  "ultimaIA": "2026-12-05T01:44:30.602Z",
+  "actualizado": "2026-12-05T09:50:32.079Z",
+  "ultimaIA": "2026-12-05T09:50:32.079Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,149 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261205014400",
-      "fecha": "2026-12-05T01:44:30.602Z",
+      "id": "n20261205095000",
+      "fecha": "2026-12-05T09:50:32.079Z",
       "semana": 13,
-      "titulo": "Joe Burrow apunta a jugar contra Cleveland en semana 13",
+      "titulo": "Deebo Samuel queda fuera para la semana 13",
       "claves": [
-        "Zac Taylor confía en contar con su mariscal titular el domingo.",
-        "Burrow abandonó la práctica temprano por precaución en su tobillo.",
-        "El modelo FX proyecta 20.5 pts para el mariscal de Cincinnati."
+        "Deebo Samuel descartado por lesión en el hombro.",
+        "Christian McCaffrey y George Kittle absorberán mayor volumen ofensivo.",
+        "Sienta a Samuel inmediatamente en todos los formatos fantasy."
       ],
-      "contexto": "A pesar de aparecer como cuestionable por una molestia en el tobillo, el entrenador en jefe Zac Taylor declaró a los medios que se siente optimista sobre la presencia de Joe Burrow ante Cleveland. El mariscal abandonó temprano la sesión de entrenamiento del viernes por precaución tras el cambio de cancha, pero la franquicia confía plenamente en que liderará la ofensiva en este crucial duelo divisional de la AFC Norte.",
-      "fantasy": "Con una sólida proyección de 20.5 pts, Burrow se mantiene como una opción QB1 de élite para tus alineaciones de semana 13 en formatos estándar y Superflex. Si se confirma su participación activa antes del kickoff dominical, debes alinearlo sin dudar. Su disponibilidad también asegura el techo de Ja'Marr Chase, proyectado con 17.9 pts, y respalda a Tee Higgins en caso de recibir el visto bueno médico.",
-      "equipo_impacto": "La presencia de Burrow estabiliza por completo el plan de juego aéreo de Cincinnati. Con él en el emparrillado, los receptores abiertos maximizan su eficiencia en zona roja y el ataque mantiene el ritmo necesario para competir contra una agresiva defensiva de Browns.",
-      "accion": "Mantén a Burrow listo en tu alineación estelar titular este domingo.",
-      "en": {
-        "titulo": "Joe Burrow on track to play against Cleveland Week 13",
-        "claves": [
-          "Zac Taylor expressed confidence Burrow will play Sunday.",
-          "Burrow left Friday practice early strictly for precautionary reasons.",
-          "The FX model projects Burrow for 20.5 fantasy points."
-        ],
-        "contexto": "Despite being officially listed as questionable due to an ankle injury, head coach Zac Taylor told reporters he feels good about Joe Burrow playing against Cleveland. Burrow left Friday's indoor practice session early as an abundance of caution, but Cincinnati expects their franchise quarterback to take the field for this crucial AFC North showdown.",
-        "fantasy": "Burrow stands as an elite QB1 option this week with an FX projection of 20.5 pts in both standard and Superflex formats. As long as he is active prior to kickoff, you should start him with confidence. His presence directly elevates Ja'Marr Chase to an elite ceiling and offers WR2 upside for Tee Higgins if cleared to play.",
-        "equipo_impacto": "Burrow's availability stabilizes Cincinnati's high-powered passing game. Having him under center allows the offense to attack Cleveland's aggressive secondary and sustains red-zone efficiency across all skill positions.",
-        "accion": "Keep Joe Burrow locked into your starting lineup for Week 13."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CIN",
-      "equipos": [
-        "CIN",
-        "CLE"
-      ],
-      "jugadores": [
-        "6770",
-        "6801",
-        "7564"
-      ],
+      "contexto": "CBS Sports confirmó el reporte oficial de lesionados previo a la semana 13, donde San Francisco 49ers descartó formalmente a Deebo Samuel Sr. debido a una molestia en el hombro. El receptor no podrá ver actividad en este compromiso, dejando al ataque de Brock Purdy sin una de sus piezas más dinámicas tanto en jugadas aéreas como terrestres en una etapa decisiva del calendario.",
+      "fantasy": "Con estatus de Out confirmado, debes sentar a Deebo Samuel Sr. en ligas Redraft y Dynasty en formatos PPR y Standard. Su ausencia consolida el volumen para Christian McCaffrey, proyectado con 20.7 pts, y George Kittle, con 13.7 pts según el modelo FX. Ningún receptor suplente ofrece suficiente garantía para iniciar; Samuel no debe estar activo en tus alineaciones titulares esta jornada.",
+      "equipo_impacto": "San Francisco pierde versatilidad en jugadas de pase pantalla y acarreos designados. Christian McCaffrey absorberá más oportunidades en rutas cortas desde el backfield, mientras George Kittle asumirá mayor protagonismo en zona de anotación.",
+      "accion": "Sienta a Deebo Samuel Sr. de inmediato y busca un reemplazo seguro en waivers.",
       "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-          "t": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns"
-        },
         {
           "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
-          "t": "\n                        Joe Burrow injury update: QB left practice early, but Bengals still &#039;feel good&#039; about his chances of play"
+          "u": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
+          "t": "\n                        NFL Week 13 injury report: 49ers&#039; Deebo Samuel out, Jaguars missing key pieces on offense\n                    "
         }
       ],
-      "menciona": []
-    },
-    {
-      "id": "n20261205014401",
-      "fecha": "2026-12-05T01:44:30.602Z",
-      "semana": 13,
-      "titulo": "Michael Penix Jr en duda para enfrentar a Lions",
-      "claves": [
-        "Penix se someterá a resonancia magnética por molestia en la espalda.",
-        "Andy Dalton tomará los controles ofensivos si el novato no juega.",
-        "Drake London y Bijan Robinson conservan alto volumen como titulares."
-      ],
-      "contexto": "El mariscal de campo novato de Atlanta, Michael Penix Jr., se encuentra en seria duda para el partido del domingo contra los Lions debido a problemas en la espalda. El pasador fue programado para una resonancia magnética que determinará la gravedad del problema. El cuerpo técnico de los Falcons confirmó que el veterano Andy Dalton arrancará como titular si Penix no recibe la autorización médica correspondiente antes del encuentro.",
-      "fantasy": "En ligas de 1 QB debes sentar o evitar alinear a Penix por el riesgo latente de inactividad o limitación física. Si compites en formatos Superflex o 2 QB, Andy Dalton representa un parche de emergencia si se confirma la baja. Las armas principales de Atlanta, especialmente Bijan Robinson con proyección de 21 pts y Drake London con 16.9 pts, deben mantenerse activas en tus alineaciones por su volumen asegurado.",
-      "equipo_impacto": "Un eventual inicio de Dalton restaría dinamismo al juego profundo de Atlanta, obligando a un esquema más conservador. Sin embargo, el veterano suele distribuir pases cortos y pantallas que benefician directamente los toques de Bijan Robinson en el juego aéreo.",
-      "accion": "Busca alternativas inmediatas en waivers para sustituir a Michael Penix Jr.",
       "en": {
-        "titulo": "Michael Penix Jr questionable for Week 13 vs Lions",
+        "titulo": "Deebo Samuel ruled out for Week 13 matchup",
         "claves": [
-          "Penix is undergoing an MRI to evaluate a back issue.",
-          "Veteran Andy Dalton will start if Penix is sidelined Sunday.",
-          "Bijan Robinson and Drake London maintain safe volume for fantasy."
+          "Deebo Samuel officially ruled out with shoulder injury.",
+          "Christian McCaffrey and George Kittle gain offensive volume.",
+          "Bench Samuel immediately across all fantasy formats."
         ],
-        "contexto": "Atlanta Falcons rookie quarterback Michael Penix Jr. is questionable for Sunday's matchup against Detroit due to a back injury. Penix is scheduled for an MRI to evaluate the severity of the issue. Head coach confirmed that veteran backup Andy Dalton will start under center against the Lions if Penix cannot clear medical hurdles before game time.",
-        "fantasy": "Fantasy managers in 1-QB leagues should bench Penix given his physical risk. In Superflex or 2-QB formats, Andy Dalton serves as a viable emergency streamer if the starter is ruled out. Key offensive weapons Bijan Robinson, projected for 21 pts, and Drake London, projected for 16.9 pts, remain mandatory fantasy starters due to high target volume.",
-        "equipo_impacto": "Turning to Dalton likely limits Atlanta's vertical shots, forcing an offense based on short throws. However, Dalton's veteran presence reliably sustains dump-offs and screens that keep the backfield heavily involved throughout the game.",
-        "accion": "Bench Michael Penix Jr and secure a reliable replacement on waivers."
-      },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "ATL",
-      "equipos": [
-        "ATL",
-        "DET"
-      ],
-      "jugadores": [
-        "11559",
-        "829",
-        "9509",
-        "8112"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions",
-          "t": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261205014402",
-      "fecha": "2026-12-05T01:44:30.602Z",
-      "semana": 13,
-      "titulo": "Cam Skattebo descartado por lesión de pantorrilla en semana 13",
-      "claves": [
-        "Skattebo queda fuera del duelo dominical contra los 49ers.",
-        "Devin Singletary asumirá el peso principal del ataque terrestre neoyorquino.",
-        "Tyrone Tracy Jr continúa en la lista de reservas lesionados."
-      ],
-      "contexto": "Los New York Giants sufren otra baja relevante en su plantilla tras descartar oficialmente al corredor novato Cam Skattebo para el compromiso del domingo ante San Francisco. Skattebo no logró superar una molestia en la pantorrilla durante los entrenamientos semanales. Con Tyrone Tracy Jr. marginado en la lista de lesionados por molestias en el isquiotibial, el veterano Devin Singletary tomará el liderazgo del comité terrestre ante una sólida defensiva rival.",
-      "fantasy": "Skattebo debe enviarse de inmediato a la banca o colocarlo en la casilla de IR en todas las ligas. Devin Singletary sube notablemente como opción flex o RB3 de volumen por toques esperados en formatos PPR, aunque enfrentará a una defensiva de San Francisco que proyecta 7.9 pts. En waivers de ligas profundas, Singletary es una adición prioritaria para quienes necesitan ayuda urgente como corredores titulares.",
-      "equipo_impacto": "Sin Skattebo ni Tracy disponibles, el ataque terrestre de los Giants recae completamente en Singletary. Esto forzará al conjunto neoyorquino a depender más del juego aéreo, concentrando las miradas en Malik Nabers si supera sus molestias físicas en el talón.",
-      "accion": "Mueve a Skattebo a tu reserva y activa a Singletary.",
-      "en": {
-        "titulo": "Cam Skattebo ruled out with calf injury Week 13",
-        "claves": [
-          "Skattebo was officially ruled out against the 49ers Sunday.",
-          "Devin Singletary will lead the Giants backfield in touches.",
-          "Tyrone Tracy Jr remains sidelined on injured reserve this week."
-        ],
-        "contexto": "The New York Giants face another key offensive setback after officially ruling out running back Cam Skattebo for Sunday's matchup against the San Francisco 49ers. Skattebo failed to practice fully due to a lingering calf injury. With Tyrone Tracy Jr. on injured reserve, veteran Devin Singletary takes over primary rushing duties against a tough divisional front.",
-        "fantasy": "Skattebo must be moved to your bench or placed into an IR slot immediately. Devin Singletary becomes a viable flex or RB3 target in PPR formats based on sheer volume, even against a tough 49ers defensive unit projected for 7.9 pts. If Singletary remains available on waivers in deeper leagues, add him immediately for volume.",
-        "equipo_impacto": "Losing Skattebo leaves New York thin at running back, forcing heavy reliance on Singletary between the tackles. The Giants may lean heavily on their passing attack, placing extra importance on wideout Malik Nabers if active.",
-        "accion": "Move Cam Skattebo to your IR slot and consider starting Singletary."
+        "contexto": "CBS Sports confirmed the official injury report ahead of Week 13, reporting the San Francisco 49ers officially ruled out wide receiver Deebo Samuel Sr. due to a shoulder injury. Samuel will not play this weekend, leaving Brock Purdy and the offense without one of their most dynamic playmakers in both the passing and rushing attack during a pivotal week for playoff contention.",
+        "fantasy": "With an official Out designation, you must bench Deebo Samuel Sr. across all fantasy leagues, including PPR and Standard formats. His absence directly boosts Christian McCaffrey, projected for 20.7 pts, alongside tight end George Kittle, projected for 13.7 pts by FX models. Do not gamble on backup San Francisco receivers; leave Samuel firmly benched this week.",
+        "equipo_impacto": "San Francisco loses a dynamic rushing and receiving weapon on designed plays. Christian McCaffrey will handle extra underneath targets, while George Kittle becomes Brock Purdy's primary read in the red zone.",
+        "accion": "Bench Deebo Samuel Sr. across all formats and secure a dependable replacement from waivers."
       },
       "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "NYG",
+      "equipo": "SF",
       "equipos": [
-        "NYG",
         "SF"
       ],
       "jugadores": [
-        "12481",
-        "6130",
-        "11632"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-          "t": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable"
-        }
+        "5872"
       ],
       "menciona": []
     }
@@ -326,29 +223,29 @@
   "agregados": [
     "6130",
     "9506",
-    "13322",
-    "11603",
-    "13285",
     "8135",
     "12499",
+    "11603",
     "10219",
+    "13322",
+    "13285",
     "11834",
-    "7553",
-    "11557",
-    "6650",
-    "DET",
     "7812",
-    "13545",
-    "9756",
+    "11557",
+    "7553",
     "12492",
-    "WAS",
-    "12524",
+    "9756",
     "6783",
-    "4039",
+    "6650",
     "9225",
+    "DET",
+    "12524",
     "4943",
-    "12489",
-    "11562"
+    "1479",
+    "12502",
+    "2359",
+    "WAS",
+    "4039"
   ],
   "soltados": [
     "12540",
@@ -359,23 +256,23 @@
     "12545",
     "JAX",
     "11783",
-    "4017",
     "4035",
-    "2505",
-    "6083",
     "10218",
+    "2505",
+    "4017",
+    "9506",
     "5012",
     "13276",
     "12718",
+    "12491",
+    "13322",
+    "6083",
     "WAS",
     "6130",
-    "5119",
-    "12491",
-    "9506",
-    "CLE",
+    "5995",
     "13424",
-    "10213",
-    "5995"
+    "11625",
+    "10213"
   ],
   "duelo": {
     "a": "Jahmyr Gibbs",
