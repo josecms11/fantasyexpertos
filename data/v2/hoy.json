@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-04T19:03:46.817Z",
-  "ultimaIA": "2026-12-04T19:03:46.817Z",
+  "actualizado": "2026-12-05T01:44:30.602Z",
+  "ultimaIA": "2026-12-05T01:44:30.602Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,92 +14,148 @@
   ],
   "noticias": [
     {
-      "id": "n20261204190300",
-      "fecha": "2026-12-04T19:03:46.817Z",
+      "id": "n20261205014400",
+      "fecha": "2026-12-05T01:44:30.602Z",
       "semana": 13,
-      "titulo": "Kedon Slovis será titular en Arizona en semana 13",
+      "titulo": "Joe Burrow apunta a jugar contra Cleveland en semana 13",
       "claves": [
-        "Kedon Slovis iniciará su 1er partido profesional por baja de Beck.",
-        "Carson Beck quedó descartado oficialmente para enfrentar a Philadelphia en semana 13.",
-        "El valor fantasy de los receptores de Arizona sufre un impacto negativo."
+        "Zac Taylor confía en contar con su mariscal titular el domingo.",
+        "Burrow abandonó la práctica temprano por precaución en su tobillo.",
+        "El modelo FX proyecta 20.5 pts para el mariscal de Cincinnati."
       ],
-      "contexto": "El entrenador Mike LaFleur confirmó que el mariscal novato Carson Beck no jugará este domingo contra Philadelphia. Debido a esto, Kedon Slovis tomará el mando de la ofensiva de Arizona y realizará la 1a titularidad de su carrera profesional en la semana 13. El pasador de 3er año enfrentará una prueba complicada ante una defensiva rival competitiva y con bajas ofensivas alrededor.",
-      "fantasy": "Slovis carece de atractivo en ligas tradicionales de 1 QB y representa solo una opción de extrema urgencia en formatos de 2 QB o Superflex. La presencia de un mariscal sin experiencia castiga directamente a los receptores como Marvin Harrison Jr., recortando sus proyecciones de puntos. Si dependías del ataque aéreo de Arizona en la semana 13, lo mejor es buscar alternativas en la agencia libre o ajustar expectativas a rango flex.",
-      "equipo_impacto": "La ofensiva de Arizona se verá obligada a simplificar sus lecturas para proteger a Slovis. Esperamos un plan con pases cortos y mayor carga terrestre, reduciendo la eficiencia general del ataque y la cantidad de jugadas explosivas.",
-      "accion": "Deja a Kedon Slovis en la agencia libre de tu liga de 1 QB.",
+      "contexto": "A pesar de aparecer como cuestionable por una molestia en el tobillo, el entrenador en jefe Zac Taylor declaró a los medios que se siente optimista sobre la presencia de Joe Burrow ante Cleveland. El mariscal abandonó temprano la sesión de entrenamiento del viernes por precaución tras el cambio de cancha, pero la franquicia confía plenamente en que liderará la ofensiva en este crucial duelo divisional de la AFC Norte.",
+      "fantasy": "Con una sólida proyección de 20.5 pts, Burrow se mantiene como una opción QB1 de élite para tus alineaciones de semana 13 en formatos estándar y Superflex. Si se confirma su participación activa antes del kickoff dominical, debes alinearlo sin dudar. Su disponibilidad también asegura el techo de Ja'Marr Chase, proyectado con 17.9 pts, y respalda a Tee Higgins en caso de recibir el visto bueno médico.",
+      "equipo_impacto": "La presencia de Burrow estabiliza por completo el plan de juego aéreo de Cincinnati. Con él en el emparrillado, los receptores abiertos maximizan su eficiencia en zona roja y el ataque mantiene el ritmo necesario para competir contra una agresiva defensiva de Browns.",
+      "accion": "Mantén a Burrow listo en tu alineación estelar titular este domingo.",
       "en": {
-        "titulo": "Kedon Slovis to start for Arizona in Week 13",
+        "titulo": "Joe Burrow on track to play against Cleveland Week 13",
         "claves": [
-          "Kedon Slovis will make his 1st NFL start with Beck out.",
-          "Carson Beck has been ruled out for Week 13 against Eagles.",
-          "Fantasy value of Arizona pass catchers takes a significant hit."
+          "Zac Taylor expressed confidence Burrow will play Sunday.",
+          "Burrow left Friday practice early strictly for precautionary reasons.",
+          "The FX model projects Burrow for 20.5 fantasy points."
         ],
-        "contexto": "Head coach Mike LaFleur confirmed that rookie quarterback Carson Beck will not play this Sunday against Philadelphia. Because of this, Kedon Slovis will take over Arizona's offense and make his 1st career start in Week 13. The 3rd-year passer faces a tough test against a competitive defense while dealing with multiple offensive injuries around him.",
-        "fantasy": "Slovis holds no fantasy value in standard 1-QB leagues and is strictly a desperation streamer in 2-QB or Superflex formats. Inserting an inexperienced quarterback lowers the ceiling for receivers like Marvin Harrison Jr., reducing overall point projections. If you were relying on Arizona's passing attack in Week 13, you should look for waiver wire alternatives or lower expectations to flex territory.",
-        "equipo_impacto": "Arizona's offense will be forced to simplify scheme concepts to protect Slovis. Expect a game plan focused on short passes and heavy ground work, limiting overall offensive efficiency and explosive plays.",
-        "accion": "Leave Kedon Slovis on the waiver wire in 1-QB leagues."
+        "contexto": "Despite being officially listed as questionable due to an ankle injury, head coach Zac Taylor told reporters he feels good about Joe Burrow playing against Cleveland. Burrow left Friday's indoor practice session early as an abundance of caution, but Cincinnati expects their franchise quarterback to take the field for this crucial AFC North showdown.",
+        "fantasy": "Burrow stands as an elite QB1 option this week with an FX projection of 20.5 pts in both standard and Superflex formats. As long as he is active prior to kickoff, you should start him with confidence. His presence directly elevates Ja'Marr Chase to an elite ceiling and offers WR2 upside for Tee Higgins if cleared to play.",
+        "equipo_impacto": "Burrow's availability stabilizes Cincinnati's high-powered passing game. Having him under center allows the offense to attack Cleveland's aggressive secondary and sustains red-zone efficiency across all skill positions.",
+        "accion": "Keep Joe Burrow locked into your starting lineup for Week 13."
       },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "ARI",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CIN",
       "equipos": [
-        "ARI",
-        "PHI"
+        "CIN",
+        "CLE"
       ],
       "jugadores": [
-        "11648",
-        "13272"
+        "6770",
+        "6801",
+        "7564"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
-          "t": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out"
+          "u": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+          "t": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
+          "t": "\n                        Joe Burrow injury update: QB left practice early, but Bengals still &#039;feel good&#039; about his chances of play"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261204190301",
-      "fecha": "2026-12-04T19:03:46.817Z",
+      "id": "n20261205014401",
+      "fecha": "2026-12-05T01:44:30.602Z",
       "semana": 13,
-      "titulo": "Chimere Dike fuera el resto del año por operación",
+      "titulo": "Michael Penix Jr en duda para enfrentar a Lions",
       "claves": [
-        "Chimere Dike pasará por cirugía de hombro y se pierde la temporada.",
-        "La lesión ocurrió en un regreso de patada durante la semana 12.",
-        "El novato de Tennessee debe ser cortado en ligas de fantasy."
+        "Penix se someterá a resonancia magnética por molestia en la espalda.",
+        "Andy Dalton tomará los controles ofensivos si el novato no juega.",
+        "Drake London y Bijan Robinson conservan alto volumen como titulares."
       ],
-      "contexto": "El receptor novato Chimere Dike quedará fuera por el resto de la campaña tras sufrir una lesión en el hombro durante un regreso de patada la semana 12 frente a Jacksonville. El entrenador Robert Saleh anunció este viernes que el jugador requerirá intervención quirúrgica, terminando oficialmente su participación en la presente temporada con Tennessee.",
-      "fantasy": "Dike no tiene más valor fantasy este año y debe ser dado de baja de inmediato en plantillas de redraft. Su ausencia abre espacio para que receptores como Carnell Tate sumen más repeticiones en el esquema aéreo de Tennessee durante la semana 13. Sin embargo, la irregularidad de esta ofensiva hace que cualquier receptor secundario sea solo una apuesta arriesgada en ligas profundas.",
-      "equipo_impacto": "Tennessee pierde a su principal especialista en devoluciones y profundidad en la posición de receptor. El cuerpo de receptores tendrá que redistribuir las repeticiones entre los integrantes sanos para cerrar la campaña.",
-      "accion": "Corta a Chimere Dike de tu equipo de fantasy hoy mismo.",
+      "contexto": "El mariscal de campo novato de Atlanta, Michael Penix Jr., se encuentra en seria duda para el partido del domingo contra los Lions debido a problemas en la espalda. El pasador fue programado para una resonancia magnética que determinará la gravedad del problema. El cuerpo técnico de los Falcons confirmó que el veterano Andy Dalton arrancará como titular si Penix no recibe la autorización médica correspondiente antes del encuentro.",
+      "fantasy": "En ligas de 1 QB debes sentar o evitar alinear a Penix por el riesgo latente de inactividad o limitación física. Si compites en formatos Superflex o 2 QB, Andy Dalton representa un parche de emergencia si se confirma la baja. Las armas principales de Atlanta, especialmente Bijan Robinson con proyección de 21 pts y Drake London con 16.9 pts, deben mantenerse activas en tus alineaciones por su volumen asegurado.",
+      "equipo_impacto": "Un eventual inicio de Dalton restaría dinamismo al juego profundo de Atlanta, obligando a un esquema más conservador. Sin embargo, el veterano suele distribuir pases cortos y pantallas que benefician directamente los toques de Bijan Robinson en el juego aéreo.",
+      "accion": "Busca alternativas inmediatas en waivers para sustituir a Michael Penix Jr.",
       "en": {
-        "titulo": "Chimere Dike out for season after shoulder surgery",
+        "titulo": "Michael Penix Jr questionable for Week 13 vs Lions",
         "claves": [
-          "Chimere Dike needs shoulder surgery and will miss rest of season.",
-          "The wide receiver was injured returning a punt in Week 12.",
-          "Tennessee rookie should be dropped across all fantasy football formats."
+          "Penix is undergoing an MRI to evaluate a back issue.",
+          "Veteran Andy Dalton will start if Penix is sidelined Sunday.",
+          "Bijan Robinson and Drake London maintain safe volume for fantasy."
         ],
-        "contexto": "Rookie wide receiver Chimere Dike has been ruled out for the remainder of the regular season after sustaining a severe shoulder injury on a punt return in Week 12 against Jacksonville. Head coach Robert Saleh announced Friday that Dike will undergo surgery, officially ending his 1st NFL campaign with Tennessee.",
-        "fantasy": "Dike has no remaining fantasy value this season and must be dropped immediately in all redraft leagues. His absence creates extra snap opportunities for receivers like Carnell Tate in Tennessee's passing offense for Week 13. Nevertheless, the inconsistency of this offensive unit keeps all secondary wide receivers as risky dart throws in deep leagues.",
-        "equipo_impacto": "Tennessee loses its primary return specialist and valuable depth in the receiving corps. The remaining wide receivers will need to absorb additional snaps and targets to finish out the regular season.",
-        "accion": "Drop Chimere Dike from your fantasy roster immediately."
+        "contexto": "Atlanta Falcons rookie quarterback Michael Penix Jr. is questionable for Sunday's matchup against Detroit due to a back injury. Penix is scheduled for an MRI to evaluate the severity of the issue. Head coach confirmed that veteran backup Andy Dalton will start under center against the Lions if Penix cannot clear medical hurdles before game time.",
+        "fantasy": "Fantasy managers in 1-QB leagues should bench Penix given his physical risk. In Superflex or 2-QB formats, Andy Dalton serves as a viable emergency streamer if the starter is ruled out. Key offensive weapons Bijan Robinson, projected for 21 pts, and Drake London, projected for 16.9 pts, remain mandatory fantasy starters due to high target volume.",
+        "equipo_impacto": "Turning to Dalton likely limits Atlanta's vertical shots, forcing an offense based on short throws. However, Dalton's veteran presence reliably sustains dump-offs and screens that keep the backfield heavily involved throughout the game.",
+        "accion": "Bench Michael Penix Jr and secure a reliable replacement on waivers."
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "SIT",
       "impacto": "BAJA",
-      "equipo": "TEN",
+      "equipo": "ATL",
       "equipos": [
-        "TEN"
+        "ATL",
+        "DET"
       ],
       "jugadores": [
-        "12540",
-        "13279"
+        "11559",
+        "829",
+        "9509",
+        "8112"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
-          "t": "Titans shut down Chimere Dike, say WR to have shoulder surgery"
+          "u": "https://www.espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions",
+          "t": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261205014402",
+      "fecha": "2026-12-05T01:44:30.602Z",
+      "semana": 13,
+      "titulo": "Cam Skattebo descartado por lesión de pantorrilla en semana 13",
+      "claves": [
+        "Skattebo queda fuera del duelo dominical contra los 49ers.",
+        "Devin Singletary asumirá el peso principal del ataque terrestre neoyorquino.",
+        "Tyrone Tracy Jr continúa en la lista de reservas lesionados."
+      ],
+      "contexto": "Los New York Giants sufren otra baja relevante en su plantilla tras descartar oficialmente al corredor novato Cam Skattebo para el compromiso del domingo ante San Francisco. Skattebo no logró superar una molestia en la pantorrilla durante los entrenamientos semanales. Con Tyrone Tracy Jr. marginado en la lista de lesionados por molestias en el isquiotibial, el veterano Devin Singletary tomará el liderazgo del comité terrestre ante una sólida defensiva rival.",
+      "fantasy": "Skattebo debe enviarse de inmediato a la banca o colocarlo en la casilla de IR en todas las ligas. Devin Singletary sube notablemente como opción flex o RB3 de volumen por toques esperados en formatos PPR, aunque enfrentará a una defensiva de San Francisco que proyecta 7.9 pts. En waivers de ligas profundas, Singletary es una adición prioritaria para quienes necesitan ayuda urgente como corredores titulares.",
+      "equipo_impacto": "Sin Skattebo ni Tracy disponibles, el ataque terrestre de los Giants recae completamente en Singletary. Esto forzará al conjunto neoyorquino a depender más del juego aéreo, concentrando las miradas en Malik Nabers si supera sus molestias físicas en el talón.",
+      "accion": "Mueve a Skattebo a tu reserva y activa a Singletary.",
+      "en": {
+        "titulo": "Cam Skattebo ruled out with calf injury Week 13",
+        "claves": [
+          "Skattebo was officially ruled out against the 49ers Sunday.",
+          "Devin Singletary will lead the Giants backfield in touches.",
+          "Tyrone Tracy Jr remains sidelined on injured reserve this week."
+        ],
+        "contexto": "The New York Giants face another key offensive setback after officially ruling out running back Cam Skattebo for Sunday's matchup against the San Francisco 49ers. Skattebo failed to practice fully due to a lingering calf injury. With Tyrone Tracy Jr. on injured reserve, veteran Devin Singletary takes over primary rushing duties against a tough divisional front.",
+        "fantasy": "Skattebo must be moved to your bench or placed into an IR slot immediately. Devin Singletary becomes a viable flex or RB3 target in PPR formats based on sheer volume, even against a tough 49ers defensive unit projected for 7.9 pts. If Singletary remains available on waivers in deeper leagues, add him immediately for volume.",
+        "equipo_impacto": "Losing Skattebo leaves New York thin at running back, forcing heavy reliance on Singletary between the tackles. The Giants may lean heavily on their passing attack, placing extra importance on wideout Malik Nabers if active.",
+        "accion": "Move Cam Skattebo to your IR slot and consider starting Singletary."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NYG",
+      "equipos": [
+        "NYG",
+        "SF"
+      ],
+      "jugadores": [
+        "12481",
+        "6130",
+        "11632"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
+          "t": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable"
         }
       ],
       "menciona": []
@@ -123,8 +179,20 @@
       "estatus": "Fuera"
     },
     {
+      "id": "9487",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "12490",
+      "estatus": "Fuera"
+    },
+    {
       "id": "11604",
       "estatus": "Fuera"
+    },
+    {
+      "id": "6770",
+      "estatus": "Duda"
     },
     {
       "id": "10232",
@@ -135,11 +203,15 @@
       "estatus": "Duda"
     },
     {
-      "id": "8138",
-      "estatus": "Duda"
+      "id": "8161",
+      "estatus": "Fuera"
     },
     {
-      "id": "8161",
+      "id": "5872",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "12481",
       "estatus": "Fuera"
     },
     {
@@ -163,6 +235,10 @@
       "estatus": "Duda"
     },
     {
+      "id": "9480",
+      "estatus": "Fuera"
+    },
+    {
       "id": "7525",
       "estatus": "Duda"
     },
@@ -179,15 +255,11 @@
       "estatus": "Duda"
     },
     {
-      "id": "6801",
-      "estatus": "Duda"
-    },
-    {
       "id": "2216",
       "estatus": "Duda"
     },
     {
-      "id": "9487",
+      "id": "6801",
       "estatus": "Duda"
     },
     {
@@ -203,11 +275,11 @@
       "estatus": "Duda"
     },
     {
-      "id": "13279",
-      "estatus": "Duda"
+      "id": "8126",
+      "estatus": "Fuera"
     },
     {
-      "id": "8126",
+      "id": "5022",
       "estatus": "Fuera"
     },
     {
@@ -217,6 +289,10 @@
     {
       "id": "7567",
       "estatus": "Fuera"
+    },
+    {
+      "id": "13279",
+      "estatus": "Duda"
     },
     {
       "id": "4227",
@@ -231,95 +307,75 @@
       "estatus": "Duda"
     },
     {
-      "id": "8119",
+      "id": "9504",
       "estatus": "Fuera"
     },
     {
-      "id": "12506",
-      "estatus": "Duda"
-    },
-    {
-      "id": "12490",
-      "estatus": "Duda"
+      "id": "8119",
+      "estatus": "Fuera"
     },
     {
       "id": "12489",
       "estatus": "Fuera"
     },
     {
-      "id": "12536",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "12711",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "13298",
-      "estatus": "Duda"
-    },
-    {
-      "id": "5947",
-      "estatus": "Duda"
-    },
-    {
-      "id": "4866",
+      "id": "12506",
       "estatus": "Duda"
     }
   ],
   "agregados": [
+    "6130",
     "9506",
-    "1433",
     "13322",
     "11603",
     "13285",
-    "1264",
-    "DET",
-    "12718",
-    "7553",
-    "12540",
-    "TB",
-    "6650",
     "8135",
-    "11557",
-    "WAS",
-    "13545",
-    "4039",
+    "12499",
+    "10219",
     "11834",
-    "6130",
-    "11562",
-    "3271",
+    "7553",
+    "11557",
+    "6650",
+    "DET",
+    "7812",
+    "13545",
+    "9756",
+    "12492",
+    "WAS",
     "12524",
-    "12533",
+    "6783",
+    "4039",
+    "9225",
     "4943",
-    "12489"
+    "12489",
+    "11562"
   ],
   "soltados": [
     "12540",
+    "9480",
     "7567",
     "11610",
-    "6083",
     "9482",
     "12545",
-    "4017",
     "JAX",
     "11783",
-    "5119",
-    "5012",
-    "2505",
+    "4017",
     "4035",
+    "2505",
+    "6083",
     "10218",
-    "WAS",
-    "CLE",
-    "6130",
-    "9480",
-    "NE",
-    "NYG",
+    "5012",
     "13276",
-    "96",
+    "12718",
+    "WAS",
+    "6130",
+    "5119",
     "12491",
+    "9506",
+    "CLE",
+    "13424",
     "10213",
-    "13424"
+    "5995"
   ],
   "duelo": {
     "a": "Jahmyr Gibbs",
