@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-05T09:50:32.079Z",
-  "ultimaIA": "2026-12-05T09:50:32.079Z",
+  "actualizado": "2026-12-05T18:29:31.552Z",
+  "ultimaIA": "2026-12-05T18:29:31.552Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,46 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261205095000",
-      "fecha": "2026-12-05T09:50:32.079Z",
+      "id": "n20261205182900",
+      "fecha": "2026-12-05T18:29:31.552Z",
       "semana": 13,
-      "titulo": "Deebo Samuel queda fuera para la semana 13",
+      "titulo": "Brandon Aiyuk no jugará con Commanders en semana 13",
       "claves": [
-        "Deebo Samuel descartado por lesión en el hombro.",
-        "Christian McCaffrey y George Kittle absorberán mayor volumen ofensivo.",
-        "Sienta a Samuel inmediatamente en todos los formatos fantasy."
+        "Commanders no activaron a Brandon Aiyuk de su practice squad.",
+        "Queda completamente descartado para el duelo dominical en Tennessee.",
+        "Mantén la paciencia si tienes espacio libre en tu banca."
       ],
-      "contexto": "CBS Sports confirmó el reporte oficial de lesionados previo a la semana 13, donde San Francisco 49ers descartó formalmente a Deebo Samuel Sr. debido a una molestia en el hombro. El receptor no podrá ver actividad en este compromiso, dejando al ataque de Brock Purdy sin una de sus piezas más dinámicas tanto en jugadas aéreas como terrestres en una etapa decisiva del calendario.",
-      "fantasy": "Con estatus de Out confirmado, debes sentar a Deebo Samuel Sr. en ligas Redraft y Dynasty en formatos PPR y Standard. Su ausencia consolida el volumen para Christian McCaffrey, proyectado con 20.7 pts, y George Kittle, con 13.7 pts según el modelo FX. Ningún receptor suplente ofrece suficiente garantía para iniciar; Samuel no debe estar activo en tus alineaciones titulares esta jornada.",
-      "equipo_impacto": "San Francisco pierde versatilidad en jugadas de pase pantalla y acarreos designados. Christian McCaffrey absorberá más oportunidades en rutas cortas desde el backfield, mientras George Kittle asumirá mayor protagonismo en zona de anotación.",
-      "accion": "Sienta a Deebo Samuel Sr. de inmediato y busca un reemplazo seguro en waivers.",
-      "fuentes": [
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
-          "t": "\n                        NFL Week 13 injury report: 49ers&#039; Deebo Samuel out, Jaguars missing key pieces on offense\n                    "
-        }
-      ],
+      "contexto": "Washington Commanders tomó la decisión de no promover al receptor Brandon Aiyuk desde su escuadra de prácticas a tiempo para el enfrentamiento de la semana 13 frente a Tennessee Titans. El veterano receptor, quien recientemente firmó con la franquicia tras quedar disponible en el mercado libre, continuará trabajando con el equipo de reservas mientras asimila por completo el plan ofensivo de Washington.",
+      "fantasy": "Cero valor para esta semana 13: Aiyuk no puede ser alineado en ningún formato de fantasy football, ni en ligas de 10, 12 o 14 equipos. Si lo tomaste de waivers como apuesta a futuro, puedes conservarlo al fondo de tu banca únicamente si no requieres ese espacio para cubrir descansos o lesiones urgentes. De lo contrario, puedes soltarlo sin remordimiento por opciones inmediatas.",
+      "equipo_impacto": "Sin Brandon Aiyuk en el roster activo, la ofensiva aérea de Washington mantendrá su distribución habitual para la semana 13. El mariscal de campo y los receptores titulares tendrán todo el volumen disponible ante la defensiva de Tennessee.",
+      "accion": "Mantenlo en la banca o suéltalo si requieres puntos inmediatos en semana 13.",
       "en": {
-        "titulo": "Deebo Samuel ruled out for Week 13 matchup",
+        "titulo": "Brandon Aiyuk won't play for Commanders in Week 13",
         "claves": [
-          "Deebo Samuel officially ruled out with shoulder injury.",
-          "Christian McCaffrey and George Kittle gain offensive volume.",
-          "Bench Samuel immediately across all fantasy formats."
+          "Commanders did not elevate Brandon Aiyuk from practice squad.",
+          "Officially ruled out for Sunday's matchup at Tennessee.",
+          "Keep holding him only if you have an open bench."
         ],
-        "contexto": "CBS Sports confirmed the official injury report ahead of Week 13, reporting the San Francisco 49ers officially ruled out wide receiver Deebo Samuel Sr. due to a shoulder injury. Samuel will not play this weekend, leaving Brock Purdy and the offense without one of their most dynamic playmakers in both the passing and rushing attack during a pivotal week for playoff contention.",
-        "fantasy": "With an official Out designation, you must bench Deebo Samuel Sr. across all fantasy leagues, including PPR and Standard formats. His absence directly boosts Christian McCaffrey, projected for 20.7 pts, alongside tight end George Kittle, projected for 13.7 pts by FX models. Do not gamble on backup San Francisco receivers; leave Samuel firmly benched this week.",
-        "equipo_impacto": "San Francisco loses a dynamic rushing and receiving weapon on designed plays. Christian McCaffrey will handle extra underneath targets, while George Kittle becomes Brock Purdy's primary read in the red zone.",
-        "accion": "Bench Deebo Samuel Sr. across all formats and secure a dependable replacement from waivers."
+        "contexto": "The Washington Commanders opted not to elevate wide receiver Brandon Aiyuk from their practice squad in time for Sunday's Week 13 showdown against the Tennessee Titans. The wideout recently joined Washington's organization after hitting the open market, and coaching staff prefers keeping him with the reserve unit for now as he continues learning the offensive playbook.",
+        "fantasy": "Zero fantasy value for Week 13: Aiyuk cannot be started in any fantasy football format, including 10-team, 12-team, or 14-team leagues. If you scooped him up off waivers as a stash, keep holding him at the bottom of your bench only if you don't need the roster spot for immediate bye-week or injury replacements. Otherwise, cut him loose.",
+        "equipo_impacto": "Without Brandon Aiyuk on the active gameday roster, Washington's aerial attack maintains its current target distribution for Week 13. The offense will rely entirely on its current pass-catchers against Tennessee's defense.",
+        "accion": "Leave him on your bench or drop him if you need immediate Week 13 points."
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "SIT",
       "impacto": "BAJA",
-      "equipo": "SF",
+      "equipo": "WAS",
       "equipos": [
-        "SF"
+        "WAS",
+        "TEN"
       ],
       "jugadores": [
-        "5872"
+        "6803"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
+          "t": "Sources: Commanders not adding Brandon Aiyuk off practice squad"
+        }
       ],
       "menciona": []
     }
@@ -92,12 +93,12 @@
       "estatus": "Duda"
     },
     {
-      "id": "10232",
-      "estatus": "Fuera"
-    },
-    {
       "id": "8183",
       "estatus": "Duda"
+    },
+    {
+      "id": "10232",
+      "estatus": "Fuera"
     },
     {
       "id": "8161",
@@ -224,62 +225,62 @@
     "6130",
     "9506",
     "8135",
-    "12499",
-    "11603",
     "10219",
-    "13322",
+    "11603",
+    "12499",
     "13285",
+    "13322",
     "11834",
-    "7812",
     "11557",
+    "7812",
+    "1479",
     "7553",
-    "12492",
-    "9756",
     "6783",
-    "6650",
+    "2359",
+    "9756",
+    "12492",
     "9225",
-    "DET",
+    "6650",
+    "12502",
     "12524",
     "4943",
-    "1479",
-    "12502",
-    "2359",
-    "WAS",
-    "4039"
+    "DET",
+    "8121",
+    "13299"
   ],
   "soltados": [
     "12540",
     "9480",
     "7567",
-    "11610",
     "9482",
+    "11610",
     "12545",
-    "JAX",
-    "11783",
     "4035",
+    "JAX",
     "10218",
-    "2505",
-    "4017",
+    "11783",
     "9506",
-    "5012",
+    "4017",
     "13276",
-    "12718",
+    "2505",
+    "5012",
     "12491",
+    "12718",
     "13322",
-    "6083",
-    "WAS",
-    "6130",
     "5995",
     "13424",
     "11625",
-    "10213"
+    "WAS",
+    "10213",
+    "6130",
+    "13286"
   ],
   "duelo": {
     "a": "Jahmyr Gibbs",
-    "b": "Bucky Irving",
-    "veredicto": "Arranca a Jahmyr Gibbs. Con proyección de 27.8 pts PPR en semana 13, su volumen y dinamismo aéreo le otorgan un techo más elevado en comparación con los 21.2 pts proyectados de Bucky Irving."
+    "b": "Bijan Robinson",
+    "veredicto": "Arranca a Jahmyr Gibbs sobre Bijan Robinson. Gibbs proyecta 27.8 pts frente a los 21 pts de Robinson en el modelo FX; su techo explosivo y eficiencia semanal en la zona roja marcan la diferencia definitiva en ligas PPR."
   },
-  "dueloFecha": "2026-12-04T19:03:46.817Z",
+  "dueloFecha": "2026-12-05T18:29:31.552Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
