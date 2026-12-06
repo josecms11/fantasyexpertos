@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-06T08:03:39.556Z",
+  "actualizado": "2026-12-06T17:01:16.073Z",
   "ultimaIA": "2026-12-06T00:29:25.278Z",
   "semana": 13,
   "semanaStats": 13,
@@ -127,6 +127,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "6801",
+      "estatus": "Fuera"
+    },
+    {
       "id": "9493",
       "estatus": "Fuera"
     },
@@ -145,10 +149,6 @@
     {
       "id": "11604",
       "estatus": "Fuera"
-    },
-    {
-      "id": "6770",
-      "estatus": "Duda"
     },
     {
       "id": "10232",
@@ -179,23 +179,7 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11559",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8167",
-      "estatus": "Duda"
-    },
-    {
       "id": "9480",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "2216",
-      "estatus": "Duda"
-    },
-    {
-      "id": "12517",
       "estatus": "Fuera"
     },
     {
@@ -203,20 +187,8 @@
       "estatus": "Duda"
     },
     {
-      "id": "12501",
-      "estatus": "Duda"
-    },
-    {
-      "id": "11632",
-      "estatus": "Duda"
-    },
-    {
-      "id": "6801",
-      "estatus": "Duda"
-    },
-    {
-      "id": "6797",
-      "estatus": "Duda"
+      "id": "12517",
+      "estatus": "Fuera"
     },
     {
       "id": "6904",
@@ -243,19 +215,11 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13279",
-      "estatus": "Duda"
-    },
-    {
       "id": "4227",
       "estatus": "Fuera"
     },
     {
       "id": "7571",
-      "estatus": "Duda"
-    },
-    {
-      "id": "5850",
       "estatus": "Duda"
     },
     {
@@ -277,34 +241,70 @@
     {
       "id": "13276",
       "estatus": "Fuera"
+    },
+    {
+      "id": "5854",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "11647",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "11581",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "12489",
+      "estatus": "Duda"
+    },
+    {
+      "id": "7083",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "8110",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "13287",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "9486",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "8154",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "6130",
     "11435",
     "9506",
-    "8135",
     "11603",
+    "8135",
+    "4039",
     "8121",
-    "10219",
-    "1479",
-    "12499",
-    "13322",
     "6783",
+    "1479",
+    "10219",
     "11834",
+    "13322",
+    "12492",
+    "6650",
     "2359",
-    "13285",
     "9756",
     "11557",
     "7812",
-    "12492",
-    "4039",
-    "6650",
-    "13299",
+    "13545",
+    "DET",
+    "13285",
+    "WAS",
+    "12499",
     "7553",
-    "12502",
-    "12524",
-    "4663"
+    "13299"
   ],
   "soltados": [
     "13286",
@@ -314,31 +314,31 @@
     "11610",
     "9482",
     "4017",
+    "8121",
     "12545",
     "4035",
-    "10218",
-    "9506",
     "JAX",
+    "10218",
     "11783",
-    "8121",
-    "12491",
     "2505",
     "5012",
+    "9506",
+    "12491",
     "13276",
+    "6083",
     "13322",
-    "6130",
     "13424",
     "5995",
-    "13296",
+    "WAS",
     "10213",
-    "WAS"
+    "11581"
   ],
   "duelo": {
-    "a": "Jahmyr Gibbs",
-    "b": "Bijan Robinson",
-    "veredicto": "Arranca a Jahmyr Gibbs sobre Bijan Robinson. Gibbs proyecta 27.8 pts frente a los 21 pts de Robinson en el modelo FX; su techo explosivo y eficiencia semanal en la zona roja marcan la diferencia definitiva en ligas PPR."
+    "a": "CeeDee Lamb",
+    "b": "Ja'Marr Chase",
+    "veredicto": "Arranca a CeeDee Lamb sobre Ja'Marr Chase en semana 13. Lamb proyecta 18.7 pts frente a los 18.4 pts de Chase. Con Tee Higgins fuera, Chase enfrentará coberturas dobles más asfixiantes, dándole mayor consistencia a Lamb."
   },
-  "dueloFecha": "2026-12-05T18:29:31.552Z",
+  "dueloFecha": "2026-12-06T17:01:16.073Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
