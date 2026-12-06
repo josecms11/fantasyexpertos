@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-06T17:01:16.073Z",
-  "ultimaIA": "2026-12-06T00:29:25.278Z",
+  "actualizado": "2026-12-06T23:14:38.616Z",
+  "ultimaIA": "2026-12-06T23:14:38.616Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,105 +14,153 @@
   ],
   "noticias": [
     {
-      "id": "n20261206002900",
-      "fecha": "2026-12-06T00:29:25.278Z",
+      "id": "n20261206231400",
+      "fecha": "2026-12-06T23:14:38.616Z",
       "semana": 13,
-      "titulo": "Jadarian Price fuera la temporada por rotura de ligamento",
+      "titulo": "Jordan Love destruye a Saints con 344 yardas",
       "claves": [
-        "Jadarian Price sufrió desgarro de ligamento cruzado anterior en práctica",
-        "Zach Charbonnet toma mayor volumen en el backfield de Seattle",
-        "Kenneth Walker III mantiene el liderazgo terrestre en semana 13"
+        "Registro 344 yardas por aire y 3 TD en semana 13.",
+        "Conectó bomba de 57 yardas con Christian Watson para anotar.",
+        "Green Bay cortó racha de 2 derrotas consecutivas ganando 33-20."
       ],
-      "contexto": "El novato Jadarian Price quedó fuera por el resto de la temporada tras sufrir una rotura de ligamento cruzado anterior durante el entrenamiento del jueves. El corredor novato, seleccionado en el turno 32 global del pasado draft, deja un hueco considerable en la rotación terrestre de Seattle justo antes de la semana 13. La franquicia confirmó la gravedad de la lesión articular.",
-      "fantasy": "Price debe ser soltado de inmediato en ligas redraft. Esta baja consolida a Zach Charbonnet (proyección de 16.4 pts) como una opción sólida de flex o RB2 en formatos PPR, recibiendo más oportunidades en situaciones de pase. Por su parte, Kenneth Walker III (17.1 pts) retiene el volumen principal de toques terrestres contra rivales directos en ligas de 12 equipos.",
-      "equipo_impacto": "Seattle pierde profundidad clave en el backfield. Zach Charbonnet absorbe todas las repeticiones de cambio de ritmo y situaciones de pase sin la amenaza del novato compitiendo por toques.",
-      "accion": "Corta a Jadarian Price en redraft y alinea con confianza a Zach Charbonnet como flex.",
-      "en": {
-        "titulo": "Jadarian Price Out for Season with Torn ACL",
-        "claves": [
-          "Jadarian Price suffered torn ACL during Thursday team practice",
-          "Zach Charbonnet gains expanded touches in Seattle backfield",
-          "Kenneth Walker III retains lead rusher status for Week 13"
-        ],
-        "contexto": "Rookie Jadarian Price will miss the remainder of the season after tearing his ACL during Thursday practice. The running back, drafted 32nd overall in April, leaves a notable vacancy in Seattle's offensive rotation heading into Week 13. The team confirmed the severity of the knee injury.",
-        "fantasy": "Price is an immediate drop in all redraft formats. His absence secures Zach Charbonnet (16.4 projected pts) as a high-floor RB2 or flex play in PPR leagues, increasing his receiving volume. Kenneth Walker III (17.1 projected pts) firmly holds the primary rushing workload in 12-team leagues.",
-        "equipo_impacto": "Seattle loses essential backfield depth. Charbonnet absorbs change-of-pace and passing-down snaps without rookie competition vowing for touches.",
-        "accion": "Drop Jadarian Price in redraft leagues and fire up Zach Charbonnet as a solid flex."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "SEA",
-      "equipos": [
-        "SEA",
-        "KC"
-      ],
-      "jugadores": [
-        "13286",
-        "9753",
-        "8151"
-      ],
+      "contexto": "Jordan Love tuvo una actuación estelar en la semana 13 al registrar 344 yardas por pase y 3 TD, guiando la victoria de Green Bay 33-20 sobre Saints. El pasador cortó una racha de 2 descalabros consecutivos conectando disparos profundos, incluyendo una anotación de 57 yardas con Christian Watson. Green Bay recupera el ritmo ofensivo justo a tiempo para la recta final de la temporada.",
+      "fantasy": "Love se consolida como un QB1 de élite tras alcanzar 20.3 pts proyectados en nuestro modelo. Su capacidad para generar jugadas explosivas beneficia enormemente a Christian Watson, quien proyecta 16.4 pts PPR y sube a rango de WR2 con techo alto. En ligas Superflex o de 12 equipos es titular inamovible, mientras que el volumen aéreo revaloriza a todo el cuerpo de receptores de Green Bay.",
+      "equipo_impacto": "La ofensiva de Packers recupera dinamismo aéreo, lo que abre espacios por pase y relaja la presión sobre la línea ofensiva. Christian Watson gana volumen prioritario en pases profundos y Tucker Kraft mantiene valor relevante en zona redención.",
+      "accion": "Asegura a Jordan Love como tu QB1 titular sin dudar para la semana 13.",
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-          "t": "Fantasy football buzz: How much does Price injury impact Charbonnet?"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873099",
+          "t": "Jordan Love's 344 yards and 3 TDs lift the Packers over the reeling Saints, 33-20"
         },
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
-          "t": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms"
-        },
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/",
-          "t": "\n                        Seahawks RB Jadarian Price suffers season-ending injury in practice, per report\n                    "
+          "u": "https://www.espn.com/video/clip/_/id/50706707/game-highlights",
+          "t": "Green Bay Packers vs. New Orleans Saints: Game Highlights"
         }
+      ],
+      "en": {
+        "titulo": "Jordan Love shreds Saints with 344 passing yards",
+        "claves": [
+          "Threw for 344 yards and 3 TDs in Week 13 win.",
+          "Connected on a 57-yard touchdown pass to Christian Watson.",
+          "Packers snapped a 2-game losing streak with 33-20 victory."
+        ],
+        "contexto": "Jordan Love put on a show in Week 13, throwing for 344 yards and 3 TDs to lead Green Bay to a 33-20 victory over New Orleans. Love ended the Packers' 2-game losing streak by pushing the ball downfield effectively, including a 57-yard scoring strike to Christian Watson. Green Bay's passing attack looks fully rejuvenated at the right time.",
+        "fantasy": "Love solidifies his status as an elite QB1 after posting big numbers and projecting for 20.3 points in our FX model. His vertical efficiency boosts Christian Watson straight into high-ceiling WR2 territory with 16.4 PPR projected points. In 12-team or Superflex formats, Love is a set-and-forget starter, elevating the fantasy ceiling of Green Bay's entire receiving room.",
+        "equipo_impacto": "Green Bay's offense regain its big-play identity, spreading defense thin and freeing up targets. Christian Watson locks in deep target dominance while Tucker Kraft retains solid red zone utility.",
+        "accion": "Lock Jordan Love into your starting QB spot for Week 13."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "GB",
+      "equipos": [
+        "GB",
+        "NO"
+      ],
+      "jugadores": [
+        "6804",
+        "8167"
       ],
       "menciona": []
     },
     {
-      "id": "n20261206002902",
-      "fecha": "2026-12-06T00:29:25.278Z",
+      "id": "n20261206231401",
+      "fecha": "2026-12-06T23:14:38.616Z",
       "semana": 13,
-      "titulo": "Patriots activa al receptor Romeo Doubs de lista IR",
+      "titulo": "Caleb Williams lanza 3 TD en triunfo de Bears",
       "claves": [
-        "Romeo Doubs sale de lesionados antes del juego ante Bills",
-        "Patriots recupera opción aérea clave para la semana 13",
-        "Drake Maye descartado complica el techo inmediato del receptor"
+        "Acumuló 3 pases de TD en la victoria 27-9 ante Jaguars.",
+        "Superó un inicio lento bajo la lluvia en la semana 13.",
+        "Chicago liga 7 victorias consecutivas manteniendo excelente paso."
       ],
-      "contexto": "New England Patriots activó oficialmente al receptor abierto Romeo Doubs de la lista de reservas lesionados antes del crucial choque divisional contra Buffalo Bills. Doubs estuvo marginado por una lesión en la escápula, pero superó los exámenes físicos para reintegrarse al plantel activo en la semana 13, aportando talento a un diezmado cuerpo de receptores.",
-      "fantasy": "Doubs vuelve al radar en waivers de ligas profundas de 12 o 14 equipos. Sin embargo, no conviene alinearlo de arranque en la semana 13 debido a que Drake Maye fue descartado por lesión de tobillo. Con mariscal suplente y un enfrentamiento duro ante Bills, Doubs es únicamente una opción de reserva o banca momentánea.",
-      "equipo_impacto": "New England gana un receptor perimetral probado en momentos clave. Su regreso alinea rutas exteriores, abre el campo y alivia la presión de doble cobertura sobre los demás receptores patriotas.",
-      "accion": "Agrega a Romeo Doubs desde waivers para guardarlo en banca hasta ver la ofensiva.",
-      "en": {
-        "titulo": "Patriots Activate Wide Receiver Romeo Doubs from IR",
-        "claves": [
-          "Romeo Doubs activated from injured reserve prior to Bills matchup",
-          "Patriots regain perimeter receiving weapon ahead of Week 13",
-          "Drake Maye being ruled out caps immediate fantasy ceiling"
-        ],
-        "contexto": "The New England Patriots officially activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's divisional game against the Buffalo Bills. Doubs had been sidelined due to a scapula injury, but passed physical evaluations to rejoin the active roster in Week 13, reinforcing a depleted pass-catching room.",
-        "fantasy": "Doubs re-enters waiver wire radar in deeper 12 or 14-team leagues. However, starting him in Week 13 is risky because starter Drake Maye is ruled out with an ankle issue. Operating under a backup quarterback against Buffalo limits Doubs to a speculative bench stash.",
-        "equipo_impacto": "New England regains a reliable perimeter receiver. His presence stretches opposing safeties and removes coverage attention from the rest of the receiving unit.",
-        "accion": "Stash Romeo Doubs from waivers onto your bench until quarterback play stabilizes."
-      },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "NE",
-      "equipos": [
-        "NE",
-        "BUF"
-      ],
-      "jugadores": [
-        "8121",
-        "11564"
-      ],
+      "contexto": "Caleb Williams se sobrepuso a condiciones climatológicas difíciles y a un arranque complicado para lanzar 3 pases de TD en el triunfo de Chicago 27-9 sobre Jacksonville en la semana 13. A pesar de lidiar con molestias en un dedo, el novato mantuvo la calma para guiar a Bears a su 7ma victoria al hilo, confirmando el gran momento que atraviesa la franquicia en este cierre de año.",
+      "fantasy": "Williams registra 17.6 pts proyectados y se mete de lleno a la conversación de QB1 en ligas de 12 o más equipos. Su eficiencia en zona de gol eleva las proyecciones de sus receptores principales. Con la racha de 7 triunfos de Chicago, su piso de puntos fantasy se vuelve mucho más seguro para pelear la clasificación a playoffs, siendo una opción sólida frente a enfrentamientos favorables.",
+      "equipo_impacto": "Chicago demuestra madurez ofensiva al ajustar bajo clima adverso. Williams distribuye el balón eficazmente en zona roja, fortaleciendo el valor de sus armas aéreas y manteniendo a la ofensiva con ritmo constante.",
+      "accion": "Pon a Caleb Williams como tu QB titular si buscas alto techo anotador.",
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
-          "t": "Patriots activate WR Romeo Doubs (scapula) from IR"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873100",
+          "t": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
+          "t": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights"
         }
+      ],
+      "en": {
+        "titulo": "Caleb Williams fires 3 TDs in Bears seventh win",
+        "claves": [
+          "Threw 3 TD passes in 27-9 victory against Jaguars.",
+          "Overcame a slow start in rainy conditions during Week 13.",
+          "Chicago secured its 7th consecutive win of the season."
+        ],
+        "contexto": "Caleb Williams overcame rainy weather and an early struggle to throw 3 touchdown passes, leading Chicago to a dominant 27-9 victory over Jacksonville in Week 13. Despite dealing with a finger issue, the rookie quarterback delivered in key moments to secure the Bears' 7th straight victory, keeping the team's offense rolling late in the regular season.",
+        "fantasy": "Williams projects for 17.6 points in our FX model, putting him firmly in the QB1 conversation for 12-team leagues. His red-zone efficiency elevates his main pass catchers while establishing a safe fantasy floor. Riding a 7-game winning streak, Williams provides dependable production for fantasy managers chasing a playoff spot.",
+        "equipo_impacto": "Chicago's offense shows strong adaptability in tough conditions. Williams effectively distributes target share inside the 20-yard line, sustaining high drive efficiency and boosting team confidence.",
+        "accion": "Start Caleb Williams as a confident QB option for Week 13."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CHI",
+      "equipos": [
+        "CHI",
+        "JAX"
+      ],
+      "jugadores": [
+        "11560"
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261206231402",
+      "fecha": "2026-12-06T23:14:38.616Z",
+      "semana": 13,
+      "titulo": "Jahmyr Gibbs anota y despeja dudas de su tobillo",
+      "claves": [
+        "Anotó 1 TD terrestre en el triunfo 20-12 ante Falcons.",
+        "Dan Campbell confirmó que su tobillo se encuentra bien.",
+        "Lidera las proyecciones RB de la semana 13 con 28.1 pts."
+      ],
+      "contexto": "Jahmyr Gibbs anotó un TD por tierra en el 3er cuarto para sellar la victoria de Detroit 20-12 sobre Atlanta en la semana 13. Tras salir del juego con una molestia en el tobillo, el entrenador Dan Campbell aclaró que el corredor está bien. La defensiva de Lions dominó el encuentro, permitiendo a Gibbs mantener la carga de trabajo en el ataque terrestre sin mayores contratiempos.",
+      "fantasy": "Gibbs encabeza el ranking de corredores con 28.1 pts proyectados en formato PPR para la semana 13, situándose como el RB1 absoluto de la jornada. El reporte médico positivo elimina cualquier riesgo de alinearlo. Su capacidad explosiva en acarreos y juego aéreo lo convierte en una pieza intocable en todo tipo de formatos fantasy, desde ligas estándar hasta PPR y Guillotina.",
+      "equipo_impacto": "Detroit confía plenamente en el dinamismo de Gibbs para mover las cadenas. Con Isiah Pacheco en lista de lesionados, Gibbs asume el rol estelar sin restricciones, manteniendo la agresividad terrestre de Lions.",
+      "accion": "Alinea a Jahmyr Gibbs en tu cuadro titular sin dudarlo esta semana.",
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873098",
+          "t": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
+          "t": "Lions All-Pro OT Sewell believed to have MCL sprain but RB Gibbs (ankle) OK"
+        }
+      ],
+      "en": {
+        "titulo": "Jahmyr Gibbs scores TD and clears injury concern",
+        "claves": [
+          "Rushed for 1 TD in 20-12 victory over Falcons.",
+          "Head coach Dan Campbell confirmed his ankle is fine.",
+          "Leads Week 13 RB projections with 28.1 PPR points."
+        ],
+        "contexto": "Jahmyr Gibbs scored a 3rd-quarter rushing touchdown to help Detroit secure a 20-12 victory over Atlanta in Week 13. After briefly raising concerns due to an ankle issue, head coach Dan Campbell confirmed that Gibbs is OK. Backed by a strong defensive performance, Detroit relied on Gibbs to anchor the ground attack throughout the afternoon.",
+        "fantasy": "Gibbs sits atop our Week 13 projections as the overall RB1 with 28.1 PPR points. The clean health update removes any hesitation for fantasy managers. His explosive dual-threat ability makes him an untouchable RB1 starter in all formats, including PPR, Half-PPR, and Dynasty leagues entering the fantasy stretch run.",
+        "equipo_impacto": "Detroit continues to build its offensive script around Gibbs' playmaking skills. With backfield depth tested, his health guarantees sustained rushing volume and high-value touches in the red zone.",
+        "accion": "Lock Jahmyr Gibbs into your starting lineup as an elite RB1."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "DET",
+      "equipos": [
+        "DET",
+        "ATL"
+      ],
+      "jugadores": [
+        "9221"
       ],
       "menciona": []
     }
@@ -135,6 +183,14 @@
       "estatus": "Fuera"
     },
     {
+      "id": "9221",
+      "estatus": "Duda"
+    },
+    {
+      "id": "11566",
+      "estatus": "Fuera"
+    },
+    {
       "id": "4017",
       "estatus": "Fuera"
     },
@@ -148,6 +204,10 @@
     },
     {
       "id": "11604",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "11559",
       "estatus": "Fuera"
     },
     {
@@ -167,6 +227,14 @@
       "estatus": "Fuera"
     },
     {
+      "id": "11560",
+      "estatus": "Duda"
+    },
+    {
+      "id": "8112",
+      "estatus": "Duda"
+    },
+    {
       "id": "2133",
       "estatus": "Fuera"
     },
@@ -183,7 +251,7 @@
       "estatus": "Fuera"
     },
     {
-      "id": "7525",
+      "id": "12501",
       "estatus": "Duda"
     },
     {
@@ -215,12 +283,20 @@
       "estatus": "Fuera"
     },
     {
+      "id": "8148",
+      "estatus": "Duda"
+    },
+    {
       "id": "4227",
       "estatus": "Fuera"
     },
     {
       "id": "7571",
       "estatus": "Duda"
+    },
+    {
+      "id": "11637",
+      "estatus": "Fuera"
     },
     {
       "id": "9504",
@@ -235,6 +311,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "12512",
+      "estatus": "Duda"
+    },
+    {
       "id": "12711",
       "estatus": "Fuera"
     },
@@ -245,93 +325,61 @@
     {
       "id": "5854",
       "estatus": "Fuera"
-    },
-    {
-      "id": "11647",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "11581",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "12489",
-      "estatus": "Duda"
-    },
-    {
-      "id": "7083",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8110",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "13287",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9486",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8154",
-      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "6130",
     "11435",
-    "9506",
-    "11603",
-    "8135",
     "4039",
-    "8121",
-    "6783",
-    "1479",
-    "10219",
-    "11834",
-    "13322",
+    "11729",
+    "11603",
     "12492",
+    "9506",
+    "1479",
+    "6783",
+    "8121",
+    "11834",
     "6650",
-    "2359",
-    "9756",
+    "8135",
+    "12524",
+    "13322",
     "11557",
-    "7812",
-    "13545",
+    "10219",
     "DET",
-    "13285",
+    "13545",
+    "9756",
+    "7812",
+    "2747",
     "WAS",
-    "12499",
-    "7553",
-    "13299"
+    "2359",
+    "7553"
   ],
   "soltados": [
     "13286",
     "12540",
     "9480",
-    "7567",
-    "11610",
     "9482",
-    "4017",
+    "11610",
     "8121",
-    "12545",
-    "4035",
-    "JAX",
-    "10218",
-    "11783",
-    "2505",
-    "5012",
-    "9506",
-    "12491",
-    "13276",
-    "6083",
+    "11637",
+    "7567",
     "13322",
-    "13424",
+    "12545",
+    "4017",
+    "4035",
+    "9506",
+    "10218",
+    "JAX",
+    "5012",
+    "11783",
+    "6083",
+    "2505",
+    "13276",
     "5995",
+    "12491",
     "WAS",
     "10213",
-    "11581"
+    "11435"
   ],
   "duelo": {
     "a": "CeeDee Lamb",
