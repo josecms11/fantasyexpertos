@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-05T18:29:31.552Z",
-  "ultimaIA": "2026-12-05T18:29:31.552Z",
+  "actualizado": "2026-12-06T00:29:25.278Z",
+  "ultimaIA": "2026-12-06T00:29:25.278Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,46 +14,104 @@
   ],
   "noticias": [
     {
-      "id": "n20261205182900",
-      "fecha": "2026-12-05T18:29:31.552Z",
+      "id": "n20261206002900",
+      "fecha": "2026-12-06T00:29:25.278Z",
       "semana": 13,
-      "titulo": "Brandon Aiyuk no jugará con Commanders en semana 13",
+      "titulo": "Jadarian Price fuera la temporada por rotura de ligamento",
       "claves": [
-        "Commanders no activaron a Brandon Aiyuk de su practice squad.",
-        "Queda completamente descartado para el duelo dominical en Tennessee.",
-        "Mantén la paciencia si tienes espacio libre en tu banca."
+        "Jadarian Price sufrió desgarro de ligamento cruzado anterior en práctica",
+        "Zach Charbonnet toma mayor volumen en el backfield de Seattle",
+        "Kenneth Walker III mantiene el liderazgo terrestre en semana 13"
       ],
-      "contexto": "Washington Commanders tomó la decisión de no promover al receptor Brandon Aiyuk desde su escuadra de prácticas a tiempo para el enfrentamiento de la semana 13 frente a Tennessee Titans. El veterano receptor, quien recientemente firmó con la franquicia tras quedar disponible en el mercado libre, continuará trabajando con el equipo de reservas mientras asimila por completo el plan ofensivo de Washington.",
-      "fantasy": "Cero valor para esta semana 13: Aiyuk no puede ser alineado en ningún formato de fantasy football, ni en ligas de 10, 12 o 14 equipos. Si lo tomaste de waivers como apuesta a futuro, puedes conservarlo al fondo de tu banca únicamente si no requieres ese espacio para cubrir descansos o lesiones urgentes. De lo contrario, puedes soltarlo sin remordimiento por opciones inmediatas.",
-      "equipo_impacto": "Sin Brandon Aiyuk en el roster activo, la ofensiva aérea de Washington mantendrá su distribución habitual para la semana 13. El mariscal de campo y los receptores titulares tendrán todo el volumen disponible ante la defensiva de Tennessee.",
-      "accion": "Mantenlo en la banca o suéltalo si requieres puntos inmediatos en semana 13.",
+      "contexto": "El novato Jadarian Price quedó fuera por el resto de la temporada tras sufrir una rotura de ligamento cruzado anterior durante el entrenamiento del jueves. El corredor novato, seleccionado en el turno 32 global del pasado draft, deja un hueco considerable en la rotación terrestre de Seattle justo antes de la semana 13. La franquicia confirmó la gravedad de la lesión articular.",
+      "fantasy": "Price debe ser soltado de inmediato en ligas redraft. Esta baja consolida a Zach Charbonnet (proyección de 16.4 pts) como una opción sólida de flex o RB2 en formatos PPR, recibiendo más oportunidades en situaciones de pase. Por su parte, Kenneth Walker III (17.1 pts) retiene el volumen principal de toques terrestres contra rivales directos en ligas de 12 equipos.",
+      "equipo_impacto": "Seattle pierde profundidad clave en el backfield. Zach Charbonnet absorbe todas las repeticiones de cambio de ritmo y situaciones de pase sin la amenaza del novato compitiendo por toques.",
+      "accion": "Corta a Jadarian Price en redraft y alinea con confianza a Zach Charbonnet como flex.",
       "en": {
-        "titulo": "Brandon Aiyuk won't play for Commanders in Week 13",
+        "titulo": "Jadarian Price Out for Season with Torn ACL",
         "claves": [
-          "Commanders did not elevate Brandon Aiyuk from practice squad.",
-          "Officially ruled out for Sunday's matchup at Tennessee.",
-          "Keep holding him only if you have an open bench."
+          "Jadarian Price suffered torn ACL during Thursday team practice",
+          "Zach Charbonnet gains expanded touches in Seattle backfield",
+          "Kenneth Walker III retains lead rusher status for Week 13"
         ],
-        "contexto": "The Washington Commanders opted not to elevate wide receiver Brandon Aiyuk from their practice squad in time for Sunday's Week 13 showdown against the Tennessee Titans. The wideout recently joined Washington's organization after hitting the open market, and coaching staff prefers keeping him with the reserve unit for now as he continues learning the offensive playbook.",
-        "fantasy": "Zero fantasy value for Week 13: Aiyuk cannot be started in any fantasy football format, including 10-team, 12-team, or 14-team leagues. If you scooped him up off waivers as a stash, keep holding him at the bottom of your bench only if you don't need the roster spot for immediate bye-week or injury replacements. Otherwise, cut him loose.",
-        "equipo_impacto": "Without Brandon Aiyuk on the active gameday roster, Washington's aerial attack maintains its current target distribution for Week 13. The offense will rely entirely on its current pass-catchers against Tennessee's defense.",
-        "accion": "Leave him on your bench or drop him if you need immediate Week 13 points."
+        "contexto": "Rookie Jadarian Price will miss the remainder of the season after tearing his ACL during Thursday practice. The running back, drafted 32nd overall in April, leaves a notable vacancy in Seattle's offensive rotation heading into Week 13. The team confirmed the severity of the knee injury.",
+        "fantasy": "Price is an immediate drop in all redraft formats. His absence secures Zach Charbonnet (16.4 projected pts) as a high-floor RB2 or flex play in PPR leagues, increasing his receiving volume. Kenneth Walker III (17.1 projected pts) firmly holds the primary rushing workload in 12-team leagues.",
+        "equipo_impacto": "Seattle loses essential backfield depth. Charbonnet absorbs change-of-pace and passing-down snaps without rookie competition vowing for touches.",
+        "accion": "Drop Jadarian Price in redraft leagues and fire up Zach Charbonnet as a solid flex."
       },
-      "etiqueta": "SIT",
+      "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "WAS",
+      "equipo": "SEA",
       "equipos": [
-        "WAS",
-        "TEN"
+        "SEA",
+        "KC"
       ],
       "jugadores": [
-        "6803"
+        "13286",
+        "9753",
+        "8151"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
-          "t": "Sources: Commanders not adding Brandon Aiyuk off practice squad"
+          "u": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+          "t": "Fantasy football buzz: How much does Price injury impact Charbonnet?"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+          "t": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/",
+          "t": "\n                        Seahawks RB Jadarian Price suffers season-ending injury in practice, per report\n                    "
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261206002902",
+      "fecha": "2026-12-06T00:29:25.278Z",
+      "semana": 13,
+      "titulo": "Patriots activa al receptor Romeo Doubs de lista IR",
+      "claves": [
+        "Romeo Doubs sale de lesionados antes del juego ante Bills",
+        "Patriots recupera opción aérea clave para la semana 13",
+        "Drake Maye descartado complica el techo inmediato del receptor"
+      ],
+      "contexto": "New England Patriots activó oficialmente al receptor abierto Romeo Doubs de la lista de reservas lesionados antes del crucial choque divisional contra Buffalo Bills. Doubs estuvo marginado por una lesión en la escápula, pero superó los exámenes físicos para reintegrarse al plantel activo en la semana 13, aportando talento a un diezmado cuerpo de receptores.",
+      "fantasy": "Doubs vuelve al radar en waivers de ligas profundas de 12 o 14 equipos. Sin embargo, no conviene alinearlo de arranque en la semana 13 debido a que Drake Maye fue descartado por lesión de tobillo. Con mariscal suplente y un enfrentamiento duro ante Bills, Doubs es únicamente una opción de reserva o banca momentánea.",
+      "equipo_impacto": "New England gana un receptor perimetral probado en momentos clave. Su regreso alinea rutas exteriores, abre el campo y alivia la presión de doble cobertura sobre los demás receptores patriotas.",
+      "accion": "Agrega a Romeo Doubs desde waivers para guardarlo en banca hasta ver la ofensiva.",
+      "en": {
+        "titulo": "Patriots Activate Wide Receiver Romeo Doubs from IR",
+        "claves": [
+          "Romeo Doubs activated from injured reserve prior to Bills matchup",
+          "Patriots regain perimeter receiving weapon ahead of Week 13",
+          "Drake Maye being ruled out caps immediate fantasy ceiling"
+        ],
+        "contexto": "The New England Patriots officially activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's divisional game against the Buffalo Bills. Doubs had been sidelined due to a scapula injury, but passed physical evaluations to rejoin the active roster in Week 13, reinforcing a depleted pass-catching room.",
+        "fantasy": "Doubs re-enters waiver wire radar in deeper 12 or 14-team leagues. However, starting him in Week 13 is risky because starter Drake Maye is ruled out with an ankle issue. Operating under a backup quarterback against Buffalo limits Doubs to a speculative bench stash.",
+        "equipo_impacto": "New England regains a reliable perimeter receiver. His presence stretches opposing safeties and removes coverage attention from the rest of the receiving unit.",
+        "accion": "Stash Romeo Doubs from waivers onto your bench until quarterback play stabilizes."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "NE",
+      "equipos": [
+        "NE",
+        "BUF"
+      ],
+      "jugadores": [
+        "8121",
+        "11564"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+          "t": "Patriots activate WR Romeo Doubs (scapula) from IR"
         }
       ],
       "menciona": []
@@ -90,10 +148,6 @@
     },
     {
       "id": "6770",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8183",
       "estatus": "Duda"
     },
     {
@@ -149,11 +203,11 @@
       "estatus": "Duda"
     },
     {
-      "id": "11632",
+      "id": "2216",
       "estatus": "Duda"
     },
     {
-      "id": "2216",
+      "id": "11632",
       "estatus": "Duda"
     },
     {
@@ -213,67 +267,71 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12489",
+      "id": "12536",
       "estatus": "Fuera"
     },
     {
-      "id": "12506",
-      "estatus": "Duda"
+      "id": "12711",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "13276",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "6130",
+    "11435",
     "9506",
     "8135",
-    "10219",
     "11603",
+    "10219",
     "12499",
     "13285",
     "13322",
+    "1479",
+    "8121",
     "11834",
     "11557",
-    "7812",
-    "1479",
-    "7553",
-    "6783",
     "2359",
+    "6783",
     "9756",
+    "7812",
     "12492",
     "9225",
-    "6650",
-    "12502",
     "12524",
+    "6650",
+    "7553",
+    "13299",
     "4943",
-    "DET",
-    "8121",
-    "13299"
+    "12502"
   ],
   "soltados": [
+    "13286",
     "12540",
     "9480",
     "7567",
-    "9482",
     "11610",
+    "9482",
     "12545",
-    "4035",
-    "JAX",
-    "10218",
-    "11783",
-    "9506",
     "4017",
-    "13276",
+    "4035",
+    "10218",
+    "9506",
+    "JAX",
+    "11783",
     "2505",
     "5012",
+    "13276",
     "12491",
-    "12718",
     "13322",
+    "6130",
     "5995",
     "13424",
-    "11625",
-    "WAS",
-    "10213",
-    "6130",
-    "13286"
+    "12718",
+    "13296",
+    "9502",
+    "10213"
   ],
   "duelo": {
     "a": "Jahmyr Gibbs",
