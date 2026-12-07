@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-06T23:14:38.616Z",
-  "ultimaIA": "2026-12-06T23:14:38.616Z",
+  "actualizado": "2026-12-07T04:19:27.589Z",
+  "ultimaIA": "2026-12-07T04:19:27.589Z",
   "semana": 13,
   "semanaStats": 13,
   "temporada": "2026",
@@ -14,44 +14,175 @@
   ],
   "noticias": [
     {
-      "id": "n20261206231400",
-      "fecha": "2026-12-06T23:14:38.616Z",
+      "id": "n20261207041900",
+      "fecha": "2026-12-07T04:19:27.589Z",
       "semana": 13,
-      "titulo": "Jordan Love destruye a Saints con 344 yardas",
+      "titulo": "Justin Jefferson explota con 219 yardas ante Panthers",
       "claves": [
-        "Registro 344 yardas por aire y 3 TD en semana 13.",
-        "Conectó bomba de 57 yardas con Christian Watson para anotar.",
-        "Green Bay cortó racha de 2 derrotas consecutivas ganando 33-20."
+        "Registró 219 yardas recibiendo en la victoria 30-17 sobre Panthers.",
+        "Logró su mejor actuación en 2 años con el ataque de Vikings.",
+        "Se consolida como receptor élite indiscutible para la recta final."
       ],
-      "contexto": "Jordan Love tuvo una actuación estelar en la semana 13 al registrar 344 yardas por pase y 3 TD, guiando la victoria de Green Bay 33-20 sobre Saints. El pasador cortó una racha de 2 descalabros consecutivos conectando disparos profundos, incluyendo una anotación de 57 yardas con Christian Watson. Green Bay recupera el ritmo ofensivo justo a tiempo para la recta final de la temporada.",
-      "fantasy": "Love se consolida como un QB1 de élite tras alcanzar 20.3 pts proyectados en nuestro modelo. Su capacidad para generar jugadas explosivas beneficia enormemente a Christian Watson, quien proyecta 16.4 pts PPR y sube a rango de WR2 con techo alto. En ligas Superflex o de 12 equipos es titular inamovible, mientras que el volumen aéreo revaloriza a todo el cuerpo de receptores de Green Bay.",
-      "equipo_impacto": "La ofensiva de Packers recupera dinamismo aéreo, lo que abre espacios por pase y relaja la presión sobre la línea ofensiva. Christian Watson gana volumen prioritario en pases profundos y Tucker Kraft mantiene valor relevante en zona redención.",
-      "accion": "Asegura a Jordan Love como tu QB1 titular sin dudar para la semana 13.",
+      "contexto": "Justin Jefferson volvió a dominar en el triunfo 30-17 de Vikings sobre Panthers en la semana 13. El receptor atrapó pases para registrar 219 yardas por aire, dando un respiro a la ofensiva de Minnesota que buscaba establecer ritmo tras 2 años con dudas. Jefferson lideró el plan de juego ofensivo y demostró que su techo fantasy sigue intacto en momentos decisivos.",
+      "fantasy": "Esta actuación confirma a Justin Jefferson como WR1 absoluto en formatos PPR y Estándar para playoffs. Su volumen masivo de targets eleva de forma inmediata las proyecciones de Sam Darnold en ligas de 1 QB y Superflex. Quienes lo tienen en su alineación deben mantenerlo titular fijo sin importar el enfrentamiento en las siguientes semanas de la temporada.",
+      "equipo_impacto": "La explosión de Jefferson abre espacios para el resto del ataque aéreo de Vikings. Eleva la producción del QB Sam Darnold y reduce la presión sobre el juego terrestre, permitiendo a Minnesota mover las cadenas con mayor fluidez en 3.er down.",
+      "accion": "Mantén a Justin Jefferson como tu WR1 titular indiscutible en todos los formatos.",
+      "en": {
+        "titulo": "Justin Jefferson explodes for 219 yards against Panthers",
+        "claves": [
+          "Recorded 219 receiving yards in 30-17 win against Panthers.",
+          "Delivered his best performance in 2 years for the Vikings offense.",
+          "Solidifies status as an elite WR1 for fantasy playoffs."
+        ],
+        "contexto": "Justin Jefferson dominated in the Vikings 30-17 victory over the Panthers in Week 13. The receiver caught passes for 219 yards, providing a huge spark to a Minnesota offense that had struggled to find consistency over the past 2 years. Jefferson led the game plan and proved his fantasy ceiling remains top-tier during crucial moments of the season.",
+        "fantasy": "This performance locks Justin Jefferson as an absolute WR1 in PPR and Standard formats for fantasy playoffs. His massive target volume boosts Sam Darnold's outlook in 1 QB and Superflex leagues. Managers must keep him strictly in starting lineups regardless of matchup down the stretch of the season.",
+        "equipo_impacto": "Jefferson's explosive game creates room for the entire Vikings passing offense. It boosts QB Sam Darnold's output and eases pressure on the ground game, helping Minnesota convert 3rd downs consistently.",
+        "accion": "Keep Justin Jefferson locked into your lineup as an elite WR1 in all formats."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "MIN",
+      "equipos": [
+        "MIN",
+        "CAR",
+        "SEA"
+      ],
+      "jugadores": [
+        "6794",
+        "4943"
+      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873099",
-          "t": "Jordan Love's 344 yards and 3 TDs lift the Packers over the reeling Saints, 33-20"
+          "u": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers",
+          "t": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers"
         },
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50706707/game-highlights",
-          "t": "Green Bay Packers vs. New Orleans Saints: Game Highlights"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873106",
+          "t": "Vikings jump-start their offense behind Justin Jefferson's 219 yards, cruise past the Panthers 30-17"
         }
       ],
+      "menciona": []
+    },
+    {
+      "id": "n20261207041901",
+      "fecha": "2026-12-07T04:19:27.589Z",
+      "semana": 13,
+      "titulo": "Keon Coleman fue congelado por indisciplina en Buffalo",
+      "claves": [
+        "Fue dejado inactivo en la derrota 26-24 ante los Patriots.",
+        "El entrenador Joe Brady confirmó decisión por motivos puramente disciplinarios.",
+        "Su valor en ligas de fantasy cae ante la incertidumbre."
+      ],
+      "contexto": "El receptor Keon Coleman fue enviado a la banca como inactivo en la derrota 26-24 de Bills ante Patriots en la semana 13. El entrenador Joe Brady confirmó que se trató de una medida disciplinaria interna, aunque ni el coach ni el novato explicaron los detalles. Buffalo extrañó su presencia en la zona roja durante la apretada caída frente a New England.",
+      "fantasy": "Coleman pierde valor inmediato en ligas Redraft y formatos PPR de 12 equipos. La falta de minutos en la semana 13 por temas de disciplina genera desconfianza para confiar en él como opción de FLEX en las semanas de definición. Si buscas consistencia para playoffs, es momento de mandarlo a la banca o explorar opciones en la agencia libre de tu liga.",
+      "equipo_impacto": "La ausencia de Coleman redistribuyó los targets en Buffalo entre Khalil Shakir y los alas cerradas, obligando a Josh Allen a forzar acarreos personales en zona de anotación en 4.º down.",
+      "accion": "Envía a Keon Coleman a la banca en todas tus ligas hasta ver su rol recuperado.",
       "en": {
-        "titulo": "Jordan Love shreds Saints with 344 passing yards",
+        "titulo": "Keon Coleman benched for disciplinary reasons in Buffalo",
         "claves": [
-          "Threw for 344 yards and 3 TDs in Week 13 win.",
-          "Connected on a 57-yard touchdown pass to Christian Watson.",
-          "Packers snapped a 2-game losing streak with 33-20 victory."
+          "Made inactive during the 26-24 loss against the Patriots.",
+          "Head coach Joe Brady confirmed the move was purely disciplinary.",
+          "His fantasy value drops significantly due to role uncertainty."
         ],
-        "contexto": "Jordan Love put on a show in Week 13, throwing for 344 yards and 3 TDs to lead Green Bay to a 33-20 victory over New Orleans. Love ended the Packers' 2-game losing streak by pushing the ball downfield effectively, including a 57-yard scoring strike to Christian Watson. Green Bay's passing attack looks fully rejuvenated at the right time.",
-        "fantasy": "Love solidifies his status as an elite QB1 after posting big numbers and projecting for 20.3 points in our FX model. His vertical efficiency boosts Christian Watson straight into high-ceiling WR2 territory with 16.4 PPR projected points. In 12-team or Superflex formats, Love is a set-and-forget starter, elevating the fantasy ceiling of Green Bay's entire receiving room.",
-        "equipo_impacto": "Green Bay's offense regain its big-play identity, spreading defense thin and freeing up targets. Christian Watson locks in deep target dominance while Tucker Kraft retains solid red zone utility.",
-        "accion": "Lock Jordan Love into your starting QB spot for Week 13."
+        "contexto": "Wide receiver Keon Coleman was made inactive in the Bills 26-24 loss to the Patriots in Week 13. Head coach Joe Brady confirmed it was an internal disciplinary decision, though neither the coach nor the receiver elaborated further. Buffalo missed his red-zone presence during the tight defeat against New England.",
+        "fantasy": "Coleman suffers immediate value loss in Redraft and 12-team PPR formats. Missing Week 13 snaps due to disciplinary issues creates major trust concerns for starting him as a FLEX option in fantasy playoffs. Managers should bench him or search the waiver wire for safer weekly targets.",
+        "equipo_impacto": "Coleman's absence redistributed targets in Buffalo toward Khalil Shakir and the tight ends, forcing Josh Allen into more goal-line carries on 4th down.",
+        "accion": "Bench Keon Coleman in all fantasy leagues until his role is re-established."
       },
-      "etiqueta": "START",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "BUF",
+      "equipos": [
+        "BUF",
+        "NE"
+      ],
+      "jugadores": [
+        "11637",
+        "4984"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose",
+          "t": "Bills WR Keon Coleman inactive for loss to Patriots for 'disciplinary' reason"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261207041902",
+      "fecha": "2026-12-07T04:19:27.589Z",
+      "semana": 13,
+      "titulo": "Rico Dowdle sufre conmoción y queda fuera en Pittsburgh",
+      "claves": [
+        "Abandonó el juego de semana 13 por un fuerte casco a casco.",
+        "El corredor fue descartado de inmediato tras entrar al protocolo.",
+        "El estatus oficial confirma que está completamente OUT en fantasy."
+      ],
+      "contexto": "El corredor Rico Dowdle sufrió una conmoción cerebral en el 1.er cuarto del partido de la semana 13 tras recibir un violento impacto del defensivo Jalen Pitre. Dowdle abandonó el campo y los médicos lo descartaron por completo para el resto del juego. Con esta conmoción, el corredor entra inmediatamente en el protocolo de la liga y se mantendrá fuera de las canchas.",
+      "fantasy": "Al estar en la lista oficial de descartados OUT, bajo ninguna circunstancia debes alinear a Rico Dowdle en tu equipo esta semana ni en la siguiente hasta que reciba el alta médica. Su baja abre una ventana de reclamo en waivers para sus respaldos en el backfield de Steelers en ligas profundas de 12 o 14 equipos.",
+      "equipo_impacto": "La lesión de Dowdle cambia la rotación terrestre en Pittsburgh, obligando al coordinador ofensivo a cargar más toques en el backfield secundario y depender del pase en jugadas de 3.er down.",
+      "accion": "Saca a Rico Dowdle de tu alineación titular y colócalo en el espacio de lesionados.",
+      "en": {
+        "titulo": "Rico Dowdle ruled out with concussion in Pittsburgh",
+        "claves": [
+          "Left Week 13 game early following a hard hit to the head.",
+          "Ruled out immediately after entering the league concussion protocol.",
+          "Official status confirms he is OUT for fantasy lineups."
+        ],
+        "contexto": "Running back Rico Dowdle suffered a concussion in the 1st quarter of Week 13 after taking a hard hit from defensive back Jalen Pitre. Dowdle left the field and medical staff ruled him out for the remainder of the contest. He enters the league's protocol and is set to miss upcoming action.",
+        "fantasy": "As an officially OUT player, you must not start Rico Dowdle in any fantasy format until he clears protocol. His absence opens up waiver wire target opportunities for backup running backs in Pittsburgh's backfield across 12-team and 14-team leagues.",
+        "equipo_impacto": "Dowdle's injury shifts Pittsburgh's backfield touches, forcing the offensive coordinator to rely more on backup tailbacks and pass concepts on 3rd down.",
+        "accion": "Move Rico Dowdle out of your starting lineup and into your IR spot immediately."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "PIT",
+      "equipos": [
+        "PIT",
+        "HOU"
+      ],
+      "jugadores": [
+        "7021"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
+          "t": "Steelers RB Rico Dowdle ruled out with concussion vs. Texans"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261207041903",
+      "fecha": "2026-12-07T04:19:27.589Z",
+      "semana": 13,
+      "titulo": "Watson y Golden superan las 1,000 yardas en Green Bay",
+      "claves": [
+        "Ambos receptores alcanzaron las 1,000 yardas acumuladas en la temporada.",
+        "Es el 1.er par de receptores de Packers en lograrlo desde 2014.",
+        "Mantienen un valor elevado para los playoffs de fantasy."
+      ],
+      "contexto": "Christian Watson y Matthew Golden hicieron historia en Green Bay al cruzar la marca de 1,000 yardas en la temporada durante la victoria en la semana 13. Packers no contaba con 2 receptores superando las 1,000 yardas en el mismo año desde Jordy Nelson y Randall Cobb en 2014. Su rendimiento apuntala una de las ofensivas más explosivas por aire de la liga.",
+      "fantasy": "Watson se consolida como titular de WR2 en ligas PPR y Estándar. En el caso de Golden, aunque aparece con estatus Questionable por lesión de tobillo en la lista oficial de la semana 13, su producción acumulada demuestra un techo fantasy de WR3/FLEX si logra ser autorizado para jugar. Monitorea su reporte médico antes del inicio del juego.",
+      "equipo_impacto": "El éxito de Watson y Golden diversifica las lecturas del QB Jordan Love, repartiendo el objetivo aéreo y reduciendo la presión en las coberturas sobre la zona profunda de las defensas rivales.",
+      "accion": "Mantén a Christian Watson como titular y sigue de cerca el reporte de tobillo de Matthew Golden.",
+      "en": {
+        "titulo": "Watson and Golden pass 1,000 yards in Green Bay",
+        "claves": [
+          "Both receivers surpassed 1,000 total receiving yards this season.",
+          "First Packers receiving duo to accomplish the milestone since 2014.",
+          "Maintain solid fantasy value heading into the postseason run."
+        ],
+        "contexto": "Christian Watson and Matthew Golden made history for Green Bay by reaching 1,000 yards on the season during their Week 13 victory. The Packers had not featured 2 receivers over 1,000 yards in the same campaign since Jordy Nelson and Randall Cobb in 2014. Their production powers one of the league's most explosive passing attacks.",
+        "fantasy": "Watson locks in as a reliable WR2 in PPR and Standard leagues. Regarding Golden, despite holding a Questionable status with an ankle issue on the Week 13 injury report, his 1,000-yard volume highlights a WR3/FLEX ceiling if active. Fantasy managers must check inactive lists closely before kickoff.",
+        "equipo_impacto": "The dual success of Watson and Golden expands options for QB Jordan Love, stretching opposing secondary coverages and opening up deep vertical routes.",
+        "accion": "Start Christian Watson with confidence and monitor Matthew Golden's ankle injury updates."
+      },
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
       "equipo": "GB",
       "equipos": [
@@ -59,108 +190,16 @@
         "NO"
       ],
       "jugadores": [
-        "6804",
-        "8167"
+        "8167",
+        "12501",
+        "6804"
       ],
-      "menciona": []
-    },
-    {
-      "id": "n20261206231401",
-      "fecha": "2026-12-06T23:14:38.616Z",
-      "semana": 13,
-      "titulo": "Caleb Williams lanza 3 TD en triunfo de Bears",
-      "claves": [
-        "Acumuló 3 pases de TD en la victoria 27-9 ante Jaguars.",
-        "Superó un inicio lento bajo la lluvia en la semana 13.",
-        "Chicago liga 7 victorias consecutivas manteniendo excelente paso."
-      ],
-      "contexto": "Caleb Williams se sobrepuso a condiciones climatológicas difíciles y a un arranque complicado para lanzar 3 pases de TD en el triunfo de Chicago 27-9 sobre Jacksonville en la semana 13. A pesar de lidiar con molestias en un dedo, el novato mantuvo la calma para guiar a Bears a su 7ma victoria al hilo, confirmando el gran momento que atraviesa la franquicia en este cierre de año.",
-      "fantasy": "Williams registra 17.6 pts proyectados y se mete de lleno a la conversación de QB1 en ligas de 12 o más equipos. Su eficiencia en zona de gol eleva las proyecciones de sus receptores principales. Con la racha de 7 triunfos de Chicago, su piso de puntos fantasy se vuelve mucho más seguro para pelear la clasificación a playoffs, siendo una opción sólida frente a enfrentamientos favorables.",
-      "equipo_impacto": "Chicago demuestra madurez ofensiva al ajustar bajo clima adverso. Williams distribuye el balón eficazmente en zona roja, fortaleciendo el valor de sus armas aéreas y manteniendo a la ofensiva con ritmo constante.",
-      "accion": "Pon a Caleb Williams como tu QB titular si buscas alto techo anotador.",
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873100",
-          "t": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
-          "t": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights"
+          "u": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
+          "t": "Packers' Watson, Golden hit 1,000 yards on Love's big passes"
         }
-      ],
-      "en": {
-        "titulo": "Caleb Williams fires 3 TDs in Bears seventh win",
-        "claves": [
-          "Threw 3 TD passes in 27-9 victory against Jaguars.",
-          "Overcame a slow start in rainy conditions during Week 13.",
-          "Chicago secured its 7th consecutive win of the season."
-        ],
-        "contexto": "Caleb Williams overcame rainy weather and an early struggle to throw 3 touchdown passes, leading Chicago to a dominant 27-9 victory over Jacksonville in Week 13. Despite dealing with a finger issue, the rookie quarterback delivered in key moments to secure the Bears' 7th straight victory, keeping the team's offense rolling late in the regular season.",
-        "fantasy": "Williams projects for 17.6 points in our FX model, putting him firmly in the QB1 conversation for 12-team leagues. His red-zone efficiency elevates his main pass catchers while establishing a safe fantasy floor. Riding a 7-game winning streak, Williams provides dependable production for fantasy managers chasing a playoff spot.",
-        "equipo_impacto": "Chicago's offense shows strong adaptability in tough conditions. Williams effectively distributes target share inside the 20-yard line, sustaining high drive efficiency and boosting team confidence.",
-        "accion": "Start Caleb Williams as a confident QB option for Week 13."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CHI",
-      "equipos": [
-        "CHI",
-        "JAX"
-      ],
-      "jugadores": [
-        "11560"
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261206231402",
-      "fecha": "2026-12-06T23:14:38.616Z",
-      "semana": 13,
-      "titulo": "Jahmyr Gibbs anota y despeja dudas de su tobillo",
-      "claves": [
-        "Anotó 1 TD terrestre en el triunfo 20-12 ante Falcons.",
-        "Dan Campbell confirmó que su tobillo se encuentra bien.",
-        "Lidera las proyecciones RB de la semana 13 con 28.1 pts."
-      ],
-      "contexto": "Jahmyr Gibbs anotó un TD por tierra en el 3er cuarto para sellar la victoria de Detroit 20-12 sobre Atlanta en la semana 13. Tras salir del juego con una molestia en el tobillo, el entrenador Dan Campbell aclaró que el corredor está bien. La defensiva de Lions dominó el encuentro, permitiendo a Gibbs mantener la carga de trabajo en el ataque terrestre sin mayores contratiempos.",
-      "fantasy": "Gibbs encabeza el ranking de corredores con 28.1 pts proyectados en formato PPR para la semana 13, situándose como el RB1 absoluto de la jornada. El reporte médico positivo elimina cualquier riesgo de alinearlo. Su capacidad explosiva en acarreos y juego aéreo lo convierte en una pieza intocable en todo tipo de formatos fantasy, desde ligas estándar hasta PPR y Guillotina.",
-      "equipo_impacto": "Detroit confía plenamente en el dinamismo de Gibbs para mover las cadenas. Con Isiah Pacheco en lista de lesionados, Gibbs asume el rol estelar sin restricciones, manteniendo la agresividad terrestre de Lions.",
-      "accion": "Alinea a Jahmyr Gibbs en tu cuadro titular sin dudarlo esta semana.",
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873098",
-          "t": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
-          "t": "Lions All-Pro OT Sewell believed to have MCL sprain but RB Gibbs (ankle) OK"
-        }
-      ],
-      "en": {
-        "titulo": "Jahmyr Gibbs scores TD and clears injury concern",
-        "claves": [
-          "Rushed for 1 TD in 20-12 victory over Falcons.",
-          "Head coach Dan Campbell confirmed his ankle is fine.",
-          "Leads Week 13 RB projections with 28.1 PPR points."
-        ],
-        "contexto": "Jahmyr Gibbs scored a 3rd-quarter rushing touchdown to help Detroit secure a 20-12 victory over Atlanta in Week 13. After briefly raising concerns due to an ankle issue, head coach Dan Campbell confirmed that Gibbs is OK. Backed by a strong defensive performance, Detroit relied on Gibbs to anchor the ground attack throughout the afternoon.",
-        "fantasy": "Gibbs sits atop our Week 13 projections as the overall RB1 with 28.1 PPR points. The clean health update removes any hesitation for fantasy managers. His explosive dual-threat ability makes him an untouchable RB1 starter in all formats, including PPR, Half-PPR, and Dynasty leagues entering the fantasy stretch run.",
-        "equipo_impacto": "Detroit continues to build its offensive script around Gibbs' playmaking skills. With backfield depth tested, his health guarantees sustained rushing volume and high-value touches in the red zone.",
-        "accion": "Lock Jahmyr Gibbs into your starting lineup as an elite RB1."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "DET",
-      "equipos": [
-        "DET",
-        "ATL"
-      ],
-      "jugadores": [
-        "9221"
       ],
       "menciona": []
     }
@@ -319,66 +358,66 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13276",
+      "id": "7021",
       "estatus": "Fuera"
     },
     {
-      "id": "5854",
+      "id": "13276",
       "estatus": "Fuera"
     }
   ],
   "agregados": [
-    "6130",
     "11435",
+    "6130",
     "4039",
+    "12492",
     "11729",
     "11603",
-    "12492",
-    "9506",
-    "1479",
-    "6783",
-    "8121",
-    "11834",
-    "6650",
-    "8135",
     "12524",
-    "13322",
+    "1479",
+    "11834",
+    "6783",
+    "9506",
+    "8121",
+    "6650",
+    "2747",
     "11557",
-    "10219",
     "DET",
+    "8135",
     "13545",
+    "13322",
     "9756",
     "7812",
-    "2747",
+    "10219",
     "WAS",
     "2359",
-    "7553"
+    "13421"
   ],
   "soltados": [
     "13286",
     "12540",
     "9480",
-    "9482",
-    "11610",
-    "8121",
-    "11637",
-    "7567",
     "13322",
-    "12545",
-    "4017",
-    "4035",
+    "11637",
+    "9482",
+    "8121",
+    "11610",
     "9506",
+    "7567",
+    "12545",
+    "4035",
+    "4017",
     "10218",
-    "JAX",
-    "5012",
     "11783",
+    "5012",
+    "JAX",
     "6083",
     "2505",
-    "13276",
-    "5995",
-    "12491",
     "WAS",
-    "10213",
+    "13276",
+    "10219",
+    "5995",
+    "5045",
     "11435"
   ],
   "duelo": {
