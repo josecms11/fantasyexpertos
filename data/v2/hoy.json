@@ -1,110 +1,104 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-08T04:40:23.743Z",
-  "ultimaIA": "2026-12-08T04:40:23.743Z",
+  "actualizado": "2026-12-08T15:58:11.861Z",
+  "ultimaIA": "2026-12-08T15:58:11.861Z",
   "semana": 14,
-  "semanaStats": 13,
+  "semanaStats": 14,
   "temporada": "2026",
   "semanas": [
-    9,
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "noticias": [
     {
-      "id": "n20261208044000",
-      "fecha": "2026-12-08T04:40:23.743Z",
+      "id": "n20261208155800",
+      "fecha": "2026-12-08T15:58:11.861Z",
       "semana": 14,
-      "titulo": "Zach Charbonnet brilla con 111 yardas y 2 TD",
+      "titulo": "Preocupación por el bajón de producción de Josh Allen",
       "claves": [
-        "Lideró el ataque terrestre con 111 yardas y 2 TD.",
-        "Seattle aplastó 36-10 a Dallas en el juego de lunes.",
-        "Consolidó su valor fantasy para la recta final del año."
+        "Su rendimiento cayó tras un arranque muy explosivo esta temporada.",
+        "Mantiene proyección alta con 20.5 pts para la semana 14.",
+        "Las ligas fantasy entran a playoffs exigiendo consistencia en la posición."
       ],
-      "contexto": "Zach Charbonnet firmó una actuación dominante el lunes por la noche al acumular 111 yardas terrestres y 2 TD en la victoria de Seattle 36-10 sobre Dallas. El corredor aprovechó cada acarreo para castigar a la defensiva rival, mientras la defensiva de Seahawks provocó 3 entregas de balón. Con este desempeño en la semana 13, Charbonnet reafirma su capacidad de cargar con la ofensiva terrestre en momentos clave.",
-      "fantasy": "Charbonnet sube de valor como un RB2 sólido en formatos PPR y estándar para la semana 14. Su volumen en zona de anotación y eficiencia lo convierten en titular obligado en ligas de 10 y 12 equipos. Si tu plantilla busca estabilidad en el backfield para los playoffs, Charbonnet ofrece un techo alto y un piso confiable tras conseguir 2 TD y superar las 100 yardas.",
-      "equipo_impacto": "El backfield de Seattle muestra gran potencia física. Charbonnet le da equilibrio a la ofensiva comandada por Geno Smith, quitándole presión al juego aéreo y manteniendo a la defensiva rival honesta en zona roja.",
-      "accion": "Arranca a Zach Charbonnet como RB2 con confianza en la semana 14.",
+      "contexto": "La producción de Josh Allen ha venido a menos tras un inicio de temporada sumamente explosivo con Buffalo Bills. A pesar de los números iniciales que lo colocaban en la conversación por el MVP, el mariscal de campo ha sufrido para replicar ese nivel en las semanas recientes. Las alarmas están encendidas en las ligas fantasy rumbo a la recta final del calendario regular.",
+      "fantasy": "No te pases de listo en la semana 14: Josh Allen se mantiene como titular inamovible en todos los formatos fantasy. Con una proyección del modelo de 20.5 pts en formato PPR, su techo semanal sigue siendo de élite. Aunque su bajón de producción genera dudas, sentarlo en este punto en ligas de 10 o 12 equipos sería un error nefasto para tu equipo.",
+      "equipo_impacto": "La caída en el volumen aéreo impacta a todo el ataque de Buffalo. Sus receptores sufren altibajos constantes, aunque Allen compensa parcialmente esa baja producción sumando anotaciones por la vía terrestre dentro de la zona roja.",
+      "accion": "Mantén a Josh Allen en tu alineación titular para la semana 14.",
       "en": {
-        "titulo": "Zach Charbonnet Shines With 111 Yards and 2 TDs",
+        "titulo": "Josh Allen production drop raises fantasy concerns",
         "claves": [
-          "Led the ground game with 111 yards and 2 TDs.",
-          "Seattle crushed Dallas 36-10 on Monday night.",
-          "Solidified his fantasy value for the fantasy stretch run."
+          "His production dropped after a very explosive start this season.",
+          "He maintains a high projection with 20.5 pts for Week 14.",
+          "Fantasy leagues enter playoffs demanding consistency at the position."
         ],
-        "contexto": "Zach Charbonnet put together a dominant performance on Monday night, rushing for 111 yards and 2 TDs in Seattle's 36-10 blowout victory over Dallas. The running back capitalized on his touches against the Cowboys defense while Seattle forced 3 turnovers. With this Week 13 performance, Charbonnet reaffirmed his ability to lead the Seahawks rushing attack in high-stakes games during the late-season push.",
-        "fantasy": "Charbonnet's fantasy stock rises to a firm RB2 in both PPR and standard formats for Week 14. His goal-line usage and efficiency make him a locked-in starter in 10-team and 12-team leagues. If your roster needs backfield stability ahead of the playoffs, Charbonnet delivers a strong ceiling and high floor after scoring 2 TDs and topping 100 yards in a single contest.",
-        "equipo_impacto": "Seattle's backfield shows immense physical power. Charbonnet brings balance to the Seahawks offense, taking pressure off the passing game and keeping opposing defenses honest in red-zone and goal-line situations.",
-        "accion": "Start Zach Charbonnet as a solid RB2 in Week 14."
+        "contexto": "Josh Allen's production has fallen off after a highly explosive start to the season with the Buffalo Bills. Despite early numbers that put him right in the MVP conversation, the quarterback has struggled to replicate that elite level in recent weeks. Alarm bells are ringing in fantasy football leagues as teams head into the final stretch of the regular season.",
+        "fantasy": "Do not overthink it in Week 14: Josh Allen remains an unbenchable starter in all fantasy formats. With a model projection of 20.5 PPR pts, his weekly ceiling stays elite. Even though his production drop creates concern, benching him at this stage in 10-team or 12-team leagues would be a huge mistake for your playoff push.",
+        "equipo_impacto": "The drop in passing volume impacts the entire Buffalo offense. His wide receivers face constant ups and downs, although Allen partially offsets that lower production by adding rushing touchdowns inside the red zone.",
+        "accion": "Keep Josh Allen in your starting lineup for Week 14."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "SEA",
+      "impacto": "NEUTRO",
+      "equipo": "BUF",
       "equipos": [
-        "SEA",
-        "DAL"
+        "BUF"
       ],
       "jugadores": [
-        "9753"
+        "4984"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873108",
-          "t": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50719382/seahawks-run-rampant-blow-cowboys-36-10-mnf",
-          "t": "Seahawks run rampant, blow out Cowboys 36-10 on MNF"
+          "u": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production",
+          "t": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261208044001",
-      "fecha": "2026-12-08T04:40:23.743Z",
+      "id": "n20261208155802",
+      "fecha": "2026-12-08T15:58:11.861Z",
       "semana": 14,
-      "titulo": "Isaiah Likely incrementa su valor fantasy tras gran juego",
+      "titulo": "Kyren Williams genera preocupación por lesión de pie",
       "claves": [
-        "Tuvo una destacada actuación atrapando pases ante 49ers.",
-        "Promedia 12.4 pts PPR en las proyecciones de la semana 14.",
-        "Se consolida como opción confiable en la posición de TE."
+        "Aparece como en duda con molestia en el pie esta semana.",
+        "Su nivel entra al indicador de pánico rumbo a semana 14.",
+        "Exige buscar respaldos urgentes en waivers antes de playoffs."
       ],
-      "contexto": "Isaiah Likely firmó un gran partido contra San Francisco, demostrando su capacidad para generar jugadas explosivas en el esquema aéreo de Baltimore. El ala cerrada aprovechó las oportunidades por el centro del campo y mostró química constante con su mariscal de campo. Este desempeño eleva el interés sobre su rol dentro del ataque conforme avanzan las semanas decisivas del calendario regular en la NFL.",
-      "fantasy": "Likely sube a la categoría de TE1 de rango medio para la semana 14, respaldado por una proyección de 12.4 pts en formato PPR. En ligas de 12 o más equipos donde la posición de ala cerrada es escasa, su involucramiento en zona roja le otorga un techo atractivo. Es una opción prioritaria en waivers o para alinear directamente si buscas puntos seguros en la posición.",
-      "equipo_impacto": "La presencia de Likely diversifica las opciones de pase en Baltimore, liberando marcas para los receptores abiertos y ofreciendo una válvula de escape confiable en terceras oportunidades dentro de la zona de anotación.",
-      "accion": "Alinea a Isaiah Likely como TE1 en tus ligas PPR para la semana 14.",
+      "contexto": "El indicador de pánico de fantasy football coloca a Kyren Williams en el centro de atención para la semana 14. El corredor de los Rams aparece etiquetado en duda debido a una molestia en el dedo del pie, encendiendo las alarmas en los administradores de fantasy que necesitan victorias urgentes en el cierre de la temporada regular.",
+      "fantasy": "Si Kyren Williams supera su estatus de en duda y juega en la semana 14, se mantiene como titular obligado en ligas de 10 o 12 equipos en formato PPR gracias a su volumen. Sin embargo, ante el riesgo de menor carga o baja por lesión, debes asegurar un reemplazo inmediato en tu banca o recurrir al alambre de agentes libres.",
+      "equipo_impacto": "Una rotación forzada en el backfield le quita consistencia al plan de juego ofensivo de los Rams. Sin su corredor principal al 100%, la defensiva rival apretará la cobertura sobre el pase en tercera oportunidad.",
+      "accion": "Asegura un corredor de respaldo en tu banca por si Williams no juega.",
       "en": {
-        "titulo": "Isaiah Likely Boosts Fantasy Value After Big Game",
+        "titulo": "Kyren Williams raises fantasy concern with toe injury",
         "claves": [
-          "Posted a strong receiving performance against the 49ers.",
-          "Projected for 12.4 PPR pts in Week 14.",
-          "Establishes himself as a reliable option at TE."
+          "Listed as questionable with a toe injury this week.",
+          "His performance enters the panic meter heading into Week 14.",
+          "Requires finding urgent backup options on waivers before playoffs."
         ],
-        "contexto": "Isaiah Likely put together a strong game against San Francisco, demonstrating his ability to generate explosive plays in Baltimore's passing attack. The tight end maximized his targets across the middle of the field and showed clear chemistry with his quarterback. This performance raises significant interest in his role as the NFL regular season enters its most critical weeks.",
-        "fantasy": "Likely rises to mid-tier TE1 status for Week 14, backed by a projection of 12.4 PPR pts. In 12-team leagues where tight end depth is thin, his red-zone involvement provides an enticing ceiling. He serves as a top waiver target or plug-and-play starter if you need high-upside production at the position right now.",
-        "equipo_impacto": "Likely's presence diversifies Baltimore's passing options, drawing coverage away from wide receivers while giving the offense a dependable safety valve on crucial third downs and inside the red zone.",
-        "accion": "Start Isaiah Likely as a TE1 in PPR leagues for Week 14."
+        "contexto": "The fantasy football panic meter places Kyren Williams in the spotlight heading into Week 14. The Rams running back is currently listed as questionable due to a toe issue, raising major alarm bells for fantasy managers who urgently need victories in the final stretch of the regular season. His health status will be critical to track before Sunday.",
+        "fantasy": "If Kyren Williams overcomes his questionable tag and plays in Week 14, he remains a mandatory starter in 10-team or 12-team PPR leagues due to volume. However, given the risk of a reduced workload or game absence, you must secure an immediate backup on your bench or target the waiver wire today.",
+        "equipo_impacto": "A forced rotation in the backfield removes consistency from the Rams' offensive game plan. Without their primary running back at 100%, opponent defenses will tighten coverage against the pass on third down.",
+        "accion": "Secure a backup running back on your bench in case Williams does not play."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "BAL",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "LAR",
       "equipos": [
-        "BAL",
-        "SF",
-        "NYG"
+        "LAR",
+        "CHI"
       ],
       "jugadores": [
-        "8131"
+        "8150",
+        "6790"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50715748/what-does-isaiah-likely-nice-game-vs-49ers-mean-fantasy-status",
-          "t": "What does Isaiah Likely's nice game vs. the 49ers mean for his fantasy status?"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/fantasy/article/week-14-fantasy-football-panic-meter-whats-the-level-of-concern-on-kyren-williams-dandre-swift-more-players-155135978.html",
+          "t": "Week 14 Fantasy Football Panic Meter: What&#39;s the level of concern on Kyren Williams, D&#39;Andre Swift, more players?"
         }
       ],
       "menciona": []
@@ -122,10 +116,6 @@
     {
       "id": "6801",
       "estatus": "Fuera"
-    },
-    {
-      "id": "9221",
-      "estatus": "Duda"
     },
     {
       "id": "9493",
@@ -146,6 +136,10 @@
     {
       "id": "12490",
       "estatus": "Fuera"
+    },
+    {
+      "id": "9221",
+      "estatus": "Duda"
     },
     {
       "id": "11604",
@@ -196,15 +190,15 @@
       "estatus": "Fuera"
     },
     {
+      "id": "8112",
+      "estatus": "Duda"
+    },
+    {
       "id": "12501",
       "estatus": "Duda"
     },
     {
       "id": "421",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8112",
       "estatus": "Duda"
     },
     {
@@ -252,10 +246,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12495",
-      "estatus": "Duda"
-    },
-    {
       "id": "12536",
       "estatus": "Fuera"
     },
@@ -270,60 +260,65 @@
     {
       "id": "13276",
       "estatus": "Fuera"
+    },
+    {
+      "id": "5854",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "12492",
     "11729",
-    "11435",
-    "12524",
     "CLE",
-    "11603",
-    "13421",
-    "8205",
+    "12524",
+    "11435",
+    "6083",
     "2505",
-    "1479",
-    "11834",
-    "4039",
     "11579",
     "13269",
-    "12489",
-    "6130",
-    "CHI",
-    "6083",
+    "8205",
+    "11603",
     "LV",
-    "1166",
+    "13421",
+    "CHI",
+    "11834",
+    "1479",
+    "SEA",
+    "JAX",
+    "9482",
+    "9228",
+    "1264",
+    "5995",
+    "2020",
     "8111",
-    "11563",
-    "2307",
-    "9482"
+    "12489"
   ],
   "soltados": [
-    "13322",
     "10219",
-    "13286",
-    "9506",
-    "12540",
+    "13322",
     "6130",
-    "13285",
     "WAS",
-    "11566",
-    "12718",
-    "11557",
+    "9506",
+    "13286",
     "1433",
-    "13281",
+    "12540",
+    "13285",
+    "4943",
     "11783",
-    "7021",
+    "11557",
+    "11566",
+    "11533",
+    "4039",
+    "TB",
+    "12718",
     "4035",
+    "13281",
+    "13394",
     "9502",
     "8121",
-    "11435",
-    "5045",
-    "13394",
+    "7021",
     "13337",
-    "11637",
-    "4943",
-    "4993"
+    "12545"
   ],
   "duelo": {
     "a": "Kenneth Walker III",
