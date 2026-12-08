@@ -1,8 +1,8 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-07T15:48:56.688Z",
-  "ultimaIA": "2026-12-07T04:19:27.589Z",
-  "semana": 13,
+  "actualizado": "2026-12-08T04:40:23.743Z",
+  "ultimaIA": "2026-12-08T04:40:23.743Z",
+  "semana": 14,
   "semanaStats": 13,
   "temporada": "2026",
   "semanas": [
@@ -14,191 +14,97 @@
   ],
   "noticias": [
     {
-      "id": "n20261207041900",
-      "fecha": "2026-12-07T04:19:27.589Z",
-      "semana": 13,
-      "titulo": "Justin Jefferson explota con 219 yardas ante Panthers",
+      "id": "n20261208044000",
+      "fecha": "2026-12-08T04:40:23.743Z",
+      "semana": 14,
+      "titulo": "Zach Charbonnet brilla con 111 yardas y 2 TD",
       "claves": [
-        "Registró 219 yardas recibiendo en la victoria 30-17 sobre Panthers.",
-        "Logró su mejor actuación en 2 años con el ataque de Vikings.",
-        "Se consolida como receptor élite indiscutible para la recta final."
+        "Lideró el ataque terrestre con 111 yardas y 2 TD.",
+        "Seattle aplastó 36-10 a Dallas en el juego de lunes.",
+        "Consolidó su valor fantasy para la recta final del año."
       ],
-      "contexto": "Justin Jefferson volvió a dominar en el triunfo 30-17 de Vikings sobre Panthers en la semana 13. El receptor atrapó pases para registrar 219 yardas por aire, dando un respiro a la ofensiva de Minnesota que buscaba establecer ritmo tras 2 años con dudas. Jefferson lideró el plan de juego ofensivo y demostró que su techo fantasy sigue intacto en momentos decisivos.",
-      "fantasy": "Esta actuación confirma a Justin Jefferson como WR1 absoluto en formatos PPR y Estándar para playoffs. Su volumen masivo de targets eleva de forma inmediata las proyecciones de Sam Darnold en ligas de 1 QB y Superflex. Quienes lo tienen en su alineación deben mantenerlo titular fijo sin importar el enfrentamiento en las siguientes semanas de la temporada.",
-      "equipo_impacto": "La explosión de Jefferson abre espacios para el resto del ataque aéreo de Vikings. Eleva la producción del QB Sam Darnold y reduce la presión sobre el juego terrestre, permitiendo a Minnesota mover las cadenas con mayor fluidez en 3.er down.",
-      "accion": "Mantén a Justin Jefferson como tu WR1 titular indiscutible en todos los formatos.",
+      "contexto": "Zach Charbonnet firmó una actuación dominante el lunes por la noche al acumular 111 yardas terrestres y 2 TD en la victoria de Seattle 36-10 sobre Dallas. El corredor aprovechó cada acarreo para castigar a la defensiva rival, mientras la defensiva de Seahawks provocó 3 entregas de balón. Con este desempeño en la semana 13, Charbonnet reafirma su capacidad de cargar con la ofensiva terrestre en momentos clave.",
+      "fantasy": "Charbonnet sube de valor como un RB2 sólido en formatos PPR y estándar para la semana 14. Su volumen en zona de anotación y eficiencia lo convierten en titular obligado en ligas de 10 y 12 equipos. Si tu plantilla busca estabilidad en el backfield para los playoffs, Charbonnet ofrece un techo alto y un piso confiable tras conseguir 2 TD y superar las 100 yardas.",
+      "equipo_impacto": "El backfield de Seattle muestra gran potencia física. Charbonnet le da equilibrio a la ofensiva comandada por Geno Smith, quitándole presión al juego aéreo y manteniendo a la defensiva rival honesta en zona roja.",
+      "accion": "Arranca a Zach Charbonnet como RB2 con confianza en la semana 14.",
       "en": {
-        "titulo": "Justin Jefferson explodes for 219 yards against Panthers",
+        "titulo": "Zach Charbonnet Shines With 111 Yards and 2 TDs",
         "claves": [
-          "Recorded 219 receiving yards in 30-17 win against Panthers.",
-          "Delivered his best performance in 2 years for the Vikings offense.",
-          "Solidifies status as an elite WR1 for fantasy playoffs."
+          "Led the ground game with 111 yards and 2 TDs.",
+          "Seattle crushed Dallas 36-10 on Monday night.",
+          "Solidified his fantasy value for the fantasy stretch run."
         ],
-        "contexto": "Justin Jefferson dominated in the Vikings 30-17 victory over the Panthers in Week 13. The receiver caught passes for 219 yards, providing a huge spark to a Minnesota offense that had struggled to find consistency over the past 2 years. Jefferson led the game plan and proved his fantasy ceiling remains top-tier during crucial moments of the season.",
-        "fantasy": "This performance locks Justin Jefferson as an absolute WR1 in PPR and Standard formats for fantasy playoffs. His massive target volume boosts Sam Darnold's outlook in 1 QB and Superflex leagues. Managers must keep him strictly in starting lineups regardless of matchup down the stretch of the season.",
-        "equipo_impacto": "Jefferson's explosive game creates room for the entire Vikings passing offense. It boosts QB Sam Darnold's output and eases pressure on the ground game, helping Minnesota convert 3rd downs consistently.",
-        "accion": "Keep Justin Jefferson locked into your lineup as an elite WR1 in all formats."
+        "contexto": "Zach Charbonnet put together a dominant performance on Monday night, rushing for 111 yards and 2 TDs in Seattle's 36-10 blowout victory over Dallas. The running back capitalized on his touches against the Cowboys defense while Seattle forced 3 turnovers. With this Week 13 performance, Charbonnet reaffirmed his ability to lead the Seahawks rushing attack in high-stakes games during the late-season push.",
+        "fantasy": "Charbonnet's fantasy stock rises to a firm RB2 in both PPR and standard formats for Week 14. His goal-line usage and efficiency make him a locked-in starter in 10-team and 12-team leagues. If your roster needs backfield stability ahead of the playoffs, Charbonnet delivers a strong ceiling and high floor after scoring 2 TDs and topping 100 yards in a single contest.",
+        "equipo_impacto": "Seattle's backfield shows immense physical power. Charbonnet brings balance to the Seahawks offense, taking pressure off the passing game and keeping opposing defenses honest in red-zone and goal-line situations.",
+        "accion": "Start Zach Charbonnet as a solid RB2 in Week 14."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "MIN",
+      "equipo": "SEA",
       "equipos": [
-        "MIN",
-        "CAR",
-        "SEA"
+        "SEA",
+        "DAL"
       ],
       "jugadores": [
-        "6794",
-        "4943"
+        "9753"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers",
-          "t": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873108",
+          "t": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys"
         },
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873106",
-          "t": "Vikings jump-start their offense behind Justin Jefferson's 219 yards, cruise past the Panthers 30-17"
+          "u": "https://www.espn.com/video/clip/_/id/50719382/seahawks-run-rampant-blow-cowboys-36-10-mnf",
+          "t": "Seahawks run rampant, blow out Cowboys 36-10 on MNF"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261207041901",
-      "fecha": "2026-12-07T04:19:27.589Z",
-      "semana": 13,
-      "titulo": "Keon Coleman fue congelado por indisciplina en Buffalo",
+      "id": "n20261208044001",
+      "fecha": "2026-12-08T04:40:23.743Z",
+      "semana": 14,
+      "titulo": "Isaiah Likely incrementa su valor fantasy tras gran juego",
       "claves": [
-        "Fue dejado inactivo en la derrota 26-24 ante los Patriots.",
-        "El entrenador Joe Brady confirmó decisión por motivos puramente disciplinarios.",
-        "Su valor en ligas de fantasy cae ante la incertidumbre."
+        "Tuvo una destacada actuación atrapando pases ante 49ers.",
+        "Promedia 12.4 pts PPR en las proyecciones de la semana 14.",
+        "Se consolida como opción confiable en la posición de TE."
       ],
-      "contexto": "El receptor Keon Coleman fue enviado a la banca como inactivo en la derrota 26-24 de Bills ante Patriots en la semana 13. El entrenador Joe Brady confirmó que se trató de una medida disciplinaria interna, aunque ni el coach ni el novato explicaron los detalles. Buffalo extrañó su presencia en la zona roja durante la apretada caída frente a New England.",
-      "fantasy": "Coleman pierde valor inmediato en ligas Redraft y formatos PPR de 12 equipos. La falta de minutos en la semana 13 por temas de disciplina genera desconfianza para confiar en él como opción de FLEX en las semanas de definición. Si buscas consistencia para playoffs, es momento de mandarlo a la banca o explorar opciones en la agencia libre de tu liga.",
-      "equipo_impacto": "La ausencia de Coleman redistribuyó los targets en Buffalo entre Khalil Shakir y los alas cerradas, obligando a Josh Allen a forzar acarreos personales en zona de anotación en 4.º down.",
-      "accion": "Envía a Keon Coleman a la banca en todas tus ligas hasta ver su rol recuperado.",
+      "contexto": "Isaiah Likely firmó un gran partido contra San Francisco, demostrando su capacidad para generar jugadas explosivas en el esquema aéreo de Baltimore. El ala cerrada aprovechó las oportunidades por el centro del campo y mostró química constante con su mariscal de campo. Este desempeño eleva el interés sobre su rol dentro del ataque conforme avanzan las semanas decisivas del calendario regular en la NFL.",
+      "fantasy": "Likely sube a la categoría de TE1 de rango medio para la semana 14, respaldado por una proyección de 12.4 pts en formato PPR. En ligas de 12 o más equipos donde la posición de ala cerrada es escasa, su involucramiento en zona roja le otorga un techo atractivo. Es una opción prioritaria en waivers o para alinear directamente si buscas puntos seguros en la posición.",
+      "equipo_impacto": "La presencia de Likely diversifica las opciones de pase en Baltimore, liberando marcas para los receptores abiertos y ofreciendo una válvula de escape confiable en terceras oportunidades dentro de la zona de anotación.",
+      "accion": "Alinea a Isaiah Likely como TE1 en tus ligas PPR para la semana 14.",
       "en": {
-        "titulo": "Keon Coleman benched for disciplinary reasons in Buffalo",
+        "titulo": "Isaiah Likely Boosts Fantasy Value After Big Game",
         "claves": [
-          "Made inactive during the 26-24 loss against the Patriots.",
-          "Head coach Joe Brady confirmed the move was purely disciplinary.",
-          "His fantasy value drops significantly due to role uncertainty."
+          "Posted a strong receiving performance against the 49ers.",
+          "Projected for 12.4 PPR pts in Week 14.",
+          "Establishes himself as a reliable option at TE."
         ],
-        "contexto": "Wide receiver Keon Coleman was made inactive in the Bills 26-24 loss to the Patriots in Week 13. Head coach Joe Brady confirmed it was an internal disciplinary decision, though neither the coach nor the receiver elaborated further. Buffalo missed his red-zone presence during the tight defeat against New England.",
-        "fantasy": "Coleman suffers immediate value loss in Redraft and 12-team PPR formats. Missing Week 13 snaps due to disciplinary issues creates major trust concerns for starting him as a FLEX option in fantasy playoffs. Managers should bench him or search the waiver wire for safer weekly targets.",
-        "equipo_impacto": "Coleman's absence redistributed targets in Buffalo toward Khalil Shakir and the tight ends, forcing Josh Allen into more goal-line carries on 4th down.",
-        "accion": "Bench Keon Coleman in all fantasy leagues until his role is re-established."
-      },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "BUF",
-      "equipos": [
-        "BUF",
-        "NE"
-      ],
-      "jugadores": [
-        "11637",
-        "4984"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose",
-          "t": "Bills WR Keon Coleman inactive for loss to Patriots for 'disciplinary' reason"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261207041902",
-      "fecha": "2026-12-07T04:19:27.589Z",
-      "semana": 13,
-      "titulo": "Rico Dowdle sufre conmoción y queda fuera en Pittsburgh",
-      "claves": [
-        "Abandonó el juego de semana 13 por un fuerte casco a casco.",
-        "El corredor fue descartado de inmediato tras entrar al protocolo.",
-        "El estatus oficial confirma que está completamente OUT en fantasy."
-      ],
-      "contexto": "El corredor Rico Dowdle sufrió una conmoción cerebral en el 1.er cuarto del partido de la semana 13 tras recibir un violento impacto del defensivo Jalen Pitre. Dowdle abandonó el campo y los médicos lo descartaron por completo para el resto del juego. Con esta conmoción, el corredor entra inmediatamente en el protocolo de la liga y se mantendrá fuera de las canchas.",
-      "fantasy": "Al estar en la lista oficial de descartados OUT, bajo ninguna circunstancia debes alinear a Rico Dowdle en tu equipo esta semana ni en la siguiente hasta que reciba el alta médica. Su baja abre una ventana de reclamo en waivers para sus respaldos en el backfield de Steelers en ligas profundas de 12 o 14 equipos.",
-      "equipo_impacto": "La lesión de Dowdle cambia la rotación terrestre en Pittsburgh, obligando al coordinador ofensivo a cargar más toques en el backfield secundario y depender del pase en jugadas de 3.er down.",
-      "accion": "Saca a Rico Dowdle de tu alineación titular y colócalo en el espacio de lesionados.",
-      "en": {
-        "titulo": "Rico Dowdle ruled out with concussion in Pittsburgh",
-        "claves": [
-          "Left Week 13 game early following a hard hit to the head.",
-          "Ruled out immediately after entering the league concussion protocol.",
-          "Official status confirms he is OUT for fantasy lineups."
-        ],
-        "contexto": "Running back Rico Dowdle suffered a concussion in the 1st quarter of Week 13 after taking a hard hit from defensive back Jalen Pitre. Dowdle left the field and medical staff ruled him out for the remainder of the contest. He enters the league's protocol and is set to miss upcoming action.",
-        "fantasy": "As an officially OUT player, you must not start Rico Dowdle in any fantasy format until he clears protocol. His absence opens up waiver wire target opportunities for backup running backs in Pittsburgh's backfield across 12-team and 14-team leagues.",
-        "equipo_impacto": "Dowdle's injury shifts Pittsburgh's backfield touches, forcing the offensive coordinator to rely more on backup tailbacks and pass concepts on 3rd down.",
-        "accion": "Move Rico Dowdle out of your starting lineup and into your IR spot immediately."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "PIT",
-      "equipos": [
-        "PIT",
-        "HOU"
-      ],
-      "jugadores": [
-        "7021"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
-          "t": "Steelers RB Rico Dowdle ruled out with concussion vs. Texans"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261207041903",
-      "fecha": "2026-12-07T04:19:27.589Z",
-      "semana": 13,
-      "titulo": "Watson y Golden superan las 1,000 yardas en Green Bay",
-      "claves": [
-        "Ambos receptores alcanzaron las 1,000 yardas acumuladas en la temporada.",
-        "Es el 1.er par de receptores de Packers en lograrlo desde 2014.",
-        "Mantienen un valor elevado para los playoffs de fantasy."
-      ],
-      "contexto": "Christian Watson y Matthew Golden hicieron historia en Green Bay al cruzar la marca de 1,000 yardas en la temporada durante la victoria en la semana 13. Packers no contaba con 2 receptores superando las 1,000 yardas en el mismo año desde Jordy Nelson y Randall Cobb en 2014. Su rendimiento apuntala una de las ofensivas más explosivas por aire de la liga.",
-      "fantasy": "Watson se consolida como titular de WR2 en ligas PPR y Estándar. En el caso de Golden, aunque aparece con estatus Questionable por lesión de tobillo en la lista oficial de la semana 13, su producción acumulada demuestra un techo fantasy de WR3/FLEX si logra ser autorizado para jugar. Monitorea su reporte médico antes del inicio del juego.",
-      "equipo_impacto": "El éxito de Watson y Golden diversifica las lecturas del QB Jordan Love, repartiendo el objetivo aéreo y reduciendo la presión en las coberturas sobre la zona profunda de las defensas rivales.",
-      "accion": "Mantén a Christian Watson como titular y sigue de cerca el reporte de tobillo de Matthew Golden.",
-      "en": {
-        "titulo": "Watson and Golden pass 1,000 yards in Green Bay",
-        "claves": [
-          "Both receivers surpassed 1,000 total receiving yards this season.",
-          "First Packers receiving duo to accomplish the milestone since 2014.",
-          "Maintain solid fantasy value heading into the postseason run."
-        ],
-        "contexto": "Christian Watson and Matthew Golden made history for Green Bay by reaching 1,000 yards on the season during their Week 13 victory. The Packers had not featured 2 receivers over 1,000 yards in the same campaign since Jordy Nelson and Randall Cobb in 2014. Their production powers one of the league's most explosive passing attacks.",
-        "fantasy": "Watson locks in as a reliable WR2 in PPR and Standard leagues. Regarding Golden, despite holding a Questionable status with an ankle issue on the Week 13 injury report, his 1,000-yard volume highlights a WR3/FLEX ceiling if active. Fantasy managers must check inactive lists closely before kickoff.",
-        "equipo_impacto": "The dual success of Watson and Golden expands options for QB Jordan Love, stretching opposing secondary coverages and opening up deep vertical routes.",
-        "accion": "Start Christian Watson with confidence and monitor Matthew Golden's ankle injury updates."
+        "contexto": "Isaiah Likely put together a strong game against San Francisco, demonstrating his ability to generate explosive plays in Baltimore's passing attack. The tight end maximized his targets across the middle of the field and showed clear chemistry with his quarterback. This performance raises significant interest in his role as the NFL regular season enters its most critical weeks.",
+        "fantasy": "Likely rises to mid-tier TE1 status for Week 14, backed by a projection of 12.4 PPR pts. In 12-team leagues where tight end depth is thin, his red-zone involvement provides an enticing ceiling. He serves as a top waiver target or plug-and-play starter if you need high-upside production at the position right now.",
+        "equipo_impacto": "Likely's presence diversifies Baltimore's passing options, drawing coverage away from wide receivers while giving the offense a dependable safety valve on crucial third downs and inside the red zone.",
+        "accion": "Start Isaiah Likely as a TE1 in PPR leagues for Week 14."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "GB",
+      "equipo": "BAL",
       "equipos": [
-        "GB",
-        "NO"
+        "BAL",
+        "SF",
+        "NYG"
       ],
       "jugadores": [
-        "8167",
-        "12501",
-        "6804"
+        "8131"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
-          "t": "Packers' Watson, Golden hit 1,000 yards on Love's big passes"
+          "u": "https://www.espn.com/video/clip/_/id/50715748/what-does-isaiah-likely-nice-game-vs-49ers-mean-fantasy-status",
+          "t": "What does Isaiah Likely's nice game vs. the 49ers mean for his fantasy status?"
         }
       ],
       "menciona": []
@@ -218,12 +124,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9493",
-      "estatus": "Fuera"
-    },
-    {
       "id": "9221",
       "estatus": "Duda"
+    },
+    {
+      "id": "9493",
+      "estatus": "Fuera"
     },
     {
       "id": "11566",
@@ -246,6 +152,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "11560",
+      "estatus": "Duda"
+    },
+    {
       "id": "11559",
       "estatus": "Fuera"
     },
@@ -266,14 +176,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11560",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8112",
-      "estatus": "Duda"
-    },
-    {
       "id": "2133",
       "estatus": "Fuera"
     },
@@ -290,20 +192,24 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12501",
-      "estatus": "Duda"
-    },
-    {
       "id": "12517",
       "estatus": "Fuera"
     },
     {
-      "id": "6904",
-      "estatus": "Fuera"
+      "id": "12501",
+      "estatus": "Duda"
     },
     {
       "id": "421",
       "estatus": "Duda"
+    },
+    {
+      "id": "8112",
+      "estatus": "Duda"
+    },
+    {
+      "id": "6904",
+      "estatus": "Fuera"
     },
     {
       "id": "8126",
@@ -330,10 +236,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "7571",
-      "estatus": "Duda"
-    },
-    {
       "id": "11637",
       "estatus": "Fuera"
     },
@@ -342,16 +244,20 @@
       "estatus": "Fuera"
     },
     {
+      "id": "12512",
+      "estatus": "Duda"
+    },
+    {
       "id": "8119",
       "estatus": "Fuera"
     },
     {
-      "id": "12536",
-      "estatus": "Fuera"
+      "id": "12495",
+      "estatus": "Duda"
     },
     {
-      "id": "12512",
-      "estatus": "Duda"
+      "id": "12536",
+      "estatus": "Fuera"
     },
     {
       "id": "12711",
@@ -367,65 +273,64 @@
     }
   ],
   "agregados": [
-    "11435",
-    "6130",
     "12492",
     "11729",
-    "4039",
+    "11435",
     "12524",
+    "CLE",
     "11603",
+    "13421",
+    "8205",
+    "2505",
     "1479",
     "11834",
-    "2747",
-    "13421",
-    "6783",
-    "6650",
-    "8121",
-    "10226",
-    "DET",
-    "8205",
-    "13545",
-    "11557",
-    "9756",
-    "2505",
-    "9506",
-    "7812",
-    "8135",
-    "13322"
+    "4039",
+    "11579",
+    "13269",
+    "12489",
+    "6130",
+    "CHI",
+    "6083",
+    "LV",
+    "1166",
+    "8111",
+    "11563",
+    "2307",
+    "9482"
   ],
   "soltados": [
-    "13286",
-    "12540",
     "13322",
-    "9480",
-    "11637",
-    "9506",
-    "9482",
-    "8121",
     "10219",
-    "11610",
-    "4035",
-    "12545",
-    "7567",
-    "11566",
-    "11783",
-    "WAS",
-    "4017",
-    "13285",
-    "5012",
+    "13286",
+    "9506",
+    "12540",
     "6130",
-    "6083",
+    "13285",
+    "WAS",
+    "11566",
     "12718",
-    "10218",
+    "11557",
+    "1433",
+    "13281",
+    "11783",
+    "7021",
+    "4035",
+    "9502",
+    "8121",
     "11435",
-    "5045"
+    "5045",
+    "13394",
+    "13337",
+    "11637",
+    "4943",
+    "4993"
   ],
   "duelo": {
-    "a": "CeeDee Lamb",
-    "b": "Ja'Marr Chase",
-    "veredicto": "Arranca a CeeDee Lamb sobre Ja'Marr Chase en semana 13. Lamb proyecta 18.7 pts frente a los 18.4 pts de Chase. Con Tee Higgins fuera, Chase enfrentará coberturas dobles más asfixiantes, dándole mayor consistencia a Lamb."
+    "a": "Kenneth Walker III",
+    "b": "Bijan Robinson",
+    "veredicto": "Arranca a Kenneth Walker III (23.1 pts proyectados) sobre Bijan Robinson (19.2 pts). Walker mantiene un volumen terrestre dominante en Seattle y proyecta mayor techo ofensivo para la semana 14."
   },
-  "dueloFecha": "2026-12-06T17:01:16.073Z",
+  "dueloFecha": "2026-12-08T04:40:23.743Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
