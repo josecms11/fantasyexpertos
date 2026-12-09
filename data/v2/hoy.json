@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-09T01:46:28.428Z",
-  "ultimaIA": "2026-12-09T01:46:28.428Z",
+  "actualizado": "2026-12-09T13:44:22.267Z",
+  "ultimaIA": "2026-12-09T13:44:22.267Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,101 +14,93 @@
   ],
   "noticias": [
     {
-      "id": "n20261209014600",
-      "fecha": "2026-12-09T01:46:28.428Z",
+      "id": "n20261209134400",
+      "fecha": "2026-12-09T13:44:22.267Z",
       "semana": 14,
-      "titulo": "Joe Mixon firma con Seahawks en escuadra de prácticas",
+      "titulo": "Pat Bryant toma fuerza en ofensiva de Denver",
       "claves": [
-        "Joe Mixon llega a la escuadra de prácticas de Seattle.",
-        "No juega en la NFL desde 2024 por lesión en pie.",
-        "Jadarian Price está fuera por toda la temporada 2026."
+        "Denver involucra a jóvenes como Pat Bryant, Jonah Coleman y RJ Harvey.",
+        "Pat Bryant surge como opción tras ser de los más añadidos.",
+        "Denver busca amarrar la posición 1 de siembra en la AFC."
       ],
-      "contexto": "Seattle reforzó la profundidad de su backfield al firmar al veterano Joe Mixon en su escuadra de prácticas el martes. El movimiento ocurre tras confirmarse que Jadarian Price se perderá el resto de la temporada. Mixon no juega en la NFL desde 2024 debido a un problema degenerativo en el pie, por lo que llega únicamente como respaldo emergente detrás de Kenneth Walker III y Zach Charbonnet rumbo a la semana 14.",
-      "fantasy": "Por ahora, Joe Mixon no debe ocupar un lugar en plantillas de ligas estándar de 10 o 12 equipos. Solo en formatos muy profundos o dinastía vale la pena monitorear su situación física. La noticia consolida a Kenneth Walker III, proyectado con 23.1 pts en semana 14, y a Zach Charbonnet como los amos absolutos de los toques terrestres para los playoffs de fantasy sin competencia inmediata.",
-      "equipo_impacto": "La ofensiva de Seattle no cambiará su plan primario en semana 14. Kenneth Walker III y Zach Charbonnet seguirán recibiendo toda la carga relevante de acarreos y recepciones, mientras Mixon sólo ofrece profundidad en caso de emergencia.",
-      "accion": "Mantén a Joe Mixon fuera de tu alineación y confía plenamente en Kenneth Walker III esta semana 14.",
+      "contexto": "ESPN reporta que Denver planea apoyarse fuertemente en su talento joven, destacando al receptor de 2.° año Pat Bryant, al novato Jonah Coleman y a RJ Harvey. Con los Broncos peleando por la cima de la AFC, el cuerpo técnico busca dinamizar su ataque dándole más toques a estas piezas emergentes en la recta final de la temporada regular, abriendo nuevas oportunidades tácticas.",
+      "fantasy": "Bryant figura entre los jugadores más reclamados en waivers esta semana. En ligas profundas de 12 o 14 equipos y formatos PPR, Bryant gana valor como una opción viable de banca o flex especulativo para semanas de playoffs. Coleman y Harvey también merecen monitoreo si el volumen terrestre se reparte, pero el mayor impacto inmediato se concentra en el juego aéreo con Bryant.",
+      "equipo_impacto": "La ofensiva de Denver busca variantes complementarias para diversificar su esquema. La mayor participación de Bryant, Coleman y Harvey descarga presión sobre los titulares habituales y abre alternativas atractivas en zona roja para los Broncos.",
+      "accion": "Reclama a Pat Bryant en waivers si buscas profundidad en la posición de receptor.",
       "en": {
-        "titulo": "Joe Mixon signs to Seahawks practice squad",
+        "titulo": "Pat Bryant gains traction in Denver's offense",
         "claves": [
-          "Joe Mixon joins Seattle Seahawks practice squad.",
-          "Has not played in NFL since 2024 due to foot.",
-          "Jadarian Price is out for the season."
+          "Denver leans on young playmakers Pat Bryant, Jonah Coleman, RJ Harvey.",
+          "Pat Bryant emerges as one of fantasy's most added players.",
+          "Broncos push for the AFC seed 1 down the stretch."
         ],
-        "contexto": "Seattle reinforced its backfield depth by signing veteran running back Joe Mixon to their practice squad on Tuesday. The roster move comes after Jadarian Price was ruled out for the remainder of the season. Mixon has not played in the NFL since 2024 due to a degenerative foot issue, arriving primarily as emergency insurance behind Kenneth Walker III and Zach Charbonnet ahead of week 14.",
-        "fantasy": "For now, Joe Mixon should remain on waivers in standard 10-team and 12-team leagues. Only managers in deep leagues or dynasty formats should monitor his potential activation. This signing solidifies Kenneth Walker III, projected for 23.1 pts in week 14, alongside Zach Charbonnet as the undisputed leaders of Seattle's backfield touch distribution entering the fantasy playoffs.",
-        "equipo_impacto": "Seattle's offensive game plan remains untouched for week 14. Kenneth Walker III and Zach Charbonnet will dominate rushing and receiving volume, while Mixon serves as emergency insurance on the practice squad.",
-        "accion": "Leave Joe Mixon on waivers and confidently start Kenneth Walker III in week 14."
+        "contexto": "ESPN reports that Denver plans to lean into young playmakers like 2nd-year receiver Pat Bryant, rookie Jonah Coleman, and RJ Harvey. With the Broncos actively competing for the AFC top seed, the coaching staff intends to inject speed and versatility into their offense by giving these young contributors expanded opportunities over the final stretch of the regular season.",
+        "fantasy": "Bryant is currently among the most added players off waivers across fantasy leagues. In 12-team or 14-team PPR formats, he becomes a viable bench stash with upside as a deep flex option. While Coleman and Harvey are worth monitoring in backfields, Bryant offers the most immediate upside as Denver looks to expand his target share in the passing game.",
+        "equipo_impacto": "Denver aims to add diverse weapons to sustain drives down the stretch. Giving Bryant, Coleman, and Harvey increased touches creates mismatches and helps open up high-percentage scoring chances for the entire offense.",
+        "accion": "Add Pat Bryant off waivers if you need wide receiver depth."
       },
       "etiqueta": "WAIVER",
-      "impacto": "NEUTRO",
-      "equipo": "SEA",
+      "impacto": "SUBE",
+      "equipo": "DEN",
       "equipos": [
-        "SEA",
-        "KC"
+        "DEN"
       ],
       "jugadores": [
-        "4018",
-        "8151",
-        "9753",
-        "13286"
+        "12492",
+        "13345",
+        "12489"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
-          "t": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth"
-        },
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report/",
-          "t": "\n                        Seahawks sign Joe Mixon to practice squad amid need for running back help, per report\n                    "
+          "u": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+          "t": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261209014601",
-      "fecha": "2026-12-09T01:46:28.428Z",
+      "id": "n20261209134401",
+      "fecha": "2026-12-09T13:44:22.267Z",
       "semana": 14,
-      "titulo": "Andrew Van Ginkel fuera el resto del año",
+      "titulo": "Rome Odunze explota con 2 TD en Chicago",
       "claves": [
-        "Andrew Van Ginkel requiere cirugía de hombro y queda fuera.",
-        "Baja sensible para la defensiva de Minnesota en semana 14.",
-        "Impacto directo en ligas con formato IDP."
+        "Odunze anotó 2 TD por 2.° juego consecutivo en semana 13.",
+        "Chicago venció 27-9 a Jacksonville impulsado por su receptor estelar.",
+        "Odunze se consolida como arma primaria en zona roja para fantasy."
       ],
-      "contexto": "El apoyador de Minnesota Vikings, Andrew Van Ginkel, quedó fuera por el resto de la temporada regular tras confirmarse que necesitará una cirugía de hombro. La baja de Van Ginkel representa un golpe severo a la defensiva de Minnesota en la semana 14, ya que el equipo pierde a uno de sus principales especialistas en capturar al mariscal de campo justo antes del inicio de los playoffs de fantasy football.",
-      "fantasy": "En ligas con formato IDP, debes cortar a Andrew Van Ginkel de inmediato para liberar tu espacio en la banca. En ligas tradicionales, la unidad Vikings D/ST sigue proyectada con 8.3 pts en la semana 14, pero pierde potencial de generar capturas de quarterback y balones sueltos forzados. Puedes mantener a Minnesota D/ST como titular de piso sólido, aunque su techo de puntuación fantasy disminuye sensiblemente.",
-      "equipo_impacto": "Minnesota deberá recurrir a sus apoyadores suplentes para generar presión exterior sobre los mariscales contrarios, lo que puede sobrecargar de jugadas a la defensiva secundaria y abrir más ventanas de pase a las ofensivas rivales.",
-      "accion": "Corta de inmediato a Andrew Van Ginkel en formatos IDP y busca opciones en waivers para semana 14.",
+      "contexto": "Rome Odunze reafirmó su gran momento ofensivo al conseguir 2 anotaciones en la victoria de Bears 27-9 sobre Jaguars en la semana 13. Este desempeño marcó su 2.° encuentro consecutivo anotando por partida doble, demostrando una conexión impecable en los momentos cruciales del partido. Su consistencia y capacidad de desmarque en espacio reducido han transformado la productividad aérea de Chicago en las últimas semanas.",
+      "fantasy": "Odunze pasa de ser un WR2 seguro a un WR1 con techo altísimo en formatos PPR, estándar y dinastía para la semana 14. Anotar 4 TD en sus últimos 2 juegos ratifica su rol como el objetivo predilecto dentro de la yarda 20. Aunque Caleb Williams arrastra una molestia de dedo (Questionable), el volumen y la eficiencia de Odunze obligan a alinearlo sin dudar.",
+      "equipo_impacto": "El surgimiento dominante de Odunze simplifica la vida a la ofensiva de Bears. Su fiabilidad en zona de anotación obliga a las defensivas rivales a duplicar coberturas, abriendo carriles y espacios limpios para todo el ataque aéreo de Chicago.",
+      "accion": "Alinea a Rome Odunze como titular indiscutible en todas tus alineaciones.",
       "en": {
-        "titulo": "Andrew Van Ginkel out for season with injury",
+        "titulo": "Rome Odunze explodes with back-to-back 2-touchdown games",
         "claves": [
-          "Andrew Van Ginkel needs shoulder surgery and is out.",
-          "Massive blow for Minnesota defense heading into week 14.",
-          "Direct fantasy impact across all IDP leagues."
+          "Odunze caught 2 touchdowns for 2nd straight game in week 13.",
+          "Chicago dominated Jacksonville 27-9 behind Odunze's offensive surge.",
+          "Odunze cements high-end fantasy value as primary red zone threat."
         ],
-        "contexto": "Minnesota Vikings linebacker Andrew Van Ginkel will miss the remainder of the season due to a shoulder injury requiring surgery. Van Ginkel's absence delivers a severe blow to Minnesota's defense ahead of week 14, as the team loses a key playmaker and pass rusher right as fantasy football managers prepare for the postseason.",
-        "fantasy": "In IDP leagues, fantasy managers must drop Andrew Van Ginkel immediately to free up roster space. For team defense formats, Vikings D/ST remains projected for 8.3 pts in week 14, but their upside for sacks and turnovers drops significantly. Minnesota D/ST can still be started for a decent floor, but temper expectations regarding high-end fantasy production.",
-        "equipo_impacto": "Minnesota must now lean on backup linebackers to generate edge pressure on quarterbacks, which could place extra strain on the defensive secondary and yield more opportunities for opposing offenses.",
-        "accion": "Drop Andrew Van Ginkel immediately in IDP leagues and find replacements on waivers for week 14."
+        "contexto": "Rome Odunze delivered another standout performance, hauling in 2 touchdowns in the Bears' 27-9 win over the Jaguars in week 13. This marks the 2nd consecutive contest where Odunze found the end zone twice, proving his elite chemistry in critical situations. His refined route running and dominance in tight windows have powered Chicago's passing attack during this pivotal late-season stretch.",
+        "fantasy": "Odunze firmly solidifies high-end WR1 upside across all PPR and standard formats for week 14. Producing 4 touchdowns across his last 2 outings confirms his status as Chicago's go-to end-zone target. Even with Caleb Williams listed as Questionable due to a finger injury, Odunze's commanding red-zone presence and red-hot momentum make him an absolute must-start heading into fantasy playoffs.",
+        "equipo_impacto": "Odunze's emergence transforms Chicago's red-zone efficiency. His contested-catch dominance forces opposing secondaries into double coverage, effectively stretching the field and easing pressure across the Bears' entire offensive unit.",
+        "accion": "Start Rome Odunze as an undeniable fantasy starter in all formats."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "MIN",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "CHI",
       "equipos": [
-        "MIN"
+        "CHI",
+        "JAX"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "11620",
+        "11560"
+      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50723423/who-steps-vikings-andrew-van-ginkel-absence",
-          "t": "Who steps up for the Vikings in Andrew Van Ginkel's absence?"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
-          "t": "Vikings LB Andrew Van Ginkel (shoulder) out for season"
+          "u": "https://www.espn.com/espn/story/_/id/50729575/africans-nfl-rome-odunze-boye-mafe-week-13",
+          "t": "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13"
         }
       ],
       "menciona": []
@@ -132,15 +124,11 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6801",
-      "estatus": "Fuera"
-    },
-    {
       "id": "9493",
       "estatus": "Fuera"
     },
     {
-      "id": "11566",
+      "id": "4017",
       "estatus": "Fuera"
     },
     {
@@ -148,28 +136,12 @@
       "estatus": "Duda"
     },
     {
-      "id": "4017",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9487",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "12490",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "11604",
+      "id": "11559",
       "estatus": "Fuera"
     },
     {
       "id": "11560",
       "estatus": "Duda"
-    },
-    {
-      "id": "11559",
-      "estatus": "Fuera"
     },
     {
       "id": "10232",
@@ -180,12 +152,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "5872",
-      "estatus": "Fuera"
+      "id": "11604",
+      "estatus": "Duda"
     },
     {
-      "id": "12481",
-      "estatus": "Fuera"
+      "id": "11566",
+      "estatus": "Duda"
     },
     {
       "id": "2133",
@@ -200,19 +172,11 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9480",
-      "estatus": "Fuera"
-    },
-    {
       "id": "12517",
       "estatus": "Fuera"
     },
     {
-      "id": "12501",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8112",
+      "id": "6801",
       "estatus": "Duda"
     },
     {
@@ -224,11 +188,11 @@
       "estatus": "Fuera"
     },
     {
-      "id": "8126",
-      "estatus": "Fuera"
+      "id": "9487",
+      "estatus": "Duda"
     },
     {
-      "id": "5022",
+      "id": "8126",
       "estatus": "Fuera"
     },
     {
@@ -240,30 +204,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "4227",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "11637",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9504",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8148",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8119",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "12512",
-      "estatus": "Duda"
-    },
-    {
       "id": "12536",
       "estatus": "Fuera"
     },
@@ -272,7 +212,59 @@
       "estatus": "Fuera"
     },
     {
-      "id": "7021",
+      "id": "12490",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5854",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "5872",
+      "estatus": "Duda"
+    },
+    {
+      "id": "12495",
+      "estatus": "Duda"
+    },
+    {
+      "id": "8150",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5022",
+      "estatus": "Duda"
+    },
+    {
+      "id": "7083",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "8110",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "9480",
+      "estatus": "Duda"
+    },
+    {
+      "id": "13276",
+      "estatus": "Duda"
+    },
+    {
+      "id": "13287",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "9486",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "8154",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "4454",
       "estatus": "Fuera"
     }
   ],
@@ -281,27 +273,27 @@
     "12492",
     "CLE",
     "12524",
-    "6083",
     "11579",
+    "6083",
     "2505",
     "11435",
     "13269",
     "8205",
     "LV",
-    "11603",
-    "CHI",
     "13421",
-    "SEA",
-    "11834",
     "JAX",
-    "2020",
-    "1264",
-    "9228",
-    "9482",
-    "9480",
-    "5995",
+    "SEA",
     "12520",
-    "1479"
+    "2020",
+    "CHI",
+    "9480",
+    "11834",
+    "11603",
+    "1264",
+    "9482",
+    "9228",
+    "12718",
+    "13296"
   ],
   "soltados": [
     "10219",
@@ -313,22 +305,22 @@
     "12540",
     "13286",
     "13285",
-    "11533",
-    "4943",
     "11783",
     "TB",
-    "4039",
-    "11557",
-    "11566",
+    "11533",
     "13281",
+    "4943",
+    "4039",
     "4035",
+    "11557",
     "13394",
-    "9502",
     "8121",
-    "12718",
+    "11566",
+    "9502",
     "DET",
     "HOU",
-    "12545"
+    "7553",
+    "13337"
   ],
   "duelo": {
     "a": "Kenneth Walker III",
