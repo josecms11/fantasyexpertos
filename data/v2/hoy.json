@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-09T13:44:22.267Z",
-  "ultimaIA": "2026-12-09T13:44:22.267Z",
+  "actualizado": "2026-12-10T04:41:32.120Z",
+  "ultimaIA": "2026-12-10T04:41:32.120Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,93 +14,241 @@
   ],
   "noticias": [
     {
-      "id": "n20261209134400",
-      "fecha": "2026-12-09T13:44:22.267Z",
+      "id": "x20261210044100",
+      "fecha": "2026-12-10T04:41:32.120Z",
       "semana": 14,
-      "titulo": "Pat Bryant toma fuerza en ofensiva de Denver",
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Drake London y Kyle Pitts en riesgo semana 14",
       "claves": [
-        "Denver involucra a jóvenes como Pat Bryant, Jonah Coleman y RJ Harvey.",
-        "Pat Bryant surge como opción tras ser de los más añadidos.",
-        "Denver busca amarrar la posición 1 de siembra en la AFC."
+        "Drake London y Kyle Pitts peligran sin equipo completo."
       ],
-      "contexto": "ESPN reporta que Denver planea apoyarse fuertemente en su talento joven, destacando al receptor de 2.° año Pat Bryant, al novato Jonah Coleman y a RJ Harvey. Con los Broncos peleando por la cima de la AFC, el cuerpo técnico busca dinamizar su ataque dándole más toques a estas piezas emergentes en la recta final de la temporada regular, abriendo nuevas oportunidades tácticas.",
-      "fantasy": "Bryant figura entre los jugadores más reclamados en waivers esta semana. En ligas profundas de 12 o 14 equipos y formatos PPR, Bryant gana valor como una opción viable de banca o flex especulativo para semanas de playoffs. Coleman y Harvey también merecen monitoreo si el volumen terrestre se reparte, pero el mayor impacto inmediato se concentra en el juego aéreo con Bryant.",
-      "equipo_impacto": "La ofensiva de Denver busca variantes complementarias para diversificar su esquema. La mayor participación de Bryant, Coleman y Harvey descarga presión sobre los titulares habituales y abre alternativas atractivas en zona roja para los Broncos.",
-      "accion": "Reclama a Pat Bryant en waivers si buscas profundidad en la posición de receptor.",
       "en": {
-        "titulo": "Pat Bryant gains traction in Denver's offense",
+        "titulo": "Drake London and Kyle Pitts in week 14 danger",
         "claves": [
-          "Denver leans on young playmakers Pat Bryant, Jonah Coleman, RJ Harvey.",
-          "Pat Bryant emerges as one of fantasy's most added players.",
-          "Broncos push for the AFC seed 1 down the stretch."
+          "London and Pitts face major risks without full squad.",
+          "Dalton and Falcons struggle with offensive limitations.",
+          "Target quality declines right before fantasy playoffs."
         ],
-        "contexto": "ESPN reports that Denver plans to lean into young playmakers like 2nd-year receiver Pat Bryant, rookie Jonah Coleman, and RJ Harvey. With the Broncos actively competing for the AFC top seed, the coaching staff intends to inject speed and versatility into their offense by giving these young contributors expanded opportunities over the final stretch of the regular season.",
-        "fantasy": "Bryant is currently among the most added players off waivers across fantasy leagues. In 12-team or 14-team PPR formats, he becomes a viable bench stash with upside as a deep flex option. While Coleman and Harvey are worth monitoring in backfields, Bryant offers the most immediate upside as Denver looks to expand his target share in the passing game.",
-        "equipo_impacto": "Denver aims to add diverse weapons to sustain drives down the stretch. Giving Bryant, Coleman, and Harvey increased touches creates mismatches and helps open up high-percentage scoring chances for the entire offense.",
-        "accion": "Add Pat Bryant off waivers if you need wide receiver depth."
+        "contexto": "The Falcons will not have a complete squad in week 14, putting Drake London and Kyle Pitts in a tough spot with Andy Dalton under center. Offensive absences hurt Atlanta's scoring rhythm and red zone trips. In a decisive pre-playoff week, overall instability lowers the receiving floor for both top targets.",
+        "fantasy": "In 10 and 12-team leagues, Drake London and Kyle Pitts lose upside. London drops to a volatile WR3 or risky Flex in PPR, while Pitts lingers as a low-end TE1. If you roster safer options in healthier offenses, this is the time to consider benching them.",
+        "equipo_impacto": "Atlanta's offense loses collective rhythm, forcing Dalton into contested reads and relying heavily on short dump-offs with minimal explosive potential.",
+        "accion": "Bench Kyle Pitts and treat Drake London as a risky Flex play this week."
       },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "DEN",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "ATL",
       "equipos": [
-        "DEN"
+        "ATL"
       ],
       "jugadores": [
-        "12492",
-        "13345",
-        "12489"
+        "8112",
+        "7553",
+        "829"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261210044101",
+      "fecha": "2026-12-10T04:41:32.120Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Nico Collins sin Montgomery: panorama para semana 14",
+      "claves": [
+        "Ausencia de Montgomery altera el plan ofensivo inmediato."
+      ],
+      "en": {
+        "titulo": "Nico Collins without Montgomery: week 14 outlook",
+        "claves": [
+          "Montgomery absence reshapes the immediate game script.",
+          "Nico Collins gains projected target volume through the air.",
+          "Collins offers high-end fantasy value heading into playoffs."
+        ],
+        "contexto": "Week 14 updates highlight roster challenges, with Nico Collins playing without Montgomery available. Missing Montgomery alters offensive balance and forces the coaching staff to lean heavily into the passing attack. Collins steps into an undisputed primary role across intermediate routes and crucial third downs ahead of the fantasy playoffs.",
+        "fantasy": "Nico Collins sees an uptick in target share across PPR and Half-PPR formats in 10 and 12-team leagues. Without Montgomery, the offense turns pass-heavy by necessity. This guarantees Collins a steady floor of 8 or more targets, solidifying his status as a must-start WR1/WR2 option.",
+        "equipo_impacto": "Losing Montgomery limits rushing variety, directing offensive progression almost exclusively through Collins during critical fourth-quarter and red-zone drives.",
+        "accion": "Start Nico Collins as a high-volume WR in all fantasy playoff-clinching matchups."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "HOU",
+      "equipos": [
+        "HOU"
+      ],
+      "jugadores": [
+        "7569"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261210044102",
+      "fecha": "2026-12-10T04:41:32.120Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Jahmyr Gibbs descansará y catapulta a Amon-Ra",
+      "claves": [
+        "Jahmyr Gibbs será guardado contra los Tennessee Titans."
+      ],
+      "en": {
+        "titulo": "Jahmyr Gibbs rested, Amon-Ra and Goff rise",
+        "claves": [
+          "Jahmyr Gibbs will be rested against Tennessee.",
+          "Amon-Ra St. Brown and Jared Goff shoulder passing volume.",
+          "Detroit alters game plan right before fantasy playoffs."
+        ],
+        "contexto": "Detroit intends to rest Jahmyr Gibbs for their week 14 matchup against Tennessee. Holding out the dynamic running back immediately shifts the offensive blueprint right before the fantasy playoffs. Without Gibbs on the field, Dan Campbell and his staff will lean on Jared Goff's arm and Amon-Ra St. Brown's reliable hands.",
+        "fantasy": "Jahmyr Gibbs must be moved to fantasy benches if held out. Meanwhile, Amon-Ra St. Brown vaults to elite WR1 territory across PPR leagues with double-digit target expectations. Jared Goff gains streamable QB1 appeal in 12-team leagues due to increased passing volume near the goal line.",
+        "equipo_impacto": "Missing Gibbs removes explosive checkdowns and perimeter runs, forcing Goff into intermediate rhythm throws catered heavily to St. Brown.",
+        "accion": "Bench Jahmyr Gibbs immediately while starting Amon-Ra St. Brown and Jared Goff."
+      },
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "DET",
+      "equipos": [
+        "DET",
+        "TEN"
+      ],
+      "jugadores": [
+        "9221",
+        "7547",
+        "3163"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261210044103",
+      "fecha": "2026-12-10T04:41:32.120Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Tee Higgins regresa en semana 14 decisiva",
+      "claves": [
+        "Semana 14 define boletos rumbo a fantasy playoffs."
+      ],
+      "en": {
+        "titulo": "Tee Higgins returns for decisive week 14",
+        "claves": [
+          "Week 14 marks final push for fantasy playoffs.",
+          "Tee Higgins returns as Bengals visit the Chiefs.",
+          "Crucial games include Vikings-Patriots and Rams-49ers."
+        ],
+        "contexto": "Decisive week 14 has arrived, marking the final chance to qualify for fantasy playoffs. The slate begins on TNF featuring the Vikings defense, Kirk Cousins, and Justin Jefferson against Tommy DeVito's Patriots. Key matchups follow: Chiefs vs Bengals with Tee Higgins returning, Giants vs Seahawks, Rams vs 49ers, Bills vs Packers, and Steelers vs Jaguars.",
+        "fantasy": "Week 14 leaves zero margin for error in 10 and 12-team leagues. Tee Higgins' return immediately restores him as a solid WR2 against Kansas City. The Vikings defense projects as an elite start on TNF against DeVito, while high-total games like Bills-Packers require starting all primary assets.",
+        "equipo_impacto": "Higgins restores downfield balance for Cincinnati, while playoff-bound teams prioritize their core playmakers to lock down seeding across all conferences.",
+        "accion": "Start Tee Higgins confidently and roll out your studs in these pivotal matchups."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "CIN",
+      "equipos": [
+        "CIN",
+        "KC",
+        "MIN",
+        "NE",
+        "NYG",
+        "SEA",
+        "LAR",
+        "SF",
+        "BUF",
+        "GB",
+        "PIT",
+        "JAX"
+      ],
+      "jugadores": [
+        "6801",
+        "1166",
+        "6794",
+        "11292"
+      ],
+      "premium": true
+    },
+    {
+      "id": "n20261210044100",
+      "fecha": "2026-12-10T04:41:32.120Z",
+      "semana": 14,
+      "titulo": "Brock Bowers jugará en la semana 14",
+      "claves": [
+        "Entrenó de forma limitada por molestia en tobillo.",
+        "Klint Kubiak confirmó su participación ante Chargers.",
+        "Se mantiene como opción elite en la semana 14."
+      ],
+      "contexto": "El ala cerrada de Raiders, Brock Bowers, entrenó de forma limitada este miércoles debido a una molestia en el tobillo. A pesar de esto, el coordinador ofensivo Klint Kubiak confirmó que esperan contar con él para el duelo de la semana 14 frente a Los Angeles Chargers. Bowers sigue consolidado como 1 de los receptores más dominantes del equipo.",
+      "fantasy": "Si tenías dudas sobre alinear a Brock Bowers por su reporte de lesión, puedes respirar tranquilo. En formatos PPR su techo es masivo y nuestro modelo lo proyecta con 17.2 pts para la semana 14. Debe estar en tu alineación titular en el 100% de las ligas. No hay razón para sentarlo.",
+      "equipo_impacto": "La presencia de Brock Bowers le da estabilidad al ataque aéreo de Las Vegas. Su capacidad para generar yardas tras la recepción abre espacios para los receptores secundarios y alivia la presión sobre la línea ofensiva contra la defensa de los Chargers.",
+      "accion": "Alinea a Brock Bowers como tu TE1 titular en la semana 14 sin dudarlo.",
+      "en": {
+        "titulo": "Brock Bowers expected to play in Week 14",
+        "claves": [
+          "Limited participant in Wednesday practice with ankle issue.",
+          "Klint Kubiak expects him to play Chargers.",
+          "Remains an elite TE1 start in Week 14."
+        ],
+        "contexto": "Raiders tight end Brock Bowers was a limited participant in practice on Wednesday due to an ankle injury. However, offensive coordinator Klint Kubiak stated that Bowers is expected to play in Sunday's Week 14 matchup against the Los Angeles Chargers. Bowers continues to serve as the focal point of the Las Vegas passing attack this season.",
+        "fantasy": "If you had concerns about starting Brock Bowers due to his injury status, you can rest easy. In PPR formats, his ceiling remains elite, projected for 17.2 pts in Week 14. He must be locked into starting lineups across 100% of fantasy leagues regardless of matchup depth.",
+        "equipo_impacto": "Having Brock Bowers available stabilizes the Las Vegas passing game. His ability to create yardage after the catch opens up opportunities for secondary targets and relieves pressure on the offensive line against the Chargers.",
+        "accion": "Start Brock Bowers as your locked-in TE1 for Week 14."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "LV",
+      "equipos": [
+        "LV",
+        "LAC"
+      ],
+      "jugadores": [
+        "11604"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
-          "t": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense"
+          "u": "https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury",
+          "t": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261209134401",
-      "fecha": "2026-12-09T13:44:22.267Z",
+      "id": "n20261210044101",
+      "fecha": "2026-12-10T04:41:32.120Z",
       "semana": 14,
-      "titulo": "Rome Odunze explota con 2 TD en Chicago",
+      "titulo": "David Montgomery pasa a reserva de lesionados",
       "claves": [
-        "Odunze anotó 2 TD por 2.° juego consecutivo en semana 13.",
-        "Chicago venció 27-9 a Jacksonville impulsado por su receptor estelar.",
-        "Odunze se consolida como arma primaria en zona roja para fantasy."
+        "Lesión en el pie margina al corredor veterano.",
+        "Houston lo coloca oficialmente en lista IR.",
+        "Perderá al menos 4 partidos de temporada regular."
       ],
-      "contexto": "Rome Odunze reafirmó su gran momento ofensivo al conseguir 2 anotaciones en la victoria de Bears 27-9 sobre Jaguars en la semana 13. Este desempeño marcó su 2.° encuentro consecutivo anotando por partida doble, demostrando una conexión impecable en los momentos cruciales del partido. Su consistencia y capacidad de desmarque en espacio reducido han transformado la productividad aérea de Chicago en las últimas semanas.",
-      "fantasy": "Odunze pasa de ser un WR2 seguro a un WR1 con techo altísimo en formatos PPR, estándar y dinastía para la semana 14. Anotar 4 TD en sus últimos 2 juegos ratifica su rol como el objetivo predilecto dentro de la yarda 20. Aunque Caleb Williams arrastra una molestia de dedo (Questionable), el volumen y la eficiencia de Odunze obligan a alinearlo sin dudar.",
-      "equipo_impacto": "El surgimiento dominante de Odunze simplifica la vida a la ofensiva de Bears. Su fiabilidad en zona de anotación obliga a las defensivas rivales a duplicar coberturas, abriendo carriles y espacios limpios para todo el ataque aéreo de Chicago.",
-      "accion": "Alinea a Rome Odunze como titular indiscutible en todas tus alineaciones.",
+      "contexto": "Los Houston Texans colocaron oficialmente al corredor David Montgomery en la reserva de lesionados debido a una lesión en el pie sufrida recientemente. Esta decisión deja al ataque terrestre de Houston sin 1 de sus corredores principales mientras el equipo pelea por su posición en la recta final de la semana 14 de la NFL.",
+      "fantasy": "David Montgomery debe ser enviado al banquillo o soltado en ligas sin casillas de IR, ya que estará fuera un mínimo de 4 semanas. Su ausencia altera de forma drástica el volumen del backfield de Houston en todos los formatos de fantasy football. Revisa la agencia libre de tu liga inmediatamente para buscar su reemplazo.",
+      "equipo_impacto": "Sin David Montgomery en el terreno de juego, la carga de trabajo terrestre en Houston se redistribuirá entre los corredores sustitutos. El mariscal C.J. Stroud podría verse obligado a lanzar más pases para compensar la falta de contundencia por tierra.",
+      "accion": "Mueve a David Montgomery a tu casilla IR o suéltalo si no tienes espacio.",
       "en": {
-        "titulo": "Rome Odunze explodes with back-to-back 2-touchdown games",
+        "titulo": "David Montgomery placed on injured reserve by Texans",
         "claves": [
-          "Odunze caught 2 touchdowns for 2nd straight game in week 13.",
-          "Chicago dominated Jacksonville 27-9 behind Odunze's offensive surge.",
-          "Odunze cements high-end fantasy value as primary red zone threat."
+          "Foot injury forces veteran RB onto injured reserve.",
+          "Will miss at least 4 regular season games.",
+          "Creates major waiver wire impact for fantasy teams."
         ],
-        "contexto": "Rome Odunze delivered another standout performance, hauling in 2 touchdowns in the Bears' 27-9 win over the Jaguars in week 13. This marks the 2nd consecutive contest where Odunze found the end zone twice, proving his elite chemistry in critical situations. His refined route running and dominance in tight windows have powered Chicago's passing attack during this pivotal late-season stretch.",
-        "fantasy": "Odunze firmly solidifies high-end WR1 upside across all PPR and standard formats for week 14. Producing 4 touchdowns across his last 2 outings confirms his status as Chicago's go-to end-zone target. Even with Caleb Williams listed as Questionable due to a finger injury, Odunze's commanding red-zone presence and red-hot momentum make him an absolute must-start heading into fantasy playoffs.",
-        "equipo_impacto": "Odunze's emergence transforms Chicago's red-zone efficiency. His contested-catch dominance forces opposing secondaries into double coverage, effectively stretching the field and easing pressure across the Bears' entire offensive unit.",
-        "accion": "Start Rome Odunze as an undeniable fantasy starter in all formats."
+        "contexto": "The Houston Texans officially placed running back David Montgomery on injured reserve on Wednesday following a foot injury. This roster move leaves Houston's backfield without one of its primary power options as the team navigates the stretch run of the 2026 NFL regular season in Week 14.",
+        "fantasy": "David Montgomery must be moved to an IR slot or dropped in leagues without IR spots, as he will miss a minimum of 4 weeks. His absence dramatically shifts backfield volume in Houston across all fantasy formats. Check your waiver wire immediately for potential running back replacements in Week 14.",
+        "equipo_impacto": "Without David Montgomery available, ground duties in Houston will shift entirely to remaining depth options. Quarterback C.J. Stroud may be forced to rely more heavily on the passing game to offset the loss of early-down power.",
+        "accion": "Move David Montgomery to your IR spot or drop him if space is needed."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CHI",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "HOU",
       "equipos": [
-        "CHI",
-        "JAX"
+        "HOU"
       ],
       "jugadores": [
-        "11620",
-        "11560"
+        "5892"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/espn/story/_/id/50729575/africans-nfl-rome-odunze-boye-mafe-week-13",
-          "t": "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13"
+          "u": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+          "t": "Texans place RB David Montgomery on injured reserve with foot injury"
         }
       ],
       "menciona": []
@@ -128,35 +276,35 @@
       "estatus": "Fuera"
     },
     {
-      "id": "4017",
-      "estatus": "Fuera"
-    },
-    {
       "id": "9221",
       "estatus": "Duda"
+    },
+    {
+      "id": "4017",
+      "estatus": "Fuera"
     },
     {
       "id": "11559",
       "estatus": "Fuera"
     },
     {
-      "id": "11560",
-      "estatus": "Duda"
-    },
-    {
       "id": "10232",
       "estatus": "Fuera"
+    },
+    {
+      "id": "6770",
+      "estatus": "Duda"
     },
     {
       "id": "8161",
       "estatus": "Fuera"
     },
     {
-      "id": "11604",
+      "id": "11566",
       "estatus": "Duda"
     },
     {
-      "id": "11566",
+      "id": "11604",
       "estatus": "Duda"
     },
     {
@@ -176,11 +324,31 @@
       "estatus": "Fuera"
     },
     {
+      "id": "8167",
+      "estatus": "Duda"
+    },
+    {
+      "id": "7525",
+      "estatus": "Duda"
+    },
+    {
       "id": "6801",
       "estatus": "Duda"
     },
     {
-      "id": "421",
+      "id": "12501",
+      "estatus": "Duda"
+    },
+    {
+      "id": "6790",
+      "estatus": "Duda"
+    },
+    {
+      "id": "2216",
+      "estatus": "Duda"
+    },
+    {
+      "id": "11632",
       "estatus": "Duda"
     },
     {
@@ -204,8 +372,28 @@
       "estatus": "Fuera"
     },
     {
+      "id": "5850",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5892",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "12512",
+      "estatus": "Duda"
+    },
+    {
+      "id": "12506",
+      "estatus": "Duda"
+    },
+    {
       "id": "12536",
       "estatus": "Fuera"
+    },
+    {
+      "id": "13298",
+      "estatus": "Duda"
     },
     {
       "id": "12711",
@@ -224,110 +412,70 @@
       "estatus": "Duda"
     },
     {
-      "id": "12495",
+      "id": "13346",
       "estatus": "Duda"
-    },
-    {
-      "id": "8150",
-      "estatus": "Duda"
-    },
-    {
-      "id": "5022",
-      "estatus": "Duda"
-    },
-    {
-      "id": "7083",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8110",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9480",
-      "estatus": "Duda"
-    },
-    {
-      "id": "13276",
-      "estatus": "Duda"
-    },
-    {
-      "id": "13287",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9486",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8154",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "4454",
-      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "11729",
-    "12492",
     "CLE",
-    "12524",
-    "11579",
+    "12492",
     "6083",
+    "12524",
     "2505",
-    "11435",
+    "11579",
+    "LV",
     "13269",
     "8205",
-    "LV",
-    "13421",
+    "11435",
     "JAX",
+    "9756",
+    "2020",
+    "13421",
+    "9480",
+    "1264",
+    "13276",
+    "12718",
     "SEA",
     "12520",
-    "2020",
-    "CHI",
-    "9480",
     "11834",
+    "12469",
     "11603",
-    "1264",
-    "9482",
-    "9228",
-    "12718",
-    "13296"
+    "9482"
   ],
   "soltados": [
-    "10219",
+    "5892",
     "6130",
+    "10219",
     "13322",
     "WAS",
     "9506",
-    "1433",
-    "12540",
     "13286",
+    "11533",
+    "12540",
+    "1433",
     "13285",
     "11783",
-    "TB",
-    "11533",
     "13281",
-    "4943",
-    "4039",
+    "TB",
     "4035",
-    "11557",
-    "13394",
+    "4039",
     "8121",
-    "11566",
-    "9502",
+    "13337",
+    "13424",
+    "13394",
     "DET",
-    "HOU",
+    "9502",
     "7553",
-    "13337"
+    "4943",
+    "11557"
   ],
   "duelo": {
-    "a": "Kenneth Walker III",
-    "b": "Chuba Hubbard",
-    "veredicto": "Arranca a Kenneth Walker III (23.1 pts proyectados). Con el backfield de Seattle concentrado en él y Charbonnet, su techo explosivo supera el sólido volumen terrestre que ofrece Chuba Hubbard (19.4 pts) para la semana 14."
+    "a": "Jaxon Smith-Njigba",
+    "b": "Amon-Ra St. Brown",
+    "veredicto": "Arranca a Jaxon Smith-Njigba sobre Amon-Ra St. Brown en la semana 14. JSN proyecta 21.7 pts PPR frente a 19.5 pts de St. Brown, impulsado por un volumen masivo en el ataque aéreo de Seattle."
   },
-  "dueloFecha": "2026-12-09T01:46:28.428Z",
+  "dueloFecha": "2026-12-10T04:41:32.120Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
