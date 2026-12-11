@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-10T20:17:24.606Z",
-  "ultimaIA": "2026-12-10T20:17:24.606Z",
+  "actualizado": "2026-12-11T10:24:23.287Z",
+  "ultimaIA": "2026-12-11T10:24:23.287Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,295 +14,90 @@
   ],
   "noticias": [
     {
-      "id": "x20261210201700",
-      "fecha": "2026-12-10T20:17:24.606Z",
+      "id": "n20261211102400",
+      "fecha": "2026-12-11T10:24:23.287Z",
       "semana": 14,
-      "exclusivo": true,
-      "fuente": "2026-12-10T17:18:12+00:00",
-      "titulo": "Previa de la semana 14 con duelos cruciales",
+      "titulo": "Bucky Irving se perfila para explotar ante Ravens",
       "claves": [
-        "Ocho enfrentamientos estelares definen la cartelera de semana 14."
+        "Irving lidera el ataque terrestre de Tampa",
+        "Ravens hundiéndose con 7 derrotas al hilo",
+        "Alto volumen proyectado para la semana 14"
       ],
+      "contexto": "Los Buccaneers visitan a unos Ravens hundidos en una racha de 7 derrotas consecutivas. El ataque terrestre de Tampa Bay, liderado por Bucky Irving, buscará explotar las carencias defensivas de Baltimore en la semana 14. Baltimore no encuentra respuestas en casa y la carga ofensiva de los Bucs pasará por mantener el control del reloj por la vía terrestre frente a una defensiva golpeada.",
+      "fantasy": "Bucky Irving se consolida como una opción sólida de RB1 para la semana 14 en formatos PPR y estándar. Con una proyección de 19.2 pts, su volumen de acarreos y recepciones lo convierten en un titular indiscutible en todos los formatos. La vulnerabilidad de Baltimore ante el acarreo eleva considerablemente su techo de puntos en ligas de 10 y 12 equipos durante esta fase crucial.",
+      "equipo_impacto": "El protagonismo de Bucky Irving aligera la presión sobre el juego aéreo de los Buccaneers. Para Baltimore, la incapacidad de frenar la carrera obliga a su defensiva a pasar más tiempo en el campo, hundiendo aún más su valor en fantasy D/ST para la semana 14.",
+      "accion": "Arranca a Bucky Irving como RB1 de alto volumen en todas tus alineaciones de semana 14.",
       "en": {
-        "titulo": "Week 14 preview featuring crucial fantasy football matchups",
+        "titulo": "Bucky Irving primed for heavy workload against Ravens",
         "claves": [
-          "Eight marquee matchups headline the critical week 14 slate.",
-          "Interconference and divisional battles raise playoff stakes significantly.",
-          "Lineup decisions hinge on careful analysis of every scheduled matchup."
+          "Bucky Irving leads Bucs ground attack",
+          "Ravens on 7 game losing streak",
+          "High volume expected in Week 14"
         ],
-        "contexto": "Week 14 has arrived with 8 high-stakes clashes that shape the regular season outcome. The slate features exciting matchups: Buccaneers against Ravens, Texans versus Commanders, Falcons taking on Browns, and Broncos visiting Jets. Additionally, Bears face Dolphins, Colts battle Eagles, Titans challenge Lions, and Chargers meet Raiders. Every scheduled game carries direct implications for division seeding and postseason hopes across both conferences as the margin for error disappears.",
-        "fantasy": "For fantasy football, week 14 represents the doorstep or kickoff of postseason brackets across most 10 and 12-team leagues. Clashes like Buccaneers versus Ravens or Titans against Lions promise high-scoring potential in both standard and PPR scoring formats. Examine projected volume for your starting options facing favorable matchups, ensuring every roster slot provides a high floor during win-or-go-home matchups where mistakes end your fantasy championship run.",
-        "equipo_impacto": "All 16 franchises involved in these 8 matchups must fine-tune game plans for December football. Maintaining tactical discipline in divisional duels like Chargers against Raiders or Bears versus Dolphins will determine which rosters gain momentum heading down the stretch.",
-        "accion": "Double check your week 14 starting lineups before kickoff across all your fantasy rosters."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "BAL",
-      "equipos": [
-        "BAL",
-        "TB",
-        "HOU",
-        "WAS",
-        "ATL",
-        "CLE",
-        "DEN",
-        "NYJ",
-        "CHI",
-        "MIA",
-        "IND",
-        "PHI",
-        "TEN",
-        "DET",
-        "LAC",
-        "LV"
-      ],
-      "jugadores": [],
-      "premium": true
-    },
-    {
-      "id": "x20261210201701",
-      "fecha": "2026-12-10T20:17:24.606Z",
-      "semana": 14,
-      "exclusivo": true,
-      "fuente": "2026-12-10T17:18:12+00:00",
-      "titulo": "Bills y Chiefs pelean la siembra 1 AFC",
-      "claves": [
-        "Bills y Chiefs sostienen una intensa batalla por la siembra 1."
-      ],
-      "en": {
-        "titulo": "Bills and Chiefs battle for AFC number 1 seed",
-        "claves": [
-          "Bills and Chiefs remain locked in a race for seed 1.",
-          "Earning the top AFC spot provides a crucial first-round bye.",
-          "Playoff positioning guarantees high offensive usage down the stretch."
-        ],
-        "contexto": "The race for the AFC number 1 seed comes down to an electric fight between Bills and Chiefs. Both powerhouses are determined to secure the first-round bye and home-field advantage throughout the playoffs. With few regular season weeks remaining, any misstep could hand supremacy to the opponent. This intense battle forces both coaching staffs to deploy their primary starters without resting key assets in December.",
-        "fantasy": "In fantasy football, a tight race between Bills and Chiefs directly benefits managers holding key assets from both teams. Neither squad can afford to rest starters during weeks 14, 15, or 16, ensuring maximum volume across standard, PPR, and Superflex formats. This competitive urgency raises the fantasy ceiling of all primary options, making them undeniable must-start anchors in your lineups as you push toward a league title.",
-        "equipo_impacto": "Securing the top seed gives the winner a first-round bye and home field in postseason play. For Buffalo and Kansas City, executing clean game plans and avoiding turnovers will decide who controls their destiny down the regular season stretch.",
-        "accion": "Start your Bills and Chiefs assets with full confidence throughout fantasy playoffs."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "BUF",
-      "equipos": [
-        "BUF",
-        "KC"
-      ],
-      "jugadores": [],
-      "premium": true
-    },
-    {
-      "id": "x20261210201702",
-      "fecha": "2026-12-10T20:17:24.606Z",
-      "semana": 14,
-      "exclusivo": true,
-      "fuente": "2026-12-10T17:18:12+00:00",
-      "titulo": "49ers y Bears disputan la cima de NFC",
-      "claves": [
-        "49ers y Bears contienden por la siembra 1 de NFC."
-      ],
-      "en": {
-        "titulo": "49ers and Bears battle for NFC top seed",
-        "claves": [
-          "49ers and Bears contend for the NFC number 1 seed.",
-          "Securing the conference summit brings home-field advantage and a bye.",
-          "Intense competition drives sustained fantasy production into playoff weeks."
-        ],
-        "contexto": "The battle for the NFC number 1 seed places 49ers and Bears at center stage entering the final stretch. Both franchises are aiming to secure the conference peak and guarantee home-field advantage throughout January. Pressure across these final weeks prevents either coaching staff from scaling back intensity, turning every possession into a must-win scenario with massive ramifications for the entire postseason bracket.",
-        "fantasy": "This ongoing duel for the NFC top seed raises the weekly floor for primary 49ers and Bears assets. Knowing neither squad can afford to rest contributors across weeks 14, 15, and 16 provides elite reliability in PPR and standard scoring formats. Confidently roll out your regular starters from both rosters, as the immense competitive stakes guarantee high-volume usage and top-tier scoring opportunities.",
-        "equipo_impacto": "Capturing the 1 seed provides an invaluable rest week and home playoff atmosphere. San Francisco and Chicago must lean on their strengths to close the campaign cleanly without dropping pivotal late-season matchups.",
-        "accion": "Keep your core 49ers and Bears contributors locked into starting fantasy lineups."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "SF",
-      "equipos": [
-        "SF",
-        "CHI"
-      ],
-      "jugadores": [],
-      "premium": true
-    },
-    {
-      "id": "x20261210201703",
-      "fecha": "2026-12-10T20:17:24.606Z",
-      "semana": 14,
-      "exclusivo": true,
-      "fuente": "2026-12-10T17:18:12+00:00",
-      "titulo": "Estrategias de campeonato para ganar tu liga fantasy",
-      "claves": [
-        "El cierre de temporada regular exige auditoría completa de tu plantel."
-      ],
-      "en": {
-        "titulo": "Championship strategies to win your fantasy football league",
-        "claves": [
-          "Late-season evaluations demand a thorough roster audit across every position.",
-          "Identifying true title contenders guides critical weekly start decisions accurately.",
-          "Targeting high scoring ceilings swings matchups during do-or-die elimination rounds."
-        ],
-        "contexto": "Assessing how your fantasy football campaign has developed is essential upon reaching week 14. Evaluating your roster performance helps identify structural depth flaws before playoff elimination brackets begin. Projecting which teams stand out as legitimate championship contenders in the NFL and your private league requires analyzing touch volume and matchup efficiency. Managers who adjust their benches proactively secure significant advantages over stagnant opponents down the stretch.",
-        "fantasy": "Across 10 or 12-team leagues, your overall season record should dictate championship strategy. If already locked into the playoffs, prioritize high-floor starters over volatile boom-or-bust options. If you must win in week 14 to clinch a playoff berth, target high-ceiling players capable of delivering 20 or more pts. Evaluate future matchups and drop unused bench depth to secure valuable insurance at vital positions.",
-        "equipo_impacto": "Careful preparation separates champions from early playoff exits at this stage of the season. Managing bench depth reinforces roster flexibility to handle unpredictable game scripts during the most important month of the calendar.",
-        "accion": "Audit your entire fantasy roster today and prioritize players with favorable matchups."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "KC",
-      "equipos": [
-        "KC",
-        "TB",
-        "BAL",
-        "HOU",
-        "WAS",
-        "ATL",
-        "CLE",
-        "DEN",
-        "NYJ",
-        "CHI",
-        "MIA",
-        "IND",
-        "PHI",
-        "TEN",
-        "DET",
-        "LAC",
-        "LV",
-        "BUF",
-        "SF"
-      ],
-      "jugadores": [],
-      "premium": true
-    },
-    {
-      "id": "n20261210201700",
-      "fecha": "2026-12-10T20:17:24.606Z",
-      "semana": 14,
-      "titulo": "Jared Goff se perfila como opción élite semana 14",
-      "claves": [
-        "Analistas sitúan a Goff como el mejor mariscal en semana 14.",
-        "El pasador de Detroit proyecta 19.5 puntos en formatos fantasy tradicionales.",
-        "Duelo ideal para explotar su gran ritmo aéreo esta jornada."
-      ],
-      "contexto": "Jared Goff llega a la semana 14 consolidado como una de las opciones más confiables bajo centro. Analistas de ESPN como Daniel Dopp y Mike Clay lo colocan en la cima de sus rankings semanales de mariscales de campo. Con una ofensiva prolífica que sostiene un ritmo anotador altísimo, Goff ha demostrado consistencia quirúrgica y domina los enfrentamientos favorables para capitalizar en grande en el terreno de juego.",
-      "fantasy": "El modelo proyecta a Jared Goff con 19.5 puntos, ubicándolo entre los mejores mariscales de la semana 14. Es una opción para arrancar en todas las ligas de 10 y 12 equipos, especialmente en formatos de 1 QB y Superflex. Con Amon-Ra St. Brown proyectando 19.5 puntos y Sam LaPorta con 11.4 puntos, el techo anotador de Goff es inmenso contra una defensiva vulnerable.",
-      "equipo_impacto": "El protagonismo de Goff eleva directamente a receptores como Amon-Ra St. Brown y Sam LaPorta en zonas de definición. La ofensiva de Detroit mantiene un volumen aéreo elevado que asegura oportunidades constantes de touchdown para todas sus piezas clave.",
-      "accion": "Alinea con total confianza a Jared Goff como mariscal titular en la semana 14.",
-      "en": {
-        "titulo": "Jared Goff emerges as elite Week 14 option",
-        "claves": [
-          "Analysts rank Goff as the top quarterback for Week 14.",
-          "Detroit passer is projected for 19.5 fantasy points this week.",
-          "Ideal matchup to maximize his high-powered passing production right now."
-        ],
-        "contexto": "Jared Goff enters Week 14 as one of the most reliable options under center across the league. ESPN analysts Daniel Dopp and Mike Clay have placed Goff at the top of their weekly quarterback rankings. Leading a prolific offense that scores at a high rate, Goff has displayed surgical consistency and consistently exploits favorable matchups to generate big fantasy production.",
-        "fantasy": "The FX model projects Jared Goff at 19.5 points, positioning him among the premier quarterbacks for Week 14. He should be started in all 10-team and 12-team leagues, including 1-QB and Superflex formats. With Amon-Ra St. Brown projected for 19.5 points and Sam LaPorta at 11.4 points, Goff possesses a high weekly ceiling in this matchup.",
-        "equipo_impacto": "Goff's heavy involvement directly lifts pass catchers like Amon-Ra St. Brown and Sam LaPorta inside the red zone. Detroit's high-volume passing game guarantees consistent touchdown opportunities for the offense.",
-        "accion": "Start Jared Goff with total confidence in your Week 14 fantasy lineups."
+        "contexto": "The Buccaneers visit a Ravens team mired in a 7 game losing streak. Tampa Bay's ground game, led by Bucky Irving, aims to exploit Baltimore's defensive struggles in Week 14. Baltimore continues to stumble at home, leaving Tampa Bay with a clear path to control tempo and time of possession through their backfield production.",
+        "fantasy": "Bucky Irving locks in as a high-end RB1 option for Week 14 across all PPR and standard formats. Projected for 19.2 pts, his combined rushing and receiving volume makes him a mandatory start in 10 and 12 team leagues. Baltimore's porous defense boosts his fantasy ceiling significantly for this matchup.",
+        "equipo_impacto": "Irving's heavy involvement takes pressure off the Buccaneers' passing attack. Conversely, Baltimore's inability to stop the run keeps their defense on the field longer, further degrading their D/ST fantasy value for Week 14.",
+        "accion": "Start Bucky Irving with confidence as a top tier RB1 in Week 14."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "DET",
+      "equipo": "TB",
       "equipos": [
-        "DET"
+        "TB",
+        "BAL"
       ],
       "jugadores": [
-        "3163",
-        "7547",
-        "10859"
+        "11584"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50742450/why-dopp-clay-jared-goff-top-qb-week-14",
-          "t": "Why Dopp, Clay have Jared Goff as the top QB in Week 14"
+          "u": "http://www.espn.com/nfl/preview?gameId=401873116",
+          "t": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261210201701",
-      "fecha": "2026-12-10T20:17:24.606Z",
+      "id": "n20261211102401",
+      "fecha": "2026-12-11T10:24:23.287Z",
       "semana": 14,
-      "titulo": "C.J. Stroud apunta a repuntar en semana 14",
+      "titulo": "Justin Herbert trabaja en mecánica para retomar nivel fantasy",
       "claves": [
-        "Analistas anticipan un fuerte repunte frente a la defensiva de Washington.",
-        "Stroud cuenta con una sólida proyección de 19.8 puntos fantasy.",
-        "El enfrentamiento favorable lo vuelve una opción atractiva como titular indiscutible."
+        "Shane Day ajusta trabajo de pies",
+        "Herbert busca mayor comodidad ofensiva",
+        "Carga de trabajo clave en semana 14"
       ],
-      "contexto": "Tras algunas jornadas de altibajos ofensivos, el mariscal de Houston tiene el escenario ideal para reivindicarse en la semana 14. El analista Matt Bowen destacó que C.J. Stroud está posicionado para repuntar con fuerza frente a los Commanders. Washington ha mostrado severas debilidades defensivas contra el juego aéreo, lo que abre una ventana perfecta para que el pasador de segundo año recupere su versión más agresiva en el campo.",
-      "fantasy": "Stroud proyecta 19.8 puntos en el modelo FX para la semana 14, ubicándose como el tercer mejor quarterback proyectado de la jornada. Esto lo restablece como un QB1 indiscutible en ligas de 10 y 12 equipos en formato redraft y dinastía. Su enfrentamiento ante Washington ofrece un piso elevado de yardas aéreas, otorgando gran estabilidad para buscar el triunfo en tu liga.",
-      "equipo_impacto": "El repunte proyectado de Stroud revitaliza las opciones aéreas de Houston en zona roja, facilitando trayectorias intermedias y profundas. Su volumen de pases aumentará el ritmo del equipo, obligando a involucrar activamente a todos los receptores disponibles.",
-      "accion": "Arranca a C.J. Stroud sin dudar en tus alineaciones titulares de semana 14.",
+      "contexto": "El nuevo coordinador ofensivo de los Chargers, Shane Day, trabaja directamente con Justin Herbert en su juego de pies y comodidad dentro de la bolsa de protección. El objetivo del cuerpo técnico es permitir que el mariscal de campo experimente con la postura que mejor le acomode para recuperar la fluidez de campañas pasadas de cara a la semana 14.",
+      "fantasy": "La búsqueda de comodidad para Justin Herbert abre una ventana de estabilidad fantasy en ligas de 12 equipos y Superflex para la semana 14. Aunque sus números recientes han sido irregulares, los ajustes en su mecánica pueden incrementar su precisión y reducir capturas, consolidándolo como una opción firme de QB2 con potencial de repuntar si recupera la confianza en el bolsillo.",
+      "equipo_impacto": "Un juego de pies más fluido para Justin Herbert beneficiará el ritmo del ataque aéreo de Los Angeles. Sus receptores principales ganarán consistencia en trayectorias intermedias si la protección y la mecánica de pase logran darle tiempo adicional al mariscal de campo en la semana 14.",
+      "accion": "Mantén a Justin Herbert como QB2 utilizable en formatos Superflex durante la semana 14.",
       "en": {
-        "titulo": "C.J. Stroud primed for major Week 14 bounceback",
+        "titulo": "Justin Herbert refining footwork with new OC Shane Day",
         "claves": [
-          "Analysts anticipate a strong rebound performance against the Commanders defense.",
-          "Stroud carries an impressive projection of 19.8 fantasy points.",
-          "Favorable matchup restores him as an attractive must-start quarterback option."
+          "Shane Day adjusting Herbert footwork",
+          "Chargers QB seeking pocket comfort",
+          "Mechanics tweak ahead of Week 14"
         ],
-        "contexto": "Following several turbulent weeks offensively, Houston's quarterback has an ideal setup to bounce back in Week 14. Analyst Matt Bowen expects C.J. Stroud to rebound strongly against the Commanders. Washington has surrendered big plays through the air, creating a great opportunity for the second-year passer to showcase his aggressive downfield accuracy and regain his top form.",
-        "fantasy": "Stroud is projected for 19.8 points in the FX model for Week 14, ranking as the QB3 overall on the board. This restores him as an everyday QB1 across 10-team and 12-team leagues. His matchup against Washington provides a solid floor with plenty of passing yardage upside to lead your roster to victory.",
-        "equipo_impacto": "Stroud's expected rebound elevates Houston's passing attack, creating room for intermediate and deep concepts. A higher pass volume will keep drives alive and generate numerous scoring opportunities for his offensive perimeter.",
-        "accion": "Start C.J. Stroud with confidence in all your Week 14 lineups."
+        "contexto": "Chargers offensive coordinator Shane Day is working closely with Justin Herbert on his footwork and pocket comfortability. The coaching staff is encouraging the quarterback to experiment with what feels natural to regain the effectiveness he displayed in previous seasons as they prepare for their Week 14 matchup.",
+        "fantasy": "Herbert's mechanical adjustments provide QB2 stability in 12 team and Superflex leagues for Week 14. While his recent production has fluctuated, refined footwork could improve pass accuracy and reduce sacks, offering upside for fantasy managers searching for quarterback help in deep formats.",
+        "equipo_impacto": "Smoother footwork for Herbert should improve the overall rhythm of the Chargers' passing game. Receiver targets stand to gain more consistent opportunities on intermediate routes if Herbert finds better timing and comfort in the pocket.",
+        "accion": "Consider Justin Herbert a viable QB2 option in Superflex leagues for Week 14."
       },
-      "etiqueta": "START",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "HOU",
+      "equipo": "LAC",
       "equipos": [
-        "HOU",
-        "WAS"
+        "LAC"
       ],
       "jugadores": [
-        "9758"
+        "6797"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50743676/why-bowen-expects-cj-stroud-bounce-back-vs-commanders",
-          "t": "Why Bowen expects C.J. Stroud to bounce back vs. the Commanders"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261210201702",
-      "fecha": "2026-12-10T20:17:24.606Z",
-      "semana": 14,
-      "titulo": "Jayden Daniels genera dudas para arrancar semana 14",
-      "claves": [
-        "El pasador arrastra problemas de tobillo y figura con estatus cuestionable.",
-        "Daniel Dopp advierte que no debe considerarse un titular totalmente seguro.",
-        "Riesgo elevado si no cuenta con su explosiva movilidad habitual."
-      ],
-      "contexto": "El mariscal novato de Washington llega a la semana 14 con un panorama incierto y preocupante. Jayden Daniels aparece como cuestionable por una lesión de tobillo que arrastra en los entrenamientos. El analista Daniel Dopp advirtió que Daniels no debería ser considerado una opción segura para arrancar este fin de semana. Si su movilidad se ve comprometida, pierde la dimensión terrestre que lo hace tan letal para fantasy.",
-      "fantasy": "Con estatus de cuestionable y dudas sobre su movilidad, Daniels desciende a la categoría de mariscal con riesgo en ligas de 10 y 12 equipos. La falta de acarreos diseñados reduce drásticamente su piso de puntos fantasy. Si cuentas con alternativas proyectadas como C.J. Stroud con 19.8 puntos o Jared Goff con 19.5 puntos, sentar a Daniels es una maniobra prudente esta semana.",
-      "equipo_impacto": "La molestia de tobillo de Daniels limita el esquema dinámico de Washington, reduciendo las jugadas de opción terrestre. El ataque tendrá que apoyarse más en lanzamientos cortos y en el comité de corredores para proteger a su mariscal.",
-      "accion": "Manda a la banca a Jayden Daniels si tienes un reemplazo confiable disponible.",
-      "en": {
-        "titulo": "Jayden Daniels brings major risk for Week 14",
-        "claves": [
-          "Rookie passer is listed as questionable with an ankle injury.",
-          "Daniel Dopp warns that Daniels is not a lineup lock.",
-          "Compromised rushing upside lowers his weekly fantasy floor considerably."
-        ],
-        "contexto": "Washington's dynamic quarterback enters Week 14 facing a very complicated outlook. Jayden Daniels is officially listed as questionable due to an ankle injury. Analyst Daniel Dopp pointed out that Daniels should no longer be viewed as an automatic lineup lock this week. If his mobility is hampered, he loses the elite rushing ability that drives his high fantasy value.",
-        "fantasy": "Dealing with a questionable designation, Daniels falls into high-risk territory for 10-team and 12-team leagues. Without rushing volume, his fantasy floor drops considerably. If you have safer alternatives like C.J. Stroud projected at 19.8 points or Jared Goff at 19.5 points, benching Daniels is a smart strategic move ahead of the fantasy playoffs.",
-        "equipo_impacto": "Daniels' ankle issue alters Washington's offensive design by scaling back designed quarterback runs and zone reads. The unit will rely more heavily on quick passes and traditional handoffs to shield their signal caller.",
-        "accion": "Bench Jayden Daniels if you have a reliable quarterback option this week."
-      },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "WAS",
-      "equipos": [
-        "WAS"
-      ],
-      "jugadores": [
-        "11566"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50742289/why-daniel-dopp-jayden-daniels-lineup-lock-week-14",
-          "t": "Why Daniel Dopp doesn't have Jayden Daniels as a lineup lock in Week 14"
+          "u": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
+          "t": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability"
         }
       ],
       "menciona": []
@@ -330,12 +125,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9221",
-      "estatus": "Duda"
-    },
-    {
       "id": "4017",
       "estatus": "Fuera"
+    },
+    {
+      "id": "9221",
+      "estatus": "Duda"
     },
     {
       "id": "11559",
@@ -346,16 +141,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6770",
-      "estatus": "Duda"
-    },
-    {
       "id": "8161",
       "estatus": "Fuera"
-    },
-    {
-      "id": "11566",
-      "estatus": "Duda"
     },
     {
       "id": "11604",
@@ -386,15 +173,11 @@
       "estatus": "Duda"
     },
     {
-      "id": "6801",
+      "id": "6790",
       "estatus": "Duda"
     },
     {
       "id": "12501",
-      "estatus": "Duda"
-    },
-    {
-      "id": "6790",
       "estatus": "Duda"
     },
     {
@@ -438,12 +221,12 @@
       "estatus": "Duda"
     },
     {
-      "id": "12506",
-      "estatus": "Duda"
-    },
-    {
       "id": "12536",
       "estatus": "Fuera"
+    },
+    {
+      "id": "12506",
+      "estatus": "Duda"
     },
     {
       "id": "13298",
@@ -466,70 +249,82 @@
       "estatus": "Duda"
     },
     {
+      "id": "5947",
+      "estatus": "Duda"
+    },
+    {
       "id": "13346",
+      "estatus": "Duda"
+    },
+    {
+      "id": "8150",
+      "estatus": "Duda"
+    },
+    {
+      "id": "12495",
       "estatus": "Duda"
     }
   ],
   "agregados": [
     "11729",
-    "CLE",
     "8205",
+    "CLE",
     "6083",
-    "12492",
-    "12524",
     "13269",
     "LV",
-    "11579",
-    "9756",
+    "12524",
+    "12492",
     "2505",
-    "11435",
-    "13276",
-    "13421",
-    "JAX",
+    "9756",
+    "9480",
+    "11579",
     "2020",
     "1264",
+    "13276",
+    "JAX",
+    "13421",
+    "3271",
     "12718",
     "12469",
-    "9480",
-    "3271",
-    "11603",
     "10213",
+    "9511",
     "DET",
-    "12520"
+    "11603",
+    "11435"
   ],
   "soltados": [
     "5892",
-    "10219",
     "6130",
-    "13322",
+    "10219",
     "WAS",
+    "13322",
     "11533",
     "12540",
-    "3321",
     "13286",
     "9506",
     "11783",
     "13281",
-    "1433",
     "4035",
-    "13285",
     "11435",
-    "13337",
     "7553",
-    "8121",
-    "9502",
-    "TB",
-    "2505",
+    "1433",
     "12545",
+    "8121",
+    "13337",
+    "TB",
+    "9502",
     "DET",
-    "4039"
+    "13285",
+    "9482",
+    "13424",
+    "2505"
   ],
   "duelo": {
-    "a": "Jaxon Smith-Njigba",
-    "b": "Amon-Ra St. Brown",
-    "veredicto": "Arranca a Jaxon Smith-Njigba sobre Amon-Ra St. Brown en la semana 14. JSN proyecta 21.7 pts PPR frente a 19.5 pts de St. Brown, impulsado por un volumen masivo en el ataque aéreo de Seattle."
+    "a": "Kenneth Walker III",
+    "b": "Chuba Hubbard",
+    "veredicto": "Arranca a Kenneth Walker III (22.9 pts) sobre Chuba Hubbard (19.4 pts) en la semana 14. Walker ofrece mayor techo explosivo y volumen garantizado en el ataque terrestre de Seattle frente a la defensiva rival."
   },
-  "dueloFecha": "2026-12-10T04:41:32.120Z",
+  "dueloFecha": "2026-12-11T10:24:23.287Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
