@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-11T10:24:23.287Z",
-  "ultimaIA": "2026-12-11T10:24:23.287Z",
+  "actualizado": "2026-12-12T03:36:33.466Z",
+  "ultimaIA": "2026-12-12T03:36:33.466Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,90 +14,90 @@
   ],
   "noticias": [
     {
-      "id": "n20261211102400",
-      "fecha": "2026-12-11T10:24:23.287Z",
+      "id": "n20261212033601",
+      "fecha": "2026-12-12T03:36:33.466Z",
       "semana": 14,
-      "titulo": "Bucky Irving se perfila para explotar ante Ravens",
+      "titulo": "D'Andre Swift en duda para semana 14",
       "claves": [
-        "Irving lidera el ataque terrestre de Tampa",
-        "Ravens hundiéndose con 7 derrotas al hilo",
-        "Alto volumen proyectado para la semana 14"
+        "Swift aparece cuestionable por una molestia en la rodilla.",
+        "Registró entrenamientos limitados durante toda la semana de prácticas.",
+        "Bears enfrentan a Dolphins en choque clave de temporada regular."
       ],
-      "contexto": "Los Buccaneers visitan a unos Ravens hundidos en una racha de 7 derrotas consecutivas. El ataque terrestre de Tampa Bay, liderado por Bucky Irving, buscará explotar las carencias defensivas de Baltimore en la semana 14. Baltimore no encuentra respuestas en casa y la carga ofensiva de los Bucs pasará por mantener el control del reloj por la vía terrestre frente a una defensiva golpeada.",
-      "fantasy": "Bucky Irving se consolida como una opción sólida de RB1 para la semana 14 en formatos PPR y estándar. Con una proyección de 19.2 pts, su volumen de acarreos y recepciones lo convierten en un titular indiscutible en todos los formatos. La vulnerabilidad de Baltimore ante el acarreo eleva considerablemente su techo de puntos en ligas de 10 y 12 equipos durante esta fase crucial.",
-      "equipo_impacto": "El protagonismo de Bucky Irving aligera la presión sobre el juego aéreo de los Buccaneers. Para Baltimore, la incapacidad de frenar la carrera obliga a su defensiva a pasar más tiempo en el campo, hundiendo aún más su valor en fantasy D/ST para la semana 14.",
-      "accion": "Arranca a Bucky Irving como RB1 de alto volumen en todas tus alineaciones de semana 14.",
+      "contexto": "Chicago catalogó oficialmente a D'Andre Swift como cuestionable para encarar a Miami en semana 14 debido a una lesión de rodilla. Swift no logró registrar ninguna práctica completa durante la semana, manteniéndose como participante limitado en los 3 días de trabajo. Con el novato Colston Loveland descartado por rodilla, la ofensiva de Bears llega comprometida en su juego por tierra y requiere que Swift esté disponible para sostener el equilibrio ofensivo.",
+      "fantasy": "Swift pasa a ser una opción de riesgo alto para arrancar en semana 14. Si juega, se mantiene como RB2 de volumen en ligas estándar y PPR, pero con un piso inestable por posible conteo de jugadas. Si queda inactivo el domingo por la mañana, revisa de inmediato la agencia libre buscando corredores con toques asegurados. No lo alinees como FLEX hasta confirmar el reporte oficial de inactivos 90 minutos antes del partido.",
+      "equipo_impacto": "Si Swift no puede jugar o ve actividad recortada, Caleb Williams tendrá que asumir más responsabilidad por pase. El ataque terrestre de Bears perdería aceleración perimetral, afectando la efectividad del sistema ofensivo en primeras oportunidades.",
+      "accion": "Monitorea el reporte de inactivos el domingo temprano y ten listo a un sustituto viable en tu banca.",
       "en": {
-        "titulo": "Bucky Irving primed for heavy workload against Ravens",
+        "titulo": "D'Andre Swift questionable for Week 14 matchup",
         "claves": [
-          "Bucky Irving leads Bucs ground attack",
-          "Ravens on 7 game losing streak",
-          "High volume expected in Week 14"
+          "Swift is listed questionable due to a knee injury.",
+          "Running back was limited during all 3 practice sessions.",
+          "Bears face the Dolphins in critical late-season contest."
         ],
-        "contexto": "The Buccaneers visit a Ravens team mired in a 7 game losing streak. Tampa Bay's ground game, led by Bucky Irving, aims to exploit Baltimore's defensive struggles in Week 14. Baltimore continues to stumble at home, leaving Tampa Bay with a clear path to control tempo and time of possession through their backfield production.",
-        "fantasy": "Bucky Irving locks in as a high-end RB1 option for Week 14 across all PPR and standard formats. Projected for 19.2 pts, his combined rushing and receiving volume makes him a mandatory start in 10 and 12 team leagues. Baltimore's porous defense boosts his fantasy ceiling significantly for this matchup.",
-        "equipo_impacto": "Irving's heavy involvement takes pressure off the Buccaneers' passing attack. Conversely, Baltimore's inability to stop the run keeps their defense on the field longer, further degrading their D/ST fantasy value for Week 14.",
-        "accion": "Start Bucky Irving with confidence as a top tier RB1 in Week 14."
+        "contexto": "Chicago officially listed D'Andre Swift as questionable for Sunday's matchup against Miami due to a nagging knee injury. Swift failed to log a full practice all week, remaining a limited participant across all 3 days. With tight end Colston Loveland already ruled out, Chicago's offense could lack key playmakers, making Swift's game-time status vital for sustaining offensive rhythm on the ground.",
+        "fantasy": "Swift carries elevated risk entering Week 14 lineups. If active, he profiles as a volume-dependent RB2 in PPR and half-PPR leagues, though snap restrictions could limit his ceiling. If he is ruled out Sunday morning, pivot immediately to viable contingency plans on waivers. Keep him out of flex spots until official inactives release 90 minutes before kickoff to avoid taking a zero.",
+        "equipo_impacto": "Losing Swift or reducing his workload puts extra pressure on Caleb Williams to pass against Miami's secondary. Chicago loses explosiveness on perimeter handoffs, reducing their effectiveness on early downs and red zone sequences.",
+        "accion": "Check Sunday morning inactives closely and prepare an alternative running back on your bench."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "TB",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "CHI",
       "equipos": [
-        "TB",
-        "BAL"
+        "CHI",
+        "MIA"
       ],
       "jugadores": [
-        "11584"
+        "6790"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/preview?gameId=401873116",
-          "t": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game"
+          "u": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+          "t": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261211102401",
-      "fecha": "2026-12-11T10:24:23.287Z",
+      "id": "n20261212033602",
+      "fecha": "2026-12-12T03:36:33.466Z",
       "semana": 14,
-      "titulo": "Justin Herbert trabaja en mecánica para retomar nivel fantasy",
+      "titulo": "Sam LaPorta renueva con Lions por 76 millones",
       "claves": [
-        "Shane Day ajusta trabajo de pies",
-        "Herbert busca mayor comodidad ofensiva",
-        "Carga de trabajo clave en semana 14"
+        "Acuerdo multianual por 4 temporadas y 76 millones de dólares.",
+        "Detroit asegura a su ala cerrada estelar hasta el 2030.",
+        "Proyección FX de 11.4 pts PPR para semana 14."
       ],
-      "contexto": "El nuevo coordinador ofensivo de los Chargers, Shane Day, trabaja directamente con Justin Herbert en su juego de pies y comodidad dentro de la bolsa de protección. El objetivo del cuerpo técnico es permitir que el mariscal de campo experimente con la postura que mejor le acomode para recuperar la fluidez de campañas pasadas de cara a la semana 14.",
-      "fantasy": "La búsqueda de comodidad para Justin Herbert abre una ventana de estabilidad fantasy en ligas de 12 equipos y Superflex para la semana 14. Aunque sus números recientes han sido irregulares, los ajustes en su mecánica pueden incrementar su precisión y reducir capturas, consolidándolo como una opción firme de QB2 con potencial de repuntar si recupera la confianza en el bolsillo.",
-      "equipo_impacto": "Un juego de pies más fluido para Justin Herbert beneficiará el ritmo del ataque aéreo de Los Angeles. Sus receptores principales ganarán consistencia en trayectorias intermedias si la protección y la mecánica de pase logran darle tiempo adicional al mariscal de campo en la semana 14.",
-      "accion": "Mantén a Justin Herbert como QB2 utilizable en formatos Superflex durante la semana 14.",
+      "contexto": "Detroit aseguró la continuidad de Sam LaPorta al firmar una extensión de contrato por 4 temporadas y 76 millones de dólares este viernes. El acuerdo garantiza estabilidad a largo plazo para uno de los alas cerradas más dominantes de la NFL tras varias semanas de pláticas en la campaña 2026. LaPorta se consolida como pieza central en el esquema de Jared Goff y llega encendido para la recta definitoria de la temporada.",
+      "fantasy": "Excelente respaldo para su estatus de élite. LaPorta tiene una proyección de 11.4 pts PPR en el modelo FX para semana 14 y debe estar en tu alineación inicial sin titubeos como TE1 fijo. En ligas dinastía, este contrato de 4 años cementa su valor en el top 3 de la posición por las próximas temporadas. En formatos redraft, consolida su volumen de pases y targets en zona roja sin dudas contractuales.",
+      "equipo_impacto": "La inversión ratifica que Detroit mantendrá a LaPorta como primera opción en situaciones de tercer down y zona de anotación. La química con Jared Goff se afianza, asegurando balance en un ataque letal.",
+      "accion": "Mantén a Sam LaPorta alineado como tu TE1 titular indiscutible en todos tus enfrentamientos de semana 14.",
       "en": {
-        "titulo": "Justin Herbert refining footwork with new OC Shane Day",
+        "titulo": "Sam LaPorta inks 4-year $76M extension with Lions",
         "claves": [
-          "Shane Day adjusting Herbert footwork",
-          "Chargers QB seeking pocket comfort",
-          "Mechanics tweak ahead of Week 14"
+          "Signs 4-year, $76 million extension with Detroit Lions.",
+          "Secures top tight end's future through the 2030 campaign.",
+          "Projected for 11.4 PPR fantasy points in Week 14."
         ],
-        "contexto": "Chargers offensive coordinator Shane Day is working closely with Justin Herbert on his footwork and pocket comfortability. The coaching staff is encouraging the quarterback to experiment with what feels natural to regain the effectiveness he displayed in previous seasons as they prepare for their Week 14 matchup.",
-        "fantasy": "Herbert's mechanical adjustments provide QB2 stability in 12 team and Superflex leagues for Week 14. While his recent production has fluctuated, refined footwork could improve pass accuracy and reduce sacks, offering upside for fantasy managers searching for quarterback help in deep formats.",
-        "equipo_impacto": "Smoother footwork for Herbert should improve the overall rhythm of the Chargers' passing game. Receiver targets stand to gain more consistent opportunities on intermediate routes if Herbert finds better timing and comfort in the pocket.",
-        "accion": "Consider Justin Herbert a viable QB2 option in Superflex leagues for Week 14."
+        "contexto": "Detroit secured Sam LaPorta's future by agreeing to a massive 4-year, $76 million contract extension on Friday. The deal cements long-term stability for one of the NFL's premier tight ends after earlier negotiation stalls during the 2026 season. LaPorta remains an indispensable target for Jared Goff and enters Week 14 locked in as a centerpiece for Detroit's high-powered offensive attack.",
+        "fantasy": "Tremendous news confirming LaPorta's elite fantasy status. With an FX model projection of 11.4 PPR points for Week 14, he is an unbenchable, every-week TE1 in all formats. In dynasty leagues, this 4-year commitment keeps him entrenched in the overall top 3 tight end tier for years to come. In redraft, zero contract distractions mean full focus on heavy red zone targets.",
+        "equipo_impacto": "This massive deal solidifies LaPorta as Detroit's primary red zone target and trusted third-down safety blanket. His connection with Jared Goff remains the cornerstone of the Lions' passing game structure.",
+        "accion": "Start Sam LaPorta with absolute confidence as an elite TE1 across all fantasy leagues this week."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "LAC",
+      "equipo": "DET",
       "equipos": [
-        "LAC"
+        "DET"
       ],
       "jugadores": [
-        "6797"
+        "10859"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
-          "t": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability"
+          "u": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+          "t": "Lions keeping TE Sam LaPorta with 4-year, $76M extension"
         }
       ],
       "menciona": []
@@ -133,6 +133,10 @@
       "estatus": "Duda"
     },
     {
+      "id": "12512",
+      "estatus": "Fuera"
+    },
+    {
       "id": "11559",
       "estatus": "Fuera"
     },
@@ -165,19 +169,7 @@
       "estatus": "Fuera"
     },
     {
-      "id": "8167",
-      "estatus": "Duda"
-    },
-    {
-      "id": "7525",
-      "estatus": "Duda"
-    },
-    {
       "id": "6790",
-      "estatus": "Duda"
-    },
-    {
-      "id": "12501",
       "estatus": "Duda"
     },
     {
@@ -189,15 +181,15 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11632",
-      "estatus": "Duda"
-    },
-    {
       "id": "9487",
       "estatus": "Duda"
     },
     {
       "id": "8126",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "5022",
       "estatus": "Fuera"
     },
     {
@@ -217,20 +209,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12512",
-      "estatus": "Duda"
+      "id": "9504",
+      "estatus": "Fuera"
     },
     {
       "id": "12536",
       "estatus": "Fuera"
-    },
-    {
-      "id": "12506",
-      "estatus": "Duda"
-    },
-    {
-      "id": "13298",
-      "estatus": "Duda"
     },
     {
       "id": "12711",
@@ -245,6 +229,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "11647",
+      "estatus": "Fuera"
+    },
+    {
       "id": "5872",
       "estatus": "Duda"
     },
@@ -253,71 +241,83 @@
       "estatus": "Duda"
     },
     {
-      "id": "13346",
-      "estatus": "Duda"
-    },
-    {
-      "id": "8150",
-      "estatus": "Duda"
-    },
-    {
       "id": "12495",
       "estatus": "Duda"
+    },
+    {
+      "id": "7083",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "8110",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "13287",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "9486",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "8154",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
+    "12472",
+    "12469",
     "11729",
     "8205",
     "CLE",
+    "9480",
     "6083",
     "13269",
+    "11643",
     "LV",
+    "13276",
     "12524",
+    "11579",
     "12492",
     "2505",
-    "9756",
-    "9480",
-    "11579",
-    "2020",
-    "1264",
-    "13276",
-    "JAX",
-    "13421",
-    "3271",
     "12718",
-    "12469",
-    "10213",
+    "3271",
+    "2020",
+    "JAX",
+    "1264",
     "9511",
-    "DET",
-    "11603",
-    "11435"
+    "10213",
+    "11435",
+    "9482",
+    "11603"
   ],
   "soltados": [
-    "5892",
     "6130",
     "10219",
-    "WAS",
+    "5892",
     "13322",
-    "11533",
-    "12540",
-    "13286",
-    "9506",
-    "11783",
+    "WAS",
     "13281",
-    "4035",
     "11435",
+    "9506",
+    "12540",
+    "11729",
+    "11533",
+    "2505",
     "7553",
-    "1433",
-    "12545",
-    "8121",
-    "13337",
-    "TB",
-    "9502",
-    "DET",
+    "13286",
+    "11783",
     "13285",
+    "4035",
+    "13337",
+    "5995",
+    "8205",
+    "9502",
     "9482",
-    "13424",
-    "2505"
+    "12545",
+    "1433",
+    "13394"
   ],
   "duelo": {
     "a": "Kenneth Walker III",
