@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-13T07:53:56.493Z",
-  "ultimaIA": "2026-12-13T07:53:56.493Z",
+  "actualizado": "2026-12-13T23:27:51.947Z",
+  "ultimaIA": "2026-12-13T23:27:51.947Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,99 +14,153 @@
   ],
   "noticias": [
     {
-      "id": "n20261213075300",
-      "fecha": "2026-12-13T07:53:56.493Z",
+      "id": "n20261213232700",
+      "fecha": "2026-12-13T23:27:51.947Z",
       "semana": 14,
-      "titulo": "Isiah Pacheco debutará con Lions en semana 14",
+      "titulo": "Chuba Hubbard destruye a Saints con 3 TD",
       "claves": [
-        "Detroit activó a Isiah Pacheco tras superar su lesión.",
-        "El tackle estelar Penei Sewell pasó a reserva lesionados.",
-        "Comparte backfield con Jahmyr Gibbs en un comité terrestre."
+        "Corrió para 174 yardas y 3 anotaciones terrestres en semana 14.",
+        "Carolina anotó 52 puntos e igualó su récord histórico de franquicia.",
+        "Se consolida como un RB1 indiscutible en ligas Redraft y Dynasty."
       ],
-      "contexto": "Los Lions activaron formalmente a Isiah Pacheco para que haga su debut oficial en la semana 14. El corredor figuraba como cuestionable por una molestia en la espalda, pero el equipo decidió sumarlo a la plantilla activa para encarar el cierre del calendario regular. Al mismo tiempo, la franquicia colocó al tackle ofensivo estelar Penei Sewell en la reserva de lesionados debido a un esguince en el ligamento colateral medial.",
-      "fantasy": "Pacheco aparece como opción riesgosa para alinear en formatos PPR o estándar. Aunque llega con perfil de poder, la ausencia de Sewell debilita el bloqueo terrestre de Detroit y Jahmyr Gibbs acapara la mayor parte de toques tras proyectar 25.3 pts. No conviene meter a Pacheco de inmediato en alineaciones de playoffs si tienes alternativas sólidas; mantén al exjugador de Kansas City en tu banca y úsalo solo como Flex desesperado en ligas de 12 o 14 equipos.",
-      "equipo_impacto": "Perder a Penei Sewell representa un golpe demoledor para toda la ofensiva terrestre y aérea comandada por Jared Goff. La llegada de Pacheco busca compensar el desgaste físico en la rotación terrestre, reduciendo la carga extrema sobre Jahmyr Gibbs entre las diagonales y cerca de la zona de anotación.",
-      "accion": "Deja a Isiah Pacheco en la banca durante la semana 14 hasta confirmar su volumen real.",
+      "contexto": "ESPN reportó que Chuba Hubbard tuvo una tarde histórica frente a New Orleans, acumulando 174 yardas terrestres y 3 TD. En conjunto con Bryce Young, produjeron 7 TD en la victoria 52-35 de los Panthers sobre los Saints. Carolina empató su récord de anotación en un solo juego, mostrando una versión imparable por tierra que destrozó los esquemas defensivos rivales durante todo el duelo divisional.",
+      "fantasy": "Hubbard ratifica su estatus como RB1 de élite para el cierre de temporada. Su proyección de 19.5 pts PPR se quedó corta ante una actuación monstruosa que resolvió semanas de playoffs de fantasy. En formatos PPR y estándar es un titular inamovible. Su volumen de toques y dominio total en zona roja lo colocan por encima de corredores de mayor renombre para lo que resta de la competencia.",
+      "equipo_impacto": "El ataque terrestre de Panthers abre caminos para Bryce Young y desahoga el juego aéreo. Hubbard quita presión a la línea y deja a los suplentes con mínimo valor fantasy en Carolina.",
+      "accion": "Mantenlo como titular absoluto en tu alineación sin dudar ni un segundo.",
       "en": {
-        "titulo": "Isiah Pacheco to Make Lions Debut Week 14",
+        "titulo": "Chuba Hubbard crushes Saints with 3 TD display",
         "claves": [
-          "Detroit activated Isiah Pacheco to make his team debut.",
-          "Star tackle Penei Sewell was placed on injured reserve.",
-          "Pacheco enters a backfield committee behind Jahmyr Gibbs."
+          "Rushed for 174 yards and 3 touchdowns in Week 14.",
+          "Carolina scored 52 points, tying their single-game scoring record.",
+          "Solidifies RB1 standing across all redraft and dynasty leagues."
         ],
-        "contexto": "The Lions officially activated Isiah Pacheco to make his season debut in Week 14. Pacheco had been listed as questionable due to a back issue, but the team cleared him for immediate action down the stretch. Concurrently, Detroit suffered a massive blow up front by placing star offensive tackle Penei Sewell on injured reserve because of a sprained MCL.",
-        "fantasy": "Pacheco enters Week 14 as a risky fantasy option across standard and PPR leagues. While his physical running style fits Detroit, Sewell's injury severely dents the offensive line efficiency, and Jahmyr Gibbs commands elite volume projected at 25.3 pts. Avoid starting Pacheco in high-stakes playoff matchups; stash him on your bench and only consider him as an emergency Flex in deep 12 or 14 team leagues.",
-        "equipo_impacto": "Losing Sewell significantly lowers the ceiling of Detroit's running game and pass protection for Jared Goff. Pacheco will split early-down work with Gibbs, relieving the star back of heavy between-the-tackles collisions and goal-line bruising.",
-        "accion": "Keep Isiah Pacheco benched in Week 14 until his workload and health are proven."
+        "contexto": "ESPN reported that Chuba Hubbard enjoyed a historic afternoon against New Orleans, racking up 174 rushing yards and 3 scores. Alongside Bryce Young, they combined for 7 touchdowns in a dominant 52-35 victory over the Saints. Carolina matched its franchise single-game scoring record, showcasing an unstoppable ground attack that shredded defensive gaps all afternoon.",
+        "fantasy": "Hubbard asserts himself as an elite RB1 down the stretch. His 19.5 PPR projected mark was shattered by this monster showing that carried fantasy managers to crucial victories. In standard and PPR formats, he remains an automatic start. His workhorse touch volume and goal-line domination elevate him above many consensus backs heading into the fantasy playoffs.",
+        "equipo_impacto": "Carolina's dominant running game creates easier passing windows for quarterback Bryce Young. Hubbard completely commands the backfield touches, leaving backup running backs with virtually zero standalone fantasy value.",
+        "accion": "Keep him locked into starting lineups as an undisputed RB1."
       },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "CAR",
+      "equipos": [
+        "CAR",
+        "NO"
+      ],
+      "jugadores": [
+        "7594",
+        "9228"
+      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
-          "t": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873115",
+          "t": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35"
         }
-      ],
-      "etiqueta": "SIT",
-      "impacto": "SUBE",
-      "equipo": "DET",
-      "equipos": [
-        "DET"
-      ],
-      "jugadores": [
-        "8205",
-        "9221"
       ],
       "menciona": []
     },
     {
-      "id": "n20261213075301",
-      "fecha": "2026-12-13T07:53:56.493Z",
+      "id": "n20261213232701",
+      "fecha": "2026-12-13T23:27:51.947Z",
       "semana": 14,
-      "titulo": "J.K. Dobbins jugará con Jaguars en semana 14",
+      "titulo": "Cade Otton sella triunfo con TD agónico milagroso",
       "claves": [
-        "Jacksonville confirmó el debut de J.K. Dobbins ante Steelers.",
-        "El novato Bhayshul Tuten figura cuestionable por el tobillo.",
-        "El receptor Parker Washington quedó descartado por lesión de hombro."
+        "Baker Mayfield conectó pase de 10 yardas para TD con Otton.",
+        "La atrapada en la última jugada venció 33-32 a Ravens.",
+        "Con Chris Godwin Jr. fuera, se convierte en objetivo predilecto."
       ],
-      "contexto": "Los Jaguars confirmaron que el corredor recién incorporado J.K. Dobbins verá acción este lunes por la noche frente a los Steelers. Jacksonville necesita alternativas terrestres debido a que el novato Bhayshul Tuten arrastra problemas de tobillo y figura como cuestionable. Además, el equipo descartó por completo al receptor abierto Parker Washington por una lesión en la articulación del hombro, dejando huecos importantes en el plan ofensivo para el duelo estelar de semana 14.",
-      "fantasy": "Dobbins se convierte en un candidato urgente para ligas profundas de 12 y 14 equipos que buscan variantes de emergencia en RB. Enfrentar a Pittsburgh es un reto complicado, y no está claro cuántos toques recibirá en su estreno. Si Tuten queda inactivo, Dobbins podría alcanzar valor de Flex bajo; no obstante, el novato Tuten promedia mejor ritmo y la defensiva de Jaguars proyecta 8.1 pts en un duelo trabado. Es preferible mantenerlo guardado hoy.",
-      "equipo_impacto": "La incorporación inmediata de Dobbins le otorga experiencia veterana al backfield de Jacksonville ante la baja de armas aéreas como Washington. Su presencia ayuda a absorber repeticiones entre los tackles si Tuten juega limitado este lunes por la noche.",
-      "accion": "Agrega a J.K. Dobbins del waiver si necesitas fondo de armario pero no lo arranques todavía.",
+      "contexto": "Según informó ESPN, Tampa Bay derrotó 33-32 a Baltimore gracias a un touchdown de 10 yardas atrapado por Cade Otton en la última jugada del partido. Baker Mayfield encontró al ala cerrada en la zona prometida mientras el reloj expiraba para propinarle a los Ravens su octava derrota consecutiva. Otton respondió en el momento crítico de un tiroteo ofensivo de alto calibre.",
+      "fantasy": "Otton se consolida como una de las opciones más rentables en waivers para ligas de 12 o más equipos. Con Chris Godwin Jr. fuera por lesión de hombro, Otton absorbe rutas intermedias y es prioridad número uno en zona roja para Mayfield. En formatos TE Premium y PPR sube de valor inmediatamente y se perfila como un titular legítimo de cara a la postemporada.",
+      "equipo_impacto": "Mayfield gana enorme confianza en Otton ante ausencias clave de receptores abiertos. Su presencia constante alivia la carga terrestre de Bucky Irving y redefine la jerarquía de pases en Tampa Bay.",
+      "accion": "Ve a waivers y tómalo de inmediato si necesitas asegurar tight end confiable.",
       "en": {
-        "titulo": "J.K. Dobbins Set to Play Against Steelers",
+        "titulo": "Cade Otton seals Bucs victory on buzzer-beater TD",
         "claves": [
-          "Jaguars confirmed newcomer J.K. Dobbins will play Monday night.",
-          "Rookie Bhayshul Tuten is listed questionable with an ankle injury.",
-          "Wide receiver Parker Washington has been officially ruled out."
+          "Baker Mayfield found Otton on 10-yard game-winning touchdown pass.",
+          "Final play touchdown reception secured 33-32 win against Ravens.",
+          "Becomes primary red-zone target with Chris Godwin Jr. sidelined."
         ],
-        "contexto": "The Jaguars confirmed that newly acquired running back J.K. Dobbins will play on Monday night against the Steelers. Jacksonville urgently needs backfield reinforcements as rookie Bhayshul Tuten is questionable with an ankle ailment. Furthermore, the coaching staff officially ruled out wide receiver Parker Washington due to a shoulder injury, forcing Jacksonville to adjust its offensive strategy for this critical Week 14 showdown.",
-        "fantasy": "Dobbins becomes a speculative waiver target in deep 12 or 14 team leagues requiring running back depth. Facing a physical Pittsburgh defense is far from ideal, and his touch count in his Jaguars debut remains completely uncertain. If Tuten is inactive, Dobbins could push for low-end Flex consideration, but without guaranteed volume, fantasy managers should avoid starting him immediately until his role materializes.",
-        "equipo_impacto": "Dobbins brings proven veteran presence to Jacksonville's backfield, providing valuable relief between the tackles while rookie Bhayshul Tuten manages an ankle injury and the offense operates without wide receiver Parker Washington.",
-        "accion": "Stash J.K. Dobbins off waivers for depth but keep him on your bench this week."
+        "contexto": "According to ESPN, Tampa Bay defeated Baltimore 33-32 on a game-winning 10-yard touchdown reception by Cade Otton on the final play. Baker Mayfield targeted the tight end in the end zone as time expired, handing the Ravens their 8th straight loss. Otton delivered in the ultimate high-leverage moment of a high-scoring thriller.",
+        "fantasy": "Otton solidifies his value as a priority waiver target in 12-team leagues. With Chris Godwin Jr. sidelined, Otton commands key targets in the intermediate areas and serves as a primary red-zone weapon for Baker Mayfield. In PPR and tight end premium leagues, his stock rises instantly, turning him into a legitimate weekly starter for fantasy playoff matchups.",
+        "equipo_impacto": "Mayfield gains immense trust in Otton while top wide receivers are sidelined. Otton's reliable target volume alleviates pressure on Bucky Irving and firmly establishes a clearer passing tree in Tampa Bay.",
+        "accion": "Add him off waivers immediately if you require reliable tight end production."
       },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "TB",
+      "equipos": [
+        "TB",
+        "BAL"
+      ],
+      "jugadores": [
+        "8111",
+        "4892"
+      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-          "t": "Jaguars rule out Parker Washington; J.K. Dobbins to play"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873116",
+          "t": "Mayfield's TD pass to Otton on final play gives Tampa Bay 33-32 win, hands Ravens 8th straight loss"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50773364/buccaneers-send-ravens-their-8th-straight-loss-thrilling-win",
+          "t": "Buccaneers send Ravens to their 8th-straight loss with thrilling win"
         }
       ],
-      "etiqueta": "WAIVER",
+      "menciona": []
+    },
+    {
+      "id": "n20261213232702",
+      "fecha": "2026-12-13T23:27:51.947Z",
+      "semana": 14,
+      "titulo": "Anthony Richardson revive a Colts con 3 TD",
+      "claves": [
+        "Lanzó 3 TD para blanquear 27-0 a los Philadelphia Eagles.",
+        "Logró su primer triunfo como mariscal de campo titular desde 2024.",
+        "Aumenta su techo fantasy drásticamente como QB con doble amenaza."
+      ],
+      "contexto": "ESPN reportó que Anthony Richardson completó una jornada redentora al lanzar 3 pases de anotación para que Indianapolis aplastara y dejara en cero 27-0 a los Eagles. Fue la primera victoria de Richardson como mariscal titular desde 2024, rompiendo una racha negativa y propinando a Philadelphia su primera blanqueada recibida en 9 años. El joven pasador lució confiado atacando las zonas débiles del perímetro.",
+      "fantasy": "Richardson resurge como una opción viable de streaming de alto techo o titular de emergencia en ligas Superflex y formatos de 12 equipos. Su movilidad combinada con 3 envíos a las diagonales demuestran su potencial explosivo para ganar enfrentamientos. Aunque su consistencia todavía genera dudas, este nivel de eficiencia ante una defensiva respetada eleva su cotización considerablemente para las rondas finales del torneo.",
+      "equipo_impacto": "El regreso triunfal de Richardson potencia el valor de Michael Pittman Jr. y Jonathan Taylor, abriendo mayores espacios por tierra gracias a la constante amenaza terrestre del mariscal titular de Indianapolis.",
+      "accion": "Considera arrancarlo como QB2 en Superflex o resérvalo como suplente de alto potencial.",
+      "en": {
+        "titulo": "Anthony Richardson revives Colts with 3 TD performance",
+        "claves": [
+          "Threw 3 touchdown passes to shut out Eagles 27-0.",
+          "Earned his first victory as starting quarterback since 2024.",
+          "Raises his fantasy upside dramatically as a dual-threat weapon."
+        ],
+        "contexto": "ESPN reported that Anthony Richardson orchestrated an emphatic rebound, tossing 3 touchdowns as Indianapolis dominated the Eagles in a 27-0 shutout. The performance marked Richardson's first victory as an NFL starter since 2024, ending a personal slump while handing Philadelphia its first scoreless defeat in 9 years. Richardson appeared decisive attacking vulnerabilities throughout the opposing secondary.",
+        "fantasy": "Richardson re-emerges as an attractive high-upside streaming option or emergency starter in 12-team leagues and Superflex formats. His rushing ability paired with 3 passing scores highlights the ceiling that makes dual-threat signal-callers league winners. While consistency remains a long-term question, this level of production against a quality defense elevates his fantasy standing.",
+        "equipo_impacto": "Richardson's resurgence boosts outlooks for Michael Pittman Jr. and Jonathan Taylor, as his designed rushing threat forces opposing defensive fronts to respect the box and opens cleaner passing lanes.",
+        "accion": "Plug him into Superflex lineups or stash him as an upside QB."
+      },
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "JAX",
+      "equipo": "IND",
       "equipos": [
-        "JAX",
-        "PIT"
+        "IND",
+        "PHI"
       ],
       "jugadores": [
-        "6806",
-        "12490",
-        "9487"
+        "9229"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873114",
+          "t": "Anthony Richardson throws 3 TD passes and Colts hand Eagles their first shutout in 9 years, 27-0"
+        }
       ],
       "menciona": []
     }
   ],
   "lesionados": [
+    {
+      "id": "9221",
+      "estatus": "Fuera"
+    },
     {
       "id": "6786",
       "estatus": "Duda"
@@ -114,6 +168,10 @@
     {
       "id": "7588",
       "estatus": "Duda"
+    },
+    {
+      "id": "6790",
+      "estatus": "Fuera"
     },
     {
       "id": "11564",
@@ -136,8 +194,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9221",
-      "estatus": "Duda"
+      "id": "12495",
+      "estatus": "Fuera"
     },
     {
       "id": "12512",
@@ -148,7 +206,15 @@
       "estatus": "Fuera"
     },
     {
+      "id": "4046",
+      "estatus": "Duda"
+    },
+    {
       "id": "10232",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "13346",
       "estatus": "Fuera"
     },
     {
@@ -156,8 +222,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11604",
-      "estatus": "Duda"
+      "id": "2505",
+      "estatus": "Fuera"
     },
     {
       "id": "2133",
@@ -176,16 +242,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6790",
-      "estatus": "Duda"
-    },
-    {
       "id": "6904",
       "estatus": "Fuera"
-    },
-    {
-      "id": "2216",
-      "estatus": "Duda"
     },
     {
       "id": "8126",
@@ -193,6 +251,10 @@
     },
     {
       "id": "5022",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "12509",
       "estatus": "Fuera"
     },
     {
@@ -204,7 +266,23 @@
       "estatus": "Fuera"
     },
     {
+      "id": "4227",
+      "estatus": "Fuera"
+    },
+    {
       "id": "5850",
+      "estatus": "Duda"
+    },
+    {
+      "id": "7571",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "4037",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "11292",
       "estatus": "Duda"
     },
     {
@@ -236,98 +314,70 @@
       "estatus": "Fuera"
     },
     {
-      "id": "5872",
+      "id": "13296",
       "estatus": "Duda"
-    },
-    {
-      "id": "12495",
-      "estatus": "Duda"
-    },
-    {
-      "id": "7083",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8110",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "13287",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "9486",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8154",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "4454",
-      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "12472",
+    "8205",
+    "11729",
     "12469",
     "9480",
-    "8205",
-    "CLE",
-    "11729",
-    "13269",
-    "6083",
-    "LV",
-    "13276",
-    "12718",
-    "12524",
+    "6918",
     "8111",
+    "12534",
+    "LV",
+    "CLE",
+    "13269",
+    "3271",
+    "6083",
+    "12718",
     "10213",
-    "11643",
-    "12492",
-    "10218",
+    "12524",
     "11435",
     "JAX",
-    "2020",
     "1264",
     "9482",
-    "12520",
+    "10218",
+    "12492",
+    "9511",
     "11579",
-    "8135"
+    "2020"
   ],
   "soltados": [
+    "2505",
     "6130",
     "10219",
     "13322",
-    "8205",
     "5892",
-    "2505",
-    "11729",
-    "WAS",
-    "9506",
     "9225",
-    "7553",
-    "13281",
-    "11435",
-    "13285",
-    "12540",
-    "4035",
-    "11783",
-    "11533",
-    "5995",
-    "13286",
-    "9482",
+    "8205",
+    "WAS",
+    "11729",
     "13337",
+    "11783",
+    "11435",
+    "9482",
+    "11533",
+    "4035",
+    "12540",
+    "9506",
+    "13286",
+    "13281",
+    "13285",
+    "5995",
+    "7553",
     "11603",
-    "6783",
-    "13424"
+    "12495",
+    "12545"
   ],
   "duelo": {
-    "a": "Christian McCaffrey",
-    "b": "Bijan Robinson",
-    "veredicto": "Arranca a Bijan Robinson (19.7 pts proyectados). Supera ligeramente a McCaffrey (19.0 pts) por volumen garantizado en zona roja y menor rotación de toques en semana 14."
+    "a": "Bijan Robinson",
+    "b": "Chuba Hubbard",
+    "veredicto": "Arranca a Chuba Hubbard. Viene de sumar 174 yardas y 3 TD en semana 14 con un rol estelar absoluto. Aunque Bijan Robinson tiene enorme talento, Hubbard garantiza mayor volumen en zona roja hoy."
   },
-  "dueloFecha": "2026-12-12T18:55:36.101Z",
+  "dueloFecha": "2026-12-13T23:27:51.947Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
