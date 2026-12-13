@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-12T18:55:36.101Z",
-  "ultimaIA": "2026-12-12T18:55:36.101Z",
+  "actualizado": "2026-12-13T07:53:56.493Z",
+  "ultimaIA": "2026-12-13T07:53:56.493Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,95 +14,93 @@
   ],
   "noticias": [
     {
-      "id": "n20261212185500",
-      "fecha": "2026-12-12T18:55:36.101Z",
+      "id": "n20261213075300",
+      "fecha": "2026-12-13T07:53:56.493Z",
       "semana": 14,
-      "titulo": "Brandon Aiyuk no debutará con Commanders en semana 14",
+      "titulo": "Isiah Pacheco debutará con Lions en semana 14",
       "claves": [
-        "Commanders no activaron a Brandon Aiyuk de su escuadra de prácticas.",
-        "Su esperado debut con Washington se retrasa al menos 1 semana más.",
-        "No tiene valor alineable para la semana 14 en fantasy."
+        "Detroit activó a Isiah Pacheco tras superar su lesión.",
+        "El tackle estelar Penei Sewell pasó a reserva lesionados.",
+        "Comparte backfield con Jahmyr Gibbs en un comité terrestre."
       ],
-      "contexto": "Brandon Aiyuk no fue activado desde la escuadra de prácticas de Washington Commanders para el duelo de semana 14 frente a Houston Texans, según reportes de ESPN y CBS Sports. La franquicia decidió posponer su estreno oficial al menos 1 semana más mientras continúa su acondicionamiento. Aiyuk permanece en el equipo de prácticas y no estará disponible este domingo en un choque clave de la recta final de la temporada.",
-      "fantasy": "Cero valor inmediato. Brandon Aiyuk debe permanecer en la banca o agencia libre esta semana 14. Su ausencia deja el volumen aéreo abierto sin Terry McLaurin ni Antonio Williams disponibles. En ligas profundas o dinastía vale la pena guardarlo en banca esperando su activación en semana 15, pero en formatos redraft estándar no gastes un lugar de roster activo hasta comprobar que forme parte del plan de juego ofensivo de Washington.",
-      "equipo_impacto": "El ataque aéreo de Washington sigue limitado sin receptores estelares activados. Los Texans podrán enfocar su cobertura en la secundaria, obligando a Commanders a depender de pases cortos y del ataque terrestre en semana 14.",
-      "accion": "Déjalo en la banca o en la agencia libre esta semana 14.",
+      "contexto": "Los Lions activaron formalmente a Isiah Pacheco para que haga su debut oficial en la semana 14. El corredor figuraba como cuestionable por una molestia en la espalda, pero el equipo decidió sumarlo a la plantilla activa para encarar el cierre del calendario regular. Al mismo tiempo, la franquicia colocó al tackle ofensivo estelar Penei Sewell en la reserva de lesionados debido a un esguince en el ligamento colateral medial.",
+      "fantasy": "Pacheco aparece como opción riesgosa para alinear en formatos PPR o estándar. Aunque llega con perfil de poder, la ausencia de Sewell debilita el bloqueo terrestre de Detroit y Jahmyr Gibbs acapara la mayor parte de toques tras proyectar 25.3 pts. No conviene meter a Pacheco de inmediato en alineaciones de playoffs si tienes alternativas sólidas; mantén al exjugador de Kansas City en tu banca y úsalo solo como Flex desesperado en ligas de 12 o 14 equipos.",
+      "equipo_impacto": "Perder a Penei Sewell representa un golpe demoledor para toda la ofensiva terrestre y aérea comandada por Jared Goff. La llegada de Pacheco busca compensar el desgaste físico en la rotación terrestre, reduciendo la carga extrema sobre Jahmyr Gibbs entre las diagonales y cerca de la zona de anotación.",
+      "accion": "Deja a Isiah Pacheco en la banca durante la semana 14 hasta confirmar su volumen real.",
       "en": {
-        "titulo": "Brandon Aiyuk will not debut for Commanders Week 14",
+        "titulo": "Isiah Pacheco to Make Lions Debut Week 14",
         "claves": [
-          "Commanders will not elevate Brandon Aiyuk from practice squad.",
-          "His Washington debut is delayed by at least 1 week.",
-          "Aiyuk holds zero startable fantasy value for Week 14."
+          "Detroit activated Isiah Pacheco to make his team debut.",
+          "Star tackle Penei Sewell was placed on injured reserve.",
+          "Pacheco enters a backfield committee behind Jahmyr Gibbs."
         ],
-        "contexto": "Brandon Aiyuk will not be elevated from the Washington Commanders practice squad for Sunday's Week 14 matchup against the Houston Texans, per ESPN and CBS Sports. The franchise opted to push back his anticipated team debut by at least 1 more week while he ramps up. Aiyuk stays on the practice squad and is completely sidelined for this contest, forcing fantasy managers to look elsewhere for viable receiving production.",
-        "fantasy": "Aiyuk provides zero fantasy utility for Week 14 lineups. Keep him benched or on waivers in standard leagues. With Terry McLaurin and Antonio Williams out, Washington lacks established weapons, but trusting Aiyuk before he is active is impossible. Stash him exclusively in deep bench or dynasty formats for Week 15 upside, while avoiding him in shallow redraft formats until Washington proves he has an active role in their weekly offensive game plan.",
-        "equipo_impacto": "Washington's passing attack remains thin without high-end perimeter weapons against Houston's secondary. The Commanders must rely heavily on their rushing attack and quick dump-offs to move the chains on Sunday.",
-        "accion": "Keep Aiyuk on waivers or your bench in Week 14."
+        "contexto": "The Lions officially activated Isiah Pacheco to make his season debut in Week 14. Pacheco had been listed as questionable due to a back issue, but the team cleared him for immediate action down the stretch. Concurrently, Detroit suffered a massive blow up front by placing star offensive tackle Penei Sewell on injured reserve because of a sprained MCL.",
+        "fantasy": "Pacheco enters Week 14 as a risky fantasy option across standard and PPR leagues. While his physical running style fits Detroit, Sewell's injury severely dents the offensive line efficiency, and Jahmyr Gibbs commands elite volume projected at 25.3 pts. Avoid starting Pacheco in high-stakes playoff matchups; stash him on your bench and only consider him as an emergency Flex in deep 12 or 14 team leagues.",
+        "equipo_impacto": "Losing Sewell significantly lowers the ceiling of Detroit's running game and pass protection for Jared Goff. Pacheco will split early-down work with Gibbs, relieving the star back of heavy between-the-tackles collisions and goal-line bruising.",
+        "accion": "Keep Isiah Pacheco benched in Week 14 until his workload and health are proven."
       },
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
-          "t": "Brandon Aiyuk won't be activated vs. Texans, sources say"
-        },
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/brandon-aiyuks-week-14-status-commanders-texans/",
-          "t": "\n                        Brandon Aiyuk&#039;s Week 14 status: Commanders won&#039;t elevate former All-Pro wide receiver vs. Texans, per rep"
+          "u": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
+          "t": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR"
         }
       ],
       "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "WAS",
+      "impacto": "SUBE",
+      "equipo": "DET",
       "equipos": [
-        "WAS",
-        "HOU"
+        "DET"
       ],
       "jugadores": [
-        "6803"
+        "8205",
+        "9221"
       ],
       "menciona": []
     },
     {
-      "id": "n20261212185501",
-      "fecha": "2026-12-12T18:55:36.101Z",
+      "id": "n20261213075301",
+      "fecha": "2026-12-13T07:53:56.493Z",
       "semana": 14,
-      "titulo": "Parker Washington cerca de regresar con Jaguars en semana 14",
+      "titulo": "J.K. Dobbins jugará con Jaguars en semana 14",
       "claves": [
-        "Parker Washington aparece cuestionable pero cerca de volver el lunes.",
-        "Molestia en el hombro complica su disponibilidad en juego estelar.",
-        "Opción de flex muy arriesgada por el horario de lunes."
+        "Jacksonville confirmó el debut de J.K. Dobbins ante Steelers.",
+        "El novato Bhayshul Tuten figura cuestionable por el tobillo.",
+        "El receptor Parker Washington quedó descartado por lesión de hombro."
       ],
-      "contexto": "Parker Washington figura como cuestionable en Jacksonville Jaguars por lesión de hombro, pero los últimos reportes indican que está cerca de regresar para el duelo de lunes por la noche de semana 14, según reportó Yahoo Sports. El receptor abierto ha lidiado con molestias físicas recientes, pero su progreso abre la puerta para que vea acción en horario estelar si recibe el visto bueno médico previo al silbatazo inicial.",
-      "fantasy": "Maneja a Washington con cautela. Con proyección de 8.9 pts para pateador Cam Little y 8.1 pts para la defensiva de Jacksonville, la ofensiva tiene movimiento, pero Washington es un WR4 o FLEX riesgoso en ligas profundas PPR. Al jugar lunes por la noche, alinearlo requiere tener un respaldo activo de ese mismo partido. Si eres dueño de Washington, asegúrate de tener una alternativa de emergencia por si queda inactivo antes del partido.",
-      "equipo_impacto": "El retorno de Washington aportaría profundidad aérea vital a Jacksonville. Su presencia en trayectorias cortas e intermedias alivia la carga de Jakobi Meyers y ofrece otra válvula de escape en pases rápidos de zona roja.",
-      "accion": "Ten listo un plan de respaldo si decides arriesgar con Washington.",
+      "contexto": "Los Jaguars confirmaron que el corredor recién incorporado J.K. Dobbins verá acción este lunes por la noche frente a los Steelers. Jacksonville necesita alternativas terrestres debido a que el novato Bhayshul Tuten arrastra problemas de tobillo y figura como cuestionable. Además, el equipo descartó por completo al receptor abierto Parker Washington por una lesión en la articulación del hombro, dejando huecos importantes en el plan ofensivo para el duelo estelar de semana 14.",
+      "fantasy": "Dobbins se convierte en un candidato urgente para ligas profundas de 12 y 14 equipos que buscan variantes de emergencia en RB. Enfrentar a Pittsburgh es un reto complicado, y no está claro cuántos toques recibirá en su estreno. Si Tuten queda inactivo, Dobbins podría alcanzar valor de Flex bajo; no obstante, el novato Tuten promedia mejor ritmo y la defensiva de Jaguars proyecta 8.1 pts en un duelo trabado. Es preferible mantenerlo guardado hoy.",
+      "equipo_impacto": "La incorporación inmediata de Dobbins le otorga experiencia veterana al backfield de Jacksonville ante la baja de armas aéreas como Washington. Su presencia ayuda a absorber repeticiones entre los tackles si Tuten juega limitado este lunes por la noche.",
+      "accion": "Agrega a J.K. Dobbins del waiver si necesitas fondo de armario pero no lo arranques todavía.",
       "en": {
-        "titulo": "Parker Washington close to returning for Jaguars Week 14",
+        "titulo": "J.K. Dobbins Set to Play Against Steelers",
         "claves": [
-          "Parker Washington listed questionable but close to returning on Monday.",
-          "Shoulder injury clouds his availability for Monday Night Football.",
-          "High risk flex option due to late kickoff scheduling."
+          "Jaguars confirmed newcomer J.K. Dobbins will play Monday night.",
+          "Rookie Bhayshul Tuten is listed questionable with an ankle injury.",
+          "Wide receiver Parker Washington has been officially ruled out."
         ],
-        "contexto": "Parker Washington is officially listed as questionable with a shoulder injury, but reports from Yahoo Sports indicate he is close to returning for Jacksonville's Week 14 Monday Night Football clash. The wide receiver has made steady progress during practice sessions this week, giving the Jaguars optimism that he can suit up for prime time action if cleared during pregame warmups before kickoff on Monday night.",
-        "fantasy": "Approach Washington with extreme caution in fantasy lineups. He profiles as a fringe WR4 or deep league FLEX option in PPR leagues. The Monday night schedule creates lineup risk: if he is ruled out late, you will be stranded without replacement options unless you roster a backup from that game. Only start him if you have insurance ready on Monday night, otherwise look toward safer Sunday options.",
-        "equipo_impacto": "Washington's return provides Jacksonville with valuable slot depth and quick separation. His presence helps take defensive attention off Jakobi Meyers and gives the passing attack a reliable underneath target in clutch situations.",
-        "accion": "Secure a Monday night pivot before locking Washington into your lineup."
+        "contexto": "The Jaguars confirmed that newly acquired running back J.K. Dobbins will play on Monday night against the Steelers. Jacksonville urgently needs backfield reinforcements as rookie Bhayshul Tuten is questionable with an ankle ailment. Furthermore, the coaching staff officially ruled out wide receiver Parker Washington due to a shoulder injury, forcing Jacksonville to adjust its offensive strategy for this critical Week 14 showdown.",
+        "fantasy": "Dobbins becomes a speculative waiver target in deep 12 or 14 team leagues requiring running back depth. Facing a physical Pittsburgh defense is far from ideal, and his touch count in his Jaguars debut remains completely uncertain. If Tuten is inactive, Dobbins could push for low-end Flex consideration, but without guaranteed volume, fantasy managers should avoid starting him immediately until his role materializes.",
+        "equipo_impacto": "Dobbins brings proven veteran presence to Jacksonville's backfield, providing valuable relief between the tackles while rookie Bhayshul Tuten manages an ankle injury and the offense operates without wide receiver Parker Washington.",
+        "accion": "Stash J.K. Dobbins off waivers for depth but keep him on your bench this week."
       },
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-14-latest-news-fantasy-implications-as-jahmyr-gibbs-ankle-questionable-parker-washington-shoulder-bhayshul-tuten-anklefoot-close-to-returning-for-mnf-153648465.html",
-          "t": "NFL injury tracker Week 14: Latest news, fantasy implications as Jahmyr Gibbs (ankle) questionable; Parker Washington (shoulder), Bhayshul T"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+          "t": "Jaguars rule out Parker Washington; J.K. Dobbins to play"
         }
       ],
-      "etiqueta": "LESIÓN",
+      "etiqueta": "WAIVER",
       "impacto": "SUBE",
       "equipo": "JAX",
       "equipos": [
-        "JAX"
+        "JAX",
+        "PIT"
       ],
       "jugadores": [
+        "6806",
+        "12490",
         "9487"
       ],
       "menciona": []
@@ -131,6 +129,10 @@
     },
     {
       "id": "4017",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "9487",
       "estatus": "Fuera"
     },
     {
@@ -186,10 +188,6 @@
       "estatus": "Duda"
     },
     {
-      "id": "9487",
-      "estatus": "Duda"
-    },
-    {
       "id": "8126",
       "estatus": "Fuera"
     },
@@ -242,10 +240,6 @@
       "estatus": "Duda"
     },
     {
-      "id": "5947",
-      "estatus": "Duda"
-    },
-    {
       "id": "12495",
       "estatus": "Duda"
     },
@@ -268,61 +262,65 @@
     {
       "id": "8154",
       "estatus": "Fuera"
+    },
+    {
+      "id": "4454",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "12472",
     "12469",
-    "11729",
     "9480",
+    "8205",
     "CLE",
-    "11643",
+    "11729",
     "13269",
     "6083",
-    "8205",
-    "13276",
     "LV",
-    "12524",
-    "12492",
+    "13276",
     "12718",
-    "11579",
-    "11435",
-    "3271",
+    "12524",
+    "8111",
     "10213",
-    "2505",
-    "9482",
+    "11643",
+    "12492",
+    "10218",
+    "11435",
     "JAX",
     "2020",
-    "8111",
     "1264",
-    "12520"
+    "9482",
+    "12520",
+    "11579",
+    "8135"
   ],
   "soltados": [
     "6130",
     "10219",
     "13322",
+    "8205",
     "5892",
-    "11729",
     "2505",
-    "9506",
+    "11729",
     "WAS",
+    "9506",
+    "9225",
+    "7553",
     "13281",
     "11435",
-    "8205",
-    "7553",
-    "12540",
     "13285",
-    "5995",
-    "11533",
-    "13337",
+    "12540",
     "4035",
     "11783",
+    "11533",
+    "5995",
     "13286",
     "9482",
+    "13337",
     "11603",
-    "13424",
-    "13394",
-    "9502"
+    "6783",
+    "13424"
   ],
   "duelo": {
     "a": "Christian McCaffrey",
