@@ -392,7 +392,7 @@ const pideDuelo = !prevHoy.dueloFecha || Date.now() - Date.parse(prevHoy.dueloFe
 if (tocaIA) {
   const relevantes = jugadores.filter(j => j.team !== 'FA' && ((j.proy && j.proy[0] > 6) || (j.rank && j.rank < 200)));
   const estatus = relevantes.filter(j => j.inj).map(j => `${j.n} (${j.pos}, ${j.team}): ${estadoTxt(j)}`).slice(0, 90);
-  const usadas = fuentesNuevas.slice(0, 30), fuentes = usadas.map((f, i) => `[${i + 1}] (${f.m}) ${f.txt}`);
+  const usadas = fuentesNuevas.slice(0, 45), fuentes = usadas.map((f, i) => `[${i + 1}] (${f.m}) ${f.txt}`);
   const proyTop = POS.map(pos => pos + ': ' + relevantes.filter(j => j.pos === pos && j.proy).sort((a, b) => b.proy[0] - a.proy[0]).slice(0, 8).map(j => `${j.n} ${j.proy[0]}`).join(', ')).join(' | ');
   const ia = await gemini(VOZ + `Escribe de 1 a 4 noticias de fantasy para la semana ${semJuego}, SOLO sobre lo que reportan las FUENTES (son reportes nuevos de las últimas horas; cada una lleva su número [n]). En cada nota pon "fuentes":[números de las FUENTES que usaste]; es obligatorio, una nota sin fuente se descarta. Redacta con tus propias palabras: es nuestra versión, citando al medio original. Ignora lo que no tenga impacto en fantasy. Cada nota en español y su versión en inglés estadounidense (llave "en"). Forma: ` + FORMATO +
     (pideDuelo ? ' En el mismo JSON agrega "duelo":{"a":"jugador","b":"jugador","veredicto":"a quién arrancar y por qué, máximo 40 palabras"} con dos jugadores sanos de la misma posición.' : '') +

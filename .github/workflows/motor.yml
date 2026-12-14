@@ -1,41 +1,31 @@
 name: Motor Fantasy Expertos
 on:
   schedule:
-    - cron: "*/5 * * * *"   # cada 5 min: marcadores, lesiones y noticias al momento (la IA escribe solo cuando hay reportes nuevos)
+    - cron: "17 */3 * * *"   # respaldo: si el ciclo se cae, esto lo revive
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: motor
+  actions: write
+concurrency:
+  group: motor
+  cancel-in-progress: false
 jobs:
   motor:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - id: motor
-        run: node scripts/motor.mjs
-        continue-on-error: true
-        timeout-minutes: 15
+      - name: Dependencias de imágenes
+        run: npm i --no-save --no-package-lock --silent @resvg/resvg-js@2.6.2 upng-js@2.1.0 || echo "sin dependencias de imágenes"
+      - name: Ciclo del motor (cada 5 min durante ~5.5 h)
+        run: bash scripts/ciclo.sh
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SUPABASE_SECRET: ${{ secrets.SUPABASE_SECRET }}
-      - name: Imágenes para compartir
-        run: npm i --no-save --no-package-lock --silent @resvg/resvg-js@2.6.2 upng-js@2.1.0 && node scripts/imagenes.mjs || echo "imágenes con errores"
-      - name: Páginas para Google (SEO)
-        run: node scripts/paginas.mjs || echo "páginas con errores"
-      - name: Newsletter semanal
-        run: node scripts/newsletter.mjs || echo "newsletter con errores"
-      - run: |
-          git config user.name "fx-bot"
-          git config user.email "fx-bot@users.noreply.github.com"
-          git add -A data jugador noticia equipo blog en rankings precision liga creadores widget index.html assets/og sitemap.xml robots.txt
-          git commit -m "Contenido automático $(date -u +%FT%TZ)" || exit 0
-          git pull --rebase -X ours origin main || true
-          git push
-      - name: Alerta si el motor falló
-        if: steps.motor.outcome == 'failure'
-        run: |
-          echo "::error::El motor de Fantasy Expertos falló en esta corrida. Revisa el log del paso 'motor'."
-          exit 1
+      - name: Relevo (lanza la siguiente corrida)
+        if: always()
+        run: gh workflow run motor.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

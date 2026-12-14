@@ -888,6 +888,9 @@ const ctaRedes = () => D.redes.tiktok ? `<a class="tcta" href="${esc(D.redes.tik
 
 /* =============================== EN VIVO (ESPN) =============================== */
 const AB = { WSH: 'WAS', JAC: 'JAX', LA: 'LAR' };
+/* Marcadores: el servidor web de ESPN permite leerlos desde el navegador; si falla, prueba el otro. */
+const ESPN_H = ['https://site.web.api.espn.com', 'https://site.api.espn.com'];
+async function espnJ(ruta) { let err; for (const h of ESPN_H) { try { const r = await fetch(h + '/apis/site/v2/sports/football/nfl/' + ruta); if (r.ok) return await r.json(); err = new Error(r.status); } catch (e) { err = e; } } throw err; }
 let G = [], gPrev = {}, gTimer;
 const mapEvento = (e, wk) => {
   const c = e.competitions[0], st = e.status || c.status, sit = c.situation || {};
@@ -899,12 +902,12 @@ const mapEvento = (e, wk) => {
 const GW = {};
 async function cargaSemana(tipo, w) {
   const k = tipo + '-' + w; if (GW[k]) return GW[k];
-  const j = await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=${tipo}&week=${w}&dates=${(D.cal && D.cal.temporada) || ''}`)).json();
+  const j = await espnJ(`scoreboard?seasontype=${tipo}&week=${w}&dates=${(D.cal && D.cal.temporada) || ''}`);
   return (GW[k] = (j.events || []).map(e => mapEvento(e, tipo == 2 ? w : null)));
 }
 async function cargaPartidos() {
   try {
-    const j = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard')).json();
+    const j = await espnJ('scoreboard');
     G = (j.events || []).map(e => mapEvento(e, j.week && j.week.number));
     if (j.week && j.season) GW[(j.season.type || 2) + '-' + j.week.number] = G;
     const anot = [];
@@ -992,7 +995,7 @@ function heroPartido(g) {
 function partido(id) {
   const g = G.find(x => x.id === id) || Object.values(GW).flat().find(x => x.id === id);
   if (!g) {
-    fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=' + id).then(r => r.json()).then(s => {
+    espnJ('summary?event=' + id).then(s => {
       const h = s.header; if (!h) return; const ev = mapEvento({ id, date: h.competitions[0].date, status: h.competitions[0].status, competitions: h.competitions }, h.week);
       GW['x-' + id] = [ev]; if (location.hash.includes(id)) router();
     }).catch(() => {});
@@ -1021,7 +1024,7 @@ function partido(id) {
 async function detallePartido(g) {
   const box = $('#gsum'); if (!box) return;
   try {
-    const s = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=' + g.id)).json();
+    const s = await espnJ('summary?event=' + g.id);
     if (g.estado !== 'pre') return pintaVivo(g, s);
     const teams = (s.boxscore && s.boxscore.teams) || [];
     const statsDe = ab => { const t = teams.find(x => (AB[x.team.abbreviation] || x.team.abbreviation) === ab); return t ? Object.fromEntries((t.statistics || []).map(x => [x.name, x.displayValue])) : {}; };
