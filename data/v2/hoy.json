@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-14T14:40:51.782Z",
-  "ultimaIA": "2026-12-14T14:20:50.363Z",
+  "actualizado": "2026-12-14T14:45:50.173Z",
+  "ultimaIA": "2026-12-14T14:45:50.173Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,46 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261214142000",
-      "fecha": "2026-12-14T14:20:50.363Z",
+      "id": "n20261214144500",
+      "fecha": "2026-12-14T14:45:50.173Z",
       "semana": 14,
-      "titulo": "Tucker Kraft podría perder el resto de temporada",
+      "titulo": "Bears ajustan rotación tras victoria sobre Dolphins",
       "claves": [
-        "Lesión de rodilla sufrida ante Bills",
-        "Empacadores no descartan fin de campaña",
-        "Baja sensible para fantasy en TE"
+        "Análisis de snap counts tras vencer a Miami",
+        "Estandar de rendimiento no cumplido por Chicago",
+        "Evaluación de carga de trabajo en ofensiva"
       ],
-      "contexto": "Tucker Kraft fue retirado del campo en el primer cuarto del duelo contra los Bills en la semana 14 tras una lesión de rodilla. Aunque internamente en Green Bay no consideran la lesión como algo extremadamente grave, los reportes indican que existe una posibilidad real de que su temporada haya terminado, lo que complica su disponibilidad para el cierre del año.",
-      "fantasy": "Impacto negativo inmediato. Si tenías a Kraft como tu titular en ligas profundas o de doble TE, debes buscar alternativas en el waiver wire de inmediato. Su ausencia deja un vacío en la ofensiva de los Packers que podría redistribuir targets, aunque no hay un reemplazo claro con el mismo nivel de producción consistente que venía mostrando.",
-      "equipo_impacto": "La baja de Kraft obliga a los Packers a confiar en sus opciones de reserva para bloquear y recibir. Esto podría significar un ligero aumento en los targets para los receptores abiertos, ya que la posición de ala cerrada pierde a su pieza más confiable.",
-      "accion": "Corta a Tucker Kraft si tu liga no tiene espacio en IR y busca un reemplazo en el waiver.",
+      "contexto": "Tras la victoria de los Bears sobre los Dolphins, el análisis de los 'snap counts' revela inconsistencias en la ejecución ofensiva. Yahoo Sports reporta que, a pesar del triunfo, ciertos estándares de producción no se alcanzaron, lo que sugiere ajustes en el esquema táctico para la semana 14. Este monitoreo es vital para entender quiénes están ganando terreno en el campo y quiénes pierden snaps críticos en el ataque de Chicago.",
+      "fantasy": "El impacto en fantasy es directo para los flex y WR secundarios de Chicago. Si los snaps se redistribuyen por no cumplir estándares, la consistencia de los receptores fuera de los titulares proyectados (11.4 pts para la defensa) se vuelve volátil. Monitorea si esta tendencia reduce el volumen de pases, lo que afectaría el piso de puntos de los jugadores de posición en ligas estándar y PPR.",
+      "equipo_impacto": "La ofensiva de los Bears busca mayor eficiencia. Los cambios en los snap counts podrían consolidar a los líderes del equipo o abrir oportunidades para jugadores de rol que buscan mayor participación en la recta final hacia los playoffs.",
+      "accion": "Monitorea los reportes de entrenamientos para ver si hay cambios en la jerarquía de receptores.",
       "en": {
-        "titulo": "Tucker Kraft could miss the rest of season",
+        "titulo": "Bears adjust rotation after win over Dolphins",
         "claves": [
-          "Knee injury suffered against Bills",
-          "Packers don't rule out season-ending",
-          "Significant hit for fantasy TEs"
+          "Snap count analysis after beating Miami",
+          "Performance standard not met by Chicago",
+          "Workload evaluation in the offense"
         ],
-        "contexto": "Tucker Kraft was carted off during the first quarter of the Week 14 loss to the Bills with a knee injury. While the Packers don't believe the injury is serious, reports suggest it could still end his season, leaving his availability for the remainder of the year in serious doubt.",
-        "fantasy": "Immediate negative impact. If you were starting Kraft in deep or 2-TE leagues, you need to hit the waiver wire immediately. His absence leaves a void in the Packers' offense, and there is no clear replacement with his level of consistent production.",
-        "equipo_impacto": "Kraft's absence forces the Packers to rely on backups for blocking and receiving. This might lead to a slight target increase for wide receivers as the tight end position loses its most reliable target.",
-        "accion": "Drop Tucker Kraft if your league doesn't have an IR spot and find a replacement on waivers."
+        "contexto": "Following the Bears' win over the Dolphins, snap count analysis reveals inconsistencies in offensive execution. Yahoo Sports reports that despite the victory, certain production standards were not met, suggesting tactical adjustments for Week 14. This monitoring is crucial to identify who is gaining ground on the field and who is losing critical snaps in Chicago's attack.",
+        "fantasy": "The fantasy impact is direct for Chicago's flex and secondary WRs. If snaps are redistributed due to unmet standards, the consistency of receivers outside the projected starters (11.4 pts for the defense) becomes volatile. Monitor whether this trend reduces passing volume, which would affect the floor for position players in standard and PPR leagues.",
+        "equipo_impacto": "The Bears' offense is seeking greater efficiency. Changes in snap counts could consolidate team leaders or open opportunities for role players looking for increased participation in the final stretch toward the playoffs.",
+        "accion": "Monitor practice reports to see if there are changes in the receiver hierarchy."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "GB",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "CHI",
       "equipos": [
-        "GB",
-        "BUF"
+        "CHI",
+        "MIA"
       ],
-      "jugadores": [
-        "9484"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/",
-          "t": "\n                        Packers don&#039;t believe Tucker Kraft&#039;s injury is serious, but it reportedly could still end his season\n    "
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/bears-vs-dolphins-inside-snap-143000262.html",
+          "t": "Bears vs. Dolphins: Inside the Snap Counts, Stats, and a Standard Not Met"
         }
       ],
       "menciona": []
@@ -226,8 +224,8 @@
     "8205",
     "11729",
     "6918",
-    "9480",
     "8111",
+    "9480",
     "12534",
     "12469",
     "3271",
@@ -245,14 +243,14 @@
     "12492",
     "JAX",
     "9482",
-    "1264",
-    "7694"
+    "7694",
+    "1264"
   ],
   "soltados": [
     "2505",
     "6130",
-    "10219",
     "11729",
+    "10219",
     "13322",
     "13337",
     "5892",
@@ -272,8 +270,8 @@
     "13269",
     "9506",
     "421",
-    "13281",
-    "6650"
+    "6650",
+    "13281"
   ],
   "duelo": {
     "a": "Bijan Robinson",
