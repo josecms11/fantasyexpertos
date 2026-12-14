@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-14T14:15:50.496Z",
-  "ultimaIA": "2026-12-14T14:00:50.615Z",
+  "actualizado": "2026-12-14T14:20:50.363Z",
+  "ultimaIA": "2026-12-14T14:20:50.363Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,43 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261214140000",
-      "fecha": "2026-12-14T14:00:50.615Z",
+      "id": "n20261214142000",
+      "fecha": "2026-12-14T14:20:50.363Z",
       "semana": 14,
-      "titulo": "Devin Bush fuera por lesión de ligamentos",
+      "titulo": "Tucker Kraft podría perder el resto de temporada",
       "claves": [
-        "Esguince de ligamento colateral medial confirmado",
-        "Preocupación adicional por posible lesión de ligamento cruzado",
-        "Baja indefinida para la defensiva de Chicago"
+        "Lesión de rodilla sufrida ante Bills",
+        "Empacadores no descartan fin de campaña",
+        "Baja sensible para fantasy en TE"
       ],
-      "contexto": "El linebacker de los Bears, Devin Bush, sufrió un esguince en el ligamento colateral medial (MCL) durante la última práctica. Según reportes de ESPN, existe una preocupación latente sobre una posible afectación en el ligamento cruzado anterior (ACL), lo que lo mantendrá alejado de los emparrillados de manera indefinida mientras se realizan más estudios médicos.",
-      "fantasy": "Impacto directo en ligas IDP. La ausencia de Bush debilita el centro de la defensiva de los Bears, lo que podría traducirse en mayores oportunidades de yardas terrestres para los corredores rivales. Monitorea a los apoyadores secundarios de Chicago que verán un incremento en su tiempo de juego, pero evita al grupo hasta ver cómo se ajusta la rotación.",
-      "equipo_impacto": "La baja de Bush obliga a los Bears a reorganizar su cuerpo de linebackers, lo que podría dejar vulnerables los acarreos por el centro y pases cortos sobre el medio del campo durante las próximas semanas.",
-      "accion": "Si juegas en ligas IDP profundas, busca alternativas en la agencia libre para sustituir a Bush.",
+      "contexto": "Tucker Kraft fue retirado del campo en el primer cuarto del duelo contra los Bills en la semana 14 tras una lesión de rodilla. Aunque internamente en Green Bay no consideran la lesión como algo extremadamente grave, los reportes indican que existe una posibilidad real de que su temporada haya terminado, lo que complica su disponibilidad para el cierre del año.",
+      "fantasy": "Impacto negativo inmediato. Si tenías a Kraft como tu titular en ligas profundas o de doble TE, debes buscar alternativas en el waiver wire de inmediato. Su ausencia deja un vacío en la ofensiva de los Packers que podría redistribuir targets, aunque no hay un reemplazo claro con el mismo nivel de producción consistente que venía mostrando.",
+      "equipo_impacto": "La baja de Kraft obliga a los Packers a confiar en sus opciones de reserva para bloquear y recibir. Esto podría significar un ligero aumento en los targets para los receptores abiertos, ya que la posición de ala cerrada pierde a su pieza más confiable.",
+      "accion": "Corta a Tucker Kraft si tu liga no tiene espacio en IR y busca un reemplazo en el waiver.",
       "en": {
-        "titulo": "Devin Bush out with ligament injury",
+        "titulo": "Tucker Kraft could miss the rest of season",
         "claves": [
-          "MCL sprain confirmed",
-          "Additional concern over potential ACL damage",
-          "Indefinite absence for Chicago's defense"
+          "Knee injury suffered against Bills",
+          "Packers don't rule out season-ending",
+          "Significant hit for fantasy TEs"
         ],
-        "contexto": "Bears linebacker Devin Bush suffered an MCL sprain during practice. Per ESPN, there is further concern regarding a potential ACL injury, keeping him sidelined indefinitely pending further medical evaluation.",
-        "fantasy": "Direct impact for IDP leagues. Bush's absence weakens Chicago's defensive core, potentially opening up lanes for opposing running backs. Monitor secondary linebackers for increased snaps, but avoid the unit until the rotation stabilizes.",
-        "equipo_impacto": "The loss forces the Bears to reshuffle their linebacker corps, potentially creating gaps in run defense and short-yardage coverage over the middle.",
-        "accion": "If you are in deep IDP leagues, look for waiver wire alternatives to replace Bush."
+        "contexto": "Tucker Kraft was carted off during the first quarter of the Week 14 loss to the Bills with a knee injury. While the Packers don't believe the injury is serious, reports suggest it could still end his season, leaving his availability for the remainder of the year in serious doubt.",
+        "fantasy": "Immediate negative impact. If you were starting Kraft in deep or 2-TE leagues, you need to hit the waiver wire immediately. His absence leaves a void in the Packers' offense, and there is no clear replacement with his level of consistent production.",
+        "equipo_impacto": "Kraft's absence forces the Packers to rely on backups for blocking and receiving. This might lead to a slight target increase for wide receivers as the tight end position loses its most reliable target.",
+        "accion": "Drop Tucker Kraft if your league doesn't have an IR spot and find a replacement on waivers."
       },
       "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "CHI",
+      "equipo": "GB",
       "equipos": [
-        "CHI"
+        "GB",
+        "BUF"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "9484"
+      ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50779767/sources-bears-lb-devin-bush-feared-mcl-sprain",
-          "t": "Sources: Bears' Devin Bush feared to have MCL sprain, expected to miss games"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/",
+          "t": "\n                        Packers don&#039;t believe Tucker Kraft&#039;s injury is serious, but it reportedly could still end his season\n    "
         }
       ],
       "menciona": []
