@@ -1,16 +1,16 @@
 {
-  "fecha": "2026-12-14T15:40:56.617Z",
+  "fecha": "2026-12-14T15:45:54.108Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[0.7s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
-    "[1.6s] ESPN: lesiones 799 · noticias 50",
-    "[1.7s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[2.1s] Fuentes nuevas: 1 · horario pico · toca IA: true",
-    "[2.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[8.0s] IA OK con gemini-3.5-flash-lite",
-    "[8.0s] Descartada (sin fuente citada): Jaguars buscan frenar mala racha en semana 14 ante Steelers",
-    "[8.0s] Noticias nuevas verificadas: 0",
-    "[8.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 713 · semana de juego 14 · IA usada hoy 20/40"
+    "[0.8s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
+    "[2.4s] ESPN: lesiones 799 · noticias 50",
+    "[2.5s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
+    "[2.6s] Fuentes nuevas: 2 · horario pico · toca IA: true",
+    "[2.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[5.2s] IA OK con gemini-3.5-flash-lite",
+    "[5.2s] Descartada: NFL investiga fallas masivas en diademas de entrenadores → duplicada",
+    "[5.2s] Noticias nuevas verificadas: 0",
+    "[5.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 713 · semana de juego 14 · IA usada hoy 21/40"
   ]
 }
