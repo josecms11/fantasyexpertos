@@ -1,18 +1,16 @@
 {
-  "fecha": "2026-12-14T16:31:25.774Z",
+  "fecha": "2026-12-14T16:36:11.334Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 48 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
-    "[3.1s] ESPN: lesiones 799 · noticias 50",
-    "[3.1s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[3.5s] Fuentes nuevas: 3 · horario pico · toca IA: false",
-    "[4.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[13.4s] IA OK con gemini-3.5-flash-lite",
-    "[13.4s] Blog: Lesión de Tommy DeVito en semana 14: ¿juega y qué hacer? / Tommy DeVito injury update: Week 14 status and fantasy advice",
-    "[14.6s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[21.0s] IA OK con gemini-3.1-flash-lite",
-    "[21.0s] Blog: ¿Vale la pena agregar a Salvon Ahmed en la semana 14? / Should you pick up Salvon Ahmed in Week 14?",
-    "[21.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 714 · semana de juego 14 · IA usada hoy 26/40"
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[1.1s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
+    "[3.0s] ESPN: lesiones 799 · noticias 50",
+    "[3.0s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
+    "[3.5s] Fuentes nuevas: 4 · horario pico · toca IA: true",
+    "[3.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[6.2s] IA OK con gemini-3.5-flash-lite",
+    "[6.2s] Descartada: Devin Bush sufre rotura de ligamentos en temporada → duplicada",
+    "[6.2s] Noticias nuevas verificadas: 0",
+    "[7.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 714 · semana de juego 14 · IA usada hoy 27/40"
   ]
 }
