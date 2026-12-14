@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-14T13:47:32.137Z",
+  "fecha": "2026-12-14T13:53:40.639Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
     "[0.7s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
-    "[1.9s] ESPN: lesiones 799 · noticias 50",
-    "[1.9s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[2.2s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[2.3s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[4.4s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[79.4s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[81.9s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[99.4s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[102.4s] IA OK con gemini-3.5-flash-lite",
-    "[102.4s] Descartada: Justin Herbert resurge con 4 TD con Chargers → duplicada",
-    "[102.4s] Noticias nuevas verificadas: 0",
-    "[103.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 709 · semana de juego 14 · IA usada hoy 9/40"
+    "[1.3s] ESPN: lesiones 799 · noticias 50",
+    "[1.3s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
+    "[1.5s] Fuentes nuevas: 1 · horario normal · toca IA: true",
+    "[1.6s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[76.6s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[151.6s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
+    "[152.1s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[168.5s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[171.1s] IA OK con gemini-3.5-flash-lite",
+    "[171.1s] Descartada: Josh Allen y Bills prueban su gran nivel → duplicada",
+    "[171.1s] Noticias nuevas verificadas: 0",
+    "[171.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 709 · semana de juego 14 · IA usada hoy 10/40"
   ]
 }
