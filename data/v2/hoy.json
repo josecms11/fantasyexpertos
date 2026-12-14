@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-14T16:11:07.698Z",
-  "ultimaIA": "2026-12-14T15:10:50.128Z",
+  "actualizado": "2026-12-14T16:16:07.681Z",
+  "ultimaIA": "2026-12-14T16:16:07.681Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261214151000",
-      "fecha": "2026-12-14T15:10:50.128Z",
+      "id": "n20261214161600",
+      "fecha": "2026-12-14T16:16:07.681Z",
       "semana": 14,
-      "titulo": "Patrick Mahomes mantiene estatus de élite en fantasy",
+      "titulo": "Jaxon Smith-Njigba mantiene ritmo histórico esta semana 14",
       "claves": [
-        "Desempeño reciente genera dudas innecesarias",
-        "Quarterback se adapta a nuevas circunstancias",
-        "Proyección de 20.8 pts para semana 14"
+        "JSN registra ritmo histórico",
+        "Consolidado como WR élite",
+        "Impacto masivo en PPR"
       ],
-      "contexto": "Yahoo Sports analiza el rendimiento reciente de Patrick Mahomes, señalando que las críticas sobre un supuesto declive son prematuras. El reporte enfatiza que el tres veces campeón del Super Bowl está ajustando su estilo de juego en lugar de perder facultades, manteniendo una eficiencia alta necesaria para liderar a Kansas City en el cierre de temporada.",
-      "fantasy": "Mahomes sigue siendo una opción obligatoria en tu alineación. Con una proyección de 20.8 pts para la semana 14, no hay razón para sentarlo. Su capacidad de adaptación asegura un piso sólido, siendo un QB1 confiable para tus ligas, incluso si su estilo de juego actual luce distinto a años anteriores.",
-      "equipo_impacto": "La evolución de Mahomes es vital para la ofensiva de los Chiefs. Al adaptarse, permite que el sistema ofensivo mantenga su competitividad, asegurando que sus receptores y corredores sigan teniendo oportunidades de producción constante en el campo.",
-      "accion": "Mantén a Mahomes como tu titular indiscutible en todas las ligas.",
+      "contexto": "Jaxon Smith-Njigba ha establecido un ritmo estadístico histórico que lo posiciona como uno de los receptores más productivos en la actual temporada de fantasy. Su consistencia y volumen de targets lo han elevado al nivel de WR1, superando las expectativas iniciales y convirtiéndose en la pieza central del ataque aéreo de los Seahawks en esta semana 14.",
+      "fantasy": "Es una jugada obligatoria en todos los formatos. Con una proyección de 21.7 pts, se consolida como una pieza inamovible. Su techo es altísimo y su piso está garantizado por el volumen de juego, siendo esencial para ganar tu duelo de playoffs o asegurar el pase a la postemporada en tu liga.",
+      "equipo_impacto": "Su explosión ofensiva le quita presión al resto de los receptores y permite que el quarterback opere con mayor confianza en zona roja, elevando el techo ofensivo de todo el equipo de Seattle.",
+      "accion": "Asegúrate de tenerlo en tu alineación titular sin dudarlo esta semana.",
       "en": {
-        "titulo": "Patrick Mahomes maintains elite fantasy status",
+        "titulo": "Jaxon Smith-Njigba maintains historic pace in Week 14",
         "claves": [
-          "Recent performance concerns are overblown",
-          "Quarterback is successfully adapting his game",
-          "Projected 20.8 pts for week 14"
+          "JSN on historic pace",
+          "Consolidated as elite WR",
+          "Massive PPR impact"
         ],
-        "contexto": "Yahoo Sports reports that recent criticism regarding Patrick Mahomes' decline is premature. The analysis highlights that the three-time Super Bowl champion is adapting his playing style rather than losing his skills, maintaining the efficiency required to lead the Chiefs.",
-        "fantasy": "Mahomes remains a must-start in all fantasy formats. With a 20.8 pts projection for week 14, there is no reason to bench him. His adaptability ensures a high floor, making him a reliable QB1 for your playoff push.",
-        "equipo_impacto": "Mahomes' evolution is critical for the Chiefs' offense. His adjustments allow the system to remain competitive, ensuring consistent production opportunities for his receiving corps and backfield.",
-        "accion": "Keep Mahomes as your locked-in starter in all leagues."
+        "contexto": "Jaxon Smith-Njigba has established a historic statistical pace that positions him as one of the most productive wide receivers this fantasy season. His consistency and target volume have elevated him to WR1 status, exceeding initial expectations and becoming the centerpiece of the Seahawks' aerial attack in Week 14.",
+        "fantasy": "He is a must-start in all formats. With a 21.7 pts projection, he is a locked-in asset. His ceiling is extremely high and his floor is guaranteed by game volume, making him essential for winning your playoff matchup or securing a postseason spot in your league.",
+        "equipo_impacto": "His offensive explosion relieves pressure from other receivers and allows the quarterback to operate with greater confidence in the red zone, raising the offensive ceiling for the entire Seattle team.",
+        "accion": "Make sure to keep him in your starting lineup without hesitation this week."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "KC",
+      "impacto": "SUBE",
+      "equipo": "SEA",
       "equipos": [
-        "KC"
+        "SEA"
       ],
       "jugadores": [
-        "4046"
+        "9488"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/patrick-mahomes-on-the-decline-not-so-fast-150315568.html",
-          "t": "Patrick Mahomes on the decline? Not so fast "
+          "u": "https://sports.yahoo.com/fantasy/article/fantasy-football-jaxon-smith-njigbas-record-setting-pace-justin-herberts-bounce-back-and-more-key-stats-from-week-14-161207324.html",
+          "t": "Fantasy Football: Jaxon Smith-Njigba&#39;s record-setting pace, Justin Herbert&#39;s bounce back and more key stats from Week 14"
         }
       ],
       "menciona": []
