@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-13T23:27:51.947Z",
-  "ultimaIA": "2026-12-13T23:27:51.947Z",
+  "actualizado": "2026-12-14T10:40:49.840Z",
+  "ultimaIA": "2026-12-14T10:40:49.840Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,143 +14,400 @@
   ],
   "noticias": [
     {
-      "id": "n20261213232700",
-      "fecha": "2026-12-13T23:27:51.947Z",
+      "id": "x20261214104000",
+      "fecha": "2026-12-14T10:40:49.840Z",
       "semana": 14,
-      "titulo": "Chuba Hubbard destruye a Saints con 3 TD",
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Previa Semana 14: Recta final a playoffs",
       "claves": [
-        "Corrió para 174 yardas y 3 anotaciones terrestres en semana 14.",
-        "Carolina anotó 52 puntos e igualó su récord histórico de franquicia.",
-        "Se consolida como un RB1 indiscutible en ligas Redraft y Dynasty."
+        "Última jornada antes de iniciar los fantasy playoffs"
       ],
-      "contexto": "ESPN reportó que Chuba Hubbard tuvo una tarde histórica frente a New Orleans, acumulando 174 yardas terrestres y 3 TD. En conjunto con Bryce Young, produjeron 7 TD en la victoria 52-35 de los Panthers sobre los Saints. Carolina empató su récord de anotación en un solo juego, mostrando una versión imparable por tierra que destrozó los esquemas defensivos rivales durante todo el duelo divisional.",
-      "fantasy": "Hubbard ratifica su estatus como RB1 de élite para el cierre de temporada. Su proyección de 19.5 pts PPR se quedó corta ante una actuación monstruosa que resolvió semanas de playoffs de fantasy. En formatos PPR y estándar es un titular inamovible. Su volumen de toques y dominio total en zona roja lo colocan por encima de corredores de mayor renombre para lo que resta de la competencia.",
-      "equipo_impacto": "El ataque terrestre de Panthers abre caminos para Bryce Young y desahoga el juego aéreo. Hubbard quita presión a la línea y deja a los suplentes con mínimo valor fantasy en Carolina.",
-      "accion": "Mantenlo como titular absoluto en tu alineación sin dudar ni un segundo.",
       "en": {
-        "titulo": "Chuba Hubbard crushes Saints with 3 TD display",
+        "titulo": "Week 14 Preview: The Road to Playoffs",
         "claves": [
-          "Rushed for 174 yards and 3 touchdowns in Week 14.",
-          "Carolina scored 52 points, tying their single-game scoring record.",
-          "Solidifies RB1 standing across all redraft and dynasty leagues."
+          "Final week before fantasy playoffs begin",
+          "Divisional games define the postseason landscape",
+          "Focus on high-impact offensive matchups"
         ],
-        "contexto": "ESPN reported that Chuba Hubbard enjoyed a historic afternoon against New Orleans, racking up 174 rushing yards and 3 scores. Alongside Bryce Young, they combined for 7 touchdowns in a dominant 52-35 victory over the Saints. Carolina matched its franchise single-game scoring record, showcasing an unstoppable ground attack that shredded defensive gaps all afternoon.",
-        "fantasy": "Hubbard asserts himself as an elite RB1 down the stretch. His 19.5 PPR projected mark was shattered by this monster showing that carried fantasy managers to crucial victories. In standard and PPR formats, he remains an automatic start. His workhorse touch volume and goal-line domination elevate him above many consensus backs heading into the fantasy playoffs.",
-        "equipo_impacto": "Carolina's dominant running game creates easier passing windows for quarterback Bryce Young. Hubbard completely commands the backfield touches, leaving backup running backs with virtually zero standalone fantasy value.",
-        "accion": "Keep him locked into starting lineups as an undisputed RB1."
+        "contexto": "We have reached week 14, the final chance to secure your spot in the fantasy playoffs. The slate includes critical matchups like Vikings vs. Giants, Chiefs vs. Bengals with Tee Higgins returning, Rams vs. 49ers, Bills vs. Packers, and Steelers vs. Jaguars. It is time to adjust your roster based on favorable matchups and avoid unnecessary risks in your starting lineup.",
+        "fantasy": "Analyze matchups with the highest scoring potential. Teams like the Chiefs and Bills usually offer a high floor, while the Rams vs. 49ers game could be a minefield for WRs and RBs. Ensure your positions are covered with players in solidified roles, as there is zero margin for error before the postseason.",
+        "equipo_impacto": "The results this week will dictate who survives and who is eliminated. Teams with proven offensive schemes are your best allies to score the points needed to advance.",
+        "accion": "Review your matchups and prioritize players in games with high point totals."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CAR",
+      "impacto": "NEUTRO",
+      "equipo": "NFL",
       "equipos": [
-        "CAR",
-        "NO"
+        "NFL",
+        "MIN",
+        "NYG",
+        "KC",
+        "CIN",
+        "SEA",
+        "LAR",
+        "SF",
+        "BUF",
+        "GB",
+        "PIT",
+        "JAX"
       ],
       "jugadores": [
-        "7594",
-        "9228"
+        "6801"
       ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873115",
-          "t": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35"
-        }
-      ],
-      "menciona": []
+      "premium": true
     },
     {
-      "id": "n20261213232701",
-      "fecha": "2026-12-13T23:27:51.947Z",
+      "id": "x20261214104001",
+      "fecha": "2026-12-14T10:40:49.840Z",
       "semana": 14,
-      "titulo": "Cade Otton sella triunfo con TD agónico milagroso",
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Drake London y Kyle Pitts: Incertidumbre en Atlanta",
       "claves": [
-        "Baker Mayfield conectó pase de 10 yardas para TD con Otton.",
-        "La atrapada en la última jugada venció 33-32 a Ravens.",
-        "Con Chris Godwin Jr. fuera, se convierte en objetivo predilecto."
+        "Ofensiva de Falcons sufre por inconsistencia de Dalton"
       ],
-      "contexto": "Según informó ESPN, Tampa Bay derrotó 33-32 a Baltimore gracias a un touchdown de 10 yardas atrapado por Cade Otton en la última jugada del partido. Baker Mayfield encontró al ala cerrada en la zona prometida mientras el reloj expiraba para propinarle a los Ravens su octava derrota consecutiva. Otton respondió en el momento crítico de un tiroteo ofensivo de alto calibre.",
-      "fantasy": "Otton se consolida como una de las opciones más rentables en waivers para ligas de 12 o más equipos. Con Chris Godwin Jr. fuera por lesión de hombro, Otton absorbe rutas intermedias y es prioridad número uno en zona roja para Mayfield. En formatos TE Premium y PPR sube de valor inmediatamente y se perfila como un titular legítimo de cara a la postemporada.",
-      "equipo_impacto": "Mayfield gana enorme confianza en Otton ante ausencias clave de receptores abiertos. Su presencia constante alivia la carga terrestre de Bucky Irving y redefine la jerarquía de pases en Tampa Bay.",
-      "accion": "Ve a waivers y tómalo de inmediato si necesitas asegurar tight end confiable.",
       "en": {
-        "titulo": "Cade Otton seals Bucs victory on buzzer-beater TD",
+        "titulo": "Drake London and Kyle Pitts: Atlanta Uncertainty",
         "claves": [
-          "Baker Mayfield found Otton on 10-yard game-winning touchdown pass.",
-          "Final play touchdown reception secured 33-32 win against Ravens.",
-          "Becomes primary red-zone target with Chris Godwin Jr. sidelined."
+          "Falcons offense struggles with Dalton's inconsistency",
+          "London and Pitts lose value without QB stability",
+          "High risk to start in week 14"
         ],
-        "contexto": "According to ESPN, Tampa Bay defeated Baltimore 33-32 on a game-winning 10-yard touchdown reception by Cade Otton on the final play. Baker Mayfield targeted the tight end in the end zone as time expired, handing the Ravens their 8th straight loss. Otton delivered in the ultimate high-leverage moment of a high-scoring thriller.",
-        "fantasy": "Otton solidifies his value as a priority waiver target in 12-team leagues. With Chris Godwin Jr. sidelined, Otton commands key targets in the intermediate areas and serves as a primary red-zone weapon for Baker Mayfield. In PPR and tight end premium leagues, his stock rises instantly, turning him into a legitimate weekly starter for fantasy playoff matchups.",
-        "equipo_impacto": "Mayfield gains immense trust in Otton while top wide receivers are sidelined. Otton's reliable target volume alleviates pressure on Bucky Irving and firmly establishes a clearer passing tree in Tampa Bay.",
-        "accion": "Add him off waivers immediately if you require reliable tight end production."
+        "contexto": "The situation in Atlanta is alarming. Drake London and Kyle Pitts have seen their production hampered by instability at the QB position with Dalton. Without a constant rhythm in the passing attack, both players have become unreliable assets for starting lineups in week 14, especially when consistency is vital for making the playoffs.",
+        "fantasy": "Drastic drop in value for both. If you have alternatives on the waiver wire with a more solid QB, it is time to consider benching London and Pitts. Their ceiling is very low right now and their floor is nonexistent, making them dangerous for your lineup this crucial week.",
+        "equipo_impacto": "The lack of a solid starting QB affects the entire Falcons structure, limiting the potential of their primary weapons and complicating the ground game.",
+        "accion": "If you have safer options on the bench, look for alternatives this week."
       },
-      "etiqueta": "WAIVER",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "ATL",
+      "equipos": [
+        "ATL"
+      ],
+      "jugadores": [
+        "8112",
+        "7553"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261214104002",
+      "fecha": "2026-12-14T10:40:49.840Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Nico Collins: Impacto ante ausencia de Montgomery",
+      "claves": [
+        "Estatus de Nico Collins tras cambios en el backfield"
+      ],
+      "en": {
+        "titulo": "Nico Collins: Impact Following Montgomery's Absence",
+        "claves": [
+          "Nico Collins status after backfield changes",
+          "Montgomery's absence alters offensive flow",
+          "Analysis of his value for week 14"
+        ],
+        "contexto": "The absence of Montgomery in the offensive scheme forces a re-evaluation of Nico Collins. Personnel changes directly affect how opposing defenses plan their coverage against WRs. It is necessary to monitor how targets are distributed given this absence, as the game volume could be drastically modified in week 14.",
+        "fantasy": "Nico Collins must be evaluated with caution. If the team relies more on a passing attack forced by the lack of a primary RB, his volume could rise, but if the offense becomes predictable, his efficiency will drop. Keep him on your roster but adjust expectations based on the final game plan.",
+        "equipo_impacto": "The absence of a key player like Montgomery changes the hierarchy of the Texans' play-calling, forcing Collins into a potentially more complex role.",
+        "accion": "Keep Nico Collins in your lineup but monitor final activity reports."
+      },
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "HOU",
+      "equipos": [
+        "HOU"
+      ],
+      "jugadores": [
+        "7569"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261214104003",
+      "fecha": "2026-12-14T10:40:49.840Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-09T18:24:29+00:00",
+      "titulo": "Jahmyr Gibbs en duda vs Tennessee",
+      "claves": [
+        "Gibbs podría ser limitado ante Tennessee"
+      ],
+      "en": {
+        "titulo": "Jahmyr Gibbs Questionable vs Tennessee",
+        "claves": [
+          "Gibbs could be limited against Tennessee",
+          "Possible target increase for Amon-Ra St. Brown",
+          "Jared Goff takes on greater offensive role"
+        ],
+        "contexto": "There are reports that Jahmyr Gibbs could be sidelined or limited in the matchup against Tennessee. This tactical decision aims to preserve the running back for the playoffs, which significantly alters Detroit's game plan. Consequently, the attack will rely more on the passing game, directly benefiting other pillars of the offense.",
+        "fantasy": "If Gibbs is limited, Amon-Ra St. Brown becomes a must-start option with high volume, as Goff will look to move the chains through the air. Jared Goff's point projection rises as he is forced to throw more without a constant ground threat.",
+        "equipo_impacto": "Detroit reconfigures its attack. The workload shifts from Gibbs' legs to Goff's arms and St. Brown's reliable hands.",
+        "accion": "Start Amon-Ra St. Brown and Jared Goff with confidence this week."
+      },
+      "etiqueta": "START",
       "impacto": "SUBE",
+      "equipo": "DET",
+      "equipos": [
+        "DET",
+        "TEN"
+      ],
+      "jugadores": [
+        "9221",
+        "7547",
+        "3163"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261214104004",
+      "fecha": "2026-12-14T10:40:49.840Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-10T17:18:12+00:00",
+      "titulo": "Previa Semana 14: Duelos clave y cierre de temporada",
+      "claves": [
+        "8 partidos de alto impacto definen playoffs"
+      ],
+      "en": {
+        "titulo": "Week 14 Preview: Key Matchups and Season Finale",
+        "claves": [
+          "8 high-impact games define playoffs",
+          "Decisive divisional and conference clashes",
+          "Heavy schedule for week 14"
+        ],
+        "contexto": "Week 14 arrives with critical games like Buccaneers vs Ravens and Texans vs Commanders. The final stretch requires full attention as every win is vital for playoff positioning. The schedule also features Falcons vs Browns, Broncos vs Jets, Bears vs Dolphins, Colts vs Eagles, Titans vs Lions, and Chargers vs Raiders.",
+        "fantasy": "Adjust your lineups based on week 14 matchups. Analyze defensive splits to determine your players' ceilings. Monitor injury reports closely before kickoff to avoid zeroes in your starting lineup.",
+        "equipo_impacto": "Teams are fighting for their immediate future. Division leaders must prove their consistency against rivals desperate to improve their standings before the regular season ends.",
+        "accion": "Review your week 14 matchups and set your starting lineup."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
       "equipo": "TB",
       "equipos": [
         "TB",
-        "BAL"
+        "BAL",
+        "HOU",
+        "WAS",
+        "ATL",
+        "CLE",
+        "DEN",
+        "NYJ",
+        "CHI",
+        "MIA",
+        "IND",
+        "PHI",
+        "TEN",
+        "DET",
+        "LAC",
+        "LV"
+      ],
+      "jugadores": [],
+      "premium": true
+    },
+    {
+      "id": "x20261214104005",
+      "fecha": "2026-12-14T10:40:49.840Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-10T17:18:12+00:00",
+      "titulo": "Análisis de poder: ¿Bills o Chiefs como #1?",
+      "claves": [
+        "Disputa por el primer sembrado de la AFC"
+      ],
+      "en": {
+        "titulo": "Power Analysis: Bills or Chiefs as #1?",
+        "claves": [
+          "Battle for the AFC #1 seed",
+          "Titans clash between Buffalo and Kansas City",
+          "Current performance will define the leader"
+        ],
+        "contexto": "The debate over who will finish as the AFC #1 seed focuses on the battle between the Buffalo Bills and Kansas City Chiefs. Both teams have shown dominance, leading to questions about whether Buffalo will hold their spot or if Kansas City will overtake them.",
+        "fantasy": "Key players from both teams are must-starts. The Bills' offense and Chiefs' system guarantee points, though the final seed could impact rest for stars if they clinch early.",
+        "equipo_impacto": "The fight for the top spot ensures home-field advantage in the playoffs, raising the intensity of every drive for both teams in the remaining games.",
+        "accion": "Start your Bills and Chiefs stars with confidence."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "BUF",
+      "equipos": [
+        "BUF",
+        "KC"
       ],
       "jugadores": [
-        "8111",
-        "4892"
+        "4984",
+        "4046"
+      ],
+      "premium": true
+    },
+    {
+      "id": "x20261214104006",
+      "fecha": "2026-12-14T10:40:49.840Z",
+      "semana": 14,
+      "exclusivo": true,
+      "fuente": "2026-12-10T17:18:12+00:00",
+      "titulo": "Disputa por la cima NFC: ¿49ers o Bears?",
+      "claves": [
+        "Batalla por el primer puesto en la NFC"
+      ],
+      "en": {
+        "titulo": "NFC Top Spot Dispute: 49ers or Bears?",
+        "claves": [
+          "Battle for the NFC #1 seed",
+          "Performance gap between San Francisco and Chicago",
+          "High expectations for the season finale"
+        ],
+        "contexto": "The race for the NFC #1 seed pits the San Francisco 49ers against the Chicago Bears. While the 49ers have been consistent, the Bears are looking to prove they can sustain the pace needed to lead the conference, causing divided opinions on who will finish on top.",
+        "fantasy": "Production from 49ers and Bears players is crucial for your playoffs. Evaluate their schedules to identify defensive weaknesses your players can exploit, maximizing your point potential in the final weeks.",
+        "equipo_impacto": "NFC hierarchy is at stake. Both teams must maintain their competitive level to secure a first-round bye, motivating players to give their all.",
+        "accion": "Monitor the status of your players from these teams."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "SF",
+      "equipos": [
+        "SF",
+        "CHI"
+      ],
+      "jugadores": [
+        "4034",
+        "6790"
+      ],
+      "premium": true
+    },
+    {
+      "id": "n20261214104000",
+      "fecha": "2026-12-14T10:40:49.840Z",
+      "semana": 14,
+      "titulo": "Sam Darnold brilla con 5 TD para Seahawks",
+      "claves": [
+        "Sam Darnold lanza 5 pases de anotación",
+        "Jaxon Smith-Njigba atrapa 3 touchdowns",
+        "Seattle aplasta 38-10 a los Giants"
+      ],
+      "contexto": "Sam Darnold tuvo una actuación sensacional al lanzar para 5 anotaciones en la victoria por 38-10 de los Seahawks sobre los Giants en la semana 14. Su compañero Jaxon Smith-Njigba fue el blanco favorito al atrapar 3 de esos pases de touchdown, consolidando una ofensiva aérea imparable que aplastó por completo a la defensiva rival desde el primer cuarto.",
+      "fantasy": "Impacto masivo en fantasy para la recta final. Jaxon Smith-Njigba reafirma su estatus de superestrella con su actuación de 3 anotaciones, elevando su valor al máximo en ligas PPR de cara a los playoffs. Por su parte, Sam Darnold entra de lleno al radar como una opción viable para alinear si buscas un mariscal de campo encendido.",
+      "equipo_impacto": "La ofensiva de Seattle opera a otro nivel y la conexión entre Darnold y sus receptores principales maximiza el potencial de todo el equipo en la temporada.",
+      "accion": "Alinea sin pensarlo a Jaxon Smith-Njigba y considera a Sam Darnold como titular sorpresa.",
+      "en": {
+        "titulo": "Sam Darnold shines with 5 TD for Seahawks",
+        "claves": [
+          "Sam Darnold throws 5 touchdown passes",
+          "Jaxon Smith-Njigba catches 3 touchdowns",
+          "Seattle routs Giants 38-10"
+        ],
+        "contexto": "Sam Darnold delivered a sensational performance throwing 5 touchdown passes in the 38-10 win over the Giants in week 14. His teammate Jaxon Smith-Njigba was the primary target, catching 3 of those touchdown passes to anchor an unstoppable aerial offense.",
+        "fantasy": "Massive fantasy impact for the stretch run. Jaxon Smith-Njigba cements his superstar status with 3 scores, maximizing his value in PPR leagues for the playoffs. Meanwhile, Sam Darnold enters the streaming radar as a viable starting option.",
+        "equipo_impacto": "Seattle's offense operates at another level, and the connection between Darnold and his main targets maximizes the team's overall potential.",
+        "accion": "Start Jaxon Smith-Njigba with confidence and consider Sam Darnold as a streaming option."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "SEA",
+      "equipos": [
+        "SEA",
+        "NYG"
+      ],
+      "jugadores": [
+        "4943",
+        "9488"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873116",
-          "t": "Mayfield's TD pass to Otton on final play gives Tampa Bay 33-32 win, hands Ravens 8th straight loss"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50773364/buccaneers-send-ravens-their-8th-straight-loss-thrilling-win",
-          "t": "Buccaneers send Ravens to their 8th-straight loss with thrilling win"
+          "u": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more",
+          "t": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261213232702",
-      "fecha": "2026-12-13T23:27:51.947Z",
+      "id": "n20261214104001",
+      "fecha": "2026-12-14T10:40:49.840Z",
       "semana": 14,
-      "titulo": "Anthony Richardson revive a Colts con 3 TD",
+      "titulo": "Justin Herbert resurge con 4 TD con Chargers",
       "claves": [
-        "Lanzó 3 TD para blanquear 27-0 a los Philadelphia Eagles.",
-        "Logró su primer triunfo como mariscal de campo titular desde 2024.",
-        "Aumenta su techo fantasy drásticamente como QB con doble amenaza."
+        "Justin Herbert lanza para 272 yardas",
+        "Anota 4 touchdowns totales en la victoria",
+        "Debut de Shane Day como coordinador ofensivo"
       ],
-      "contexto": "ESPN reportó que Anthony Richardson completó una jornada redentora al lanzar 3 pases de anotación para que Indianapolis aplastara y dejara en cero 27-0 a los Eagles. Fue la primera victoria de Richardson como mariscal titular desde 2024, rompiendo una racha negativa y propinando a Philadelphia su primera blanqueada recibida en 9 años. El joven pasador lució confiado atacando las zonas débiles del perímetro.",
-      "fantasy": "Richardson resurge como una opción viable de streaming de alto techo o titular de emergencia en ligas Superflex y formatos de 12 equipos. Su movilidad combinada con 3 envíos a las diagonales demuestran su potencial explosivo para ganar enfrentamientos. Aunque su consistencia todavía genera dudas, este nivel de eficiencia ante una defensiva respetada eleva su cotización considerablemente para las rondas finales del torneo.",
-      "equipo_impacto": "El regreso triunfal de Richardson potencia el valor de Michael Pittman Jr. y Jonathan Taylor, abriendo mayores espacios por tierra gracias a la constante amenaza terrestre del mariscal titular de Indianapolis.",
-      "accion": "Considera arrancarlo como QB2 en Superflex o resérvalo como suplente de alto potencial.",
+      "contexto": "Justin Herbert tuvo su mejor partido de la temporada al acumular 272 yardas aéreas y 4 touchdowns totales en la contundente victoria de los Chargers por 41-18 sobre los Raiders. Este festín ofensivo llegó en el primer juego con Shane Day como el encargado de mandar las jugadas tras la salida de Mike McDaniel.",
+      "fantasy": "Una bocanada de aire fresco para los mánagers que sufrieron con la irregularidad de Herbert. Recupera su estatus de opción indiscutible en la posición de mariscal de campo para las fases definitivas de los playoffs en todas las ligas de fantasy.",
+      "equipo_impacto": "El cambio en la llamada de jugadas revitalizó por completo a la ofensiva de los Chargers, devolviéndole la explosividad a sus armas principales.",
+      "accion": "Coloca a Justin Herbert como titular indiscutible en tu alineación fantasy.",
       "en": {
-        "titulo": "Anthony Richardson revives Colts with 3 TD performance",
+        "titulo": "Justin Herbert surges with 4 TD for Chargers",
         "claves": [
-          "Threw 3 touchdown passes to shut out Eagles 27-0.",
-          "Earned his first victory as starting quarterback since 2024.",
-          "Raises his fantasy upside dramatically as a dual-threat weapon."
+          "Justin Herbert throws for 272 yards",
+          "Accounts for 4 total touchdowns in win",
+          "Shane Day debuts as offensive coordinator"
         ],
-        "contexto": "ESPN reported that Anthony Richardson orchestrated an emphatic rebound, tossing 3 touchdowns as Indianapolis dominated the Eagles in a 27-0 shutout. The performance marked Richardson's first victory as an NFL starter since 2024, ending a personal slump while handing Philadelphia its first scoreless defeat in 9 years. Richardson appeared decisive attacking vulnerabilities throughout the opposing secondary.",
-        "fantasy": "Richardson re-emerges as an attractive high-upside streaming option or emergency starter in 12-team leagues and Superflex formats. His rushing ability paired with 3 passing scores highlights the ceiling that makes dual-threat signal-callers league winners. While consistency remains a long-term question, this level of production against a quality defense elevates his fantasy standing.",
-        "equipo_impacto": "Richardson's resurgence boosts outlooks for Michael Pittman Jr. and Jonathan Taylor, as his designed rushing threat forces opposing defensive fronts to respect the box and opens cleaner passing lanes.",
-        "accion": "Plug him into Superflex lineups or stash him as an upside QB."
+        "contexto": "Justin Herbert had his best game of the season with 272 passing yards and 4 total touchdowns in the 41-18 blowout win over the Raiders. This offensive explosion came in the first game with Shane Day calling plays following the departure of Mike McDaniel.",
+        "fantasy": "A much-needed breath of fresh air for managers who endured Herbert's inconsistency. He reclaims must-start status at quarterback for the crucial playoff rounds across all fantasy formats.",
+        "equipo_impacto": "The play-calling change completely revitalized the Chargers offense, restoring explosiveness to their key weapons.",
+        "accion": "Lock in Justin Herbert as a must-start quarterback in your lineup."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "IND",
+      "equipo": "LAC",
       "equipos": [
-        "IND",
-        "PHI"
+        "LAC",
+        "LV"
       ],
       "jugadores": [
-        "9229"
+        "6797"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873114",
-          "t": "Anthony Richardson throws 3 TD passes and Colts hand Eagles their first shutout in 9 years, 27-0"
+          "u": "https://www.espn.com/nfl/story/_/id/50777048/justin-herbert-best-game-season-chargers-rout-raiders",
+          "t": "QB Justin Herbert has best game of season in Chargers' rout of Raiders"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261214104002",
+      "fecha": "2026-12-14T10:40:49.840Z",
+      "semana": 14,
+      "titulo": "Josh Allen arrasa con 4 TD en remontada",
+      "claves": [
+        "Josh Allen lanza para 256 yardas y 4 TD",
+        "Anota touchdown terrestre de 1 yarda al final",
+        "Bills borran desventaja de 17 puntos ante Packers"
+      ],
+      "contexto": "Josh Allen lideró una impresionante victoria de los Bills por 40-37 sobre los Packers tras borrar una desventaja de 17 puntos en la segunda mitad. Allen lanzó para 256 yardas y 4 anotaciones, además de sellar la remontada con un acarreo de 1 yarda para touchdown con 21 segundos restantes en el reloj.",
+      "fantasy": "Una actuación legendaria que salva cualquier jornada de fantasy football. Allen demuestra por qué es el pilar absoluto de los equipos campeones, asegurando números monstruosos tanto por aire como por tierra en la semana 14.",
+      "equipo_impacto": "Los Bills reafirman su poderío en la conferencia y la ofensiva mantiene un ritmo demoledor gracias al liderazgo de su mariscal de campo.",
+      "accion": "Disfruta de los puntos de Josh Allen y mantenlo como tu mariscal intocable.",
+      "en": {
+        "titulo": "Josh Allen dominates with 4 TD in comeback",
+        "claves": [
+          "Josh Allen passes for 256 yards and 4 TD",
+          "Scores game-winning 1-yard rushing touchdown",
+          "Bills erase 17-point deficit against Packers"
+        ],
+        "contexto": "Josh Allen led an incredible 40-37 comeback win over the Packers after erasing a 17-point second-half deficit. Allen threw for 256 yards and 4 scores, sealing the victory with a 1-yard rushing touchdown with 21 seconds left on the clock.",
+        "fantasy": "A legendary performance that saves any fantasy football matchup. Allen proves why he is the ultimate pillar for championship rosters, securing massive numbers through the air and on the ground in week 14.",
+        "equipo_impacto": "The Bills reaffirm their conference dominance and the offense keeps rolling at a devastating pace thanks to their quarterback's leadership.",
+        "accion": "Enjoy Josh Allen's elite production and keep him locked in as your untouchable starter."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "BUF",
+      "equipos": [
+        "BUF",
+        "GB"
+      ],
+      "jugadores": [
+        "4984"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+          "t": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers"
         }
       ],
       "menciona": []
@@ -222,6 +479,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "9484",
+      "estatus": "Fuera"
+    },
+    {
       "id": "2505",
       "estatus": "Fuera"
     },
@@ -270,10 +531,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "5850",
-      "estatus": "Duda"
-    },
-    {
       "id": "7571",
       "estatus": "Fuera"
     },
@@ -314,63 +571,63 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13296",
-      "estatus": "Duda"
+      "id": "11581",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
     "12472",
     "8205",
     "11729",
-    "12469",
     "9480",
     "6918",
     "8111",
+    "12469",
     "12534",
     "LV",
+    "3271",
     "CLE",
     "13269",
-    "3271",
+    "12524",
     "6083",
     "12718",
     "10213",
-    "12524",
+    "10218",
     "11435",
     "JAX",
-    "1264",
-    "9482",
-    "10218",
     "12492",
-    "9511",
-    "11579",
-    "2020"
+    "9754",
+    "1264",
+    "13317",
+    "9482",
+    "7694"
   ],
   "soltados": [
     "2505",
     "6130",
     "10219",
+    "11729",
     "13322",
+    "13337",
     "5892",
     "9225",
+    "9482",
+    "11435",
+    "11783",
     "8205",
     "WAS",
-    "11729",
-    "13337",
-    "11783",
-    "11435",
-    "9482",
     "11533",
     "4035",
-    "12540",
-    "9506",
-    "13286",
-    "13281",
     "13285",
-    "5995",
-    "7553",
+    "12540",
+    "13286",
+    "11557",
+    "9506",
     "11603",
-    "12495",
-    "12545"
+    "13281",
+    "5995",
+    "421",
+    "13269"
   ],
   "duelo": {
     "a": "Bijan Robinson",
