@@ -1,18 +1,12 @@
 {
-  "fecha": "2026-12-14T21:31:28.831Z",
+  "fecha": "2026-12-14T21:36:07.438Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.3s] YouTube: 15 nuevos, 48 en total",
-    "[1.6s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
-    "[3.4s] ESPN: lesiones 799 · noticias 50",
-    "[3.5s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[3.9s] Fuentes nuevas: 27 · horario pico · toca IA: false",
-    "[4.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[16.6s] IA OK con gemini-3.5-flash-lite",
-    "[16.6s] Blog: Lesión de Bhayshul Tuten: ¿juega en la semana 14 y fantasy? / Bhayshul Tuten injury update: Week 14 status & fantasy",
-    "[17.1s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[24.0s] IA OK con gemini-3.1-flash-lite",
-    "[24.0s] Blog: ¿Vender o aguantar a Joe Milton? Valor de trade semana 14 / Should you sell or hold Joe Milton? Week 14 trade value",
-    "[24.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 716 · semana de juego 14 · IA usada hoy 37/40"
+    "[0.1s] YouTube: 15 nuevos, 48 en total",
+    "[0.9s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.4s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
+    "[2.8s] Fuentes nuevas: 27 · horario pico · toca IA: false",
+    "[3.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 716 · semana de juego 14 · IA usada hoy 37/40"
   ]
 }
