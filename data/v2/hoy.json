@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-14T13:55:50.319Z",
-  "ultimaIA": "2026-12-14T12:10:50.458Z",
+  "actualizado": "2026-12-14T14:00:50.615Z",
+  "ultimaIA": "2026-12-14T14:00:50.615Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,57 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261214121000",
-      "fecha": "2026-12-14T12:10:50.458Z",
+      "id": "n20261214140000",
+      "fecha": "2026-12-14T14:00:50.615Z",
       "semana": 14,
-      "titulo": "Trevor Lawrence brilla al máximo nivel bajo Liam Coen",
+      "titulo": "Devin Bush fuera por lesión de ligamentos",
       "claves": [
-        "Trevor Lawrence acumula sus mejores 29 juegos en la NFL.",
-        "Enfrenta a Steelers este lunes por la noche en semana 14.",
-        "Se consolida en la conversación de mariscales élite para fantasy."
+        "Esguince de ligamento colateral medial confirmado",
+        "Preocupación adicional por posible lesión de ligamento cruzado",
+        "Baja indefinida para la defensiva de Chicago"
       ],
-      "contexto": "Trevor Lawrence atraviesa la racha más productiva de su carrera en la NFL durante sus últimos 29 partidos bajo el mando de Liam Coen. El mariscal de campo de Jacksonville llega encendido para el choque de lunes por la noche de la semana 14 contra Steelers, una prueba de fuego frente a una defensiva de Pittsburgh motivada por Patrick Graham.",
-      "fantasy": "Lawrence entra en la conversación de QB1 en ligas de 12 equipos por su notable regularidad. Para la semana 14, medirse a la defensiva de Steelers de Patrick Graham complica su techo de puntos, pero su consistencia de 29 juegos lo mantiene como titular confiable en Superflex y una opción sólida en ligas estándar de 1 mariscal si buscas piso.",
-      "equipo_impacto": "El nivel de Lawrence sostiene la ofensiva aérea de Jacksonville pese a tener a Parker Washington fuera por lesión de hombro. La unidad se vuelve más dependiente de su brazo este lunes ante la presión frontal de Pittsburgh.",
-      "accion": "Alinea a Trevor Lawrence como QB titular confiable en Superflex y opción sólida de streaming en ligas de 1 QB para la semana 14.",
+      "contexto": "El linebacker de los Bears, Devin Bush, sufrió un esguince en el ligamento colateral medial (MCL) durante la última práctica. Según reportes de ESPN, existe una preocupación latente sobre una posible afectación en el ligamento cruzado anterior (ACL), lo que lo mantendrá alejado de los emparrillados de manera indefinida mientras se realizan más estudios médicos.",
+      "fantasy": "Impacto directo en ligas IDP. La ausencia de Bush debilita el centro de la defensiva de los Bears, lo que podría traducirse en mayores oportunidades de yardas terrestres para los corredores rivales. Monitorea a los apoyadores secundarios de Chicago que verán un incremento en su tiempo de juego, pero evita al grupo hasta ver cómo se ajusta la rotación.",
+      "equipo_impacto": "La baja de Bush obliga a los Bears a reorganizar su cuerpo de linebackers, lo que podría dejar vulnerables los acarreos por el centro y pases cortos sobre el medio del campo durante las próximas semanas.",
+      "accion": "Si juegas en ligas IDP profundas, busca alternativas en la agencia libre para sustituir a Bush.",
+      "en": {
+        "titulo": "Devin Bush out with ligament injury",
+        "claves": [
+          "MCL sprain confirmed",
+          "Additional concern over potential ACL damage",
+          "Indefinite absence for Chicago's defense"
+        ],
+        "contexto": "Bears linebacker Devin Bush suffered an MCL sprain during practice. Per ESPN, there is further concern regarding a potential ACL injury, keeping him sidelined indefinitely pending further medical evaluation.",
+        "fantasy": "Direct impact for IDP leagues. Bush's absence weakens Chicago's defensive core, potentially opening up lanes for opposing running backs. Monitor secondary linebackers for increased snaps, but avoid the unit until the rotation stabilizes.",
+        "equipo_impacto": "The loss forces the Bears to reshuffle their linebacker corps, potentially creating gaps in run defense and short-yardage coverage over the middle.",
+        "accion": "If you are in deep IDP leagues, look for waiver wire alternatives to replace Bush."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "CHI",
+      "equipos": [
+        "CHI"
+      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
-          "t": "Is Jaguars QB Trevor Lawrence living up to his predraft hype under Liam Coen?"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
-          "t": "Quiet by nature, loud in impact: How Patrick Graham is energizing Steelers' defense"
-        },
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/pittsburgh-steelers-vs-jacksonville-jaguars-how-to-watch-monday-night-football-tonight-start-time-and-where-to-stream-120000693.html",
-          "t": "Pittsburgh Steelers vs. Jacksonville Jaguars: How to watch Monday Night Football tonight, start time and where to stream"
+          "u": "https://www.espn.com/nfl/story/_/id/50779767/sources-bears-lb-devin-bush-feared-mcl-sprain",
+          "t": "Sources: Bears' Devin Bush feared to have MCL sprain, expected to miss games"
         }
-      ],
-      "en": {
-        "titulo": "Trevor Lawrence reaches elite form under Liam Coen",
-        "claves": [
-          "Lawrence has played career-best football over last 29 games.",
-          "Faces Steelers on Monday Night Football in Week 14.",
-          "Enters elite conversation for fantasy football lineups."
-        ],
-        "contexto": "Trevor Lawrence has put together the most productive stretch of his NFL career over his past 29 games under Liam Coen. Jacksonville's quarterback enters Monday Night Football in Week 14 facing a tough test against a Pittsburgh Steelers defense energized by coordinator Patrick Graham, aiming to prove whether his stellar run officially solidifies him among the league's elite passers.",
-        "fantasy": "Lawrence is pushing into weekly QB1 territory in 12-team fantasy formats due to his reliable floor. While Pittsburgh's aggressive defense poses a test in Week 14, his sustained 29-game form makes him a locked-in starter in Superflex leagues and a viable high-end QB2 streaming choice in standard 1-QB leagues for managers chasing consistent volume.",
-        "equipo_impacto": "Lawrence's sharp efficiency anchors Jacksonville's offense even with wide receiver Parker Washington ruled out with a shoulder injury. The unit must rely on quick releases against Pittsburgh's disruptive defensive front on Monday night.",
-        "accion": "Start Trevor Lawrence with confidence in Superflex leagues and treat him as a viable top-12 play in Week 14."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "JAX",
-      "equipos": [
-        "JAX",
-        "PIT"
-      ],
-      "jugadores": [
-        "7523"
       ],
       "menciona": []
     }

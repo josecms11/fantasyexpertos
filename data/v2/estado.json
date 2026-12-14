@@ -1,12 +1,24 @@
 {
-  "fecha": "2026-12-14T13:55:50.803Z",
+  "fecha": "2026-12-14T14:03:38.183Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[0.7s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
-    "[1.9s] ESPN: lesiones 799 · noticias 50",
-    "[1.9s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[2.2s] Fuentes nuevas: 0 · horario normal · toca IA: false",
-    "[2.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 709 · semana de juego 14 · IA usada hoy 10/40"
+    "[0.9s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
+    "[1.7s] ESPN: lesiones 799 · noticias 50",
+    "[1.7s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
+    "[2.6s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[2.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[77.7s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[152.8s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
+    "[153.9s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[154.1s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[154.8s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
+    "[157.3s] IA OK con gemini-3.1-flash-lite",
+    "[157.3s] Noticias nuevas verificadas: 1",
+    "[163.7s] IA OK con gemini-3.1-flash-lite",
+    "[163.7s] Blog: ¿Vender o aguantar a Emmett Johnson? Valor de trade semana 14 / Should you sell or hold Emmett Johnson? Week 14 trade value",
+    "[169.3s] IA OK con gemini-3.1-flash-lite",
+    "[169.3s] Blog: ¿Arrancar o sentar a Tyler Higbee en la semana 14? / Should you start Tyler Higbee in Week 14?",
+    "[169.3s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 710 · semana de juego 14 · IA usada hoy 13/40"
   ]
 }
