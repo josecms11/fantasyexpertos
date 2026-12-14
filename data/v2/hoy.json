@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-14T16:41:07.420Z",
-  "ultimaIA": "2026-12-14T16:16:07.681Z",
+  "actualizado": "2026-12-14T16:46:07.239Z",
+  "ultimaIA": "2026-12-14T16:46:07.239Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261214161600",
-      "fecha": "2026-12-14T16:16:07.681Z",
+      "id": "n20261214164600",
+      "fecha": "2026-12-14T16:46:07.239Z",
       "semana": 14,
-      "titulo": "Jaxon Smith-Njigba mantiene ritmo histórico esta semana 14",
+      "titulo": "Ja'Marr Chase genera dudas en managers de fantasy",
       "claves": [
-        "JSN registra ritmo histórico",
-        "Consolidado como WR élite",
-        "Impacto masivo en PPR"
+        "Rendimiento inconsistente preocupa a dueños de Chase",
+        "Valor de mercado bajo presión esta semana 14",
+        "Analizar si mantener o vender al receptor estrella"
       ],
-      "contexto": "Jaxon Smith-Njigba ha establecido un ritmo estadístico histórico que lo posiciona como uno de los receptores más productivos en la actual temporada de fantasy. Su consistencia y volumen de targets lo han elevado al nivel de WR1, superando las expectativas iniciales y convirtiéndose en la pieza central del ataque aéreo de los Seahawks en esta semana 14.",
-      "fantasy": "Es una jugada obligatoria en todos los formatos. Con una proyección de 21.7 pts, se consolida como una pieza inamovible. Su techo es altísimo y su piso está garantizado por el volumen de juego, siendo esencial para ganar tu duelo de playoffs o asegurar el pase a la postemporada en tu liga.",
-      "equipo_impacto": "Su explosión ofensiva le quita presión al resto de los receptores y permite que el quarterback opere con mayor confianza en zona roja, elevando el techo ofensivo de todo el equipo de Seattle.",
-      "accion": "Asegúrate de tenerlo en tu alineación titular sin dudarlo esta semana.",
+      "contexto": "Tras una temporada con altibajos, el receptor de los Bengals, Ja'Marr Chase, ha dejado a muchos managers cuestionando su inversión. El análisis de ESPN sugiere que la inconsistencia en su producción reciente ha generado un arrepentimiento del comprador, obligando a los dueños a evaluar si realmente representa el valor de una selección de primera ronda en esta etapa crítica de la temporada.",
+      "fantasy": "Chase sigue proyectado con 18.9 pts para la semana 14, manteniéndose como un WR1 obligatorio en todas las ligas. Sin embargo, su inconsistencia obliga a considerar si es mejor buscar estabilidad en otros activos de élite. Si tu equipo depende exclusivamente de su techo alto, prepárate para la volatilidad, ya que su producción no ha sido tan segura como se esperaba al inicio.",
+      "equipo_impacto": "La ofensiva de Cincinnati depende totalmente de su conexión con el QB, y cualquier bajón en su rendimiento afecta directamente el potencial de puntos de todo el equipo. Los Bengals necesitan que Chase sea el eje central para mantenerse competitivos en la AFC.",
+      "accion": "Mantén a Chase como titular, pero explora opciones de intercambio si buscas mayor consistencia para playoffs.",
       "en": {
-        "titulo": "Jaxon Smith-Njigba maintains historic pace in Week 14",
+        "titulo": "Ja'Marr Chase raises concerns for fantasy managers",
         "claves": [
-          "JSN on historic pace",
-          "Consolidated as elite WR",
-          "Massive PPR impact"
+          "Inconsistent performance worries Chase fantasy owners",
+          "Market value under pressure in week 14",
+          "Analyze whether to hold or trade star WR"
         ],
-        "contexto": "Jaxon Smith-Njigba has established a historic statistical pace that positions him as one of the most productive wide receivers this fantasy season. His consistency and target volume have elevated him to WR1 status, exceeding initial expectations and becoming the centerpiece of the Seahawks' aerial attack in Week 14.",
-        "fantasy": "He is a must-start in all formats. With a 21.7 pts projection, he is a locked-in asset. His ceiling is extremely high and his floor is guaranteed by game volume, making him essential for winning your playoff matchup or securing a postseason spot in your league.",
-        "equipo_impacto": "His offensive explosion relieves pressure from other receivers and allows the quarterback to operate with greater confidence in the red zone, raising the offensive ceiling for the entire Seattle team.",
-        "accion": "Make sure to keep him in your starting lineup without hesitation this week."
+        "contexto": "Following an up-and-down season, Bengals WR Ja'Marr Chase has left many managers questioning their investment. ESPN's analysis suggests recent production volatility has caused buyer's remorse, forcing owners to evaluate if he still holds first-round value at this critical stage of the fantasy season.",
+        "fantasy": "Chase is still projected for 18.9 pts in week 14, remaining a must-start WR1 in all formats. However, his inconsistency forces managers to consider seeking stability elsewhere. If your team relies solely on his high ceiling, prepare for volatility, as his production hasn't been as secure as initially expected.",
+        "equipo_impacto": "The Cincinnati offense relies heavily on his connection with the QB, and any dip in his performance directly impacts the team's scoring potential. The Bengals need Chase to be the focal point to remain competitive in the AFC.",
+        "accion": "Keep Chase in your lineup, but explore trade options if you are seeking more consistency for the playoffs."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "SEA",
+      "impacto": "NEUTRO",
+      "equipo": "CIN",
       "equipos": [
-        "SEA"
+        "CIN"
       ],
       "jugadores": [
-        "9488"
+        "7564"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/fantasy/article/fantasy-football-jaxon-smith-njigbas-record-setting-pace-justin-herberts-bounce-back-and-more-key-stats-from-week-14-161207324.html",
-          "t": "Fantasy Football: Jaxon Smith-Njigba&#39;s record-setting pace, Justin Herbert&#39;s bounce back and more key stats from Week 14"
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50781178/should-fantasy-managers-buyer-remorse-jamarr-chase",
+          "t": "Should fantasy managers have buyer's remorse with Ja'Marr Chase?"
         }
       ],
       "menciona": []
@@ -268,8 +268,8 @@
     "8205",
     "13286",
     "421",
-    "12540",
     "6650",
+    "12540",
     "WAS",
     "13276",
     "12718"
