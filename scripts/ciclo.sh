@@ -8,7 +8,7 @@ git config user.name "fx-bot"; git config user.email "fx-bot@users.noreply.githu
 while [ $(( $(date +%s) - INICIO )) -lt $LIMITE ]; do
   t0=$(date +%s); n=$((n+1)); echo "::group::Vuelta $n · $(date -u +%FT%TZ)"
   git pull -q --rebase -X theirs origin main || git rebase --abort || true
-  timeout 15m node scripts/motor.mjs || echo "::warning::motor falló en la vuelta $n"
+  timeout 14m node scripts/motor.mjs || echo "::warning::motor falló en la vuelta $n"
   node scripts/imagenes.mjs || echo "imágenes con errores"
   node scripts/paginas.mjs || echo "páginas con errores"
   node scripts/newsletter.mjs || echo "newsletter con errores"

@@ -52,24 +52,29 @@ function rescata(t) {
   }
   return ok.length ? { noticias: ok } : null;
 }
+/* Modelos que fallaron en esta corrida pasan al final; el último que respondió va primero. */
+const MAL = new Set(); let BUENO = null; const PRESUPUESTO_IA = 9 * 60;
 async function gemini(prompt, tokens = 32000) {
   if (!KEY) { log('Falta GEMINI_API_KEY'); return null; }
   if (quedan() <= 0) { log('Cuota diaria de IA agotada, se reintenta mañana'); return null; }
-  for (const m of await modelos()) {
+  if (process.uptime() > PRESUPUESTO_IA) { log('IA omitida: se acabó el tiempo de esta vuelta, sigue en la próxima'); return null; }
+  const lista = await modelos(), orden = [...(BUENO ? [BUENO] : []), ...lista.filter(m => m !== BUENO && !MAL.has(m)), ...lista.filter(m => m !== BUENO && MAL.has(m))];
+  for (const m of orden) {
     if (cuota.bloqueado && cuota.bloqueado[m]) continue;
+    if (process.uptime() > PRESUPUESTO_IA + 60) break;
     let r;
     try {
       r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${KEY}`, {
-        signal: conTiempo(150000), method: 'POST', headers: { 'Content-Type': 'application/json' },
+        signal: conTiempo(75000), method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: tokens } })
       });
-    } catch (e) { log('Gemini sin respuesta', m, e.message); continue; }
+    } catch (e) { MAL.add(m); log('Gemini sin respuesta', m, e.message); continue; }
     const j = await r.json().catch(() => ({}));
     if (r.status === 429 || r.status === 404) { (cuota.bloqueado = cuota.bloqueado || {})[m] = r.status; guardar(DIR + '/cuota.json', cuota, true); log('Modelo sin cuota hoy', m, r.status); continue; }
-    if (r.status >= 500) { log('Modelo saturado, pruebo otro', m, r.status); continue; }
+    if (r.status >= 500) { MAL.add(m); log('Modelo saturado, pruebo otro', m, r.status); continue; }
     cuota.usadas = (cuota.usadas || 0) + 1; guardar(DIR + '/cuota.json', cuota, true);
     const c0 = (j.candidates || [])[0] || {}, t = ((c0.content || {}).parts || []).map(x => x.text || '').join('');
-    try { const o = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); log('IA OK con', m); return o; }
+    try { const o = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); BUENO = m; MAL.delete(m); log('IA OK con', m); return o; }
     catch {
       const r2 = rescata(t);
       if (r2) { log('IA respuesta cortada (' + (c0.finishReason || '?') + '), rescatadas', r2.noticias.length, 'notas con', m); return r2; }
