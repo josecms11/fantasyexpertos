@@ -1,16 +1,16 @@
 {
-  "fecha": "2026-12-14T16:36:11.334Z",
+  "fecha": "2026-12-14T16:41:13.218Z",
   "log": [
     "[0.0s] Inicio",
     "[0.3s] YouTube: 15 nuevos, 48 en total",
     "[1.1s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
-    "[3.0s] ESPN: lesiones 799 · noticias 50",
-    "[3.0s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[3.5s] Fuentes nuevas: 4 · horario pico · toca IA: true",
-    "[3.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[6.2s] IA OK con gemini-3.5-flash-lite",
-    "[6.2s] Descartada: Devin Bush sufre rotura de ligamentos en temporada → duplicada",
-    "[6.2s] Noticias nuevas verificadas: 0",
-    "[7.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 714 · semana de juego 14 · IA usada hoy 27/40"
+    "[2.8s] ESPN: lesiones 799 · noticias 50",
+    "[2.8s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
+    "[3.3s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[3.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[8.2s] IA OK con gemini-3.5-flash-lite",
+    "[8.2s] Descartada: Devin Bush fuera el resto de la temporada → duplicada",
+    "[8.2s] Noticias nuevas verificadas: 0",
+    "[8.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 714 · semana de juego 14 · IA usada hoy 28/40"
   ]
 }
