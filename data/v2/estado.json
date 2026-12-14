@@ -1,31 +1,13 @@
 {
-  "fecha": "2026-12-14T10:43:01.952Z",
+  "fecha": "2026-12-14T10:45:50.678Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 48 en total",
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
     "[0.8s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
     "[1.3s] ESPN: lesiones 799 · noticias 50",
     "[1.3s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[1.5s] Fuentes nuevas: 56 · horario normal · toca IA: true",
-    "[1.6s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[1.9s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[77.0s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[80.3s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[93.3s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[98.4s] IA OK con gemini-3.5-flash-lite",
-    "[98.4s] Noticias nuevas verificadas: 3",
-    "[100.8s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[108.9s] IA OK con gemini-3.1-flash-lite",
-    "[108.9s] Exclusivas de Semana 14 y previa de fantasy playoffs → 4 notas",
-    "[114.6s] IA OK con gemini-3.1-flash-lite",
-    "[114.6s] Exclusivas de Semana 14 y opiniones predicciones → 3 notas",
-    "[114.9s] Bóveda Premium: 7 exclusivas guardadas",
-    "[118.4s] IA OK con gemini-3.1-flash-lite",
-    "[118.4s] Resumen semana 14",
-    "[125.8s] IA OK con gemini-3.1-flash-lite",
-    "[125.8s] Blog: ¿Vale la pena agregar a Brenton Strange en la semana 14? / Should you pick up Brenton Strange in Week 14?",
-    "[133.4s] IA OK con gemini-3.1-flash-lite",
-    "[133.4s] Blog: Lesión de Patrick Mahomes: ¿juega en la semana 14 y qué hacer? / Patrick Mahomes injury: will he play in Week 14? Fantasy impact",
-    "[133.5s] Listo: 10 noticias nuevas (7 exclusivas) · 452 jugadores · archivo 708 · semana de juego 14 · IA usada hoy 6/40"
+    "[1.6s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[1.9s] Notas del archivo corregidas por estatus o protagonista: 1",
+    "[2.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 708 · semana de juego 14 · IA usada hoy 6/40"
   ]
 }

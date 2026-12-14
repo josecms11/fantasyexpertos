@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-14T10:40:49.840Z",
+  "actualizado": "2026-12-14T10:45:50.048Z",
   "ultimaIA": "2026-12-14T10:40:49.840Z",
   "semana": 14,
   "semanaStats": 14,
@@ -158,7 +158,9 @@
         "7547",
         "3163"
       ],
-      "premium": true
+      "premium": true,
+      "aviso": "Actualización: Jahmyr Gibbs ahora está OUT (Ankle). Esta recomendación ya no aplica.",
+      "vencida": true
     },
     {
       "id": "x20261214104004",
@@ -597,8 +599,8 @@
     "JAX",
     "12492",
     "9754",
-    "1264",
     "13317",
+    "1264",
     "9482",
     "7694"
   ],
