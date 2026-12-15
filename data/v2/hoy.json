@@ -1,8 +1,8 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-15T04:07:16.044Z",
+  "actualizado": "2026-12-15T04:12:15.760Z",
   "ultimaIA": "2026-12-15T03:22:15.331Z",
-  "semana": 14,
+  "semana": 15,
   "semanaStats": 14,
   "temporada": "2026",
   "semanas": [
@@ -67,14 +67,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6786",
-      "estatus": "Duda"
-    },
-    {
-      "id": "7588",
-      "estatus": "Duda"
-    },
-    {
       "id": "6790",
       "estatus": "Fuera"
     },
@@ -111,12 +103,16 @@
       "estatus": "Fuera"
     },
     {
-      "id": "4046",
+      "id": "10232",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "6786",
       "estatus": "Duda"
     },
     {
-      "id": "10232",
-      "estatus": "Fuera"
+      "id": "4046",
+      "estatus": "Duda"
     },
     {
       "id": "13346",
@@ -151,16 +147,20 @@
       "estatus": "Fuera"
     },
     {
-      "id": "10219",
-      "estatus": "Fuera"
+      "id": "7588",
+      "estatus": "Duda"
     },
     {
-      "id": "6904",
+      "id": "10219",
       "estatus": "Fuera"
     },
     {
       "id": "2216",
       "estatus": "Duda"
+    },
+    {
+      "id": "6904",
+      "estatus": "Fuera"
     },
     {
       "id": "8126",
@@ -195,10 +195,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11292",
-      "estatus": "Duda"
-    },
-    {
       "id": "5892",
       "estatus": "Fuera"
     },
@@ -211,16 +207,20 @@
       "estatus": "Fuera"
     },
     {
+      "id": "11292",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5872",
+      "estatus": "Duda"
+    },
+    {
       "id": "12711",
       "estatus": "Fuera"
     },
     {
-      "id": "5854",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "11647",
-      "estatus": "Fuera"
+      "id": "13296",
+      "estatus": "Duda"
     }
   ],
   "agregados": [
@@ -243,12 +243,12 @@
     "5995",
     "4144",
     "SF",
-    "13414",
     "3271",
+    "13414",
     "10213",
     "WAS",
     "9756",
-    "10219"
+    "5947"
   ],
   "soltados": [
     "11729",
@@ -256,14 +256,14 @@
     "9484",
     "13269",
     "11557",
-    "6130",
     "LV",
+    "6130",
     "13337",
     "2505",
     "13285",
     "11603",
-    "11579",
     "CLE",
+    "11579",
     "13322",
     "6650",
     "9482",
