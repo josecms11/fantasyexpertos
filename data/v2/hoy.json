@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-15T03:17:14.429Z",
-  "ultimaIA": "2026-12-15T01:11:58.097Z",
+  "actualizado": "2026-12-15T03:22:15.331Z",
+  "ultimaIA": "2026-12-15T03:22:15.331Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,43 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261215011100",
-      "fecha": "2026-12-15T01:11:58.097Z",
+      "id": "n20261215032200",
+      "fecha": "2026-12-15T03:22:15.331Z",
       "semana": 14,
-      "titulo": "Liam Coen transforma el ataque con su filosofía",
+      "titulo": "Kyle McCord brilla con 315 yardas aéreas",
       "claves": [
-        "Liam Coen define el picheo de jugadas como enseñanza",
-        "El esquema fomenta desarrollo de talentos jóvenes",
-        "Impacto positivo para piezas ofensivas claves"
+        "Kyle McCord lanza para 315 yardas y 1 TD",
+        "Completa 24 de 44 pases sin intercepciones",
+        "Muestra destellos interesantes en la semana 14"
       ],
-      "contexto": "El entrenador Liam Coen destacó que para él dirigir se resume en enseñar a sus jugadores a ejecutar el plan de juego. Su enfoque pedagógico ha sido fundamental en el desarrollo del esquema ofensivo en esta semana 14, permitiendo que sus pupilos entiendan la estructura del ataque de forma clara y eficiente durante la recta final de la temporada regular.",
-      "fantasy": "El estilo pedagógico de Liam Coen eleva el piso de valor fantasy de sus piezas ofensivas principales. Con este sistema centrado en la enseñanza clara, la ejecución mejora hacia la semana 14, beneficiando la producción en ligas PPR y formato estándar. Es un impulso constante para los titulares de este ataque que buscan asegurar triunfos importantes.",
-      "equipo_impacto": "La filosofía de Coen consolida la química dentro del vestidor. Los jugadores entienden mejor sus asignaciones en el campo, lo que mejora el ritmo general del grupo para afrontar los compromisos de la semana 14 con mayor confianza.",
-      "accion": "Mantén la confianza en los titulares de la ofensiva de Liam Coen para la semana 14.",
+      "contexto": "El mariscal de campo de los Miami Dolphins, Kyle McCord, tuvo una actuación destacada en la semana 14 al superar la barrera de las 300 yardas por aire. Completó 24 de 44 envíos para un total de 315 yardas, sumando 1 anotación y cero entregas de balón, demostrando un manejo de partido eficiente a pesar de la alta cantidad de intentos.",
+      "fantasy": "Para los managers de fantasy en ligas súper flex o formatos profundos, esta actuación pone a Kyle McCord en el radar como una opción emergente. Aunque viene de una ofensiva con múltiples bajas importantes, su capacidad para acumular volumen de yardas lo convierte en un candidato interesante para evaluar en los waivers si buscas profundidad en la posición de mariscal de campo.",
+      "equipo_impacto": "Esta actuación sólida de Kyle McCord ayuda a mantener a flote la ofensiva de los Miami Dolphins en un momento donde el equipo sufre por ausencias prolongadas de varios jugadores clave en el perímetro.",
+      "accion": "Monitorea su disponibilidad en waivers si necesitas un parche temporal en ligas superflex.",
       "en": {
-        "titulo": "Liam Coen Elevates Offense Through Teaching Philosophy",
+        "titulo": "Kyle McCord shines with 315 passing yards",
         "claves": [
-          "Liam Coen emphasizes coaching as a teaching process",
-          "Pedagogical approach aids offensive playbook execution",
-          "Boosts fantasy reliability for key starters"
+          "Kyle McCord throws for 315 yards and 1 TD",
+          "Completes 24 of 44 passes without interceptions",
+          "Shows interesting flashes in week 14"
         ],
-        "contexto": "Head coach Liam Coen emphasized that for him coaching is fundamentally about teaching players how to execute play designs. His instructional approach has been instrumental in refining the offensive system for week 14, allowing players to fully grasp play concepts and scheme details during this critical stretch of the regular season.",
-        "fantasy": "Liam Coen teaching first philosophy raises the fantasy floor of his main offensive weapons. Clear instruction leads to better execution on the field in week 14, benefiting managers in both PPR and standard formats by stabilizing weekly production for key starters aiming for playoff success in all fantasy formats.",
-        "equipo_impacto": "Coen teaching approach improves overall offensive efficiency and execution. Teammates gain a clearer understanding of play designs, keeping the unit synchronized for week 14 as they prepare for high stakes matchups.",
-        "accion": "Trust key starters in Liam Coen's offense for week 14."
+        "contexto": "Miami Dolphins quarterback Kyle McCord delivered a strong performance in week 14 by surpassing the 300-passing-yard mark. He completed 24 of 44 attempts for 315 yards, adding 1 touchdown and zero turnovers, showing efficient ball control despite a high volume of passes.",
+        "fantasy": "For fantasy managers in superflex leagues or deep formats, Kyle McCord's performance puts him on the radar as an emerging option. Even though the team is dealing with major injuries, his ability to accumulate yardage volume makes him a candidate to monitor on the waiver wire.",
+        "equipo_impacto": "This solid outing by Kyle McCord helps keep the Miami Dolphins offense afloat while the team deals with several key absences.",
+        "accion": "Monitor his availability on waivers if you need a temporary patch in superflex leagues.",
+        "fuentes": [
+          1
+        ]
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "WAIVER",
       "impacto": "SUBE",
-      "equipo": "JAX",
+      "equipo": "MIA",
       "equipos": [
-        "JAX"
+        "MIA"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "12494"
+      ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50782601/for-liam-coen-coaching-teaching",
-          "t": "For Liam Coen coaching is teaching"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/kyle-mccord-goes-over-300-030930469.html",
+          "t": "Kyle McCord goes over 300 passing yards in Week 14"
         }
       ],
       "menciona": []
@@ -267,8 +272,8 @@
     "1166",
     "421",
     "8135",
-    "13276",
     "5012",
+    "13276",
     "9480",
     "9502"
   ],
