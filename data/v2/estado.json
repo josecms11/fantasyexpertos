@@ -1,16 +1,12 @@
 {
-  "fecha": "2026-12-15T07:52:23.534Z",
+  "fecha": "2026-12-15T07:57:16.968Z",
   "log": [
     "[0.0s] Inicio",
-    "[1.0s] YouTube: 0 nuevos, 48 en total",
-    "[1.8s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[3.5s] ESPN: lesiones 799 · noticias 50",
-    "[3.5s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[4.3s] Fuentes nuevas: 2 · horario normal · toca IA: true",
-    "[4.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[8.6s] IA OK con gemini-3.5-flash-lite",
-    "[8.6s] Descartada: J.K. Dobbins brilla con touchdown en su debut → duplicada",
-    "[8.6s] Noticias nuevas verificadas: 0",
-    "[9.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 723 · semana de juego 15 · IA usada hoy 17/40"
+    "[0.1s] YouTube: 0 nuevos, 48 en total",
+    "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.8s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[3.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 723 · semana de juego 15 · IA usada hoy 17/40"
   ]
 }
