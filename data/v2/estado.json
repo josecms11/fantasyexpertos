@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-15T17:27:48.161Z",
+  "fecha": "2026-12-15T17:33:12.580Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 48 en total",
-    "[1.1s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.0s] ESPN: lesiones 799 · noticias 50",
-    "[2.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.4s] Fuentes nuevas: 25 · horario pico · toca IA: false",
-    "[2.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 724 · semana de juego 15 · IA usada hoy 34/40"
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.2s] ESPN: lesiones 799 · noticias 50",
+    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.0s] Fuentes nuevas: 25 · horario pico · toca IA: false",
+    "[3.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[10.7s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
+    "[19.7s] IA OK con gemini-3.1-flash-lite",
+    "[19.7s] Blog: Lesión de Deebo Samuel Sr.: ¿juega en la semana 15 y qué hacer? / Deebo Samuel Sr. injury update: will he play in Week 15? Fantasy impact",
+    "[27.2s] IA OK con gemini-3.1-flash-lite",
+    "[27.2s] Blog: ¿Vale la pena agregar a Sean Tucker en la semana 15? / Should you pick up Sean Tucker in Week 15?",
+    "[27.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 724 · semana de juego 15 · IA usada hoy 36/40"
   ]
 }
