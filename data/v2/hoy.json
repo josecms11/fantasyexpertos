@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-15T01:06:57.057Z",
-  "ultimaIA": "2026-12-15T00:21:57.670Z",
+  "actualizado": "2026-12-15T01:11:58.097Z",
+  "ultimaIA": "2026-12-15T01:11:58.097Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,46 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261215002100",
-      "fecha": "2026-12-15T00:21:57.670Z",
+      "id": "n20261215011100",
+      "fecha": "2026-12-15T01:11:58.097Z",
       "semana": 14,
-      "titulo": "Bhayshul Tuten queda activo para semana 14",
+      "titulo": "Liam Coen transforma el ataque con su filosofía",
       "claves": [
-        "El novato de Jaguars está oficialmente disponible ante Steelers.",
-        "Refuerza la profundidad terrestre en Monday Night Football.",
-        "Enfrenta a una defensiva física en juego crucial."
+        "Liam Coen define el picheo de jugadas como enseñanza",
+        "El esquema fomenta desarrollo de talentos jóvenes",
+        "Impacto positivo para piezas ofensivas claves"
       ],
-      "contexto": "Bhayshul Tuten recibió luz verde y está oficialmente activo para el choque de lunes por la noche entre Jaguars y Steelers en semana 14. El corredor novato superó sus dudas físicas previas al duelo y formará parte del plantel disponible para Jacksonville. Los Jaguars buscan cerrar la jornada con una victoria clave ante un rival directo en la AFC, contando ahora con una variante terrestre lista para saltar al emparrillado.",
-      "fantasy": "Para fantasy football, Tuten no debe ser considerado como titular esta semana 14. Su activación asegura profundidad en Jacksonville, pero su rol detrás de los titulares limita fuertemente su volumen de toques ante la dura defensiva de Steelers. En ligas estándar y formatos PPR de 12 equipos, déjalo en la banca o en la agencia libre; solo tiene relevancia como reserva en ligas profundas o formatos de dinastía donde cualquier acarreo cuenta.",
-      "equipo_impacto": "Su presencia da respiro a la rotación terrestre de Jacksonville en un choque de trincheras ante Pittsburgh. Aunque no alterará drásticamente el plan ofensivo de Jaguars, su disponibilidad ofrece un recambio confiable en jugadas situacionales y ayuda a mantener descansados a los corredores principales durante 4 cuartos intensos.",
-      "accion": "Mantén a Tuten en la banca o libre; no es opción para alinear esta semana 14.",
+      "contexto": "El entrenador Liam Coen destacó que para él dirigir se resume en enseñar a sus jugadores a ejecutar el plan de juego. Su enfoque pedagógico ha sido fundamental en el desarrollo del esquema ofensivo en esta semana 14, permitiendo que sus pupilos entiendan la estructura del ataque de forma clara y eficiente durante la recta final de la temporada regular.",
+      "fantasy": "El estilo pedagógico de Liam Coen eleva el piso de valor fantasy de sus piezas ofensivas principales. Con este sistema centrado en la enseñanza clara, la ejecución mejora hacia la semana 14, beneficiando la producción en ligas PPR y formato estándar. Es un impulso constante para los titulares de este ataque que buscan asegurar triunfos importantes.",
+      "equipo_impacto": "La filosofía de Coen consolida la química dentro del vestidor. Los jugadores entienden mejor sus asignaciones en el campo, lo que mejora el ritmo general del grupo para afrontar los compromisos de la semana 14 con mayor confianza.",
+      "accion": "Mantén la confianza en los titulares de la ofensiva de Liam Coen para la semana 14.",
       "en": {
-        "titulo": "Bhayshul Tuten officially active for Week 14",
+        "titulo": "Liam Coen Elevates Offense Through Teaching Philosophy",
         "claves": [
-          "Jaguars rookie running back is active against Steelers.",
-          "Provides backfield depth for Monday Night Football clash.",
-          "Faces tough Pittsburgh defense with limited expected volume."
+          "Liam Coen emphasizes coaching as a teaching process",
+          "Pedagogical approach aids offensive playbook execution",
+          "Boosts fantasy reliability for key starters"
         ],
-        "contexto": "Bhayshul Tuten received clearance and is officially active for Monday Night Football as the Jaguars host the Steelers in Week 14. The rookie running back avoided the inactive list prior to kickoff, ensuring Jacksonville has their depth intact in the offensive backfield. Jacksonville looks to close out the week with an essential AFC showdown, and Tuten provides an extra capable option ready to step in whenever needed on offense.",
-        "fantasy": "From a fantasy perspective, Tuten should remain firmly on benches or waiver wires this Week 14. While his active status secures depth, a limited situational role behind the primary ball-carriers caps any realistic fantasy ceiling against a stout Steelers defense. In standard redraft and 12-team PPR leagues, avoid starting him; he only carries speculative stash value in deep dynasty formats where late-season backfield touches are scarce.",
-        "equipo_impacto": "His presence brings depth to Jacksonville's backfield rotation for a physical trench battle against Pittsburgh. Tuten's availability will not overhaul the offensive scheme, but he gives the Jaguars an energetic spell option to keep lead backs fresher across 4 quarters of hard-hitting football.",
-        "accion": "Keep Tuten benched or on waivers as he carries minimal standalone fantasy value."
+        "contexto": "Head coach Liam Coen emphasized that for him coaching is fundamentally about teaching players how to execute play designs. His instructional approach has been instrumental in refining the offensive system for week 14, allowing players to fully grasp play concepts and scheme details during this critical stretch of the regular season.",
+        "fantasy": "Liam Coen teaching first philosophy raises the fantasy floor of his main offensive weapons. Clear instruction leads to better execution on the field in week 14, benefiting managers in both PPR and standard formats by stabilizing weekly production for key starters aiming for playoff success in all fantasy formats.",
+        "equipo_impacto": "Coen teaching approach improves overall offensive efficiency and execution. Teammates gain a clearer understanding of play designs, keeping the unit synchronized for week 14 as they prepare for high stakes matchups.",
+        "accion": "Trust key starters in Liam Coen's offense for week 14."
       },
-      "etiqueta": "SIT",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
       "equipo": "JAX",
       "equipos": [
-        "JAX",
-        "PIT"
+        "JAX"
       ],
-      "jugadores": [
-        "12490"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/steelers-jaguars-score-live-updates-inactives-highlights-stats-where-to-watch-week-14-monday-night-football-235140870.html",
-          "t": "Steelers vs. Jaguars live updates, inactives, where to watch: Jags&#39; Bhayshul Tuten officially active for Week 14, Pittsburgh looks to ke"
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50782601/for-liam-coen-coaching-teaching",
+          "t": "For Liam Coen coaching is teaching"
         }
       ],
       "menciona": []
