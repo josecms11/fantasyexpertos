@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-15T06:17:16.108Z",
-  "ultimaIA": "2026-12-15T04:52:16.900Z",
+  "actualizado": "2026-12-15T06:22:17.714Z",
+  "ultimaIA": "2026-12-15T06:22:17.714Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,53 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261215045200",
-      "fecha": "2026-12-15T04:52:16.900Z",
+      "id": "n20261215062200",
+      "fecha": "2026-12-15T06:22:17.714Z",
       "semana": 15,
-      "titulo": "Bhayshul Tuten retoma protagonismo en ataque terrestre",
+      "titulo": "Trevor Lawrence entra al protocolo de conmociones",
       "claves": [
-        "Regreso tras 2 semanas",
-        "Anotó TD en victoria",
-        "Impacto inmediato en JAX"
+        "Trevor Lawrence sufre conmoción tras victoria en lunes",
+        "QB entra oficialmente a protocolo de conmociones",
+        "Estatus de Lawrence genera dudas para semana 15"
       ],
-      "contexto": "Tras ausentarse 2 semanas, Bhayshul Tuten regresó al campo con los Jaguars en la contundente victoria 27-9 sobre los Steelers. Su reincorporación fue clave para que Jacksonville dominara el juego terrestre bajo condiciones climáticas adversas, asegurando una posición privilegiada para ganar la AFC South la próxima semana.",
-      "fantasy": "Tuten vuelve a ser una opción viable en ligas profundas. Tras anotar en su regreso, su participación en el comité de corredores de JAX lo posiciona como un flex de emergencia con potencial de anotación. Monitoréalo, ya que su rol parece estable tras la reciente actuación.",
-      "equipo_impacto": "La ofensiva de JAX recupera profundidad necesaria. Con J.K. Dobbins también encontrando la zona de anotación, el ataque terrestre se consolida como la identidad del equipo, quitando presión al juego aéreo.",
-      "accion": "Añádelo si necesitas profundidad en RB para tus playoffs de fantasy.",
+      "contexto": "Tras el triunfo en lunes por la noche frente a Steelers, el mariscal de campo Trevor Lawrence presenta problemas físicos y fue incluido de inmediato en el protocolo de conmociones de la NFL. Su disponibilidad para los siguientes compromisos es una incógnita total en este momento crucial del año.",
+      "fantasy": "Impacta directo en las alineaciones de fantasy para la semana 15. Si dependes de él en ligas superflex o de una sola liga de mariscales, debes buscar un plan de emergencia en el mercado de agentes libres de inmediato.",
+      "equipo_impacto": "La ofensiva de Jacksonville pierde el timón principal y obliga a replantear el esquema táctico y la protección para el siguiente partido si no logra despejar el protocolo a tiempo.",
+      "accion": "Busca un mariscal alternativo en tu waivers ahora mismo por si Lawrence no recibe el alta médica.",
       "en": {
-        "titulo": "Bhayshul Tuten returns to lead ground attack",
+        "titulo": "Trevor Lawrence enters concussion protocol",
         "claves": [
-          "Returns after 2 weeks",
-          "Scored TD in win",
-          "Immediate impact for JAX"
+          "Lawrence suffers concussion in Monday win",
+          "QB officially enters concussion protocol",
+          "Status creates uncertainty for week 15"
         ],
-        "contexto": "After missing 2 weeks, Bhayshul Tuten returned to action for the Jaguars in their 27-9 blowout win over the Steelers. His reintroduction was pivotal for Jacksonville's rushing dominance in rainy conditions, putting them on the brink of clinching the AFC South next week.",
-        "fantasy": "Tuten is a viable option in deep leagues again. After scoring in his return, his role in the JAX committee makes him an emergency flex with touchdown upside. Keep him on your radar as his usage seems stable after this performance.",
-        "equipo_impacto": "The JAX offense gains much-needed depth. With J.K. Dobbins also finding the end zone, the ground game is cementing its identity, taking pressure off the passing attack.",
-        "accion": "Pick him up if you need RB depth for your fantasy playoffs."
+        "contexto": "Following Monday night's victory over the Steelers, quarterback Trevor Lawrence is dealing with health issues and has been placed immediately into the NFL concussion protocol. His availability for upcoming matchups is totally up in the air at this crucial stage of the season.",
+        "fantasy": "Directly impacts fantasy lineups for week 15. If you depend on him in superflex or single-qb leagues, you must secure an emergency backup plan on the waiver wire immediately.",
+        "equipo_impacto": "Jacksonville's offense loses its main leader and forces a tactical rethink regarding protection for the next game if he fails to clear protocol in time.",
+        "accion": "Pick up an alternative quarterback on waivers right now in case Lawrence fails to clear medical clearance."
       },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "JAX",
-      "equipos": [
-        "JAX",
-        "PIT"
-      ],
-      "jugadores": [
-        "12490",
-        "6806"
-      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873123",
-          "t": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
-          "t": "Jags dominate Steelers, move to brink of AFC South title"
+          "u": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+          "t": "Jaguars place Trevor Lawrence in concussion protocol after win"
         }
+      ],
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "JAX",
+      "equipos": [
+        "JAX"
+      ],
+      "jugadores": [
+        "7523"
       ],
       "menciona": []
     }
@@ -275,8 +268,8 @@
     "13421",
     "8135",
     "7042",
-    "1166",
     "JAX",
+    "1166",
     "5012",
     "421",
     "8205"
