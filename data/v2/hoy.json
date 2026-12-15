@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-14T23:56:23.613Z",
-  "ultimaIA": "2026-12-14T17:16:06.787Z",
+  "actualizado": "2026-12-15T00:01:24.070Z",
+  "ultimaIA": "2026-12-15T00:01:24.070Z",
   "semana": 14,
   "semanaStats": 14,
   "temporada": "2026",
@@ -14,46 +14,99 @@
   ],
   "noticias": [
     {
-      "id": "n20261214171600",
-      "fecha": "2026-12-14T17:16:06.787Z",
+      "id": "n20261215000100",
+      "fecha": "2026-12-15T00:01:24.070Z",
       "semana": 14,
-      "titulo": "Gigantes evalúan opciones para reemplazar a Dominic Zvada",
+      "titulo": "Frustración de Travis Kelce sacude ofensiva de Chiefs",
       "claves": [
-        "Ben Sauls destaca entre los pateadores disponibles en el mercado",
-        "La directiva analiza cambios en la posición para la recta final",
-        "El rendimiento reciente obliga a buscar alternativas urgentes"
+        "Kelce confrontó a Andy Reid y entrenadores en la banca",
+        "Kansas City muestra problemas de disciplina tras caer ante Bengals",
+        "Mantiene proyección de 12.5 pts PPR para semana 14"
       ],
-      "contexto": "El equipo de New York analiza opciones para relevar a su pateador Dominic Zvada de cara a la parte más importante de la temporada. Entre las alternativas disponibles en el mercado resalta Ben Sauls, además de otros perfiles que la gerencia vigila de cerca.",
-      "fantasy": "En términos de fantasy football, cualquier movimiento en la posición de pateador de los Gigantes genera un impacto mínimo, a menos que el nuevo elemento asegure volumen constante. Por ahora, mantente al margen de esta unidad en ligas estándar y profundas hasta tener certeza.",
-      "equipo_impacto": "La posible salida de Zvada altera la ejecución en equipos especiales y podría influir en las decisiones del cuerpo técnico al decidir entre buscar un gol de campo o jugársela en cuarta oportunidad dentro de la zona roja.",
-      "accion": "Evita al pateador de los Gigantes en tu alineación y monitorea el reporte oficial de transacciones.",
+      "contexto": "Durante la dolorosa derrota de Kansas City ante Bengals, Travis Kelce protagonizó una acalorada discusión con el entrenador Andy Reid y asistentes en la banca tras verse visiblemente frustrado en el campo. CBS Sports reportó el altercado mientras Patrick Mahomes reconoció que el equipo debe mostrar mayor disciplina tras sufrir castigos costosos. Esta tensión interna refleja las dificultades de un ataque que no carbura en momentos decisivos.",
+      "fantasy": "A pesar de los reclamos, Kelce se mantiene como TE élite con proyección de 12.5 pts PPR según el modelo FX en semana 14. En ligas estándar y PPR de 10 o 12 equipos no puedes mandarlo a la banca bajo ninguna circunstancia. Este tipo de explosiones emocionales suele provocar que Andy Reid diseñe jugadas prioritarias para su ala cerrada estelar, aumentando sus oportunidades de anotar TD en zona roja.",
+      "equipo_impacto": "Patrick Mahomes buscará calmar las aguas alimentando más a Kelce en pases intermedios. El ajuste ofensivo obligará al coordinador a involucrar temprano a sus estrellas, lo que beneficiará el ritmo del ataque pero podría restar algo de volumen a las opciones secundarias del cuerpo de receptores.",
+      "accion": "Arranca a Travis Kelce como tu TE titular en semana 14.",
       "en": {
-        "titulo": "Giants evaluate options to replace Dominic Zvada",
+        "titulo": "Travis Kelce Frustration Shakes Chiefs Sideline in Loss",
         "claves": [
-          "Ben Sauls stands out among available kickers on the market",
-          "Management analyzes roster changes at the position for the stretch run",
-          "Recent performance forces the team to look for urgent alternatives"
+          "Kelce erupted at Andy Reid during loss to Cincinnati Bengals",
+          "Chiefs offense struggled with costly penalties and lack of discipline",
+          "Maintains 12.5 PPR fantasy projection for Week 14 matchup"
         ],
-        "contexto": "The New York squad is analyzing options to replace kicker Dominic Zvada ahead of the most crucial part of the season. Among the available alternatives on the market, Ben Sauls stands out, alongside other profiles monitored closely by the front office.",
-        "fantasy": "In fantasy football terms, any move at the Giants kicker position generates minimal impact unless the new piece secures consistent volume. For now, stay away from this unit in standard and deep leagues until there is certainty.",
-        "equipo_impacto": "The potential departure of Zvada alters special teams execution and could influence coaching decisions when choosing between a field goal attempt or going for it on fourth down inside the red zone.",
-        "accion": "Avoid the Giants kicker in your lineup and monitor the official transaction report."
+        "contexto": "During Kansas City's frustrating loss to the Cincinnati Bengals, Travis Kelce had a heated sideline exchange with head coach Andy Reid and several assistant coaches. CBS Sports reported the tight end was visibly distraught over offensive miscues. Patrick Mahomes admitted the team needs to clean up costly penalties, exposing internal frustration as the Chiefs battle for playoff positioning down the stretch.",
+        "fantasy": "Despite the visible sideline tension, Kelce remains an elite TE starter with a 12.5 PPR projection from FX in Week 14. Across all 10-team and 12-team leagues, benching him is out of the question. Emotional outbursts from veteran leaders often prompt Andy Reid to intentionally feed them targets early, making Kelce a prime candidate for heavy red-zone usage and multiple scoring opportunities.",
+        "equipo_impacto": "Patrick Mahomes and Reid will likely adjust play-calling to feature Kelce immediately in passing downs. While that establishes a steadier rhythm for Kansas City, secondary pass-catchers could see fewer looks.",
+        "accion": "Start Travis Kelce with total confidence in Week 14 lineups."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "NYG",
+      "equipo": "KC",
       "equipos": [
-        "NYG"
+        "KC",
+        "CIN"
       ],
       "jugadores": [
-        "13833",
-        "13066"
+        "1466",
+        "4046"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/5-placekickers-giants-could-replace-170653040.html",
-          "t": "5 placekickers the Giants could replace Dominic Zvada with"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50782656/chiefs-penalties-bengals-loss-andy-reid",
+          "t": "Kansas City Chiefs lament penalty disparity in loss to Cincinnati Bengals"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
+          "t": "\n                        Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs loss to Bengals\n                    "
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261215000101",
+      "fecha": "2026-12-15T00:01:24.070Z",
+      "semana": 14,
+      "titulo": "Sauce Gardner fuera todo el año por lesión",
+      "claves": [
+        "Sauce Gardner sufre lesión de cuello que termina su temporada",
+        "Baja sensible para la defensiva secundaria de Indianapolis Colts",
+        "Receptores rivales aumentan su techo previo a semana 15"
+      ],
+      "contexto": "El esquinero estelar Sauce Gardner no volverá a jugar este año tras sufrir una seria lesión de cuello el domingo, según reportes de Ian Rapoport en CBS Sports. Gardner concluye la campaña 2026 antes de tiempo tras disputar 5 temporadas en la NFL. La defensiva profunda de Indianapolis pierde a su principal ancla de cobertura justo cuando restan pocas fechas para terminar el calendario regular.",
+      "fantasy": "La baja de Gardner desploma a Colts D/ST, convirtiéndola en una unidad descartable en ligas de 10 y 12 equipos de cara a playoffs. Por otro lado, esto representa una subida inmediata para los receptores abiertos número 1 que enfrenten a Indianapolis en semana 15 y semana 16. Los pasadores contrarios tendrán vía libre por aire, otorgando proyecciones superiores a los ataques rivales en formatos PPR.",
+      "equipo_impacto": "La defensiva secundaria de Colts queda desprotegida contra pases profundos sin su mejor esquinero. Esto forzará al equipo a depender mucho más de capturas al pasador y provocará tiroteos con marcadores más abultados.",
+      "accion": "Corta a Colts D/ST y alinea receptores abiertos que enfrenten a Indianapolis.",
+      "en": {
+        "titulo": "Sauce Gardner Out for Remainder of 2026 Season",
+        "claves": [
+          "Sauce Gardner suffered season-ending neck injury during Week 14",
+          "Major downgrade for Indianapolis Colts secondary heading into playoffs",
+          "Opposing wideouts gain immediate upside across all fantasy formats"
+        ],
+        "contexto": "Indianapolis Colts cornerback Sauce Gardner will miss the remainder of the season due to a neck injury sustained on Sunday, according to reports by Ian Rapoport on CBS Sports. This officially concludes Gardner's campaign, which marked his 5th NFL season. Indianapolis loses its premier shutdown corner at the worst possible moment as the defense fights through the final stretch of the regular schedule.",
+        "fantasy": "Losing Gardner renders Colts D/ST unstartable across standard and 12-team leagues heading into fantasy playoffs. Conversely, it creates a massive ceiling bump for opposing WR1 matchups in Week 15 and Week 16. Facing a depleted secondary, opposing quarterbacks and top wideouts become priority fantasy starts due to elevated passing efficiency and reduced risk of blanket shadow coverage downfield.",
+        "equipo_impacto": "Without their top lockdown cornerback, Indianapolis must shift coverage schemes, exposing safeties to deep shots. This vulnerable defense will likely force the Colts into high-scoring shootouts to remain competitive.",
+        "accion": "Drop Colts D/ST and start wide receivers facing Indianapolis."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "IND",
+      "equipos": [
+        "IND"
+      ],
+      "jugadores": [],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season",
+          "t": "Sources: Colts CB Sauce Gardner's neck injury to end his season"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/colts-sauce-gardner-rest-of-2026-season-neck-injury/",
+          "t": "\n                        Colts&#039; Sauce Gardner out for rest of 2026 season with neck injury, per report\n                    "
         }
       ],
       "menciona": []
@@ -277,10 +330,10 @@
   ],
   "duelo": {
     "a": "Bijan Robinson",
-    "b": "Chuba Hubbard",
-    "veredicto": "Arranca a Chuba Hubbard. Viene de sumar 174 yardas y 3 TD en semana 14 con un rol estelar absoluto. Aunque Bijan Robinson tiene enorme talento, Hubbard garantiza mayor volumen en zona roja hoy."
+    "b": "Christian McCaffrey",
+    "veredicto": "Arranca a Bijan Robinson sobre Christian McCaffrey en semana 14. Robinson proyecta 20 pts PPR contra 18.9 de McCaffrey; su rol absoluto como corredor principal y en juego aéreo le da ventaja en volumen limpio."
   },
-  "dueloFecha": "2026-12-13T23:27:51.947Z",
+  "dueloFecha": "2026-12-15T00:01:24.070Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
