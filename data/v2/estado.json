@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-15T02:26:59.244Z",
+  "fecha": "2026-12-15T02:32:35.018Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
-    "[2.8s] ESPN: lesiones 799 · noticias 50",
-    "[2.9s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
-    "[3.1s] Fuentes nuevas: 0 · horario pico · toca IA: false",
-    "[3.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 720 · semana de juego 14 · IA usada hoy 7/40"
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[1.1s] Sleeper: 3233 activos, semana 14 · proyecciones S14: 9418",
+    "[3.4s] ESPN: lesiones 799 · noticias 50",
+    "[3.5s] Modelo FX v4 : 450 proyecciones propias para la semana 14",
+    "[3.9s] Fuentes nuevas: 0 · horario pico · toca IA: false",
+    "[4.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[32.0s] IA OK con gemini-3.5-flash",
+    "[32.0s] Blog: ¿Vale la pena agregar a Quentin Johnston en la semana 14? / Should you pick up Quentin Johnston in Week 14?",
+    "[32.1s] Modelo sin cuota hoy gemini-3.5-flash 429",
+    "[39.4s] IA OK con gemini-3.5-flash-lite",
+    "[39.4s] Blog: Semana 14: ¿Arrancar o sentar a Jared Goff? / Should you start Jared Goff in Week 14?",
+    "[39.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 720 · semana de juego 14 · IA usada hoy 9/40"
   ]
 }
