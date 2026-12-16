@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T02:18:29.710Z",
-  "ultimaIA": "2026-12-16T01:58:30.300Z",
+  "actualizado": "2026-12-16T02:23:30.660Z",
+  "ultimaIA": "2026-12-16T02:23:30.660Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,44 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261216015800",
-      "fecha": "2026-12-16T01:58:30.300Z",
+      "id": "n20261216022300",
+      "fecha": "2026-12-16T02:23:30.660Z",
       "semana": 15,
-      "titulo": "Kyle Shanahan elogia el nivel competitivo de Chargers",
+      "titulo": "Fox promedia 26.478 millones de espectadores en semana 14",
       "claves": [
-        "Kyle Shanahan consideró a Chargers superior hace 4 meses.",
-        "El head coach de 49ers destacó su respetable nivel.",
-        "Evaluación realizada previa al inicio de la campaña actual."
+        "La ventana tardía de la semana 14 promedió 26.478 millones de espectadores",
+        "Fox mantuvo el monopolio de grandes partidos durante la semana 14",
+        "La ventana temprana de Fox no rindió según las expectativas estimadas"
       ],
-      "contexto": "Trascendió que Kyle Shanahan, entrenador en jefe de los 49ers, consideró que los Chargers tenían un mejor equipo previo al arranque de la temporada. Hace apenas 4 meses, tras realizar prácticas conjuntas, el estratega de San Francisco quedó gratamente sorprendido por la estructura y ejecución del conjunto rival, situándolos por encima de su propio plantel en ese momento de la pretemporada.",
-      "fantasy": "El reconocimiento de Kyle Shanahan valida el valor fantasy de los activos principales de Chargers en la semana 15. Aunque esto no cambia los números proyectados en ligas PPR o Estándar, confirma la solidez del esquema para perfilarlos como opciones confiables. Mantén la atención en el estado físico de sus figuras clave para ajustar alineaciones en formatos de 10 y 12 equipos durante playoffs.",
-      "equipo_impacto": "Esta percepción de Kyle Shanahan refuerza la credibilidad competitiva de Los Angeles frente a contendientes de élite. Para San Francisco, demuestra el alto nivel de exigencia que el cuerpo técnico mantiene respecto al rendimiento colectivo.",
-      "accion": "Evalúa con confianza a los titulares saludables de Chargers para tus duelos de la semana 15.",
+      "contexto": "Según reportó Yahoo Sports, la transmisión de la ventana tardía en la semana 14 por la cadena Fox alcanzó un promedio de 26.478 millones de espectadores. A pesar de que Fox tuvo el monopolio para emitir los partidos más atractivos en esta jornada, la ventana temprana del domingo no ofreció los números de audiencia previstos por la cadena. Este balance televisivo refleja el comportamiento de la audiencia durante la semana 14 del torneo.",
+      "fantasy": "Para efectos de fantasy football, los datos de audiencia televisiva no alteran las proyecciones ni las alineaciones de la semana 15. Los gerentes de fantasy deben concentrarse exclusivamente en el rendimiento en el campo de sus jugadores activos y evitar decisiones basadas en ratings de televisión. El volumen de espectadores en la semana 14 confirma el alto interés general en la liga, pero tiene un impacto de 0 puntos directos en tus ligas.",
+      "equipo_impacto": "El rendimiento de audiencia en Fox durante la semana 14 no afecta las rotaciones de los equipos de la NFL ni la participación de sus jugadores en la semana 15. Las plataformas de transmisión continúan con sus horarios habituales sin ajustes deportivos en los planteles.",
+      "accion": "Ignora los datos de televisión y enfócate en revisar los reportes de entrenamiento de la semana 15 para tu alineación titular.",
       "en": {
-        "titulo": "Kyle Shanahan Praises Chargers High Competitive Level",
+        "titulo": "Fox Averages 26.478 Million Viewers in Week 14",
         "claves": [
-          "Kyle Shanahan considered Chargers superior 4 months ago.",
-          "The 49ers head coach highlighted their competitive build.",
-          "Evaluation was made prior to the current season kickoff."
+          "Late Week 14 window on Fox averaged 26.478 million viewers",
+          "Fox held a monopoly on major Week 14 game broadcasts",
+          "Early window broadcast fell short of expected network ratings"
         ],
-        "contexto": "It was revealed that Kyle Shanahan, head coach of the 49ers, considered the Chargers to be the better team prior to the start of the season. Just 4 months ago, following joint practice sessions, the San Francisco coach was highly impressed by the organization and execution of the opposition, placing them above his own roster at that specific point in the offseason.",
-        "fantasy": "Kyle Shanahan's praise validates the overall fantasy value of key Chargers assets for week 15 fantasy matchups. While this assessment does not directly alter baseline projections in PPR or Standard leagues, it confirms scheme reliability across formats. Fantasy managers in 10-team and 12-team leagues should continue monitoring player health statuses carefully ahead of critical elimination matchups.",
-        "equipo_impacto": "This perception from Kyle Shanahan reinforces the competitive credibility of Los Angeles against elite contenders. For San Francisco, it demonstrates the high standard of performance expected by the coaching staff across the entire roster.",
-        "accion": "Confidently evaluate healthy Chargers starters for your week 15 fantasy matchups."
+        "contexto": "According to Yahoo Sports, Fox averaged 26.478 million viewers during its late Week 14 broadcast window. Although Fox held exclusive rights to the top matchups of Week 14, its early window failed to deliver the viewership numbers expected by the network. This television report highlights audience engagement levels across the country as the NFL regular season enters its final stretch heading into Week 15.",
+        "fantasy": "From a fantasy football perspective, television ratings have 0 impact on player projections or roster choices for Week 15. Fantasy managers should remain focused on player usage, target shares, and official injury reports rather than broadcast metrics. While 26.478 million viewers demonstrate massive interest in Week 14 games, these TV figures do not change point totals or starter recommendations for fantasy playoffs.",
+        "equipo_impacto": "Network viewership numbers from Week 14 do not influence NFL team rosters, snaps, or depth charts for Week 15. All NFL franchises maintain their standard preparation regardless of television rating statistics.",
+        "accion": "Ignore broadcast ratings and focus on analyzing Week 15 practice participation reports before setting your fantasy lineup."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "LAC",
+      "equipo": "NFL",
       "equipos": [
-        "LAC",
-        "SF"
+        "NFL"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-had-stunning-assessment-014522627.html",
-          "t": "Kyle Shanahan had stunning assessment of Chargers before this season"
+          "u": "https://sports.yahoo.com/nfl/articles/week-14-window-fox-averages-021803753.html",
+          "t": "Late Week 14 window on Fox averages 26.478 million viewers"
         }
       ],
       "menciona": []
