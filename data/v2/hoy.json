@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T03:23:31.593Z",
-  "ultimaIA": "2026-12-16T03:08:29.825Z",
+  "actualizado": "2026-12-16T03:28:29.791Z",
+  "ultimaIA": "2026-12-16T03:28:29.791Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,43 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261216030800",
-      "fecha": "2026-12-16T03:08:29.825Z",
+      "id": "n20261216032800",
+      "fecha": "2026-12-16T03:28:29.791Z",
       "semana": 15,
-      "titulo": "Bears suben en power rankings para la semana 15",
+      "titulo": "Incertidumbre con Trevor Lawrence para la semana 15",
       "claves": [
-        "Chicago escala posiciones en consensos de poder tras semana 14.",
-        "Rendimiento colectivo sostiene el ascenso en clasificaciones nacionales.",
-        "Impacto directo en la confianza para los playoffs de fantasy."
+        "Trevor Lawrence ingresó al protocolo de conmociones tras victoria en MNF",
+        "El mariscal de JAX aparece como cuestionable para la semana 15",
+        "Recomendamos buscar opciones en waivers ante el riesgo de ausencia"
       ],
-      "contexto": "Los Chicago Bears ganan terreno en los resúmenes de power rankings de la semana 15 tras sus recientes actuaciones. El análisis de Sam Householder recopila las clasificaciones nacionales donde el equipo muestra una progresión constante. Este ascenso refleja una mejora estructural en su juego en momentos clave de la temporada regular, consolidándolos como un rival mucho más competitivo en la recta final de la liga.",
-      "fantasy": "El incremento de valor de los Bears beneficia el panorama de sus activos de fantasy. Con 1 ascenso sostenido en las métricas colectivas, sus piezas adquieren mayor atractivo en enfrentamientos favorables. Aunque debes recordar que D'Andre Swift está OUT y Colston Loveland está OUT, el esquema mantiene volumen utilizable. Es momento de evaluar sus opciones disponibles para asegurar puntos cruciales en tus playoffs de la semana 15.",
-      "equipo_impacto": "La subida en las clasificaciones valida el trabajo del cuerpo técnico en la semana 15. La unidad gana estabilidad defensiva y eficacia situacional, protegiendo mejor el balón y mejorando el ritmo en series ofensivas decisivas.",
-      "accion": "Monitorea las opciones disponibles de Chicago para reforzar tu alineación esta semana 15.",
+      "contexto": "Tras la victoria de JAX en el juego de MNF, el pasador Trevor Lawrence ingresó al protocolo de conmociones de la NFL [1]. El quarterback de 25 años terminó el encuentro golpeado y su disponibilidad para la semana 15 se mantiene en suspenso. La franquicia de JAX evaluará su evolución médica día a día durante las prácticas para determinar si recibe la alta médica antes de su próximo compromiso del torneo.",
+      "fantasy": "La incertidumbre convierte a Trevor Lawrence en una opción de alto riesgo para la semana 15 en ligas de 1 QB y Superflex. Si no supera el protocolo a tiempo, su estatus cuestionable obliga a moverlo a la banca. Esta situación reduce el techo fantasy de receptores principales en JAX, por lo que sugerimos buscar alternativas urgentes en la agencia libre para asegurar puntos en los playoffs.",
+      "equipo_impacto": "La posible baja de Trevor Lawrence afecta el ritmo del ataque aéreo de JAX. Sin su mariscal titular bajo el centro, el esquema ofensivo podría apoyarse más en el juego terrestre para proteger al pasador suplente y controlar el reloj durante la semana 15.",
+      "accion": "Manda a la banca a Trevor Lawrence y toma un QB de respaldo hoy.",
       "en": {
-        "titulo": "Bears rise in week 15 power rankings roundup",
+        "titulo": "Trevor Lawrence's Week 15 Status Remains Uncertain",
         "claves": [
-          "Chicago gains ground across national week 15 power ranking lists.",
-          "Solid overall execution drives their upward movement late in season.",
-          "Boosts fantasy confidence for available Chicago assets in playoffs."
+          "Trevor Lawrence entered concussion protocol following the MNF victory",
+          "The JAX quarterback is currently listed as questionable for Week 15",
+          "Fantasy managers should secure backup options ahead of Week 15"
         ],
-        "contexto": "The Chicago Bears are climbing in week 15 power rankings roundups following recent strong performances. A roundup by Sam Householder highlights how national analysts are recognizing the team's steady progress. This rise reflects structural improvements on both sides of the ball at a critical juncture, positioning them as a much more dangerous squad heading into the fantasy playoffs.",
-        "fantasy": "Chicago's climb elevates the floor for their available fantasy options in week 15. While D'Andre Swift is OUT and Colston Loveland is OUT, the team's improved offensive efficiency creates viable opportunity for remaining starters. Fantasy managers in playoff matchups should view Chicago's matchup-dependent pieces with increased confidence as their overall team efficiency continues to trend upward.",
-        "equipo_impacto": "The momentum validates Chicago's recent tactical adjustments entering week 15. Greater efficiency on key downs and improved defensive execution have established a much higher floor for the entire team going forward.",
-        "accion": "Target available Chicago fantasy options to bolster your lineup for week 15."
+        "contexto": "Following the JAX victory on MNF, quarterback Trevor Lawrence entered the NFL concussion protocol [1]. His availability for Week 15 remains uncertain while he undergoes required medical evaluations. The JAX coaching staff will monitor his daily progress in practice to determine if he receives clearance prior to their next game. Managers must prepare for a potential absence during this crucial fantasy playoff push.",
+        "fantasy": "This injury situation drops Trevor Lawrence to a risky SIT option in 1-QB and Superflex formats for Week 15. A missing starter QB lowers the fantasy ceiling for JAX wideouts and tight ends across all scoring systems. Fantasy owners should not gamble on late clearance and ought to target replacement quarterbacks from the waiver wire to secure reliable production immediately.",
+        "equipo_impacto": "Losing Trevor Lawrence destabilizes the JAX passing offense for Week 15. The coaching staff will likely simplify the game plan, relying heavily on the ground game to relieve pressure on the backup quarterback and keep the offense balanced.",
+        "accion": "Bench Trevor Lawrence and claim a backup QB today."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CHI",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "JAX",
       "equipos": [
-        "CHI"
+        "JAX"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "7523"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-15-power-030000543.html",
-          "t": "Chicago Bears week 15 power rankings roundup"
+          "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html",
+          "t": "NFL news, live updates: A.J. Brown out for season, Trevor Lawrence in concussion protocol after Jaguars MNF win"
         }
       ],
       "menciona": []
