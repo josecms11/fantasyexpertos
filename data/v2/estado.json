@@ -1,17 +1,12 @@
 {
-  "fecha": "2026-12-16T20:06:42.182Z",
+  "fecha": "2026-12-16T20:09:25.714Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.9s] YouTube: 15 nuevos, 48 en total",
-    "[1.5s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[3.7s] ESPN: lesiones 799 · noticias 50",
-    "[3.8s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[4.1s] Fuentes nuevas: 17 · horario pico · toca IA: false",
-    "[5.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[74.9s] IA OK con gemini-3.6-flash",
-    "[74.9s] Blog: ¿Juega Parker Washington en la semana 15? Lesión y fantasy / Parker Washington injury: Will he play Week 15? Fantasy impact",
-    "[139.8s] IA OK con gemini-3.6-flash",
-    "[139.8s] Blog: ¿Vender o aguantar a Jaguars D/ST? Valor de trade semana 15 / Should you sell or hold Jaguars D/ST? Week 15 trade value",
-    "[139.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 747 · semana de juego 15 · IA usada hoy 36/40"
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.2s] ESPN: lesiones 799 · noticias 50",
+    "[2.2s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.5s] Fuentes nuevas: 19 · horario pico · toca IA: false",
+    "[3.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 747 · semana de juego 15 · IA usada hoy 36/40"
   ]
 }
