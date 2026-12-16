@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T08:48:44.865Z",
-  "ultimaIA": "2026-12-16T05:28:31.055Z",
+  "actualizado": "2026-12-16T08:53:44.530Z",
+  "ultimaIA": "2026-12-16T08:53:44.530Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,44 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261216052800",
-      "fecha": "2026-12-16T05:28:31.055Z",
+      "id": "n20261216085300",
+      "fecha": "2026-12-16T08:53:44.530Z",
       "semana": 15,
-      "titulo": "Defensiva de Saints colapsa en tiroteo ante Panthers",
+      "titulo": "Derrick Henry impone marca histórica con 12 TD",
       "claves": [
-        "Saints cae en tiroteo de semana 14 ante Panthers",
-        "Colapso defensivo compromete su valor en fantasy football",
-        "Unidad no recomendable para iniciar en semana 15"
+        "Primero en la historia con 12 TD en 8 temporadas.",
+        "Mantiene volumen terrestre de élite en la NFL.",
+        "Pilar indiscutible para disputar los playoffs de fantasy."
       ],
-      "contexto": "La defensiva de Saints colapsó de manera dramática durante el juego de la semana 14 tras caer en un duelo de alto arbitraje e intercambio de puntos frente a Panthers. La unidad defensiva de New Orleans no logró contener el ataque rival en momentos clave del partido, permitiendo una gran cantidad de puntos y yardas que terminaron consumando una dolorosa derrota en un choque directo de la división.",
-      "fantasy": "Esta actuación sepulta las opciones de arrancar a Saints D/ST en cualquier formato de fantasy football rumbo a la semana 15. La incapacidad para frenar rivales convierte a esta unidad en un objetivo directo para hacer matchup hunting. Si tus rivales enfrentan a New Orleans en los playoffs de fantasy, debes dar luz verde a sus piezas ofensivas, mientras que la defensiva de Saints debe permanecer en el alambre de despidos.",
-      "equipo_impacto": "El colapso defensivo obliga a New Orleans a entrar en tiroteos constantes para mantenerse competitivo. Esto incrementa el volumen proyectado para sus receptores y corredores en juegos de ritmo acelerado, pero deja al equipo vulnerable y sin margen de error al no poder detener las series ofensivas contrarias.",
-      "accion": "Manda a la banca o elimina a Saints D/ST en tus ligas de fantasy.",
+      "contexto": "Derrick Henry volvió a escribir su nombre en los libros de historia de la NFL tras anotar su TD terrestre número 12 de la campaña el pasado domingo. Con esta anotación, el corredor se convirtió en el primer jugador en toda la historia de la liga en registrar al menos 12 TD por tierra en 8 temporadas diferentes. Su capacidad para dominar en la zona roja se mantiene intacta a pesar de los años.",
+      "fantasy": "Esta marca reafirma a Derrick Henry como un activo de primer nivel para la fase decisiva de fantasy football. En formatos PPR y estándar, su volumen de toques cerca de la zona de anotación le otorga un piso de puntos ridículamente alto cada semana. Si clasificaste a la postemporada, Henry es un RB1 inamovible de tu alineación titular sin importar el enfrentamiento de la semana 15.",
+      "equipo_impacto": "El ataque de Baltimore sigue dependiendo en gran medida de la potencia de Henry para finalizar ofensivas en la zona roja. Su consistencia quita presión a los pasadores y consolida la identidad terrestre del equipo en los momentos clave del calendario.",
+      "accion": "Alinea a Derrick Henry como RB1 seguro durante toda la postemporada.",
       "en": {
-        "titulo": "Saints defense collapses in shootout loss to Panthers",
+        "titulo": "Derrick Henry Makes History With 12 Touchdowns",
         "claves": [
-          "Saints defense surrendered heavy points in week 14 shootout loss",
-          "Defensive collapse severely damages their fantasy football viability",
-          "Avoid starting Saints D/ST entering week 15 fantasy matchups"
+          "First player with 12 TDs in 8 different seasons.",
+          "Maintains elite goal-line rushing volume in NFL.",
+          "Essential RB1 asset for fantasy football playoffs."
         ],
-        "contexto": "The Saints defense suffered a dramatic collapse during week 14 in a high-scoring shootout against the Panthers. New Orleans failed to contain the division rival's offensive momentum at critical moments of the contest, surrendering massive yardage and points. This defensive breakdown ultimately sealed a painful loss for New Orleans, exposing deep structural flaws in their defensive game plan during crucial late-season play.",
-        "fantasy": "This poor performance completely eliminates Saints D/ST as a viable fantasy option for week 15. The inability to stop opposing drives turns New Orleans into a primary matchup targeting opportunity. Fantasy managers facing Saints opponents should confidently upgrade those offensive skill players, while Saints D/ST belongs on the waiver wire or bench across all redraft, PPR, and dynasty formats heading into playoff matchups.",
-        "equipo_impacto": "The defensive breakdown forces New Orleans into potential shootouts to stay competitive. While this situation may boost garbage-time target volume for offensive players, it leaves the entire team with zero margin for error when the defense cannot secure key stops.",
-        "accion": "Bench or drop Saints D/ST in all fantasy leagues."
+        "contexto": "Derrick Henry etched his name in the NFL record books once again by scoring his 12th rushing touchdown of the season last Sunday. With this score, he became the first player in league history to record at least 12 rushing touchdowns in 8 different seasons. His ability to dominate in the red zone remains completely intact despite his long career.",
+        "fantasy": "This milestone reaffirms Derrick Henry as a top-tier asset for the fantasy football playoffs. In both PPR and standard formats, his touch volume near the end zone provides a ridiculously high scoring floor every week. If you made the postseason, Henry is an unbenchable RB1 in your starting lineup regardless of the week 15 matchup.",
+        "equipo_impacto": "Baltimore's offense continues to rely heavily on Henry's power to finish drives in the red zone. His consistency relieves pressure from the passing game and cements the team's rush-first identity late in the season.",
+        "accion": "Lock Derrick Henry into your lineup as an RB1 throughout the playoffs."
       },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "NO",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "BAL",
       "equipos": [
-        "NO",
-        "CAR"
+        "BAL"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "3198"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/saints-vs-panthers-good-bad-051703995.html",
-          "t": "Saints vs. Panthers: The good, the bad, and the ugly from Week 14"
+          "u": "https://sports.yahoo.com/nfl/articles/derrick-henry-first-player-nfl-084612019.html",
+          "t": "Derrick Henry is the first player in NFL history with 12 rushing TDs in eight seasons"
         }
       ],
       "menciona": []
@@ -255,8 +256,8 @@
     "6130",
     "9480",
     "13269",
-    "JAX",
     "8205",
+    "JAX",
     "11579",
     "11557",
     "13322",
