@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T02:43:29.508Z",
-  "ultimaIA": "2026-12-16T02:23:30.660Z",
+  "actualizado": "2026-12-16T02:48:30.018Z",
+  "ultimaIA": "2026-12-16T02:48:30.018Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261216022300",
-      "fecha": "2026-12-16T02:23:30.660Z",
+      "id": "n20261216024800",
+      "fecha": "2026-12-16T02:48:30.018Z",
       "semana": 15,
-      "titulo": "Fox promedia 26.478 millones de espectadores en semana 14",
+      "titulo": "Análisis Stats vs Film para la semana 15",
       "claves": [
-        "La ventana tardía de la semana 14 promedió 26.478 millones de espectadores",
-        "Fox mantuvo el monopolio de grandes partidos durante la semana 14",
-        "La ventana temprana de Fox no rindió según las expectativas estimadas"
+        "Yahoo Sports analiza los 32 equipos para semana 15.",
+        "Josh Norris, Hayden Winks y Matt Harmon evalúan video.",
+        "Contraste de datos avanzados y cinta para playoffs fantasy."
       ],
-      "contexto": "Según reportó Yahoo Sports, la transmisión de la ventana tardía en la semana 14 por la cadena Fox alcanzó un promedio de 26.478 millones de espectadores. A pesar de que Fox tuvo el monopolio para emitir los partidos más atractivos en esta jornada, la ventana temprana del domingo no ofreció los números de audiencia previstos por la cadena. Este balance televisivo refleja el comportamiento de la audiencia durante la semana 14 del torneo.",
-      "fantasy": "Para efectos de fantasy football, los datos de audiencia televisiva no alteran las proyecciones ni las alineaciones de la semana 15. Los gerentes de fantasy deben concentrarse exclusivamente en el rendimiento en el campo de sus jugadores activos y evitar decisiones basadas en ratings de televisión. El volumen de espectadores en la semana 14 confirma el alto interés general en la liga, pero tiene un impacto de 0 puntos directos en tus ligas.",
-      "equipo_impacto": "El rendimiento de audiencia en Fox durante la semana 14 no afecta las rotaciones de los equipos de la NFL ni la participación de sus jugadores en la semana 15. Las plataformas de transmisión continúan con sus horarios habituales sin ajustes deportivos en los planteles.",
-      "accion": "Ignora los datos de televisión y enfócate en revisar los reportes de entrenamiento de la semana 15 para tu alineación titular.",
+      "contexto": "Yahoo Sports presentó su análisis Stats vs. Film previo a la semana 15 con Josh Norris, Hayden Winks y Matt Harmon. La cobertura recopiló 32 datos clave de fantasy football, cubriendo a los 32 equipos de la liga. El enfoque combina métricas avanzadas y estudio en video para evaluar las tendencias ofensivas y el rendimiento real sobre el emparrillado en esta etapa crítica de playoffs.",
+      "fantasy": "En la semana 15 no hay margen para improvisar en ligas redraft, dynasty o formatos DFS. Contrastar estadística pura con film permite identificar qué volumen es sostenible y qué números inflados representan trampas. Esta revisión de 32 escuadras ayuda a tomar decisiones límite de alineación entre titulares cuestionables o suplentes en auge, evitando colocar elementos dependientes de jugadas aisladas cuando te juegas la supervivencia en la postemporada de fantasy.",
+      "equipo_impacto": "Los 32 ataques de la liga ajustan personal y esquemas en diciembre. Analizar el video expone quién domina snaps dentro de zona roja y rutas corridas, factores determinantes para proyectar oportunidades ofensivas reales en cada franquicia durante la semana 15.",
+      "accion": "Cruza métricas de uso con cinta antes de definir tus alineaciones de playoffs.",
       "en": {
-        "titulo": "Fox Averages 26.478 Million Viewers in Week 14",
+        "titulo": "Stats vs Film preview for Week 15",
         "claves": [
-          "Late Week 14 window on Fox averaged 26.478 million viewers",
-          "Fox held a monopoly on major Week 14 game broadcasts",
-          "Early window broadcast fell short of expected network ratings"
+          "Yahoo Sports breaks down 32 teams for Week 15.",
+          "Josh Norris, Hayden Winks, and Matt Harmon review tape.",
+          "Combining advanced stats with game film for fantasy playoffs."
         ],
-        "contexto": "According to Yahoo Sports, Fox averaged 26.478 million viewers during its late Week 14 broadcast window. Although Fox held exclusive rights to the top matchups of Week 14, its early window failed to deliver the viewership numbers expected by the network. This television report highlights audience engagement levels across the country as the NFL regular season enters its final stretch heading into Week 15.",
-        "fantasy": "From a fantasy football perspective, television ratings have 0 impact on player projections or roster choices for Week 15. Fantasy managers should remain focused on player usage, target shares, and official injury reports rather than broadcast metrics. While 26.478 million viewers demonstrate massive interest in Week 14 games, these TV figures do not change point totals or starter recommendations for fantasy playoffs.",
-        "equipo_impacto": "Network viewership numbers from Week 14 do not influence NFL team rosters, snaps, or depth charts for Week 15. All NFL franchises maintain their standard preparation regardless of television rating statistics.",
-        "accion": "Ignore broadcast ratings and focus on analyzing Week 15 practice participation reports before setting your fantasy lineup."
+        "contexto": "Yahoo Sports rolled out its Stats vs. Film preview for Week 15 featuring Josh Norris, Hayden Winks, and Matt Harmon. The episode delivered 32 vital fantasy football takeaways spanning all 32 NFL franchises. Their methodology merges high-level usage metrics with game tape analysis to evaluate genuine on-field performance and project offensive output accurately during this critical first round of the fantasy playoffs.",
+        "fantasy": "In Week 15, fantasy managers cannot afford mistakes across redraft, dynasty, or DFS contests. Comparing raw box-score production against coaches film separates sustainable opportunity from fluky touchdown dependency. Reviewing all 32 teams helps resolve tight lineup dilemmas between questionable starters and trending bench stashes, ensuring you start players earning consistent underlying involvement when postseason advancement is entirely on the line.",
+        "equipo_impacto": "All 32 coaching staffs tweak personnel packages as December football begins. Film evaluation uncovers true route participation, pass-protection roles, and red-zone leverage, giving managers clearer vision on team-wide offensive dynamics heading into Week 15.",
+        "accion": "Validate usage rates with film observations before setting your playoff lineups today."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NFL",
-      "equipos": [
-        "NFL"
-      ],
-      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/week-14-window-fox-averages-021803753.html",
-          "t": "Late Week 14 window on Fox averages 26.478 million viewers"
+          "u": "https://sports.yahoo.com/article/32-teams-32-fantasy-football-facts-to-bully-week-15-022539288.html",
+          "t": "32 Teams. 32 Fantasy football facts to BULLY week 15"
         }
       ],
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "",
+      "equipos": [],
+      "jugadores": [],
       "menciona": []
     }
   ],
