@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T01:08:11.478Z",
-  "ultimaIA": "2026-12-16T00:48:12.842Z",
+  "actualizado": "2026-12-16T01:13:30.810Z",
+  "ultimaIA": "2026-12-16T01:13:30.810Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261216004800",
-      "fecha": "2026-12-16T00:48:12.842Z",
+      "id": "n20261216011300",
+      "fecha": "2026-12-16T01:13:30.810Z",
       "semana": 15,
-      "titulo": "Roman Wilson ganaría más participación en ofensiva de Steelers",
+      "titulo": "Tyler Shough reporta mejoría pero evalúa cirugía",
       "claves": [
-        "Brian Angelichio busca solucionar la inconsistencia de la ofensiva.",
-        "Roman Wilson podría recibir mayor volumen de jugadas en semana 15.",
-        "Su valor de fantasy aumenta principalmente en ligas dinásticas profundas."
+        "Shough responde bien al tratamiento de su hombro",
+        "Aún no descarta una cirugía que termine su temporada",
+        "Queda descartado para ver acción en semana 15"
       ],
-      "contexto": "La ofensiva de Pittsburgh atraviesa por momentos complicados y busca respuestas inmediatas para cerrar el año. El coordinador ofensivo Brian Angelichio declaró que el equipo aún intenta encontrar consistencia en su ejecución. Ante este panorama, el novato Roman Wilson se perfila para tener un rol más relevante sobre el campo durante la semana 15, tras sumar pocas repeticiones en las jornadas previas del torneo regular de 2024.",
-      "fantasy": "Por el momento, Roman Wilson no es opción para alinear en tus playoffs de fantasy de la semana 15 dentro de ligas de 10 o 12 equipos. Sin embargo, su proyección sube de manera importante en formatos Dynasty y ligas muy profundas de 16 usuarios. Si buscas un activo a largo plazo en el alambre de descartes, agregar a este receptor puede rendir frutos para la temporada 2025.",
-      "equipo_impacto": "El incremento de jugadas para Roman Wilson podría restar algunos blancos a los receptores secundarios del ataque. La búsqueda de variantes ofensivas por parte de Brian Angelichio intenta abrir espacios en un esquema golpeado por la irregularidad.",
-      "accion": "Monitorea a Roman Wilson únicamente en ligas Dynasty o de 16 equipos durante la semana 15.",
+      "contexto": "El mariscal de campo de New Orleans Saints, Tyler Shough, declaró que su hombro con articulación AC ha respondido de forma positiva al tratamiento recibido. Sin embargo, el pasador prefirió no dar fechas para un posible regreso a los emparrillados y admitió que es muy temprano para determinar si requerirá una intervención quirúrgica que le ponga fin a su campaña 2024 de la NFL de manera definitiva.",
+      "fantasy": "Al estar descartado oficialmente para la semana 15, Tyler Shough no debe figurar en tus alineaciones titulares de fantasy football en ningún formato. Su estatus de baja golpea severamente a las ligas Superflex o de 2 mariscales de campo donde los sustitutos escasean. Si buscas un reemplazo de emergencia en el cable de reclamaciones, considera opciones de quarterbacks disponibles con enfrentamientos favorables para avanzar en los playoffs.",
+      "equipo_impacto": "La ausencia de Tyler Shough deja a la ofensiva de New Orleans mermada en el juego aéreo. El ataque de Saints pierde estabilidad, obligando a ajustar el plan de juego para apoyar al mariscal suplente y proteger la zona roja en los próximos partidos.",
+      "accion": "Mantén a Tyler Shough fuera de tu alineación y busca un mariscal disponible en waivers para la semana 15.",
       "en": {
-        "titulo": "Roman Wilson could see expanded role in Steelers offense",
+        "titulo": "Tyler Shough reports progress but surgery remains possible",
         "claves": [
-          "OC Brian Angelichio is seeking solutions for offensive inconsistency.",
-          "Roman Wilson could earn more snaps starting in Week 15.",
-          "His fantasy value increases mainly in deep dynasty leagues."
+          "Shough is responding well to shoulder treatment",
+          "Season-ending surgery is not yet ruled out",
+          "Officially ruled out for Week 15 matchup"
         ],
-        "contexto": "Pittsburgh's offense is struggling to find consistency down the stretch of the season. Offensive coordinator Brian Angelichio mentioned that the unit is still searching for reliable answers through the air. As a result, rookie receiver Roman Wilson could be in line for increased playing time in Week 15 after seeing limited opportunities earlier in the 2024 campaign.",
-        "fantasy": "Roman Wilson is not a viable starting option for Week 15 fantasy playoff matchups in standard 10 or 12-team leagues. However, his stock rises in dynasty formats and deep 16-team setups. If you are looking for late-season developmental stashes on the waiver wire, picking up the young pass catcher could yield positive fantasy dividends for future campaigns.",
-        "equipo_impacto": "An expanded workload for Roman Wilson could take away target share from secondary receivers. Brian Angelichio hopes introducing fresh options will revitalize an offensive system that has lacked vertical consistency.",
-        "accion": "Stash Roman Wilson only in dynasty formats or deep 16-team leagues for Week 15."
+        "contexto": "New Orleans Saints quarterback Tyler Shough shared that his AC joint shoulder injury is responding favorably to medical treatment. However, the passer declined to provide a timeline for his return and noted it remains too early to confirm whether he can avoid season-ending surgery. With his status already listed as out, New Orleans must adapt their offensive strategy heading into the next stretch of games.",
+        "fantasy": "Since Tyler Shough is officially ruled out for Week 15, he cannot be started in any fantasy football formats. His absence creates a major void in Superflex and 2-QB leagues where starting quarterbacks are scarce. Fantasy managers should immediately search the waiver wire for available streaming options at quarterback to replace his lost production during the fantasy football playoffs this week.",
+        "equipo_impacto": "The ongoing absence of Tyler Shough limits the explosive potential of New Orleans' passing attack. The Saints must rely on their backup quarterback and adjust their game plan to rely more heavily on ground play to maintain offensive efficiency.",
+        "accion": "Keep Tyler Shough on your bench or IR and stream a replacement quarterback for Week 15."
       },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "PIT",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NO",
       "equipos": [
-        "PIT"
+        "NO"
       ],
       "jugadores": [
-        "11630"
+        "12545"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/struggling-steelers-offense-could-wr-003125440.html",
-          "t": "Struggling Steelers offense could give WR Roman Wilson more playing time"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return",
+          "t": "Saints QB Tyler Shough says shoulder responding well, mum on return"
         }
       ],
       "menciona": []
@@ -270,8 +270,8 @@
     "13337",
     "6083",
     "13421",
-    "CHI",
     "DET",
+    "CHI",
     "9502"
   ],
   "duelo": {
