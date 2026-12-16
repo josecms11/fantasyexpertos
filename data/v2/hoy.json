@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T13:59:03.788Z",
-  "ultimaIA": "2026-12-16T12:34:03.372Z",
+  "actualizado": "2026-12-16T14:04:02.974Z",
+  "ultimaIA": "2026-12-16T14:04:02.974Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,92 +14,50 @@
   ],
   "noticias": [
     {
-      "id": "n20261216123400",
-      "fecha": "2026-12-16T12:34:03.372Z",
+      "id": "n20261216140400",
+      "fecha": "2026-12-16T14:04:02.974Z",
       "semana": 15,
-      "titulo": "Brock Purdy mantiene racha histórica rumbo a semana 15",
+      "titulo": "Moderar expectativas con Jahmyr Gibbs en semana 15",
       "claves": [
-        "Brock Purdy encabeza los rankings de QB para semana 15",
-        "Mantiene racha histórica de rendimiento de alto nivel en campo",
-        "Proyecta 22.9 pts fantasy en el modelo para esta semana 15"
+        "Gibbs arrastra molestia de tobillo para la semana 15.",
+        "Proyección de 21.8 pts PPR pese a duelo desfavorable.",
+        "Recomiendan precaución en formatos knockout y ligas de fantasy."
       ],
-      "contexto": "Brock Purdy continúa en la cima de los rankings de quarterbacks rumbo a la semana 15 tras mantener un nivel histórico semana a semana. Mientras otros mariscales como Patrick Mahomes sufren baches de juego y molestias físicas, Purdy ha consolidado el ataque aéreo con una eficiencia imponente que lo coloca en lo más alto de la liga en este tramo decisivo de la temporada.",
-      "fantasy": "Con 22.9 pts proyectados en el modelo FX para la semana 15, Purdy se ubica como una opción de élite absoluta en todos los formatos PPR y estándar. Si estás disputando los playoffs de fantasy football, Purdy ofrece un piso seguro de 20 pts y un techo muy alto, manteniéndolo como un QB1 indiscutible por encima de nombres de renombre que atraviesan momentos complicados.",
-      "equipo_impacto": "La consistencia de Purdy eleva el valor de todas las armas aéreas del equipo en la semana 15. Su toma de decisiones fluida mantiene vivas las series ofensivas y maximiza las oportunidades en zona roja.",
-      "accion": "Alinea a Brock Purdy con absoluta confianza en tus semifinales de fantasy en la semana 15.",
+      "contexto": "Jahmyr Gibbs entra a la semana 15 etiquetado como cuestionable por una molestia en el tobillo. A pesar de mantener una proyección sólida de 21.8 pts en formato PPR, los reportes de enfrentamientos desfavorables y las recomendaciones del análisis semanal sugieren tomar prevenciones. Su estatus debe monitorearse de cerca antes del partido de los Lions en estos playoffs de fantasy football.",
+      "fantasy": "Aunque Gibbs sigue siendo titular en casi todos los formatos por su alto techo, en ligas pequeñas o formatos knockout es momento de evaluar alternativas con duelos más accesibles. Su piso semanal baja ligeramente ante defensivas cerradas. Si no está al 100 %, su volumen de toques podría dividirse más de lo habitual durante esta decisiva semana 15.",
+      "equipo_impacto": "Su estatus incierto afecta el esquema ofensivo de Detroit. Si el corredor limita sus repeticiones por la molestia física, el volumen terrestre recaerá en el resto del backfield de los Lions, ajustando la distribucion de toques para este domingo.",
+      "accion": "Monitorea el reporte oficial de inactivos 90 minutos antes del juego para confirmar si alineas a Jahmyr Gibbs.",
       "en": {
-        "titulo": "Brock Purdy continues historic surge heading into Week 15",
+        "titulo": "Temper expectations for Jahmyr Gibbs in Week 15",
         "claves": [
-          "Brock Purdy leads the QB rankings for Week 15",
-          "Maintains a historic run of top-tier efficiency on field",
-          "Projected for 22.9 fantasy pts in Week 15 FX model"
+          "Gibbs deals with an ankle issue heading into Week 15.",
+          "Projected at 21.8 PPR pts despite a tough matchup.",
+          "Analysts advise caution in knockout formats and playoff matchups."
         ],
-        "contexto": "Brock Purdy remains atop the quarterback rankings entering Week 15 thanks to a historic run of high-level performances. While elite passers like Patrick Mahomes have struggled with form and injuries, Purdy has anchored his offense with exceptional efficiency, establishing himself as one of the most reliable passers in the NFL during this critical stretch of the season.",
-        "fantasy": "Projected for 22.9 fantasy pts in Week 15, Purdy stands as an elite option across all PPR and standard formats. If you are competing in fantasy playoffs, Purdy delivers a safe 20-point floor alongside huge upside, making him an undeniable top-tier QB1 start ahead of bigger names dealing with recent slump or health concerns.",
-        "equipo_impacto": "Purdy's relentless efficiency boosts the fantasy value of every receiving option in this offense. His smart decision-making keeps drives alive and creates high-value red zone trips.",
-        "accion": "Start Brock Purdy with total confidence in your Week 15 fantasy semifinals."
+        "contexto": "Jahmyr Gibbs enters Week 15 listed as questionable with an ankle injury. Despite maintaining a strong projection of 21.8 PPR pts, matchup analysis and weekly recommendations suggest exercising caution. Fantasy managers should monitor his status closely leading up to kickoff as the Lions prepare for their upcoming game.",
+        "fantasy": "While Gibbs remains a must-start in most formats due to his high ceiling, managers in shallow or knockout leagues should consider alternatives with better matchups. His weekly floor drops slightly against tough defenses. If he is not at 100 %, his touch volume could be limited in this critical Week 15 matchup.",
+        "equipo_impacto": "His uncertain status impacts Detroit's offensive game plan. If the running back has limited snaps due to his injury, ground work will fall onto the rest of the Lions backfield, shifting touch distribution for this game.",
+        "accion": "Check the official inactive list 90 minutes before kickoff to confirm Jahmyr Gibbs' availability."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "SF",
+      "impacto": "BAJA",
+      "equipo": "DET",
       "equipos": [
-        "SF",
-        "KC"
+        "DET"
       ],
       "jugadores": [
-        "8183",
-        "4046"
+        "9221"
       ],
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-qb-power-rankings-week-15-brock-purdy-patrick-mahomes-shedeur-sanders/",
-          "t": "\n                        NFL QB Power Rankings Week 15: Brock Purdy&#039;s historic surge continues as Patrick Mahomes struggles\n           "
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261216123401",
-      "fecha": "2026-12-16T12:34:03.372Z",
-      "semana": 15,
-      "titulo": "Mike McCarthy apoya intercambio entre DK Metcalf y Rudolph",
-      "claves": [
-        "DK Metcalf discutió con Mason Rudolph tras intercepción en semana 14",
-        "Mike McCarthy aclaró que no ve aspectos negativos en intercambio",
-        "La química ofensiva se mantiene intacta rumbo a semana 15"
-      ],
-      "contexto": "El entrenador Mike McCarthy restó importancia al intercambio verbal que sostuvieron DK Metcalf y Mason Rudolph durante la transmisión del partido del lunes por la noche. Tras una intercepción de Rudolph en el 4 cuarto, el receptor recriminó la jugada en la banca, pero McCarthy aseguró que no existen fricciones negativas y ve la intensidad como parte del deseo de ganar del equipo.",
-      "fantasy": "Esta aclaración disipa cualquier duda sobre un posible castigo disciplinario o baja de minutos para DK Metcalf en la semana 15. Metcalf se mantiene como un receptor con volumen constante en formatos PPR y de ligas profundas. La comunicación franca con su pasador suele traducirse en más ajuste de rutas y targets en zona profunda durante los playoffs de fantasy, garantizando su rol protagónico.",
-      "equipo_impacto": "El respaldo del entrenador en jefe mantiene el balance en el vestidor y asegura que la rotación de receptores no sufra alterations. Mason Rudolph mantendrá su confianza buscando a Metcalf en situaciones clave.",
-      "accion": "Mantén a DK Metcalf en tu alineación titular de la semana 15 sin temor a reducciones de juego.",
-      "en": {
-        "titulo": "Mike McCarthy dismisses DK Metcalf exchange with Mason Rudolph",
-        "claves": [
-          "DK Metcalf voiced frustration to Mason Rudolph after 4th quarter interception",
-          "Head coach Mike McCarthy sees no negative fallout from interaction",
-          "Receiver workload remains safe heading into Week 15 fantasy playoffs"
-        ],
-        "contexto": "Head coach Mike McCarthy downplayed the intense sideline exchange captured between receiver DK Metcalf and quarterback Mason Rudolph on Monday night. Following a 4th quarter interception by Rudolph, Metcalf made his feelings known on the bench, but McCarthy emphasized there are no negative feelings, viewing the passion as a healthy drive to win games.",
-        "fantasy": "This endorsement clears away any concern regarding disciplinary benching or target drop for DK Metcalf in Week 15. Metcalf retains his established target volume in PPR and deeper formats. Direct communication between receiver and quarterback often leads to better route adjustments and downfield targets, securing his weekly fantasy starter status for playoff lineups.",
-        "equipo_impacto": "McCarthy's support stabilizes team chemistry and prevents any changes to the wide receiver rotation. Rudolph will continue looking for Metcalf in high-leverage situations down the stretch.",
-        "accion": "Keep DK Metcalf locked into your Week 15 starting lineup without fear of reduced snaps."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "PIT",
-      "equipos": [
-        "PIT"
-      ],
-      "jugadores": [
-        "5846",
-        "4972"
-      ],
-      "fuentes": [
+          "m": "ESPN",
+          "u": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+          "t": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson"
+        },
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-no-negatives-dk-121600107.html",
-          "t": "Mike McCarthy: No negatives to DK Metcalf&#39;s sideline exchange with Mason Rudolph"
+          "m": "ESPN",
+          "u": "https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl",
+          "t": "Knockout league pickups: Go all-in on Jefferson, Walker, caution with Gibbs"
         }
       ],
       "menciona": []
@@ -124,6 +82,10 @@
     },
     {
       "id": "9221",
+      "estatus": "Duda"
+    },
+    {
+      "id": "11584",
       "estatus": "Duda"
     },
     {
@@ -261,10 +223,6 @@
     {
       "id": "12540",
       "estatus": "Fuera"
-    },
-    {
-      "id": "5022",
-      "estatus": "Duda"
     }
   ],
   "agregados": [
