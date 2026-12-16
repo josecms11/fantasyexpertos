@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T10:58:44.979Z",
-  "ultimaIA": "2026-12-16T08:53:44.530Z",
+  "actualizado": "2026-12-16T11:03:46.975Z",
+  "ultimaIA": "2026-12-16T11:03:46.975Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,48 +14,49 @@
   ],
   "noticias": [
     {
-      "id": "n20261216085300",
-      "fecha": "2026-12-16T08:53:44.530Z",
+      "id": "n20261216110300",
+      "fecha": "2026-12-16T11:03:46.975Z",
       "semana": 15,
-      "titulo": "Derrick Henry impone marca histórica con 12 TD",
+      "titulo": "Rams urgen corregir errores mentales para asegurar playoffs",
       "claves": [
-        "Primero en la historia con 12 TD en 8 temporadas.",
-        "Mantiene volumen terrestre de élite en la NFL.",
-        "Pilar indiscutible para disputar los playoffs de fantasy."
+        "Los Angeles registra fallas mentales críticas en semanas recientes.",
+        "Ajustes urgentes requeridos antes de perder el boleto a playoffs.",
+        "La ofensiva exige máxima precisión ante múltiples bajas acumuladas."
       ],
-      "contexto": "Derrick Henry volvió a escribir su nombre en los libros de historia de la NFL tras anotar su TD terrestre número 12 de la campaña el pasado domingo. Con esta anotación, el corredor se convirtió en el primer jugador en toda la historia de la liga en registrar al menos 12 TD por tierra en 8 temporadas diferentes. Su capacidad para dominar en la zona roja se mantiene intacta a pesar de los años.",
-      "fantasy": "Esta marca reafirma a Derrick Henry como un activo de primer nivel para la fase decisiva de fantasy football. En formatos PPR y estándar, su volumen de toques cerca de la zona de anotación le otorga un piso de puntos ridículamente alto cada semana. Si clasificaste a la postemporada, Henry es un RB1 inamovible de tu alineación titular sin importar el enfrentamiento de la semana 15.",
-      "equipo_impacto": "El ataque de Baltimore sigue dependiendo en gran medida de la potencia de Henry para finalizar ofensivas en la zona roja. Su consistencia quita presión a los pasadores y consolida la identidad terrestre del equipo en los momentos clave del calendario.",
-      "accion": "Alinea a Derrick Henry como RB1 seguro durante toda la postemporada.",
+      "contexto": "Los Angeles Rams entienden que el margen de error se agotó en la recta final de la temporada. El equipo reconoce la urgencia de corregir las fallas mentales de forma inmediata si pretende amarrar su boleto a la postemporada. Tras sufrir bajas severas en el ataque, la ejecución impecable y la disciplina en series decisivas son la máxima prioridad para evitar que el lugar en playoffs se les escape de las manos.",
+      "fantasy": "El impacto en fantasy recae directamente en el volumen de toques del ataque terrestre. Con bajas importantes en el cuerpo de receptores, la ofensiva dependerá del juego por tierra. Blake Corum proyecta 18.6 pts PPR para la semana 15, consolidándose como una opción sólida de RB1 o RB2. Mantener la eficiencia en series largas será vital para sostener el piso de puntos de los titulares en formatos PPR y estándar.",
+      "equipo_impacto": "Las fallas de ejecución cortan el ritmo del colectivo. La línea ofensiva y los corredores deben asumir el control del reloj de juego para evitar castigos y pérdidas de balón en momentos clave.",
+      "accion": "Alinea a Blake Corum como RB2 confiable para la semana 15 aprovechando su volumen de toques.",
       "en": {
-        "titulo": "Derrick Henry Makes History With 12 Touchdowns",
+        "titulo": "Rams must fix mental errors to secure playoff spot",
         "claves": [
-          "First player with 12 TDs in 8 different seasons.",
-          "Maintains elite goal-line rushing volume in NFL.",
-          "Essential RB1 asset for fantasy football playoffs."
+          "Los Angeles faces critical mental errors late this season.",
+          "Immediate fixes required before playoff spot slips away.",
+          "Offense needs high efficiency amidst key receiver injuries."
         ],
-        "contexto": "Derrick Henry etched his name in the NFL record books once again by scoring his 12th rushing touchdown of the season last Sunday. With this score, he became the first player in league history to record at least 12 rushing touchdowns in 8 different seasons. His ability to dominate in the red zone remains completely intact despite his long career.",
-        "fantasy": "This milestone reaffirms Derrick Henry as a top-tier asset for the fantasy football playoffs. In both PPR and standard formats, his touch volume near the end zone provides a ridiculously high scoring floor every week. If you made the postseason, Henry is an unbenchable RB1 in your starting lineup regardless of the week 15 matchup.",
-        "equipo_impacto": "Baltimore's offense continues to rely heavily on Henry's power to finish drives in the red zone. His consistency relieves pressure from the passing game and cements the team's rush-first identity late in the season.",
-        "accion": "Lock Derrick Henry into your lineup as an RB1 throughout the playoffs."
+        "contexto": "The Los Angeles Rams know their margin for error has evaporated down the stretch of the season. The team recognizes the urgent need to clean up mental mistakes and execution lapses to keep their playoff aspirations alive. With key offensive weapons sidelined, operational discipline in high-leverage situations is now paramount for the coaching staff to avoid falling out of the postseason race.",
+        "fantasy": "The fantasy implications center on offensive volume and efficiency. With top wideouts sidelined, expect heavy reliance on the ground attack and short passing game. Blake Corum projects for 18.6 PPR pts in Week 15, making him a solid RB1 or RB2 start. The team's ability to sustain drives directly impacts the scoring ceiling of all remaining Rams assets in PPR leagues.",
+        "equipo_impacto": "Execution issues hurt overall drive continuity. The offensive line and backfield must control game tempo and eliminate costly penalties to keep the unit functional down the stretch.",
+        "accion": "Start Blake Corum as a high-volume RB2 in Week 15 fantasy lineups."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "BAL",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "LAR",
       "equipos": [
-        "BAL"
+        "LAR"
       ],
-      "jugadores": [
-        "3198"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/derrick-henry-first-player-nfl-084612019.html",
-          "t": "Derrick Henry is the first player in NFL history with 12 rushing TDs in eight seasons"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50790048/los-angeles-rams-fix-mental-errors-playoff-run",
+          "t": "Rams need to fix mental errors if expecting playoff run"
         }
       ],
-      "menciona": []
+      "menciona": [
+        "11586",
+        "421"
+      ]
     }
   ],
   "lesionados": [
