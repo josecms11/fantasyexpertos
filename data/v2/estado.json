@@ -1,24 +1,12 @@
 {
-  "fecha": "2026-12-16T00:04:57.670Z",
+  "fecha": "2026-12-16T00:08:13.599Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.9s] YouTube: 15 nuevos, 48 en total",
-    "[1.6s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[4.0s] ESPN: lesiones 799 · noticias 50",
+    "[1.0s] YouTube: 15 nuevos, 48 en total",
+    "[1.7s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[3.9s] ESPN: lesiones 799 · noticias 50",
     "[4.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[4.3s] Fuentes nuevas: 52 · horario pico · toca IA: true",
-    "[4.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[9.6s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[84.6s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[85.9s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[87.5s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[88.1s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[94.3s] IA OK con gemini-3.1-flash-lite",
-    "[94.3s] Noticias nuevas verificadas: 2",
-    "[101.9s] IA OK con gemini-3.1-flash-lite",
-    "[101.9s] Blog: ¿Arrancar o sentar a Matthew Stafford en la semana 15? / Should you start Matthew Stafford in Week 15?",
-    "[109.4s] IA OK con gemini-3.1-flash-lite",
-    "[109.4s] Blog: ¿Vale la pena agregar a Josh Williams en la semana 15? / Should you pick up Josh Williams in Week 15?",
-    "[109.4s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 726 · semana de juego 15 · IA usada hoy 3/40"
+    "[4.2s] Fuentes nuevas: 7 · horario pico · toca IA: false",
+    "[4.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 726 · semana de juego 15 · IA usada hoy 3/40"
   ]
 }
