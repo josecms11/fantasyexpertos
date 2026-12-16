@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-15T23:58:11.736Z",
-  "ultimaIA": "2026-12-15T11:12:31.912Z",
+  "actualizado": "2026-12-16T00:03:12.336Z",
+  "ultimaIA": "2026-12-16T00:03:12.336Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,90 @@
   ],
   "noticias": [
     {
-      "id": "n20261215111200",
-      "fecha": "2026-12-15T11:12:31.912Z",
+      "id": "n20261216000300",
+      "fecha": "2026-12-16T00:03:12.336Z",
       "semana": 15,
-      "titulo": "Tee Higgins brilla como factor X en Cincinnati",
+      "titulo": "A.J. Brown fuera el resto de temporada regular",
       "claves": [
-        "Tee Higgins realiza atrapada clave en jornada dominical",
-        "Su capacidad de hacer jugadas grandes destaca",
-        "Mantiene rol vital en ofensiva de Bengals"
+        "Patriots priorizan retorno de TreVeyon Henderson",
+        "Brown solo volvería si Patriots alcanzan playoffs",
+        "Temporada regular terminada para el receptor"
       ],
-      "contexto": "Tee Higgins volvió a demostrar su valía para la ofensiva de los Bengals con una recepción de alta dificultad que pocos jugadores en la liga pueden completar. Su reputación para aparecer en los momentos más importantes se vio reforzada, consolidando su importancia en el esquema de Cincinnati mientras el equipo se perfila firmemente hacia la postemporada en esta recta final de la semana 15.",
-      "fantasy": "Para efectos de fantasy football, Higgins se mantiene como un elemento sumamente confiable semana a semana, complementando de gran forma a su compañero Ja'Marr Chase, quien proyecta 19.1 pts. Higgins es una opción sólida para alinear como WR2 o flex en ligas competitivas PPR, aportando un piso seguro gracias a su jerarquía y conexión con la ofensiva aérea.",
-      "equipo_impacto": "La presencia de Higgins le da una dimensión explosiva y confiable al juego aéreo de Cincinnati, ayudando a que la ofensiva se mantenga dinámica y peligrosa para cualquier defensiva rival en la conferencia.",
-      "accion": "Alinea a Tee Higgins sin dudarlo en tu alineación titular para esta semana 15.",
+      "contexto": "Los Patriots utilizaron su último movimiento de activación desde la lista de lesionados para traer de vuelta al corredor TreVeyon Henderson. Esta decisión administrativa bloquea técnicamente el regreso de A.J. Brown para los partidos restantes de la fase regular. Brown, quien lidiaba con una lesión de isquiotibiales, solo tendría una ventana de retorno si el equipo logra clasificar a la postemporada.",
+      "fantasy": "Impacto negativo inmediato. Si tenías a A.J. Brown en tu roster, es momento de soltarlo sin contemplaciones, ya que no jugará en ninguna liga de fantasy durante la semana 15 ni las posteriores de la fase regular. Su ausencia deja un vacío importante en el cuerpo de receptores de los Patriots, obligando a buscar alternativas de emergencia en el waiver wire.",
+      "equipo_impacto": "La ofensiva de los Patriots pierde a su arma más explosiva en el juego aéreo. Esto podría forzar una mayor dependencia en el juego terrestre con el retorno de Henderson o un incremento en el volumen de targets para otros receptores secundarios.",
+      "accion": "Corta a A.J. Brown de tu equipo de inmediato.",
       "en": {
-        "titulo": "Tee Higgins shines as X factor in Cincinnati",
+        "titulo": "A.J. Brown out for remainder of regular season",
         "claves": [
-          "Tee Higgins makes crucial catch on Sunday",
-          "His ability to make big plays stands out",
-          "Maintains vital role in Bengals offense"
+          "Patriots prioritize TreVeyon Henderson's return",
+          "Brown only returns if Patriots reach playoffs",
+          "Regular season is over for the receiver"
         ],
-        "contexto": "Tee Higgins once again proved his value for the Bengals offense with a high-difficulty reception that few players in the league can complete. His reputation for coming up big in clutch moments was reinforced, cementing his importance in Cincinnati's scheme as the team positions itself firmly for the postseason in week 15.",
-        "fantasy": "For fantasy football purposes, Higgins remains a highly reliable asset week in and week out, complementing teammate Ja'Marr Chase nicely, who projects for 19.1 pts. Higgins is a solid option to start as a WR2 or flex in competitive PPR leagues, providing a safe floor thanks to his high-end talent and involvement in the passing game.",
-        "equipo_impacto": "Higgins' presence gives an explosive and reliable dimension to Cincinnati's aerial attack, helping keep the offense dynamic and dangerous for any opposing defense down the stretch.",
-        "accion": "Start Tee Higgins with confidence in your starting lineup for week 15."
+        "contexto": "The Patriots used their final IR-return designation on running back TreVeyon Henderson. This administrative move effectively rules out A.J. Brown for the remainder of the regular season. Brown, dealing with a hamstring injury, would only be eligible to return if the team qualifies for the playoffs.",
+        "fantasy": "Immediate negative impact. If you held A.J. Brown, drop him now as he will not play in any fantasy leagues during Week 15 or the rest of the regular season. His absence leaves a significant void in the Patriots' receiving corps, forcing managers to scour the waiver wire for replacements.",
+        "equipo_impacto": "The Patriots' offense loses its most explosive aerial weapon. This may force a heavier reliance on the ground game with Henderson's return or an increase in target share for secondary receivers.",
+        "accion": "Drop A.J. Brown from your roster immediately."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CIN",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NE",
       "equipos": [
-        "CIN"
+        "NE"
       ],
       "jugadores": [
-        "6801",
-        "7564"
+        "5859",
+        "12529"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense",
-          "t": "He's not WR1, but Bengals star Tee Higgins is a vital X factor"
+          "u": "https://www.espn.com/video/clip/_/id/50792130/why-aj-brown-rest-regular-season",
+          "t": "Why A.J. Brown is out for rest of regular season"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261216000301",
+      "fecha": "2026-12-16T00:03:12.336Z",
+      "semana": 15,
+      "titulo": "Bucky Irving en duda tras mensajes crípticos",
+      "claves": [
+        "Corredor publica mensajes sobre posible retiro",
+        "Situación genera incertidumbre en managers fantasy",
+        "Estatus oficial de salud aún bajo revisión"
+      ],
+      "contexto": "El corredor de los Buccaneers, Bucky Irving, encendió las alarmas en el entorno de la NFL tras compartir mensajes crípticos en sus redes sociales, los cuales sugieren que podría estar considerando retirarse del futbol americano profesional. Aunque no hay un reporte oficial de lesión, la ambigüedad de sus declaraciones ha generado una ola de especulaciones sobre su continuidad inmediata en el equipo.",
+      "fantasy": "Situación de riesgo extremo. Con una proyección de 21.5 pts para la semana 15, Irving es un activo valioso, pero su estatus es incierto. Si tienes a Irving, monitorea de cerca cualquier actualización oficial del equipo antes del kickoff. No lo siente aún, pero ten listo un plan de respaldo en tu banca por si decide no jugar.",
+      "equipo_impacto": "Si Irving llegara a ausentarse, el backfield de Tampa Bay sufriría una baja sensible, obligando al staff técnico a confiar en otros corredores para mantener el equilibrio ofensivo que han mostrado recientemente.",
+      "accion": "Mantén a Irving en tu alineación pero busca urgentemente un reemplazo de emergencia en el waiver.",
+      "en": {
+        "titulo": "Bucky Irving doubtful after cryptic messages",
+        "claves": [
+          "Running back posts messages about potential retirement",
+          "Situation creates uncertainty for fantasy managers",
+          "Official health status still under review"
+        ],
+        "contexto": "Buccaneers running back Bucky Irving raised red flags across the NFL after sharing cryptic social media posts suggesting he might be considering retiring from professional football. While there is no official injury report, the ambiguity of his statements has sparked speculation regarding his immediate future with the team.",
+        "fantasy": "High-risk situation. With a 21.5 pts projection for Week 15, Irving is a valuable asset, but his status is uncertain. If you have Irving, monitor official team updates closely before kickoff. Do not sit him yet, but have a backup plan ready on your bench just in case.",
+        "equipo_impacto": "If Irving were to miss time, Tampa Bay's backfield would take a significant hit, forcing the coaching staff to rely on other running backs to maintain their recent offensive balance.",
+        "accion": "Keep Irving in your lineup but urgently look for an emergency replacement on the waiver wire."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "BAJA",
+      "equipo": "TB",
+      "equipos": [
+        "TB"
+      ],
+      "jugadores": [
+        "11584"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl",
+          "t": "Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs"
         }
       ],
       "menciona": []
@@ -276,11 +320,11 @@
     "9502"
   ],
   "duelo": {
-    "a": "Bijan Robinson",
-    "b": "Christian McCaffrey",
-    "veredicto": "Arranca a Bijan Robinson sobre Christian McCaffrey en semana 14. Robinson proyecta 20 pts PPR contra 18.9 de McCaffrey; su rol absoluto como corredor principal y en juego aéreo le da ventaja en volumen limpio."
+    "a": "Jaxon Smith-Njigba",
+    "b": "Ja'Marr Chase",
+    "veredicto": "Arranca a Jaxon Smith-Njigba. Con una proyección de 23.9 pts frente a los 19.2 pts de Chase, JSN atraviesa un momento histórico y es la opción de mayor techo para esta semana 15."
   },
-  "dueloFecha": "2026-12-15T00:01:24.070Z",
+  "dueloFecha": "2026-12-16T00:03:12.336Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
