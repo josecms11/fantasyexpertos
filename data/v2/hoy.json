@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T03:48:29.317Z",
-  "ultimaIA": "2026-12-16T03:28:29.791Z",
+  "actualizado": "2026-12-16T03:53:30.779Z",
+  "ultimaIA": "2026-12-16T03:53:30.779Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261216032800",
-      "fecha": "2026-12-16T03:28:29.791Z",
+      "id": "n20261216035300",
+      "fecha": "2026-12-16T03:53:30.779Z",
       "semana": 15,
-      "titulo": "Incertidumbre con Trevor Lawrence para la semana 15",
+      "titulo": "Shedeur Sanders destaca con Browns ante críticas",
       "claves": [
-        "Trevor Lawrence ingresó al protocolo de conmociones tras victoria en MNF",
-        "El mariscal de JAX aparece como cuestionable para la semana 15",
-        "Recomendamos buscar opciones en waivers ante el riesgo de ausencia"
+        "Deion Sanders defiende públicamente la capacidad de su hijo Shedeur.",
+        "El mariscal de campo atraviesa por un buen momento en Cleveland.",
+        "Sanders responde en el campo ante los señalamientos de analistas."
       ],
-      "contexto": "Tras la victoria de JAX en el juego de MNF, el pasador Trevor Lawrence ingresó al protocolo de conmociones de la NFL [1]. El quarterback de 25 años terminó el encuentro golpeado y su disponibilidad para la semana 15 se mantiene en suspenso. La franquicia de JAX evaluará su evolución médica día a día durante las prácticas para determinar si recibe la alta médica antes de su próximo compromiso del torneo.",
-      "fantasy": "La incertidumbre convierte a Trevor Lawrence en una opción de alto riesgo para la semana 15 en ligas de 1 QB y Superflex. Si no supera el protocolo a tiempo, su estatus cuestionable obliga a moverlo a la banca. Esta situación reduce el techo fantasy de receptores principales en JAX, por lo que sugerimos buscar alternativas urgentes en la agencia libre para asegurar puntos en los playoffs.",
-      "equipo_impacto": "La posible baja de Trevor Lawrence afecta el ritmo del ataque aéreo de JAX. Sin su mariscal titular bajo el centro, el esquema ofensivo podría apoyarse más en el juego terrestre para proteger al pasador suplente y controlar el reloj durante la semana 15.",
-      "accion": "Manda a la banca a Trevor Lawrence y toma un QB de respaldo hoy.",
+      "contexto": "Deion Sanders salió en defensa de su hijo Shedeur Sanders tras las duras críticas recibidas al inicio de su carrera profesional. El entrenador arremetió contra quienes cuestionaron la inteligencia del mariscal de campo de Cleveland. Actualmente, Shedeur pasa por un gran momento con los Browns, consolidando su lugar en la NFL y dejando atrás los señalamientos negativos que buscaron etiquetarlo injustamente antes de demostrar su nivel real en el terreno de juego.",
+      "fantasy": "El rendimiento positivo de Shedeur Sanders eleva su valor en ligas formato Superflex y Dynasty para la semana 15. Aunque en ligas de 12 equipos estándar se mantiene como un QB2 de respaldo, su buen momento le da estabilidad fantasy. Si necesitas cubrir semanas de descanso o lesiones en la posición de pasador, el mariscal de Cleveland ofrece un suelo aceptable y una tendencia al alza para el cierre de temporada regular.",
+      "equipo_impacto": "El buen momento de Shedeur Sanders aporta confianza al ataque de Cleveland. Su estabilidad en la posición ayuda a generar mayor constancia para el grupo de receptores y la ofensiva en general, permitiendo que los Browns ejecuten su plan de juego sin depender únicamente del ataque terrestre durante la semana 15.",
+      "accion": "Monitorea a Shedeur Sanders como opción de respaldo en ligas Superflex para la semana 15.",
       "en": {
-        "titulo": "Trevor Lawrence's Week 15 Status Remains Uncertain",
+        "titulo": "Shedeur Sanders shines for Browns amid criticism",
         "claves": [
-          "Trevor Lawrence entered concussion protocol following the MNF victory",
-          "The JAX quarterback is currently listed as questionable for Week 15",
-          "Fantasy managers should secure backup options ahead of Week 15"
+          "Deion Sanders publicly defends his son Shedeur against critics.",
+          "The quarterback is currently riding high with the Browns.",
+          "Sanders responds on the field following harsh criticism from analysts."
         ],
-        "contexto": "Following the JAX victory on MNF, quarterback Trevor Lawrence entered the NFL concussion protocol [1]. His availability for Week 15 remains uncertain while he undergoes required medical evaluations. The JAX coaching staff will monitor his daily progress in practice to determine if he receives clearance prior to their next game. Managers must prepare for a potential absence during this crucial fantasy playoff push.",
-        "fantasy": "This injury situation drops Trevor Lawrence to a risky SIT option in 1-QB and Superflex formats for Week 15. A missing starter QB lowers the fantasy ceiling for JAX wideouts and tight ends across all scoring systems. Fantasy owners should not gamble on late clearance and ought to target replacement quarterbacks from the waiver wire to secure reliable production immediately.",
-        "equipo_impacto": "Losing Trevor Lawrence destabilizes the JAX passing offense for Week 15. The coaching staff will likely simplify the game plan, relying heavily on the ground game to relieve pressure on the backup quarterback and keep the offense balanced.",
-        "accion": "Bench Trevor Lawrence and claim a backup QB today."
+        "contexto": "Deion Sanders came to the defense of his son Shedeur Sanders following harsh criticism early in his professional career. The coach fired back at critics who unfairly questioned the Cleveland quarterback's intelligence. Shedeur is currently riding high with the Browns, establishing his role in the NFL and silencing negative narratives that targeted him before he could showcase his true skills and decision making on the football field.",
+        "fantasy": "Shedeur Sanders' recent strong play boosts his fantasy value in Superflex and Dynasty formats for week 15. While he remains a mid-tier QB2 backup in standard 12-team leagues, his current momentum provides steady fantasy production. If you need coverage for injuries at the quarterback position late in the season, the Cleveland passer offers a safe floor and an upward trend for the upcoming matchups in your fantasy playoffs.",
+        "equipo_impacto": "Shedeur Sanders' strong play brings confidence to Cleveland's offense. His stability at quarterback helps create more consistency for the receiving corps and overall unit, allowing the Browns to execute their game plan effectively without relying solely on the ground attack heading into week 15 fantasy matchups.",
+        "accion": "Monitor Shedeur Sanders as a solid backup option in Superflex leagues for week 15."
       },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "JAX",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "CLE",
       "equipos": [
-        "JAX"
+        "CLE"
       ],
       "jugadores": [
-        "7523"
+        "12524"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html",
-          "t": "NFL news, live updates: A.J. Brown out for season, Trevor Lawrence in concussion protocol after Jaguars MNF win"
+          "u": "https://sports.yahoo.com/nfl/articles/deion-sanders-eviscerates-critics-made-032131667.html",
+          "t": "Deion Sanders eviscerates critics who made Shedeur ‘out to be a dumb negro’"
         }
       ],
       "menciona": []
@@ -257,19 +257,19 @@
     "6130",
     "13269",
     "JAX",
-    "11557",
     "8205",
+    "11557",
     "11579",
-    "11603",
     "13322",
+    "11603",
     "2505",
     "9482",
     "12718",
     "6650",
     "13285",
     "13337",
-    "6083",
     "11435",
+    "6083",
     "9502",
     "13421",
     "11539"
