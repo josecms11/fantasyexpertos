@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T14:19:04.533Z",
-  "ultimaIA": "2026-12-16T14:04:02.974Z",
+  "actualizado": "2026-12-16T14:24:03.341Z",
+  "ultimaIA": "2026-12-16T14:24:03.341Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,50 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261216140400",
-      "fecha": "2026-12-16T14:04:02.974Z",
+      "id": "n20261216142400",
+      "fecha": "2026-12-16T14:24:03.341Z",
       "semana": 15,
-      "titulo": "Moderar expectativas con Jahmyr Gibbs en semana 15",
+      "titulo": "Drake London lidera planes ofensivos para semana 15",
       "claves": [
-        "Gibbs arrastra molestia de tobillo para la semana 15.",
-        "Proyección de 21.8 pts PPR pese a duelo desfavorable.",
-        "Recomiendan precaución en formatos knockout y ligas de fantasy."
+        "Drake London encabeza la ofensiva de Atlanta",
+        "Modelo proyecta 17.4 pts para la semana 15",
+        "Pieza clave en alineaciones de fantasy football"
       ],
-      "contexto": "Jahmyr Gibbs entra a la semana 15 etiquetado como cuestionable por una molestia en el tobillo. A pesar de mantener una proyección sólida de 21.8 pts en formato PPR, los reportes de enfrentamientos desfavorables y las recomendaciones del análisis semanal sugieren tomar prevenciones. Su estatus debe monitorearse de cerca antes del partido de los Lions en estos playoffs de fantasy football.",
-      "fantasy": "Aunque Gibbs sigue siendo titular en casi todos los formatos por su alto techo, en ligas pequeñas o formatos knockout es momento de evaluar alternativas con duelos más accesibles. Su piso semanal baja ligeramente ante defensivas cerradas. Si no está al 100 %, su volumen de toques podría dividirse más de lo habitual durante esta decisiva semana 15.",
-      "equipo_impacto": "Su estatus incierto afecta el esquema ofensivo de Detroit. Si el corredor limita sus repeticiones por la molestia física, el volumen terrestre recaerá en el resto del backfield de los Lions, ajustando la distribucion de toques para este domingo.",
-      "accion": "Monitorea el reporte oficial de inactivos 90 minutos antes del juego para confirmar si alineas a Jahmyr Gibbs.",
+      "contexto": "La previa de la semana 15 coloca a Drake London como el eje principal de la estrategia ofensiva, mostrando un rol sumamente activo en los esquemas de su equipo de cara al próximo compromiso del fin de semana.",
+      "fantasy": "Con una proyección de 17.4 pts por parte del modelo FX para la semana 15, Drake London se consolida como una opción sumamente confiable para alinear sin dudar como titular indiscutible en ligas PPR y formatos estándar.",
+      "equipo_impacto": "La presencia constante del receptor revitaliza las opciones aéreas y obliga a la defensiva rival a desviar marcas, abriendo espacios valiosos para el resto de los compañeros en el emparrillado.",
+      "accion": "Asegúrate de colocar a Drake London en tu alineación titular sin pensarlo.",
       "en": {
-        "titulo": "Temper expectations for Jahmyr Gibbs in Week 15",
+        "titulo": "Drake London leads offensive game plan for week 15",
         "claves": [
-          "Gibbs deals with an ankle issue heading into Week 15.",
-          "Projected at 21.8 PPR pts despite a tough matchup.",
-          "Analysts advise caution in knockout formats and playoff matchups."
+          "Drake London anchors Atlanta offensive scheme",
+          "Model projects 17.4 pts for week 15",
+          "Must-start asset in fantasy football lineups"
         ],
-        "contexto": "Jahmyr Gibbs enters Week 15 listed as questionable with an ankle injury. Despite maintaining a strong projection of 21.8 PPR pts, matchup analysis and weekly recommendations suggest exercising caution. Fantasy managers should monitor his status closely leading up to kickoff as the Lions prepare for their upcoming game.",
-        "fantasy": "While Gibbs remains a must-start in most formats due to his high ceiling, managers in shallow or knockout leagues should consider alternatives with better matchups. His weekly floor drops slightly against tough defenses. If he is not at 100 %, his touch volume could be limited in this critical Week 15 matchup.",
-        "equipo_impacto": "His uncertain status impacts Detroit's offensive game plan. If the running back has limited snaps due to his injury, ground work will fall onto the rest of the Lions backfield, shifting touch distribution for this game.",
-        "accion": "Check the official inactive list 90 minutes before kickoff to confirm Jahmyr Gibbs' availability."
+        "contexto": "The week 15 preview highlights Drake London as the focal point of the offensive strategy, displaying an active role in the team's scheme heading into the weekend matchup.",
+        "fantasy": "With a 17.4 pts projection from the FX model for week 15, Drake London establishes himself as a reliable asset to start without hesitation in PPR and standard formats.",
+        "equipo_impacto": "The wide receiver's consistent presence revitalizes the aerial attack and forces opposing defenses to shift coverage, opening up valuable space for teammates on the field.",
+        "accion": "Make sure to lock Drake London into your starting lineup without hesitation."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "DET",
+      "impacto": "SUBE",
+      "equipo": "ATL",
       "equipos": [
-        "DET"
+        "ATL"
       ],
       "jugadores": [
-        "9221"
+        "8112"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-          "t": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl",
-          "t": "Knockout league pickups: Go all-in on Jefferson, Walker, caution with Gibbs"
+          "u": "https://www.espn.com/video/clip/_/id/50798757/drake-london-week-15-fantasy-preview",
+          "t": "Drake London's Week 15 fantasy preview"
         }
       ],
       "menciona": []
