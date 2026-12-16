@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T14:39:02.968Z",
-  "ultimaIA": "2026-12-16T14:24:03.341Z",
+  "actualizado": "2026-12-16T14:44:03.331Z",
+  "ultimaIA": "2026-12-16T14:44:03.331Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261216142400",
-      "fecha": "2026-12-16T14:24:03.341Z",
+      "id": "n20261216144400",
+      "fecha": "2026-12-16T14:44:03.331Z",
       "semana": 15,
-      "titulo": "Drake London lidera planes ofensivos para semana 15",
+      "titulo": "Bucky Irving considera retiro antes de semana 15",
       "claves": [
-        "Drake London encabeza la ofensiva de Atlanta",
-        "Modelo proyecta 17.4 pts para la semana 15",
-        "Pieza clave en alineaciones de fantasy football"
+        "Corredor de Buccaneers evalúa retiro inminente",
+        "Situación incierta para fantasy playoffs",
+        "Estatus oficial reportado como Questionable"
       ],
-      "contexto": "La previa de la semana 15 coloca a Drake London como el eje principal de la estrategia ofensiva, mostrando un rol sumamente activo en los esquemas de su equipo de cara al próximo compromiso del fin de semana.",
-      "fantasy": "Con una proyección de 17.4 pts por parte del modelo FX para la semana 15, Drake London se consolida como una opción sumamente confiable para alinear sin dudar como titular indiscutible en ligas PPR y formatos estándar.",
-      "equipo_impacto": "La presencia constante del receptor revitaliza las opciones aéreas y obliga a la defensiva rival a desviar marcas, abriendo espacios valiosos para el resto de los compañeros en el emparrillado.",
-      "accion": "Asegúrate de colocar a Drake London en tu alineación titular sin pensarlo.",
+      "contexto": "Reportes de CBS Sports indican que Bucky Irving, corredor clave de Tampa Bay, está considerando el retiro de la NFL. Esta noticia llega justo antes de la semana 15, complicando el panorama ofensivo del equipo justo cuando se preparan para el cierre de temporada regular, donde Irving figuraba como una pieza importante en la rotación.",
+      "fantasy": "Impacto crítico: Irving es un jugador de riesgo máximo. Aunque el modelo proyecta 21.5 pts, su estatus Questionable por lesión y esta noticia de retiro lo hacen imposible de alinear con confianza. Si tienes alternativas sólidas, busca reemplazos inmediatos en waivers. No arriesgues tu semana de playoffs con un jugador cuya disponibilidad mental y física es una incógnita total.",
+      "equipo_impacto": "La posible salida de Irving obliga a los Buccaneers a depender más de otros corredores. La ofensiva pierde profundidad y predictibilidad, afectando el volumen de acarreos disponible y obligando al staff técnico a reorganizar su esquema terrestre de emergencia.",
+      "accion": "Sienta a Bucky Irving y busca un reemplazo seguro en waivers inmediatamente.",
       "en": {
-        "titulo": "Drake London leads offensive game plan for week 15",
+        "titulo": "Bucky Irving considers retirement before Week 15",
         "claves": [
-          "Drake London anchors Atlanta offensive scheme",
-          "Model projects 17.4 pts for week 15",
-          "Must-start asset in fantasy football lineups"
+          "Buccaneers RB considering sudden retirement",
+          "Uncertain situation for fantasy playoffs",
+          "Officially listed as Questionable"
         ],
-        "contexto": "The week 15 preview highlights Drake London as the focal point of the offensive strategy, displaying an active role in the team's scheme heading into the weekend matchup.",
-        "fantasy": "With a 17.4 pts projection from the FX model for week 15, Drake London establishes himself as a reliable asset to start without hesitation in PPR and standard formats.",
-        "equipo_impacto": "The wide receiver's consistent presence revitalizes the aerial attack and forces opposing defenses to shift coverage, opening up valuable space for teammates on the field.",
-        "accion": "Make sure to lock Drake London into your starting lineup without hesitation."
+        "contexto": "CBS Sports reports that Buccaneers running back Bucky Irving is considering retiring from the NFL. This news arrives just before Week 15, complicating the team's offensive outlook as they prepare for the final stretch of the regular season, where Irving was a key part of the rotation.",
+        "fantasy": "Critical impact: Irving is a maximum-risk player. Although the model projects 21.5 pts, his Questionable injury status and this retirement news make him impossible to start with confidence. If you have solid alternatives, look for immediate waiver wire replacements. Do not risk your playoff week on a player whose availability is a total mystery.",
+        "equipo_impacto": "Irving's potential departure forces the Buccaneers to rely on other backs. The offense loses depth and predictability, affecting the available carry volume and forcing the coaching staff to reorganize their ground scheme.",
+        "accion": "Bench Bucky Irving and look for a safe waiver wire replacement immediately."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "ATL",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "TB",
       "equipos": [
-        "ATL"
+        "TB"
       ],
       "jugadores": [
-        "8112"
+        "11584"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50798757/drake-london-week-15-fantasy-preview",
-          "t": "Drake London's Week 15 fantasy preview"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
+          "t": "\n                        Texas Tech loses QB days before CFP kicks off; Buccaneers&#039; Bucky Irving might be retiring\n                    "
         }
       ],
       "menciona": []
