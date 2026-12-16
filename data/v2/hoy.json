@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T12:29:03.658Z",
-  "ultimaIA": "2026-12-16T11:03:46.975Z",
+  "actualizado": "2026-12-16T12:34:03.372Z",
+  "ultimaIA": "2026-12-16T12:34:03.372Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,49 +14,95 @@
   ],
   "noticias": [
     {
-      "id": "n20261216110300",
-      "fecha": "2026-12-16T11:03:46.975Z",
+      "id": "n20261216123400",
+      "fecha": "2026-12-16T12:34:03.372Z",
       "semana": 15,
-      "titulo": "Rams urgen corregir errores mentales para asegurar playoffs",
+      "titulo": "Brock Purdy mantiene racha histórica rumbo a semana 15",
       "claves": [
-        "Los Angeles registra fallas mentales críticas en semanas recientes.",
-        "Ajustes urgentes requeridos antes de perder el boleto a playoffs.",
-        "La ofensiva exige máxima precisión ante múltiples bajas acumuladas."
+        "Brock Purdy encabeza los rankings de QB para semana 15",
+        "Mantiene racha histórica de rendimiento de alto nivel en campo",
+        "Proyecta 22.9 pts fantasy en el modelo para esta semana 15"
       ],
-      "contexto": "Los Angeles Rams entienden que el margen de error se agotó en la recta final de la temporada. El equipo reconoce la urgencia de corregir las fallas mentales de forma inmediata si pretende amarrar su boleto a la postemporada. Tras sufrir bajas severas en el ataque, la ejecución impecable y la disciplina en series decisivas son la máxima prioridad para evitar que el lugar en playoffs se les escape de las manos.",
-      "fantasy": "El impacto en fantasy recae directamente en el volumen de toques del ataque terrestre. Con bajas importantes en el cuerpo de receptores, la ofensiva dependerá del juego por tierra. Blake Corum proyecta 18.6 pts PPR para la semana 15, consolidándose como una opción sólida de RB1 o RB2. Mantener la eficiencia en series largas será vital para sostener el piso de puntos de los titulares en formatos PPR y estándar.",
-      "equipo_impacto": "Las fallas de ejecución cortan el ritmo del colectivo. La línea ofensiva y los corredores deben asumir el control del reloj de juego para evitar castigos y pérdidas de balón en momentos clave.",
-      "accion": "Alinea a Blake Corum como RB2 confiable para la semana 15 aprovechando su volumen de toques.",
+      "contexto": "Brock Purdy continúa en la cima de los rankings de quarterbacks rumbo a la semana 15 tras mantener un nivel histórico semana a semana. Mientras otros mariscales como Patrick Mahomes sufren baches de juego y molestias físicas, Purdy ha consolidado el ataque aéreo con una eficiencia imponente que lo coloca en lo más alto de la liga en este tramo decisivo de la temporada.",
+      "fantasy": "Con 22.9 pts proyectados en el modelo FX para la semana 15, Purdy se ubica como una opción de élite absoluta en todos los formatos PPR y estándar. Si estás disputando los playoffs de fantasy football, Purdy ofrece un piso seguro de 20 pts y un techo muy alto, manteniéndolo como un QB1 indiscutible por encima de nombres de renombre que atraviesan momentos complicados.",
+      "equipo_impacto": "La consistencia de Purdy eleva el valor de todas las armas aéreas del equipo en la semana 15. Su toma de decisiones fluida mantiene vivas las series ofensivas y maximiza las oportunidades en zona roja.",
+      "accion": "Alinea a Brock Purdy con absoluta confianza en tus semifinales de fantasy en la semana 15.",
       "en": {
-        "titulo": "Rams must fix mental errors to secure playoff spot",
+        "titulo": "Brock Purdy continues historic surge heading into Week 15",
         "claves": [
-          "Los Angeles faces critical mental errors late this season.",
-          "Immediate fixes required before playoff spot slips away.",
-          "Offense needs high efficiency amidst key receiver injuries."
+          "Brock Purdy leads the QB rankings for Week 15",
+          "Maintains a historic run of top-tier efficiency on field",
+          "Projected for 22.9 fantasy pts in Week 15 FX model"
         ],
-        "contexto": "The Los Angeles Rams know their margin for error has evaporated down the stretch of the season. The team recognizes the urgent need to clean up mental mistakes and execution lapses to keep their playoff aspirations alive. With key offensive weapons sidelined, operational discipline in high-leverage situations is now paramount for the coaching staff to avoid falling out of the postseason race.",
-        "fantasy": "The fantasy implications center on offensive volume and efficiency. With top wideouts sidelined, expect heavy reliance on the ground attack and short passing game. Blake Corum projects for 18.6 PPR pts in Week 15, making him a solid RB1 or RB2 start. The team's ability to sustain drives directly impacts the scoring ceiling of all remaining Rams assets in PPR leagues.",
-        "equipo_impacto": "Execution issues hurt overall drive continuity. The offensive line and backfield must control game tempo and eliminate costly penalties to keep the unit functional down the stretch.",
-        "accion": "Start Blake Corum as a high-volume RB2 in Week 15 fantasy lineups."
+        "contexto": "Brock Purdy remains atop the quarterback rankings entering Week 15 thanks to a historic run of high-level performances. While elite passers like Patrick Mahomes have struggled with form and injuries, Purdy has anchored his offense with exceptional efficiency, establishing himself as one of the most reliable passers in the NFL during this critical stretch of the season.",
+        "fantasy": "Projected for 22.9 fantasy pts in Week 15, Purdy stands as an elite option across all PPR and standard formats. If you are competing in fantasy playoffs, Purdy delivers a safe 20-point floor alongside huge upside, making him an undeniable top-tier QB1 start ahead of bigger names dealing with recent slump or health concerns.",
+        "equipo_impacto": "Purdy's relentless efficiency boosts the fantasy value of every receiving option in this offense. His smart decision-making keeps drives alive and creates high-value red zone trips.",
+        "accion": "Start Brock Purdy with total confidence in your Week 15 fantasy semifinals."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "SF",
+      "equipos": [
+        "SF",
+        "KC"
+      ],
+      "jugadores": [
+        "8183",
+        "4046"
+      ],
+      "fuentes": [
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/nfl-qb-power-rankings-week-15-brock-purdy-patrick-mahomes-shedeur-sanders/",
+          "t": "\n                        NFL QB Power Rankings Week 15: Brock Purdy&#039;s historic surge continues as Patrick Mahomes struggles\n           "
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261216123401",
+      "fecha": "2026-12-16T12:34:03.372Z",
+      "semana": 15,
+      "titulo": "Mike McCarthy apoya intercambio entre DK Metcalf y Rudolph",
+      "claves": [
+        "DK Metcalf discutió con Mason Rudolph tras intercepción en semana 14",
+        "Mike McCarthy aclaró que no ve aspectos negativos en intercambio",
+        "La química ofensiva se mantiene intacta rumbo a semana 15"
+      ],
+      "contexto": "El entrenador Mike McCarthy restó importancia al intercambio verbal que sostuvieron DK Metcalf y Mason Rudolph durante la transmisión del partido del lunes por la noche. Tras una intercepción de Rudolph en el 4 cuarto, el receptor recriminó la jugada en la banca, pero McCarthy aseguró que no existen fricciones negativas y ve la intensidad como parte del deseo de ganar del equipo.",
+      "fantasy": "Esta aclaración disipa cualquier duda sobre un posible castigo disciplinario o baja de minutos para DK Metcalf en la semana 15. Metcalf se mantiene como un receptor con volumen constante en formatos PPR y de ligas profundas. La comunicación franca con su pasador suele traducirse en más ajuste de rutas y targets en zona profunda durante los playoffs de fantasy, garantizando su rol protagónico.",
+      "equipo_impacto": "El respaldo del entrenador en jefe mantiene el balance en el vestidor y asegura que la rotación de receptores no sufra alterations. Mason Rudolph mantendrá su confianza buscando a Metcalf en situaciones clave.",
+      "accion": "Mantén a DK Metcalf en tu alineación titular de la semana 15 sin temor a reducciones de juego.",
+      "en": {
+        "titulo": "Mike McCarthy dismisses DK Metcalf exchange with Mason Rudolph",
+        "claves": [
+          "DK Metcalf voiced frustration to Mason Rudolph after 4th quarter interception",
+          "Head coach Mike McCarthy sees no negative fallout from interaction",
+          "Receiver workload remains safe heading into Week 15 fantasy playoffs"
+        ],
+        "contexto": "Head coach Mike McCarthy downplayed the intense sideline exchange captured between receiver DK Metcalf and quarterback Mason Rudolph on Monday night. Following a 4th quarter interception by Rudolph, Metcalf made his feelings known on the bench, but McCarthy emphasized there are no negative feelings, viewing the passion as a healthy drive to win games.",
+        "fantasy": "This endorsement clears away any concern regarding disciplinary benching or target drop for DK Metcalf in Week 15. Metcalf retains his established target volume in PPR and deeper formats. Direct communication between receiver and quarterback often leads to better route adjustments and downfield targets, securing his weekly fantasy starter status for playoff lineups.",
+        "equipo_impacto": "McCarthy's support stabilizes team chemistry and prevents any changes to the wide receiver rotation. Rudolph will continue looking for Metcalf in high-leverage situations down the stretch.",
+        "accion": "Keep DK Metcalf locked into your Week 15 starting lineup without fear of reduced snaps."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "LAR",
+      "equipo": "PIT",
       "equipos": [
-        "LAR"
+        "PIT"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "5846",
+        "4972"
+      ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50790048/los-angeles-rams-fix-mental-errors-playoff-run",
-          "t": "Rams need to fix mental errors if expecting playoff run"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-no-negatives-dk-121600107.html",
+          "t": "Mike McCarthy: No negatives to DK Metcalf&#39;s sideline exchange with Mason Rudolph"
         }
       ],
-      "menciona": [
-        "11586",
-        "421"
-      ]
+      "menciona": []
     }
   ],
   "lesionados": [
@@ -227,8 +273,8 @@
     "12472",
     "13317",
     "8111",
-    "7694",
     "9754",
+    "7694",
     "WAS",
     "5119",
     "3271",
@@ -240,13 +286,13 @@
     "5995",
     "GB",
     "12524",
-    "NYJ",
     "8134",
+    "NYJ",
     "13414",
     "11562",
     "421",
     "13276",
-    "SF"
+    "11435"
   ],
   "soltados": [
     "11729",
@@ -256,24 +302,24 @@
     "LV",
     "6130",
     "9480",
-    "13269",
     "8205",
+    "13269",
     "JAX",
     "11579",
     "11557",
     "13322",
-    "11603",
     "12718",
+    "11603",
     "2505",
     "9482",
     "13337",
-    "13285",
     "11435",
+    "13285",
     "9502",
     "6650",
     "6083",
-    "13421",
-    "12491"
+    "12491",
+    "13421"
   ],
   "duelo": {
     "a": "Jaxon Smith-Njigba",
