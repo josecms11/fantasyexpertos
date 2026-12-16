@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T14:59:03.517Z",
-  "ultimaIA": "2026-12-16T14:44:03.331Z",
+  "actualizado": "2026-12-16T15:04:04.094Z",
+  "ultimaIA": "2026-12-16T15:04:04.094Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261216144400",
-      "fecha": "2026-12-16T14:44:03.331Z",
+      "id": "n20261216150400",
+      "fecha": "2026-12-16T15:04:04.094Z",
       "semana": 15,
-      "titulo": "Bucky Irving considera retiro antes de semana 15",
+      "titulo": "DeVonta Smith busca redención en semana 15",
       "claves": [
-        "Corredor de Buccaneers evalúa retiro inminente",
-        "Situación incierta para fantasy playoffs",
-        "Estatus oficial reportado como Questionable"
+        "DeVonta Smith clave ante lesiones en Philadelphia",
+        "Oportunidad de volumen alto tras cambios en roster",
+        "Receptor principal ante bajas en el ataque aéreo"
       ],
-      "contexto": "Reportes de CBS Sports indican que Bucky Irving, corredor clave de Tampa Bay, está considerando el retiro de la NFL. Esta noticia llega justo antes de la semana 15, complicando el panorama ofensivo del equipo justo cuando se preparan para el cierre de temporada regular, donde Irving figuraba como una pieza importante en la rotación.",
-      "fantasy": "Impacto crítico: Irving es un jugador de riesgo máximo. Aunque el modelo proyecta 21.5 pts, su estatus Questionable por lesión y esta noticia de retiro lo hacen imposible de alinear con confianza. Si tienes alternativas sólidas, busca reemplazos inmediatos en waivers. No arriesgues tu semana de playoffs con un jugador cuya disponibilidad mental y física es una incógnita total.",
-      "equipo_impacto": "La posible salida de Irving obliga a los Buccaneers a depender más de otros corredores. La ofensiva pierde profundidad y predictibilidad, afectando el volumen de acarreos disponible y obligando al staff técnico a reorganizar su esquema terrestre de emergencia.",
-      "accion": "Sienta a Bucky Irving y busca un reemplazo seguro en waivers inmediatamente.",
+      "contexto": "Con la ofensiva de los Eagles lidiando con bajas críticas, DeVonta Smith se posiciona como el eje central del juego aéreo. El reporte de ESPN destaca que su participación y targets proyectados aumentan drásticamente, convirtiéndolo en la pieza fundamental para mover las cadenas en un enfrentamiento vital para las aspiraciones de postemporada del equipo.",
+      "fantasy": "Smith sube automáticamente a estatus de WR1 para la semana 15. Su volumen de targets está garantizado por la ausencia de otras opciones confiables. En ligas PPR, es una jugada obligatoria, ya que su piso de puntos es sumamente alto debido a la dependencia que tendrá Jalen Hurts de su talento en situaciones de presión.",
+      "equipo_impacto": "La ofensiva de Philadelphia depende totalmente de Smith para mantener el ritmo. Sin otras armas consistentes, el esquema se centrará en buscarlo constantemente, lo que eleva su techo de producción significativamente en comparación con semanas anteriores.",
+      "accion": "Asegúrate de tener a DeVonta Smith en tu alineación titular sin dudarlo.",
       "en": {
-        "titulo": "Bucky Irving considers retirement before Week 15",
+        "titulo": "DeVonta Smith eyes redemption in Week 15",
         "claves": [
-          "Buccaneers RB considering sudden retirement",
-          "Uncertain situation for fantasy playoffs",
-          "Officially listed as Questionable"
+          "DeVonta Smith key amid Philadelphia injuries",
+          "High volume opportunity after roster changes",
+          "Primary receiver following aerial attack absences"
         ],
-        "contexto": "CBS Sports reports that Buccaneers running back Bucky Irving is considering retiring from the NFL. This news arrives just before Week 15, complicating the team's offensive outlook as they prepare for the final stretch of the regular season, where Irving was a key part of the rotation.",
-        "fantasy": "Critical impact: Irving is a maximum-risk player. Although the model projects 21.5 pts, his Questionable injury status and this retirement news make him impossible to start with confidence. If you have solid alternatives, look for immediate waiver wire replacements. Do not risk your playoff week on a player whose availability is a total mystery.",
-        "equipo_impacto": "Irving's potential departure forces the Buccaneers to rely on other backs. The offense loses depth and predictability, affecting the available carry volume and forcing the coaching staff to reorganize their ground scheme.",
-        "accion": "Bench Bucky Irving and look for a safe waiver wire replacement immediately."
+        "contexto": "With the Eagles offense dealing with critical injuries, DeVonta Smith is positioned as the focal point of the passing game. ESPN reports his participation and projected targets are rising drastically, making him the fundamental piece for moving the chains in a vital game for the team's playoff aspirations.",
+        "fantasy": "Smith jumps to WR1 status for Week 15. His target volume is guaranteed by the lack of other reliable options. In PPR leagues, he is a must-start, as his floor is extremely high due to Hurts' reliance on his talent in high-pressure situations.",
+        "equipo_impacto": "The Philadelphia offense relies entirely on Smith to keep the pace. With no other consistent weapons, the scheme will focus on finding him constantly, raising his production ceiling significantly compared to previous weeks.",
+        "accion": "Make sure to lock DeVonta Smith into your starting lineup without hesitation."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "TB",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "PHI",
       "equipos": [
-        "TB"
+        "PHI"
       ],
       "jugadores": [
-        "11584"
+        "7525",
+        "6904"
       ],
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
-          "t": "\n                        Texas Tech loses QB days before CFP kicks off; Buccaneers&#039; Bucky Irving might be retiring\n                    "
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50799021/devonta-smith-week-15-fantasy-preview",
+          "t": "DeVonta Smith's Week 15 fantasy preview"
         }
       ],
       "menciona": []
@@ -244,8 +245,8 @@
     "13414",
     "11562",
     "421",
-    "11435",
-    "13276"
+    "13276",
+    "11435"
   ],
   "soltados": [
     "11729",
