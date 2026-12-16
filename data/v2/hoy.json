@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T00:43:12.141Z",
-  "ultimaIA": "2026-12-16T00:23:12.596Z",
+  "actualizado": "2026-12-16T00:48:12.842Z",
+  "ultimaIA": "2026-12-16T00:48:12.842Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,90 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261216002300",
-      "fecha": "2026-12-16T00:23:12.596Z",
+      "id": "n20261216004800",
+      "fecha": "2026-12-16T00:48:12.842Z",
       "semana": 15,
-      "titulo": "Kenneth Walker III encabeza rankings de RB semana 15",
+      "titulo": "Roman Wilson ganaría más participación en ofensiva de Steelers",
       "claves": [
-        "Lidera las proyecciones de RB con 22.4 pts PPR esta semana 15.",
-        "ESPN lo ubica como la mejor opción entre los corredores.",
-        "Pieza clave e inamovible para iniciar los playoffs de fantasy."
+        "Brian Angelichio busca solucionar la inconsistencia de la ofensiva.",
+        "Roman Wilson podría recibir mayor volumen de jugadas en semana 15.",
+        "Su valor de fantasy aumenta principalmente en ligas dinásticas profundas."
       ],
-      "contexto": "De cara al inicio de los playoffs en la semana 15, los rankings de ESPN colocan a Kenneth Walker III en la cima de la posición de corredor. El egresado de Michigan State encabeza las proyecciones con 22.4 pts PPR, superando a Bucky Irving con 21.5 pts y Christian McCaffrey con 21.3 pts. Su volumen de toques sostiene el ataque terrestre de Seattle.",
-      "fantasy": "Es un arranque obligatorio como RB1 en todos los formatos de fantasy football, desde ligas PPR hasta Standard. Su alto uso en la zona roja le otorga un techo altísimo frente a rivales directos en esta semana 15. Si lograste clasificar a las finales o semifinales de tu liga, Walker III representa la mayor certeza en tu alineación titular hoy.",
-      "equipo_impacto": "El dominio terrestre de Walker III abre espacios para Jaxon Smith-Njigba en la ofensiva de Seattle. Además, ayuda a controlar el reloj de juego, beneficiando directamente a la unidad defensiva de Seahawks D/ST esta jornada.",
-      "accion": "Alinea a Kenneth Walker III en tu casilla de RB1 sin dudarlo en la semana 15.",
+      "contexto": "La ofensiva de Pittsburgh atraviesa por momentos complicados y busca respuestas inmediatas para cerrar el año. El coordinador ofensivo Brian Angelichio declaró que el equipo aún intenta encontrar consistencia en su ejecución. Ante este panorama, el novato Roman Wilson se perfila para tener un rol más relevante sobre el campo durante la semana 15, tras sumar pocas repeticiones en las jornadas previas del torneo regular de 2024.",
+      "fantasy": "Por el momento, Roman Wilson no es opción para alinear en tus playoffs de fantasy de la semana 15 dentro de ligas de 10 o 12 equipos. Sin embargo, su proyección sube de manera importante en formatos Dynasty y ligas muy profundas de 16 usuarios. Si buscas un activo a largo plazo en el alambre de descartes, agregar a este receptor puede rendir frutos para la temporada 2025.",
+      "equipo_impacto": "El incremento de jugadas para Roman Wilson podría restar algunos blancos a los receptores secundarios del ataque. La búsqueda de variantes ofensivas por parte de Brian Angelichio intenta abrir espacios en un esquema golpeado por la irregularidad.",
+      "accion": "Monitorea a Roman Wilson únicamente en ligas Dynasty o de 16 equipos durante la semana 15.",
       "en": {
-        "titulo": "Kenneth Walker III leads Week 15 RB rankings",
+        "titulo": "Roman Wilson could see expanded role in Steelers offense",
         "claves": [
-          "Leads RB projections with 22.4 PPR pts for Week 15.",
-          "Ranked as the top running back option by ESPN.",
-          "Essential MUST-START back for fantasy playoff matchups."
+          "OC Brian Angelichio is seeking solutions for offensive inconsistency.",
+          "Roman Wilson could earn more snaps starting in Week 15.",
+          "His fantasy value increases mainly in deep dynasty leagues."
         ],
-        "contexto": "Heading into the start of fantasy playoffs in Week 15, ESPN rankings place Kenneth Walker III at the top of the running back position. The Seahawks back leads FX model projections with 22.4 PPR pts, ahead of Bucky Irving with 21.5 pts and Christian McCaffrey with 21.3 pts. His consistent touch volume anchors Seattle's ground attack.",
-        "fantasy": "He is a mandatory MUST-START as your RB1 across all fantasy formats, from PPR to Standard leagues. His heavy usage inside the red zone provides an extremely high ceiling against direct playoff opponents in Week 15. If you made the fantasy playoffs, Walker III represents the most reliable volume option in your starting lineup today.",
-        "equipo_impacto": "Walker III's ground dominance opens up passing lanes for Jaxon Smith-Njigba in Seattle's offense. Additionally, controlling the game clock directly benefits the Seahawks D/ST unit during this critical Week 15 matchup.",
-        "accion": "Start Kenneth Walker III as your RB1 with total confidence in Week 15."
+        "contexto": "Pittsburgh's offense is struggling to find consistency down the stretch of the season. Offensive coordinator Brian Angelichio mentioned that the unit is still searching for reliable answers through the air. As a result, rookie receiver Roman Wilson could be in line for increased playing time in Week 15 after seeing limited opportunities earlier in the 2024 campaign.",
+        "fantasy": "Roman Wilson is not a viable starting option for Week 15 fantasy playoff matchups in standard 10 or 12-team leagues. However, his stock rises in dynasty formats and deep 16-team setups. If you are looking for late-season developmental stashes on the waiver wire, picking up the young pass catcher could yield positive fantasy dividends for future campaigns.",
+        "equipo_impacto": "An expanded workload for Roman Wilson could take away target share from secondary receivers. Brian Angelichio hopes introducing fresh options will revitalize an offensive system that has lacked vertical consistency.",
+        "accion": "Stash Roman Wilson only in dynasty formats or deep 16-team leagues for Week 15."
       },
-      "etiqueta": "START",
+      "etiqueta": "WAIVER",
       "impacto": "SUBE",
-      "equipo": "SEA",
+      "equipo": "PIT",
       "equipos": [
-        "SEA",
-        "KC"
+        "PIT"
       ],
       "jugadores": [
-        "8151"
+        "11630"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
-          "t": "Fantasy football rankings for Week 15: Running back"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261216002301",
-      "fecha": "2026-12-16T00:23:12.596Z",
-      "semana": 15,
-      "titulo": "Trey McBride domina los rankings de TE semana 15",
-      "claves": [
-        "Comanda la posición de TE con proyección de 16.6 pts PPR.",
-        "ESPN lo posiciona por encima de Brock Bowers con 15.8 pts.",
-        "Consolidado como el objetivo principal en el ataque aéreo."
-      ],
-      "contexto": "Los rankings de fantasy football de ESPN para la semana 15 ubican a Trey McBride como el ala cerrada número 1 de la jornada. El receptor de los Cardinals lidera las proyecciones del modelo FX con 16.6 pts PPR, superando a competidores de élite como Brock Bowers con 15.8 pts e Isaiah Likely con 13.6 pts en esta ronda crucial de playoffs.",
-      "fantasy": "McBride es un titular indiscutible en cualquier formato de fantasy football para la semana 15. En esquemas PPR, su alto volumen de objetivos le brinda un piso sumamente seguro de 10 o más puntos y un techo capaz de ganar enfrentamientos de postemporada. No consideres sentarlo bajo ninguna circunstancia frente a otras opciones de la posición.",
-      "equipo_impacto": "La constancia de McBride sostiene el ataque aéreo de los Cardinals ante las bajas en el cuerpo de receptores. Su presencia constante en rutas intermedias libera presión para el mariscal de campo en momentos clave.",
-      "accion": "Mantén a Trey McBride en tu alineación titular de TE1 para la semana 15.",
-      "en": {
-        "titulo": "Trey McBride dominates Week 15 TE rankings",
-        "claves": [
-          "Leads TE projections with 16.6 PPR pts in Week 15.",
-          "Ranked ahead of Brock Bowers and Isaiah Likely.",
-          "Locked in as the top target in Arizona's offense."
-        ],
-        "contexto": "ESPN fantasy football rankings for Week 15 list Trey McBride as the top tight end for the slate. The Cardinals tight end leads FX model projections with 16.6 PPR pts, outpacing elite competitors like Brock Bowers with 15.8 pts and Isaiah Likely with 13.6 pts during this crucial playoff round.",
-        "fantasy": "McBride is an undisputed MUST-START in any fantasy football format for Week 15. In PPR scoring, his heavy target volume grants him a rock-solid floor of 10 or more points and a matchup-winning ceiling. Do not bench him under any circumstances in favor of lower-tier position streamers.",
-        "equipo_impacto": "McBride's target consistency anchors the Cardinals passing attack amidst wide receiver injuries. His constant availability on intermediate routes relieves immense pressure on his quarterback during key play situations.",
-        "accion": "Lock Trey McBride into your starting lineup as TE1 for Week 15."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "ARI",
-      "equipos": [
-        "ARI"
-      ],
-      "jugadores": [
-        "8130"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
-          "t": "Fantasy football rankings for Week 15: Tight end"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/struggling-steelers-offense-could-wr-003125440.html",
+          "t": "Struggling Steelers offense could give WR Roman Wilson more playing time"
         }
       ],
       "menciona": []
