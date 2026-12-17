@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-17T12:30:19.383Z",
+  "fecha": "2026-12-17T12:35:36.198Z",
   "log": [
     "[0.0s] Inicio",
-    "[1.1s] YouTube: 15 nuevos, 48 en total",
-    "[1.8s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.9s] ESPN: lesiones 799 · noticias 50",
-    "[3.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.6s] Fuentes nuevas: 6 · horario normal · toca IA: false",
-    "[4.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 758 · semana de juego 15 · IA usada hoy 24/40"
+    "[0.1s] YouTube: 15 nuevos, 48 en total",
+    "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.4s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.1s] Fuentes nuevas: 6 · horario normal · toca IA: false",
+    "[3.9s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[12.5s] IA OK con gemini-3.5-flash-lite",
+    "[12.5s] Blog: Zay Flowers: ¿juega en la semana 15 y qué hacer en fantasy? / Zay Flowers injury update: Week 15 fantasy outlook",
+    "[14.9s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
+    "[21.6s] IA OK con gemini-3.1-flash-lite",
+    "[21.6s] Blog: ¿Vender o aguantar a Brenton Strange? Valor de trade semana 15 / Should you sell or hold Brenton Strange? Week 15 trade value",
+    "[21.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 758 · semana de juego 15 · IA usada hoy 26/40"
   ]
 }
