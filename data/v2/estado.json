@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-17T17:30:42.039Z",
+  "fecha": "2026-12-17T17:35:55.739Z",
   "log": [
     "[0.0s] Inicio",
-    "[1.3s] YouTube: 15 nuevos, 48 en total",
-    "[2.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[4.1s] ESPN: lesiones 799 · noticias 50",
-    "[4.2s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[4.4s] Fuentes nuevas: 14 · horario pico · toca IA: false",
-    "[5.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 761 · semana de juego 15 · IA usada hoy 34/40"
+    "[0.5s] YouTube: 15 nuevos, 48 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.9s] ESPN: lesiones 799 · noticias 50",
+    "[3.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.2s] Fuentes nuevas: 14 · horario pico · toca IA: false",
+    "[4.1s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[9.6s] IA OK con gemini-3.5-flash-lite",
+    "[9.6s] Blog: ¿Vale la pena agregar a Jason Sanders en la semana 15? / Should you pick up Jason Sanders in Week 15?",
+    "[12.0s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
+    "[18.5s] IA OK con gemini-3.1-flash-lite",
+    "[18.5s] Blog: ¿Arrancar o sentar a Bryce Young en la semana 15? / Should you start Bryce Young in Week 15?",
+    "[18.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 761 · semana de juego 15 · IA usada hoy 36/40"
   ]
 }
