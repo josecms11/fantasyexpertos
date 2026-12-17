@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T22:00:55.927Z",
+  "actualizado": "2026-12-17T22:05:55.991Z",
   "ultimaIA": "2026-12-17T14:20:16.518Z",
   "semana": 15,
   "semanaStats": 15,
@@ -170,10 +170,6 @@
       "estatus": "Duda"
     },
     {
-      "id": "9487",
-      "estatus": "Duda"
-    },
-    {
       "id": "8150",
       "estatus": "Duda"
     },
@@ -220,6 +216,10 @@
     {
       "id": "12495",
       "estatus": "Duda"
+    },
+    {
+      "id": "13346",
+      "estatus": "Duda"
     }
   ],
   "agregados": [
@@ -257,8 +257,8 @@
     "8205",
     "6130",
     "JAX",
-    "LV",
     "2505",
+    "LV",
     "13337",
     "DET",
     "13269",
