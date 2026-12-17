@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T02:09:43.035Z",
-  "ultimaIA": "2026-12-17T01:49:56.782Z",
+  "actualizado": "2026-12-17T02:14:43.335Z",
+  "ultimaIA": "2026-12-17T02:14:43.335Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261217014901",
-      "fecha": "2026-12-17T01:49:56.782Z",
+      "id": "n20261217021400",
+      "fecha": "2026-12-17T02:14:43.335Z",
       "semana": 15,
-      "titulo": "Quinshon Judkins sigue bajo protocolo de conmociones cerebrales",
+      "titulo": "Justin Tucker llega a los Chiefs en semana 15",
       "claves": [
-        "Quinshon Judkins continúa bajo el protocolo de conmociones de NFL.",
-        "Cleveland cataloga al corredor novato como Questionable para semana 15.",
-        "Conviene mantenerlo en la banca hasta tener confirmación médica definitiva."
+        "Kansas City firma a Justin Tucker en su plantel activo.",
+        "Los Chiefs mantendrán 2 pateadores por el momento en semana 15.",
+        "Situación impredecible para confiar en un pateador en playoffs."
       ],
-      "contexto": "El corredor novato de Cleveland, Quinshon Judkins, sigue sin recibir el alta médica al mantenerse dentro del protocolo de conmociones cerebrales de la liga. El reporte de lesiones de la semana 15 lo cataloga oficialmente como Questionable. Su progreso diario determinará si los médicos autorizan su participación de cara al próximo compromiso del equipo, manteniendo en vilo su disponibilidad en el terreno de juego.",
-      "fantasy": "Mantener a Quinshon Judkins en la alineación titular implica un riesgo enorme para la semana 15 de los playoffs de fantasy football. Con la etiqueta de Questionable, debes asegurar opciones de respaldo inmediatas en waivers como Sean Tucker o Raheim Sanders en formatos PPR y ligas de 12 equipos. No te arriesgues con un 0 en rondas de eliminación directa de postemporada.",
-      "equipo_impacto": "Si Quinshon Judkins no supera el protocolo médico, el ataque terrestre de Cleveland tendrá que repartir los toques entre sus corredores de profundidad. Esta incertidumbre complica el ritmo del ataque ofensivo de cara a la semana 15 de la campaña.",
-      "accion": "Banca a Quinshon Judkins y asegura un reemplazo confiable en caso de no superar el protocolo.",
+      "contexto": "Kansas City sorprendió al firmar al veterano pateador Justin Tucker directamente a su plantilla activa para encarar la semana 15. Con esta decisión, la franquicia mantendrá 2 pateadores en el equipo por el momento. Esta maniobra sugiere dudas en el puesto de especialista de cara a la recta final de la campaña, alterando los planes del cuerpo técnico justo cuando inician las semanas clave.",
+      "fantasy": "Tener 2 pateadores en un mismo equipo destruye el valor de fantasy en ligas de 10 o 12 participantes. Nadie puede arriesgar puntos en la ronda de eliminación de semana 15 con el peligro de repartición de patadas o una desactivación de último minuto antes del partido. Lo más prudente es evitar por completo el juego de patadas de Kansas City y acudir a opciones del waiver.",
+      "equipo_impacto": "La llegada de Tucker añade competencia directa y presión a las unidades especiales de Kansas City. Mientras el equipo sostenga a 2 pateadores, el volumen ofensivo no cambiará, pero la efectividad en goles de campo y puntos extra será monitoreada muy de cerca.",
+      "accion": "No arriesgues tu pase a semifinales y busca otro pateador en la agencia libre para la semana 15.",
       "en": {
-        "titulo": "Quinshon Judkins remains in concussion protocol for Browns",
+        "titulo": "Chiefs Sign Justin Tucker to Their Active Roster",
         "claves": [
-          "Quinshon Judkins remains under the NFL concussion protocol.",
-          "Cleveland lists the running back as Questionable for Week 15.",
-          "Keep him benched until medical clearance is officially secured."
+          "Chiefs sign Justin Tucker to the active roster.",
+          "Kansas City plans to carry 2 kickers right now.",
+          "Avoid starting any Chiefs kicker in Week 15 playoffs."
         ],
-        "contexto": "Cleveland rookie running back Quinshon Judkins remains without medical clearance while continuing through the league's mandatory concussion protocol. The team's Week 15 injury report officially lists him as Questionable. His day-to-day progress will ultimately dictate whether medical staff greenlights his availability for the upcoming contest, leaving his game-day status up in the air during weekly preparation.",
-        "fantasy": "Starting Quinshon Judkins carries immense risk for fantasy football managers heading into Week 15 playoff battles. Carrying a Questionable tag through the concussion protocol means you must secure backup alternatives on waivers, such as Sean Tucker or Raheim Sanders, in 12-team PPR formats. You cannot afford to risk an unexpected 0 during single-elimination fantasy matchups.",
-        "equipo_impacto": "If Quinshon Judkins fails to clear the medical protocol, Cleveland's rushing attack will have to distribute touches among depth running backs. This uncertainty threatens offensive rhythm entering a pivotal Week 15 matchup.",
-        "accion": "Bench Quinshon Judkins and secure a reliable replacement if he cannot clear protocol."
+        "contexto": "Kansas City made an unexpected roster shakeup by adding veteran kicker Justin Tucker directly to their active roster for Week 15. The Chiefs now carry 2 kickers on the team for the time being. This surprising move indicates that the coaching staff is addressing concerns in their kicking game just as playoff intensity peaks across the league, creating immediate uncertainty regarding special teams duties.",
+        "fantasy": "Carrying 2 kickers on 1 NFL roster is a nightmare scenario for fantasy managers in standard and PPR leagues. You cannot risk your Week 15 playoff matchup on uncertain workload splits or a potential pregame deactivation. Neither kicker is usable right now, so immediately pivot to secure streaming options available on waivers instead of gambling on Kansas City's unsettled kicking room.",
+        "equipo_impacto": "The signing creates immediate competition for Kansas City's special teams unit. While offensive playcalling remains unchanged for Patrick Mahomes and company, field goal accuracy and extra points will face heavy scrutiny moving forward this season.",
+        "accion": "Bench or drop any Kansas City kicker and stream a reliable alternative off waivers for Week 15."
       },
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "KC",
+      "equipos": [
+        "KC"
+      ],
+      "jugadores": [
+        "1264"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/fantasy/articles/nfl-week-15-injury-report-170945051.html",
-          "t": "NFL Week 15 Injury Report: Tucker Kraft tears MCL, Judkins still in protocol, Trevor Lawrence concussed"
+          "u": "https://sports.yahoo.com/nfl/articles/chiefs-sign-justin-tucker-active-014901422.html",
+          "t": "Chiefs sign Justin Tucker to active roster in telling kicking move"
         }
-      ],
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "CLE",
-      "equipos": [
-        "CLE"
-      ],
-      "jugadores": [
-        "12512"
       ],
       "menciona": []
     }
