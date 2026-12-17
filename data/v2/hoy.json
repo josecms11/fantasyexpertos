@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T08:40:00.030Z",
-  "ultimaIA": "2026-12-17T04:34:43.947Z",
+  "actualizado": "2026-12-17T08:44:59.086Z",
+  "ultimaIA": "2026-12-17T08:44:59.086Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261217043400",
-      "fecha": "2026-12-17T04:34:43.947Z",
+      "id": "n20261217084400",
+      "fecha": "2026-12-17T08:44:59.086Z",
       "semana": 15,
-      "titulo": "Caleb Williams genera ruido rumbo a semana 15",
+      "titulo": "Matt LaFleur niega crisis en línea defensiva",
       "claves": [
-        "Un bloguero de Lions impulsa votos de Pro Bowl para Caleb Williams.",
-        "La estrategia busca perjudicar a Chicago pero podría salir al revés.",
-        "Williams proyecta 18.9 pts en el modelo FX para semana 15."
+        "Matt LaFleur rechaza evaluar mal a su defensiva",
+        "Derrota ante Bills deja dudas en Green Bay",
+        "Packers D/ST promedia 9.3 pts en semana 15"
       ],
-      "contexto": "De acuerdo con Yahoo Sports, un bloguero seguidor de Detroit ideó un plan peculiar para intentar perjudicar a Chicago mediante la votación para llevar a Caleb Williams al Pro Bowl. Sin embargo, el reporte advierte que la táctica podría no funcionar como esperaba y terminar revirtiéndose. Mientras las aficiones rivales debaten en redes sociales, el mariscal novato se concentra en su preparación sobre el emparrillado para encarar los retos de la semana 15.",
-      "fantasy": "Más allá de las votaciones para el Pro Bowl, Williams sostiene una proyección de 18.9 pts para la semana 15 según el modelo FX. En ligas tradicionales de 1 QB se posiciona como una opción límite o de streaming viable según el emparejamiento. En formatos Superflex o ligas de 2 QB, su titularidad resulta prácticamente obligatoria. Si buscas techo ofensivo para abrir los playoffs, Williams ofrece números competitivos para respaldar tu alineación principal esta semana.",
-      "equipo_impacto": "El protagonismo mediático de Williams refleja su rol central en Chicago. A pesar de las distracciones externas provocadas por aficionados rivales de Detroit, la ofensiva aérea de los Bears depende totalmente de la ejecución de su mariscal novato para mover las cadenas semana tras semana.",
-      "accion": "Mantén a Caleb Williams como un QB2 de alto potencial o titular en ligas Superflex para la semana 15.",
+      "contexto": "Tras la dolorosa derrota dominical frente a los Bills, el entrenador Matt LaFleur salió a desmentir las críticas sobre la supuesta falta de entrega o moral baja en su línea defensiva, un tema que generó ruido durante la semana 15 en busca de ajustar piezas rumbo a los momentos clave.",
+      "fantasy": "Para los Mánagers de fantasy football, la defensiva de los Packers se mantiene como una opción respetable con una proyección de 9.3 pts para la semana 15, ideal para ligas profundas donde busques estabilidad sin arriesgar de más en rondas de eliminación.",
+      "equipo_impacto": "La defensiva busca recuperar la solidez colectiva tras el tropiezo, mientras el equipo intenta mantener el enfoque en sus siguientes rivales dentro del calendario.",
+      "accion": "Mantén activa a la defensiva de los Packers en tus alineaciones si no tienes una opción top disponible.",
       "en": {
-        "titulo": "Caleb Williams Sparks Buzz Ahead of Week 15",
+        "titulo": "Matt LaFleur denies defensive line crisis",
         "claves": [
-          "A Lions blogger is pushing Pro Bowl votes for Caleb Williams.",
-          "The plan aimed to hurt Chicago might ultimately backfire.",
-          "Williams is projected for 18.9 pts in Week 15."
+          "Matt LaFleur disputes poor defensive line assessment",
+          "Loss to Bills leaves questions in Green Bay",
+          "Packers D/ST projects for 9.3 pts in week 15"
         ],
-        "contexto": "According to Yahoo Sports, a Detroit Lions blogger concocted a plan to hurt the Chicago Bears by organizing fan votes to send Caleb Williams to the Pro Bowl. Nonetheless, the report highlights that this diabolical tactic might completely backfire on its creators. While division rivals engage in off-field games, Williams continues focusing entirely on football as Chicago prepares for crucial matchups during the high-stakes environment of Week 15.",
-        "fantasy": "Ignoring the outside Pro Bowl chatter, Williams carries an 18.9 pts projection for Week 15 in the FX model. That projection situates him as a fringe starter in 1 QB formats, depending strictly on your alternatives and matchup needs. In Superflex and 2 QB leagues, Williams remains an automatic start with reliable weekly upside. He offers sufficient dual-threat potential to help managers secure an edge during opening rounds of fantasy playoffs.",
-        "equipo_impacto": "The spotlight around Williams highlights his indispensable role inside Chicago's system. While Detroit fans attempt psychological schemes, Chicago's entire offensive production hinges directly on their rookie quarterback executing under pressure and elevating his pass catchers on every drive.",
-        "accion": "Start Caleb Williams with confidence in Superflex leagues while treating him as a high-upside streamer in 1 QB formats."
+        "contexto": "Following Sunday's tough loss against the Bills, head coach Matt LaFleur stepped up to dismiss criticism regarding a lack of effort or low morale on his defensive line, addressing concerns ahead of week 15.",
+        "fantasy": "For fantasy managers, the Packers defense remains a viable option with a 9.3 pt projection for week 15, serving as a solid depth play in playoff matchups.",
+        "equipo_impacto": "The defense aims to bounce back and regain collective consistency while the team refocuses on the remainder of the schedule.",
+        "accion": "Keep the Packers defense active in your lineups if you lack a top tier streaming option."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "CHI",
+      "equipo": "GB",
       "equipos": [
-        "CHI",
-        "DET"
+        "GB",
+        "BUF"
       ],
-      "jugadores": [
-        "11560"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/breaking-news/article/lions-blogger-concocts-diabolical-plan-to-hurt-bears-by-voting-caleb-williams-into-the-pro-bowl-but-it-might-backfire-041917456.html",
-          "t": "Lions blogger concocts diabolical plan to hurt Bears by voting Caleb Williams into the Pro Bowl, but it might backfire"
+          "u": "https://sports.yahoo.com/nfl/articles/matt-lafleur-disputes-assessment-packers-083235794.html",
+          "t": "Matt LaFleur disputes assessment that Packers&#39; defensive line was &quot;dying morally&quot; vs. Bills"
         }
       ],
       "menciona": []
@@ -241,8 +239,8 @@
     "5995",
     "NYJ",
     "8134",
-    "10218",
     "13276",
+    "10218",
     "GB",
     "1373",
     "12718",
@@ -260,18 +258,18 @@
     "13337",
     "9480",
     "13269",
-    "9482",
-    "11557",
     "12472",
     "DET",
+    "11557",
+    "9482",
     "2505",
     "13322",
     "11603",
     "12718",
     "9502",
     "6650",
-    "11435",
     "11539",
+    "11435",
     "11579",
     "4035"
   ],
