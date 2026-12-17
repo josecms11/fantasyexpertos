@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T02:59:43.358Z",
-  "ultimaIA": "2026-12-17T02:34:43.608Z",
+  "actualizado": "2026-12-17T03:04:42.166Z",
+  "ultimaIA": "2026-12-17T03:04:42.166Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261217023400",
-      "fecha": "2026-12-17T02:34:43.608Z",
+      "id": "n20261217030400",
+      "fecha": "2026-12-17T03:04:42.166Z",
       "semana": 15,
-      "titulo": "Matthew Stafford entrena al 100% el miércoles",
+      "titulo": "Jaxon Smith-Njigba descansa en la práctica del miércoles",
       "claves": [
-        "Matthew Stafford completó el entrenamiento del miércoles sin restricciones físicas.",
-        "El mariscal de los Rams se alista sin sobresaltos para semana 15.",
-        "Su disponibilidad total impulsa el ataque aéreo de Los Ángeles."
+        "El receptor no entrenó el miércoles por día de descanso programado.",
+        "Seattle cuida a su arma principal rumbo a la semana 15.",
+        "Se proyecta como WR élite con 24.3 pts para playoffs."
       ],
-      "contexto": "El veterano mariscal de campo de los Rams, Matthew Stafford, participó al 100% en la práctica del miércoles con Los Ángeles. El pasador no mostró limitaciones durante el ensayo, confirmando que está listo para encarar el juego de la semana 15. Su presencia al frente de la ofensiva le da estabilidad al esquema aéreo del equipo en un momento clave de la temporada regular.",
-      "fantasy": "La participación completa de Matthew Stafford en los entrenamientos beneficia a sus receptores y alas cerradas en ligas formato PPR y estándar. Si necesitabas confianza para alinearlo en la semana 15, ver a Stafford sin molestias disipa las dudas. Suben sus proyecciones como QB2 utilizable en ligas de 12 equipos y Superflex, ofreciendo un piso constante de puntos en playoffs.",
-      "equipo_impacto": "Tener a Matthew Stafford al 100% mantiene la fluidez de la ofensiva de los Rams. Las opciones aéreas del equipo ganan certeza al contar con su mariscal titular sin restricciones de cara a la semana 15.",
-      "accion": "Alinea a Matthew Stafford con confianza como QB en formatos Superflex para la semana 15.",
+      "contexto": "Seattle Seahawks le otorgó descanso a Jaxon Smith-Njigba en la sesión del miércoles. El receptor no reporta lesiones graves en el reporte oficial y el equipo simplemente decidió gestionar sus repeticiones físicas antes del duelo de la semana 15. Estas ausencias preventivas a mitad de semana son comunes para figuras ofensivas de alto volumen, permitiéndole llegar fresco y sin sobrecargas a la etapa más crítica del calendario de la NFL.",
+      "fantasy": "Cero pánico para quienes disputan la primera ronda de playoffs fantasy. Nuestro modelo FX proyecta a Jaxon Smith-Njigba con 24.3 pts PPR, situándolo en la cima de los receptores para la semana 15. En ligas Redraft, Dinastía o DFS, permanece como un WR1 indiscutible. No busques reemplazos ni te alarmes por este reporte de miércoles; su volumen de rutas y recepciones está plenamente blindado para tu alineación titular.",
+      "equipo_impacto": "El descanso de Smith-Njigba abre más repeticiones temporales a otros receptores en entrenamientos, pero el plan de juego girará en torno a él. Geno Smith mantendrá a JSN como su válvula de seguridad y amenaza primaria, asegurando dinamismo constante en el ataque aéreo de Seattle.",
+      "accion": "Mantenlo firme en tu alineación titular sin dudar, es un WR1 de calibre élite.",
       "en": {
-        "titulo": "Matthew Stafford full go at practice on Wednesday",
+        "titulo": "Jaxon Smith-Njigba rests during Wednesday practice",
         "claves": [
-          "Matthew Stafford logged a full practice session on Wednesday.",
-          "The Rams quarterback faces no physical limitations for Week 15.",
-          "His full availability boosts the entire Los Angeles passing attack."
+          "Wideout rested Wednesday via planned maintenance.",
+          "Seahawks are managing their top weapon for Week 15.",
+          "Projected as FX's top WR with 24.3 fantasy points."
         ],
-        "contexto": "Rams veteran quarterback Matthew Stafford was a full participant during Wednesday's practice session. He showed no physical restrictions throughout drills, confirming that he is completely healthy and prepared to lead Los Angeles in Week 15. Having Stafford practicing without setbacks brings consistency and volume to the Rams' passing offense at a critical juncture of the regular season as fantasy playoffs begin.",
-        "fantasy": "Matthew Stafford's full practice participation provides peace of mind for fantasy managers entering Week 15. His clean bill of health lifts the value of Rams pass catchers across PPR and standard formats. Stafford remains a solid QB2 target in 12-team leagues and a high-floor starter in Superflex configurations, giving fantasy managers stability at quarterback during the playoffs.",
-        "equipo_impacto": "Having Matthew Stafford fully available ensures operational efficiency for the Rams' offense. Target volume across the passing attack remains stable with their starting quarterback leading the huddle without physical limitations heading into Week 15.",
-        "accion": "Start Matthew Stafford with confidence as a QB option in Superflex formats for Week 15."
+        "contexto": "The Seattle Seahawks gave Jaxon Smith-Njigba a planned day off during Wednesday's practice session. The star receiver carries no injury tag, and Seattle is simply managing his weekly workload ahead of Week 15. Mid-week veteran maintenance is standard protocol across the league for high-volume pass catchers, ensuring he stays fresh and fully energized for the postseason push.",
+        "fantasy": "Do not hit the panic button in fantasy playoff matchups. The FX model projects Jaxon Smith-Njigba for 24.3 PPR pts, placing him as the WR1 overall across all formats for Week 15. Whether in Redraft, Dynasty, or DFS, his weekly target share and volume remain untouched. Ignore mid-week rest noise and keep him locked in as a plug-and-play elite WR1.",
+        "equipo_impacto": "With Smith-Njigba taking Wednesday off, rotational receivers earned extra practice reps, but game-day scheme priorities will not change. Geno Smith will still rely on him as Seattle's primary offensive engine against opposing secondary coverages.",
+        "accion": "Keep him locked into starting lineups as an elite WR1 for Week 15."
       },
       "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "LAR",
+      "impacto": "NEUTRO",
+      "equipo": "SEA",
       "equipos": [
-        "LAR"
+        "SEA",
+        "NYJ"
       ],
       "jugadores": [
-        "421"
+        "9488",
+        "1373"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/matthew-stafford-full-practice-wednesday-021809136.html",
-          "t": "Matthew Stafford a full go at practice Wednesday"
+          "u": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-sits-wednesdays-024923601.html",
+          "t": "Jaxon Smith-Njigba sits out Wednesday&#39;s practice"
         }
       ],
       "menciona": []
