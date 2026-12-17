@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T11:15:17.428Z",
-  "ultimaIA": "2026-12-17T08:44:59.086Z",
+  "actualizado": "2026-12-17T11:20:16.647Z",
+  "ultimaIA": "2026-12-17T11:20:16.647Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,44 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261217084400",
-      "fecha": "2026-12-17T08:44:59.086Z",
+      "id": "n20261217112000",
+      "fecha": "2026-12-17T11:20:16.647Z",
       "semana": 15,
-      "titulo": "Matt LaFleur niega crisis en línea defensiva",
+      "titulo": "Packers buscan mayor movilidad terrestre de Jordan Love",
       "claves": [
-        "Matt LaFleur rechaza evaluar mal a su defensiva",
-        "Derrota ante Bills deja dudas en Green Bay",
-        "Packers D/ST promedia 9.3 pts en semana 15"
+        "Jordan Love mantiene números sólidos como pasador",
+        "Staff de Green Bay pide mayor uso de piernas",
+        "Movilidad de Love añade dimensión extra a ofensiva"
       ],
-      "contexto": "Tras la dolorosa derrota dominical frente a los Bills, el entrenador Matt LaFleur salió a desmentir las críticas sobre la supuesta falta de entrega o moral baja en su línea defensiva, un tema que generó ruido durante la semana 15 en busca de ajustar piezas rumbo a los momentos clave.",
-      "fantasy": "Para los Mánagers de fantasy football, la defensiva de los Packers se mantiene como una opción respetable con una proyección de 9.3 pts para la semana 15, ideal para ligas profundas donde busques estabilidad sin arriesgar de más en rondas de eliminación.",
-      "equipo_impacto": "La defensiva busca recuperar la solidez colectiva tras el tropiezo, mientras el equipo intenta mantener el enfoque en sus siguientes rivales dentro del calendario.",
-      "accion": "Mantén activa a la defensiva de los Packers en tus alineaciones si no tienes una opción top disponible.",
+      "contexto": "El cuerpo técnico de los Packers ha señalado que, aunque Jordan Love ha registrado estadísticas de pase muy eficientes, quieren que el quarterback sea más agresivo utilizando sus piernas. La intención es que Love no se limite a ser un pasador de bolsillo, sino que aproveche las oportunidades para correr y estirar las jugadas, complicando el esquema defensivo rival en situaciones críticas de la semana 15.",
+      "fantasy": "Para efectos de fantasy, esto aumenta el piso de puntos de Love. Si bien su brazo es su principal arma, cualquier acarreo adicional suma yardas y posibles TD terrestres, lo que lo consolida como una opción de QB1 sólido. En ligas con formato de 4 o 6 puntos por pase de TD, este incremento en su versatilidad lo hace más resistente ante defensivas cerradas.",
+      "equipo_impacto": "Esta evolución táctica beneficia a los receptores de Green Bay al obligar a los apoyadores a mantenerse disciplinados, abriendo carriles de pase más profundos y despejando el campo para el juego aéreo.",
+      "accion": "Mantén a Jordan Love como titular indiscutible en tu alineación esta semana.",
       "en": {
-        "titulo": "Matt LaFleur denies defensive line crisis",
+        "titulo": "Packers want more rushing production from Jordan Love",
         "claves": [
-          "Matt LaFleur disputes poor defensive line assessment",
-          "Loss to Bills leaves questions in Green Bay",
-          "Packers D/ST projects for 9.3 pts in week 15"
+          "Love maintains strong passing efficiency",
+          "Coaching staff encourages more rushing attempts",
+          "Love's mobility adds a new offensive dimension"
         ],
-        "contexto": "Following Sunday's tough loss against the Bills, head coach Matt LaFleur stepped up to dismiss criticism regarding a lack of effort or low morale on his defensive line, addressing concerns ahead of week 15.",
-        "fantasy": "For fantasy managers, the Packers defense remains a viable option with a 9.3 pt projection for week 15, serving as a solid depth play in playoff matchups.",
-        "equipo_impacto": "The defense aims to bounce back and regain collective consistency while the team refocuses on the remainder of the schedule.",
-        "accion": "Keep the Packers defense active in your lineups if you lack a top tier streaming option."
+        "contexto": "The Packers' coaching staff has indicated that while Jordan Love has posted very efficient passing stats, they want the quarterback to be more aggressive using his legs. The goal is for Love to not limit himself to being a pocket passer, but to take advantage of opportunities to run and extend plays, complicating the opposing defensive scheme in week 15.",
+        "fantasy": "For fantasy purposes, this raises Love's point floor. While his arm is his primary weapon, any additional carries add yardage and potential rushing TDs, solidifying him as a strong QB1 option. In leagues with 4 or 6 points per passing TD, this increase in versatility makes him more resilient against tight defenses.",
+        "equipo_impacto": "This tactical evolution benefits Green Bay's receivers by forcing linebackers to stay disciplined, opening up deeper passing lanes and clearing space for the aerial attack.",
+        "accion": "Keep Jordan Love as an undisputed starter in your lineup this week."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
+      "impacto": "SUBE",
       "equipo": "GB",
       "equipos": [
-        "GB",
-        "BUF"
+        "GB"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "6804"
+      ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/matt-lafleur-disputes-assessment-packers-083235794.html",
-          "t": "Matt LaFleur disputes assessment that Packers&#39; defensive line was &quot;dying morally&quot; vs. Bills"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50803260/green-bay-packers-jordan-love-run-miami-dolphins",
+          "t": "Why Packers want Jordan Love to run -- at least a bit more"
         }
       ],
       "menciona": []
