@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T01:44:42.886Z",
-  "ultimaIA": "2026-12-17T01:24:44.006Z",
+  "actualizado": "2026-12-17T01:49:56.782Z",
+  "ultimaIA": "2026-12-17T01:49:56.782Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261217012400",
-      "fecha": "2026-12-17T01:24:44.006Z",
+      "id": "n20261217014901",
+      "fecha": "2026-12-17T01:49:56.782Z",
       "semana": 15,
-      "titulo": "Bears D/ST gana valor tras frenar a Miami",
+      "titulo": "Quinshon Judkins sigue bajo protocolo de conmociones cerebrales",
       "claves": [
-        "Defensa de Chicago recibe buenas notas tras triunfo en semana 14.",
-        "Victoria ante Dolphins refuerza la estabilidad de la unidad en playoffs.",
-        "Bears D/ST emerge como alternativa para streaming en ligas profundas."
+        "Quinshon Judkins continúa bajo el protocolo de conmociones de NFL.",
+        "Cleveland cataloga al corredor novato como Questionable para semana 15.",
+        "Conviene mantenerlo en la banca hasta tener confirmación médica definitiva."
       ],
-      "contexto": "El análisis de PFN y Yahoo Sports evaluó las calificaciones individuales y colectivas de la defensiva de Chicago tras su triunfo en la semana 14 frente a Miami Dolphins. La unidad mostró solidez en varias áreas clave de impacto dentro del campo, consolidando el buen momento del equipo bajo la evaluación de Jacob Infante. Esta victoria en la semana 14 confirma que la defensiva de Chicago viene ejecutando su plan con resultados positivos.",
-      "fantasy": "Aunque Chicago no figura dentro del top 8 de defensas proyectadas para la semana 15 en ligas estándar, las buenas calificaciones obtenidas ante Miami colocan a Bears D/ST en el radar de ligas profundas de 12 o 14 equipos. Si buscas opciones en waivers para complementar tu alineación en playoffs, esta defensiva ofrece un piso decente siempre que el enfrentamiento lo permita, manteniéndose como una opción viable de rotación.",
-      "equipo_impacto": "El rendimiento defensivo de Chicago le quita presión al mariscal Caleb Williams, proyectado con 18.9 pts para la semana 15. Controlar el ritmo de juego ayuda a sostener posesiones largas y favorece el plan terrestre del equipo en los momentos decisivos del partido.",
-      "accion": "Mantén a Bears D/ST en la mira de waivers solo si necesitas streaming en ligas profundas de 14 equipos.",
+      "contexto": "El corredor novato de Cleveland, Quinshon Judkins, sigue sin recibir el alta médica al mantenerse dentro del protocolo de conmociones cerebrales de la liga. El reporte de lesiones de la semana 15 lo cataloga oficialmente como Questionable. Su progreso diario determinará si los médicos autorizan su participación de cara al próximo compromiso del equipo, manteniendo en vilo su disponibilidad en el terreno de juego.",
+      "fantasy": "Mantener a Quinshon Judkins en la alineación titular implica un riesgo enorme para la semana 15 de los playoffs de fantasy football. Con la etiqueta de Questionable, debes asegurar opciones de respaldo inmediatas en waivers como Sean Tucker o Raheim Sanders en formatos PPR y ligas de 12 equipos. No te arriesgues con un 0 en rondas de eliminación directa de postemporada.",
+      "equipo_impacto": "Si Quinshon Judkins no supera el protocolo médico, el ataque terrestre de Cleveland tendrá que repartir los toques entre sus corredores de profundidad. Esta incertidumbre complica el ritmo del ataque ofensivo de cara a la semana 15 de la campaña.",
+      "accion": "Banca a Quinshon Judkins y asegura un reemplazo confiable en caso de no superar el protocolo.",
+      "en": {
+        "titulo": "Quinshon Judkins remains in concussion protocol for Browns",
+        "claves": [
+          "Quinshon Judkins remains under the NFL concussion protocol.",
+          "Cleveland lists the running back as Questionable for Week 15.",
+          "Keep him benched until medical clearance is officially secured."
+        ],
+        "contexto": "Cleveland rookie running back Quinshon Judkins remains without medical clearance while continuing through the league's mandatory concussion protocol. The team's Week 15 injury report officially lists him as Questionable. His day-to-day progress will ultimately dictate whether medical staff greenlights his availability for the upcoming contest, leaving his game-day status up in the air during weekly preparation.",
+        "fantasy": "Starting Quinshon Judkins carries immense risk for fantasy football managers heading into Week 15 playoff battles. Carrying a Questionable tag through the concussion protocol means you must secure backup alternatives on waivers, such as Sean Tucker or Raheim Sanders, in 12-team PPR formats. You cannot afford to risk an unexpected 0 during single-elimination fantasy matchups.",
+        "equipo_impacto": "If Quinshon Judkins fails to clear the medical protocol, Cleveland's rushing attack will have to distribute touches among depth running backs. This uncertainty threatens offensive rhythm entering a pivotal Week 15 matchup.",
+        "accion": "Bench Quinshon Judkins and secure a reliable replacement if he cannot clear protocol."
+      },
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/reviewing-bears-defensive-pfn-grades-010000367.html",
-          "t": "Reviewing the Bears’ defensive PFN grades from Week 14 vs. Dolphins"
+          "u": "https://sports.yahoo.com/fantasy/articles/nfl-week-15-injury-report-170945051.html",
+          "t": "NFL Week 15 Injury Report: Tucker Kraft tears MCL, Judkins still in protocol, Trevor Lawrence concussed"
         }
       ],
-      "en": {
-        "titulo": "Bears D/ST gains fantasy appeal after Miami win",
-        "claves": [
-          "Chicago defense earns high marks following Week 14 victory.",
-          "Solid performance against Miami elevates streaming potential in fantasy playoffs.",
-          "Bears D/ST offers rotation value in deep 14 team formats."
-        ],
-        "contexto": "A Week 14 review by PFN and Yahoo Sports evaluated the individual and collective grades for Chicago’s defense following their victory against the Miami Dolphins. The unit demonstrated reliable execution across multiple defensive phases according to Jacob Infante's film assessment. Chicago's defensive success against Miami confirms this unit is finding form at the right moment, offering stability to the entire roster heading into the final stretch of the season.",
-        "fantasy": "While Chicago D/ST is not among the top 8 projected defenses for Week 15, their solid metrics against Miami put them on the fantasy radar in deeper 12 or 14 team leagues. If you are desperate for defensive streaming options during the fantasy playoffs, Chicago provides a reasonable floor based on recent form, though they remain matchup-dependent rather than an automatic starting option for your playoff lineups.",
-        "equipo_impacto": "Strong defensive showings ease the burden on quarterback Caleb Williams, who is projected for 18.9 pts in Week 15. Winning time of possession keeps the Bears competitive and gives their ground game more control during crucial second-half situations.",
-        "accion": "Monitor Bears D/ST on waiver wires as a situational streaming option in deep 14 team leagues."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CHI",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "CLE",
       "equipos": [
-        "CHI",
-        "MIA"
+        "CLE"
       ],
       "jugadores": [
-        "CHI"
+        "12512"
       ],
       "menciona": []
     }
