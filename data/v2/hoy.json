@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T00:59:43.287Z",
-  "ultimaIA": "2026-12-17T00:04:42.504Z",
+  "actualizado": "2026-12-17T01:04:42.580Z",
+  "ultimaIA": "2026-12-17T01:04:42.580Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,94 +14,49 @@
   ],
   "noticias": [
     {
-      "id": "n20261217000401",
-      "fecha": "2026-12-17T00:04:42.504Z",
+      "id": "n20261217010400",
+      "fecha": "2026-12-17T01:04:42.580Z",
       "semana": 15,
-      "titulo": "Kedon Slovis se mantiene como QB titular en Arizona",
-      "claves": [
-        "Slovis iniciará su juego 2 seguido como titular en semana 15.",
-        "Carson Beck continuará como mariscal de campo suplente en Cardinals.",
-        "Valor limitado de fantasy a ligas Superflex o de 2 QB."
-      ],
-      "contexto": "Cardinals confirmaron que Kedon Slovis será el mariscal de campo titular en 2 partidos consecutivos durante la semana 15, dejando a Carson Beck como el pasador suplente. La gerencia de Arizona confía en mantener al novato al frente de la ofensiva mientras buscan cerrar el año con mayor ritmo en su ataque.",
-      "fantasy": "Desde el prisma de fantasy, Slovis únicamente posee valor utilizable en formatos Superflex o ligas de 2 QB, donde cualquier pasador titular tiene demanda. En ligas tradicionales de 10 o 12 equipos de 1 QB no debe ser alineado, pero su presencia asegura el volumen aéreo necesario para sostener la producción elite de Trey McBride en semana 15.",
-      "equipo_impacto": "Mantiene la estabilidad en el reparto de balones dentro de Arizona, concentrando la mayoría de los pases hacia Trey McBride y manteniendo a los corredores involucrados mediante pases cortos en el esquema.",
-      "accion": "Considéralo únicamente en ligas Superflex si requieres cubrir a tu mariscal titular.",
-      "en": {
-        "titulo": "Kedon Slovis Named Cardinals Starter for Week 15",
-        "claves": [
-          "Slovis gets 2nd straight start at quarterback in Week 15.",
-          "Carson Beck remains the backup quarterback for Arizona.",
-          "Fantasy value limited strictly to 2-QB or Superflex leagues."
-        ],
-        "contexto": "The Arizona Cardinals confirmed that Kedon Slovis will start his 2nd consecutive game at quarterback in Week 15, keeping rookie Carson Beck on the bench as the backup. Arizona maintains confidence in Slovis to direct the offense as they aim to finish the regular season with offensive momentum.",
-        "fantasy": "In fantasy football, Slovis holds value exclusively in Superflex or 2-QB formats where starting quarterbacks are mandatory roster spots. In standard 10 or 12-team single-QB leagues, he should remain on waivers, though his starting status maintains target volume for elite tight end Trey McBride in Week 15.",
-        "equipo_impacto": "His presence maintains stability in target distribution for Arizona, keeping tight end Trey McBride as the primary focal point while utilizing running backs on checkdown passes throughout the game.",
-        "accion": "Start him only in 2-QB or Superflex leagues if you need a starter."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "ARI",
-      "equipos": [
-        "ARI"
-      ],
-      "jugadores": [
-        "11648",
-        "13272",
-        "8130"
-      ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-          "t": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
+          "t": "\n                        NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs\n                    "
         }
       ],
-      "menciona": []
-    },
-    {
-      "id": "n20261217000402",
-      "fecha": "2026-12-17T00:04:42.504Z",
-      "semana": 15,
-      "titulo": "Giants firman a Ben Sauls como nuevo pateador",
+      "titulo": "Mike Evans en duda para el juego del jueves",
       "claves": [
-        "Sauls toma el puesto de titular tras imprecisiones de Dominic Zvada.",
-        "Debutará con New York en enfrentamiento contra Browns en semana 15.",
-        "Sin valor de alineación en playoffs de fantasy football."
+        "Mike Evans es cuestionable por lesión en el tendón de Aquiles.",
+        "49ers disputan el juego de jueves por la noche en semana 15.",
+        "Su estado físico compromete su alineación en los playoffs de fantasy."
       ],
-      "contexto": "Giants realizaron un cambio en la posición de pateador al nombrar a Ben Sauls como titular para el juego de la semana 15 ante Browns, dejando en el banquillo a Dominic Zvada tras varios fallos del novato. El entrenador John Harbaugh ratificó que Sauls asumirá los despejes y goles de campo este domingo.",
-      "fantasy": "El cambio de pateador en New York no mueve la aguja en el mundo de fantasy. Con una ofensiva atribulada que genera pocas visitas a zona roja y escaso avance, Sauls no es una opción recomendable para rondas de playoffs fantasy. Debes buscar pateadores en equipos de alta producción ofensiva en la semana 15.",
-      "equipo_impacto": "Busca corregir la inconsistencia en equipos especiales de Giants sin generar un impacto sustancial en la dinámica ofensiva ni en las oportunidades de gol de campo del plantel durante la semana 15.",
-      "accion": "Ignora totalmente a Ben Sauls en todos los formatos de fantasy football.",
+      "contexto": "Mike Evans llega catalogado como cuestionable al juego de jueves por la noche debido a molestias en el tendón de Aquiles, reportó CBS Sports. La semana corta complica el panorama de 49ers, que además monitorean a Deebo Samuel Sr. por dolencias en el hombro. Con apenas días de descanso antes del kickoff de semana 15, el receptor veterano enciende alarmas urgentes para los entrenadores y los dueños de fantasy en postemporada.",
+      "fantasy": "Con este estatus oficial de questionable, el riesgo de alinear a Evans es sumamente elevado en ligas estándar y PPR. Si entra limitado, podría dejarte 0 pts dolorosos en playoffs. Esta incertidumbre eleva la cuota aérea esperada para George Kittle, quien proyecta 13.5 pts en el modelo FX para semana 15. Si tienes opciones más confiables para el domingo, Evans perfila como un candidato claro para mandar a la banca.",
+      "equipo_impacto": "La ofensiva aérea de 49ers perdería a su receptor profundo titular si Evans no se viste. Esto obligaría a Brock Purdy a depender fuertemente de George Kittle y pases rápidos para sostener el plan de juego ofensivo.",
+      "accion": "Verifica los inactivos 90 minutos antes del juego del jueves y ten listo un suplente dominical para sustituir a Evans.",
       "en": {
-        "titulo": "Giants Switch to Kicker Ben Sauls for Week 15",
+        "titulo": "Mike Evans Questionable for Thursday Night Game",
         "claves": [
-          "Sauls replaces struggling rookie Dominic Zvada as Giants kicker.",
-          "Will make team debut in Week 15 against the Browns.",
-          "Zero fantasy relevance for the fantasy football playoffs."
+          "Mike Evans is listed as questionable with an Achilles injury.",
+          "49ers face a short turnaround for Thursday night in Week 15.",
+          "Injury risk makes him volatile for fantasy playoff lineups."
         ],
-        "contexto": "The New York Giants made a change at kicker, naming Ben Sauls as their starter for Week 15 against the Cleveland Browns following recent struggles from rookie Dominic Zvada. Head coach John Harbaugh confirmed the roster switch, entrusting Sauls with field goal and kickoff duties for Sunday's matchup.",
-        "fantasy": "This kicking change has zero fantasy relevance for Week 15 playoffs. Given New York's ongoing offensive struggles and limited red zone trips, Sauls should not be rostered in any fantasy format. Look toward kickers on high-scoring offenses for your playoff matchups instead of taking a risk on New York's kicking unit.",
-        "equipo_impacto": "The move aims to fix special teams volatility for New York without altering the overall offensive output or skill position target distribution for the rest of the team in Week 15.",
-        "accion": "Leave Ben Sauls on waivers in all fantasy football leagues."
+        "contexto": "Mike Evans heads into Thursday night officially questionable due to an Achilles injury, according to CBS Sports. The short week creates serious obstacles for the 49ers, who are also managing Deebo Samuel Sr. with a shoulder ailment. With minimal recovery time ahead of Week 15 kickoff, the veteran wide receiver puts fantasy managers on high alert as the postseason begins across leagues.",
+        "fantasy": "Carrying a questionable designation on Thursday night introduces massive downside in standard and PPR formats. Stashing a limited receiver in playoff matchups could easily backfire with 0 pts or minimal production. Meanwhile, George Kittle gets a bump as the focal target, projected for 13.5 pts in FX model rankings for Week 15. If your roster holds viable Sunday starters, benching Evans is the safest strategy.",
+        "equipo_impacto": "The 49ers passing game loses perimeter size if Evans is sidelined. This scenario forces quarterback Brock Purdy to funnel more looks toward tight end George Kittle to maintain offensive rhythm.",
+        "accion": "Check official inactives 90 minutes before Thursday kickoff and prepare a Sunday wideout replacement for Evans."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NYG",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "SF",
       "equipos": [
-        "NYG",
-        "CLE"
+        "SF"
       ],
       "jugadores": [
-        "13066",
-        "13833"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles",
-          "t": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles"
-        }
+        "2216",
+        "5872",
+        "4217",
+        "8183"
       ],
       "menciona": []
     }
