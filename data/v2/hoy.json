@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-16T23:59:43.281Z",
-  "ultimaIA": "2026-12-16T15:24:03.822Z",
+  "actualizado": "2026-12-17T00:04:42.504Z",
+  "ultimaIA": "2026-12-17T00:04:42.504Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,93 @@
   ],
   "noticias": [
     {
-      "id": "n20261216152400",
-      "fecha": "2026-12-16T15:24:03.822Z",
+      "id": "n20261217000401",
+      "fecha": "2026-12-17T00:04:42.504Z",
       "semana": 15,
-      "titulo": "Sean Tucker es prioridad en waivers para playoffs",
+      "titulo": "Kedon Slovis se mantiene como QB titular en Arizona",
       "claves": [
-        "Incertidumbre en backfield de Tampa Bay",
-        "Añadir a Sean Tucker inmediatamente",
-        "Cobertura vital para fantasy playoffs"
+        "Slovis iniciará su juego 2 seguido como titular en semana 15.",
+        "Carson Beck continuará como mariscal de campo suplente en Cardinals.",
+        "Valor limitado de fantasy a ligas Superflex o de 2 QB."
       ],
-      "contexto": "La situación en el backfield de los Buccaneers se ha vuelto incierta, obligando a los managers a buscar profundidad de calidad. Según ESPN, la recomendación inmediata es asegurar a Sean Tucker, quien surge como una pieza necesaria para navegar las complicaciones de la semana 15 y el resto de los playoffs de fantasy.",
-      "fantasy": "Tucker es una adición obligatoria en todas las ligas. Con las dudas que rodean al cuerpo de corredores de Tampa Bay, su valor aumenta como seguro de vida o posible flex. No dejes pasar esta oportunidad si buscas solidez en tu alineación durante la fase definitiva de tu liga.",
-      "equipo_impacto": "Su llegada o mayor participación ayuda a estabilizar la ofensiva terrestre de los Buccaneers ante la falta de claridad en el resto del comité de corredores.",
-      "accion": "Gasta un porcentaje de tu presupuesto de waivers o usa tu prioridad para asegurar a Sean Tucker ahora mismo.",
+      "contexto": "Cardinals confirmaron que Kedon Slovis será el mariscal de campo titular en 2 partidos consecutivos durante la semana 15, dejando a Carson Beck como el pasador suplente. La gerencia de Arizona confía en mantener al novato al frente de la ofensiva mientras buscan cerrar el año con mayor ritmo en su ataque.",
+      "fantasy": "Desde el prisma de fantasy, Slovis únicamente posee valor utilizable en formatos Superflex o ligas de 2 QB, donde cualquier pasador titular tiene demanda. En ligas tradicionales de 10 o 12 equipos de 1 QB no debe ser alineado, pero su presencia asegura el volumen aéreo necesario para sostener la producción elite de Trey McBride en semana 15.",
+      "equipo_impacto": "Mantiene la estabilidad en el reparto de balones dentro de Arizona, concentrando la mayoría de los pases hacia Trey McBride y manteniendo a los corredores involucrados mediante pases cortos en el esquema.",
+      "accion": "Considéralo únicamente en ligas Superflex si requieres cubrir a tu mariscal titular.",
       "en": {
-        "titulo": "Sean Tucker is a priority waiver add",
+        "titulo": "Kedon Slovis Named Cardinals Starter for Week 15",
         "claves": [
-          "Uncertainty in Tampa Bay backfield",
-          "Add Sean Tucker immediately",
-          "Vital coverage for fantasy playoffs"
+          "Slovis gets 2nd straight start at quarterback in Week 15.",
+          "Carson Beck remains the backup quarterback for Arizona.",
+          "Fantasy value limited strictly to 2-QB or Superflex leagues."
         ],
-        "contexto": "The situation in the Buccaneers backfield has become uncertain, forcing managers to seek quality depth. According to ESPN, the immediate recommendation is to secure Sean Tucker, who emerges as a necessary piece to navigate the complications of week 15 and the rest of the fantasy playoffs.",
-        "fantasy": "Tucker is a must-add in all leagues. With the questions surrounding the Tampa Bay running back corps, his value increases as insurance or a potential flex. Don't miss this opportunity if you are looking for stability in your lineup during the final phase of your league.",
-        "equipo_impacto": "His arrival or increased participation helps stabilize the Buccaneers' rushing offense given the lack of clarity in the rest of the committee.",
-        "accion": "Use your waiver priority or budget to secure Sean Tucker immediately."
+        "contexto": "The Arizona Cardinals confirmed that Kedon Slovis will start his 2nd consecutive game at quarterback in Week 15, keeping rookie Carson Beck on the bench as the backup. Arizona maintains confidence in Slovis to direct the offense as they aim to finish the regular season with offensive momentum.",
+        "fantasy": "In fantasy football, Slovis holds value exclusively in Superflex or 2-QB formats where starting quarterbacks are mandatory roster spots. In standard 10 or 12-team single-QB leagues, he should remain on waivers, though his starting status maintains target volume for elite tight end Trey McBride in Week 15.",
+        "equipo_impacto": "His presence maintains stability in target distribution for Arizona, keeping tight end Trey McBride as the primary focal point while utilizing running backs on checkdown passes throughout the game.",
+        "accion": "Start him only in 2-QB or Superflex leagues if you need a starter."
       },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "TB",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "ARI",
       "equipos": [
-        "TB"
+        "ARI"
       ],
       "jugadores": [
-        "9506"
+        "11648",
+        "13272",
+        "8130"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-          "t": "Fantasy football buzz: Pick up Buccaneers RB Sean Tucker for matchups ahead"
+          "u": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+          "t": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261217000402",
+      "fecha": "2026-12-17T00:04:42.504Z",
+      "semana": 15,
+      "titulo": "Giants firman a Ben Sauls como nuevo pateador",
+      "claves": [
+        "Sauls toma el puesto de titular tras imprecisiones de Dominic Zvada.",
+        "Debutará con New York en enfrentamiento contra Browns en semana 15.",
+        "Sin valor de alineación en playoffs de fantasy football."
+      ],
+      "contexto": "Giants realizaron un cambio en la posición de pateador al nombrar a Ben Sauls como titular para el juego de la semana 15 ante Browns, dejando en el banquillo a Dominic Zvada tras varios fallos del novato. El entrenador John Harbaugh ratificó que Sauls asumirá los despejes y goles de campo este domingo.",
+      "fantasy": "El cambio de pateador en New York no mueve la aguja en el mundo de fantasy. Con una ofensiva atribulada que genera pocas visitas a zona roja y escaso avance, Sauls no es una opción recomendable para rondas de playoffs fantasy. Debes buscar pateadores en equipos de alta producción ofensiva en la semana 15.",
+      "equipo_impacto": "Busca corregir la inconsistencia en equipos especiales de Giants sin generar un impacto sustancial en la dinámica ofensiva ni en las oportunidades de gol de campo del plantel durante la semana 15.",
+      "accion": "Ignora totalmente a Ben Sauls en todos los formatos de fantasy football.",
+      "en": {
+        "titulo": "Giants Switch to Kicker Ben Sauls for Week 15",
+        "claves": [
+          "Sauls replaces struggling rookie Dominic Zvada as Giants kicker.",
+          "Will make team debut in Week 15 against the Browns.",
+          "Zero fantasy relevance for the fantasy football playoffs."
+        ],
+        "contexto": "The New York Giants made a change at kicker, naming Ben Sauls as their starter for Week 15 against the Cleveland Browns following recent struggles from rookie Dominic Zvada. Head coach John Harbaugh confirmed the roster switch, entrusting Sauls with field goal and kickoff duties for Sunday's matchup.",
+        "fantasy": "This kicking change has zero fantasy relevance for Week 15 playoffs. Given New York's ongoing offensive struggles and limited red zone trips, Sauls should not be rostered in any fantasy format. Look toward kickers on high-scoring offenses for your playoff matchups instead of taking a risk on New York's kicking unit.",
+        "equipo_impacto": "The move aims to fix special teams volatility for New York without altering the overall offensive output or skill position target distribution for the rest of the team in Week 15.",
+        "accion": "Leave Ben Sauls on waivers in all fantasy football leagues."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "NYG",
+      "equipos": [
+        "NYG",
+        "CLE"
+      ],
+      "jugadores": [
+        "13066",
+        "13833"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles",
+          "t": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles"
         }
       ],
       "menciona": []
@@ -275,11 +323,11 @@
     "12472"
   ],
   "duelo": {
-    "a": "Jaxon Smith-Njigba",
-    "b": "Ja'Marr Chase",
-    "veredicto": "Arranca a Jaxon Smith-Njigba. Con una proyección de 23.9 pts frente a los 19.2 pts de Chase, JSN atraviesa un momento histórico y es la opción de mayor techo para esta semana 15."
+    "a": "Kenneth Walker III",
+    "b": "Christian McCaffrey",
+    "veredicto": "Arranca a Kenneth Walker III en semana 15. Lidera las proyecciones de RB con 23 pts PPR gracias a su volumen masivo por tierra y aire, superando los 21.3 pts de McCaffrey en un duelo clave de playoffs."
   },
-  "dueloFecha": "2026-12-16T00:03:12.336Z",
+  "dueloFecha": "2026-12-17T00:04:42.504Z",
   "fuentes": [
     "Sleeper",
     "ESPN",

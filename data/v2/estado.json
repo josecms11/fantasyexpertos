@@ -1,12 +1,24 @@
 {
-  "fecha": "2026-12-16T23:59:44.103Z",
+  "fecha": "2026-12-17T00:07:45.612Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.4s] YouTube: 15 nuevos, 48 en total",
-    "[1.3s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[0.1s] YouTube: 15 nuevos, 48 en total",
+    "[1.1s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
     "[3.0s] ESPN: lesiones 799 · noticias 50",
     "[3.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.5s] Fuentes nuevas: 35 · horario pico · toca IA: false",
-    "[4.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 747 · semana de juego 15 · IA usada hoy 36/40"
+    "[3.5s] Fuentes nuevas: 35 · horario pico · toca IA: true",
+    "[3.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[26.1s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[28.4s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[103.4s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
+    "[170.2s] IA OK con gemini-3.5-flash",
+    "[170.2s] Descartada: Parker Washington regresa con Jaguars para la semana 15 → duplicada",
+    "[170.2s] Noticias nuevas verificadas: 2",
+    "[171.0s] Modelo sin cuota hoy gemini-3.5-flash 429",
+    "[178.3s] IA OK con gemini-3.5-flash-lite",
+    "[178.3s] Blog: ¿Arrancar a Jaxon Smith-Njigba en la semana 15? / Should you start Jaxon Smith-Njigba in Week 15?",
+    "[186.2s] IA OK con gemini-3.5-flash-lite",
+    "[186.2s] Blog: Lesión de Tony Pollard: ¿juega en la semana 15? / Tony Pollard injury update: Week 15 status",
+    "[186.2s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 749 · semana de juego 15 · IA usada hoy 3/40"
   ]
 }
