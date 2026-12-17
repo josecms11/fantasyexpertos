@@ -1,18 +1,17 @@
 {
-  "fecha": "2026-12-17T06:06:22.118Z",
+  "fecha": "2026-12-17T06:10:02.978Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.4s] YouTube: 0 nuevos, 48 en total",
-    "[1.3s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.7s] ESPN: lesiones 799 · noticias 50",
-    "[2.7s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.1s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[3.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[6.9s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[81.9s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[84.0s] IA OK con gemini-3.5-flash-lite",
-    "[84.0s] Descartada (sin fuente citada): Kyle Juszczyk destruye su casco ante los Rams",
-    "[84.0s] Noticias nuevas verificadas: 0",
-    "[85.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 756 · semana de juego 15 · IA usada hoy 16/40"
+    "[0.3s] YouTube: 0 nuevos, 48 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.9s] ESPN: lesiones 799 · noticias 50",
+    "[3.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.4s] Fuentes nuevas: 1 · horario normal · toca IA: true",
+    "[3.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[5.2s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[5.3s] Modelo sin cuota hoy gemini-3.7-flash 429",
+    "[5.8s] IA OK con gemini-3.5-flash-lite",
+    "[5.8s] Noticias nuevas verificadas: 0",
+    "[6.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 756 · semana de juego 15 · IA usada hoy 17/40"
   ]
 }
