@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T01:19:42.927Z",
-  "ultimaIA": "2026-12-17T01:04:42.580Z",
+  "actualizado": "2026-12-17T01:24:44.006Z",
+  "ultimaIA": "2026-12-17T01:24:44.006Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,49 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261217010400",
-      "fecha": "2026-12-17T01:04:42.580Z",
+      "id": "n20261217012400",
+      "fecha": "2026-12-17T01:24:44.006Z",
       "semana": 15,
+      "titulo": "Bears D/ST gana valor tras frenar a Miami",
+      "claves": [
+        "Defensa de Chicago recibe buenas notas tras triunfo en semana 14.",
+        "Victoria ante Dolphins refuerza la estabilidad de la unidad en playoffs.",
+        "Bears D/ST emerge como alternativa para streaming en ligas profundas."
+      ],
+      "contexto": "El análisis de PFN y Yahoo Sports evaluó las calificaciones individuales y colectivas de la defensiva de Chicago tras su triunfo en la semana 14 frente a Miami Dolphins. La unidad mostró solidez en varias áreas clave de impacto dentro del campo, consolidando el buen momento del equipo bajo la evaluación de Jacob Infante. Esta victoria en la semana 14 confirma que la defensiva de Chicago viene ejecutando su plan con resultados positivos.",
+      "fantasy": "Aunque Chicago no figura dentro del top 8 de defensas proyectadas para la semana 15 en ligas estándar, las buenas calificaciones obtenidas ante Miami colocan a Bears D/ST en el radar de ligas profundas de 12 o 14 equipos. Si buscas opciones en waivers para complementar tu alineación en playoffs, esta defensiva ofrece un piso decente siempre que el enfrentamiento lo permita, manteniéndose como una opción viable de rotación.",
+      "equipo_impacto": "El rendimiento defensivo de Chicago le quita presión al mariscal Caleb Williams, proyectado con 18.9 pts para la semana 15. Controlar el ritmo de juego ayuda a sostener posesiones largas y favorece el plan terrestre del equipo en los momentos decisivos del partido.",
+      "accion": "Mantén a Bears D/ST en la mira de waivers solo si necesitas streaming en ligas profundas de 14 equipos.",
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
-          "t": "\n                        NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs\n                    "
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/reviewing-bears-defensive-pfn-grades-010000367.html",
+          "t": "Reviewing the Bears’ defensive PFN grades from Week 14 vs. Dolphins"
         }
       ],
-      "titulo": "Mike Evans en duda para el juego del jueves",
-      "claves": [
-        "Mike Evans es cuestionable por lesión en el tendón de Aquiles.",
-        "49ers disputan el juego de jueves por la noche en semana 15.",
-        "Su estado físico compromete su alineación en los playoffs de fantasy."
-      ],
-      "contexto": "Mike Evans llega catalogado como cuestionable al juego de jueves por la noche debido a molestias en el tendón de Aquiles, reportó CBS Sports. La semana corta complica el panorama de 49ers, que además monitorean a Deebo Samuel Sr. por dolencias en el hombro. Con apenas días de descanso antes del kickoff de semana 15, el receptor veterano enciende alarmas urgentes para los entrenadores y los dueños de fantasy en postemporada.",
-      "fantasy": "Con este estatus oficial de questionable, el riesgo de alinear a Evans es sumamente elevado en ligas estándar y PPR. Si entra limitado, podría dejarte 0 pts dolorosos en playoffs. Esta incertidumbre eleva la cuota aérea esperada para George Kittle, quien proyecta 13.5 pts en el modelo FX para semana 15. Si tienes opciones más confiables para el domingo, Evans perfila como un candidato claro para mandar a la banca.",
-      "equipo_impacto": "La ofensiva aérea de 49ers perdería a su receptor profundo titular si Evans no se viste. Esto obligaría a Brock Purdy a depender fuertemente de George Kittle y pases rápidos para sostener el plan de juego ofensivo.",
-      "accion": "Verifica los inactivos 90 minutos antes del juego del jueves y ten listo un suplente dominical para sustituir a Evans.",
       "en": {
-        "titulo": "Mike Evans Questionable for Thursday Night Game",
+        "titulo": "Bears D/ST gains fantasy appeal after Miami win",
         "claves": [
-          "Mike Evans is listed as questionable with an Achilles injury.",
-          "49ers face a short turnaround for Thursday night in Week 15.",
-          "Injury risk makes him volatile for fantasy playoff lineups."
+          "Chicago defense earns high marks following Week 14 victory.",
+          "Solid performance against Miami elevates streaming potential in fantasy playoffs.",
+          "Bears D/ST offers rotation value in deep 14 team formats."
         ],
-        "contexto": "Mike Evans heads into Thursday night officially questionable due to an Achilles injury, according to CBS Sports. The short week creates serious obstacles for the 49ers, who are also managing Deebo Samuel Sr. with a shoulder ailment. With minimal recovery time ahead of Week 15 kickoff, the veteran wide receiver puts fantasy managers on high alert as the postseason begins across leagues.",
-        "fantasy": "Carrying a questionable designation on Thursday night introduces massive downside in standard and PPR formats. Stashing a limited receiver in playoff matchups could easily backfire with 0 pts or minimal production. Meanwhile, George Kittle gets a bump as the focal target, projected for 13.5 pts in FX model rankings for Week 15. If your roster holds viable Sunday starters, benching Evans is the safest strategy.",
-        "equipo_impacto": "The 49ers passing game loses perimeter size if Evans is sidelined. This scenario forces quarterback Brock Purdy to funnel more looks toward tight end George Kittle to maintain offensive rhythm.",
-        "accion": "Check official inactives 90 minutes before Thursday kickoff and prepare a Sunday wideout replacement for Evans."
+        "contexto": "A Week 14 review by PFN and Yahoo Sports evaluated the individual and collective grades for Chicago’s defense following their victory against the Miami Dolphins. The unit demonstrated reliable execution across multiple defensive phases according to Jacob Infante's film assessment. Chicago's defensive success against Miami confirms this unit is finding form at the right moment, offering stability to the entire roster heading into the final stretch of the season.",
+        "fantasy": "While Chicago D/ST is not among the top 8 projected defenses for Week 15, their solid metrics against Miami put them on the fantasy radar in deeper 12 or 14 team leagues. If you are desperate for defensive streaming options during the fantasy playoffs, Chicago provides a reasonable floor based on recent form, though they remain matchup-dependent rather than an automatic starting option for your playoff lineups.",
+        "equipo_impacto": "Strong defensive showings ease the burden on quarterback Caleb Williams, who is projected for 18.9 pts in Week 15. Winning time of possession keeps the Bears competitive and gives their ground game more control during crucial second-half situations.",
+        "accion": "Monitor Bears D/ST on waiver wires as a situational streaming option in deep 14 team leagues."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "SF",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "CHI",
       "equipos": [
-        "SF"
+        "CHI",
+        "MIA"
       ],
       "jugadores": [
-        "2216",
-        "5872",
-        "4217",
-        "8183"
+        "CHI"
       ],
       "menciona": []
     }
