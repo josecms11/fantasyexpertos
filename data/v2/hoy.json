@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T13:55:16.684Z",
-  "ultimaIA": "2026-12-17T12:55:17.599Z",
+  "actualizado": "2026-12-17T14:00:16.799Z",
+  "ultimaIA": "2026-12-17T14:00:16.799Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,48 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261217125500",
-      "fecha": "2026-12-17T12:55:17.599Z",
+      "id": "n20261217140001",
+      "fecha": "2026-12-17T14:00:16.799Z",
       "semana": 15,
-      "titulo": "Dolphins evalúan rumor de Lamar Jackson en Miami",
+      "titulo": "Tony Pollard enfrenta duda por tobillo",
       "claves": [
-        "Miami analiza la llegada de Lamar Jackson",
-        "Dolphins preparan duelo frente a Green Bay",
-        "Actualización médica incluye múltiples lesiones en plantel"
+        "RB de Titans aparece como Questionable",
+        "Lesión de tobillo limita su disponibilidad",
+        "Proyección actual de 18.5 pts"
       ],
-      "contexto": "El entorno de los Miami Dolphins genera especulaciones sobre la posible llegada de Lamar Jackson. Mientras tanto, el equipo se concentra en ajustar su estrategia de cara al enfrentamiento contra Green Bay, lidiando además con reportes médicos recientes que afectan la disponibilidad de varios elementos en el roster rumbo a la semana 15 de la temporada.",
-      "fantasy": "Este tipo de rumores no altera las alineaciones actuales para la semana 15, pero mantiene en alerta a los managers sobre posibles movimientos futuros en la NFL que sacudirían el valor de las ofensivas. Por ahora, monitorea la situación sin arriesgar piezas clave en tus ligas de fantasía.",
-      "equipo_impacto": "Un cambio de esta magnitud modificaría drásticamente el valor de todos los receptores y corredores en Miami, alterando el ecosistema ofensivo del equipo de cara al cierre de temporada.",
-      "accion": "Mantén la calma y no realices movimientos precipitados en tu roster basados en especulaciones de mercado.",
+      "contexto": "El reporte de estatus oficial coloca a Tony Pollard en la lista de jugadores Questionable para la semana 15 debido a una molestia en el tobillo. A pesar de ser un pilar en el ataque terrestre de los Titans, su falta de prácticas completas esta semana genera dudas serias sobre su capacidad para asumir la carga de trabajo habitual en un enfrentamiento crucial.",
+      "fantasy": "Con una proyección de 18.5 pts, Pollard es una pieza clave en tu alineación. Sin embargo, al ser un juego con estatus de duda, su volumen de acarreos podría verse drásticamente reducido o incluso nulo. Si no hay noticias positivas antes de su partido, considera alternativas más seguras para evitar un cero en tu posición de RB.",
+      "equipo_impacto": "La limitación de Pollard obligaría a los Titans a rotar su backfield, lo que disminuye la consistencia del ataque terrestre y aumenta la presión sobre el juego aéreo para mover las cadenas.",
+      "accion": "Monitorea los reportes previos al juego y ten listo un reemplazo en tu banca.",
       "en": {
-        "titulo": "Dolphins evaluate Lamar Jackson trade rumors",
+        "titulo": "Tony Pollard questionable with ankle injury",
         "claves": [
-          "Miami analyzes potential Lamar Jackson arrival",
-          "Dolphins prepare for matchup against Green Bay",
-          "Injury updates impact roster depth"
+          "Titans RB listed as Questionable",
+          "Ankle injury limits his availability",
+          "Current projection of 18.5 pts"
         ],
-        "contexto": "The Miami Dolphins environment generates speculation regarding a potential arrival of Lamar Jackson. Meanwhile, the team focuses on adjusting their strategy for the upcoming matchup against Green Bay, while also dealing with recent medical reports affecting roster availability heading into week 15 of the season.",
-        "fantasy": "Rumors of this scale do not alter current week 15 starting lineups, but keep managers on alert for future market shifts that could shake up offensive values. Monitor the situation without risking key pieces in fantasy leagues.",
-        "equipo_impacto": "A move of this magnitude would drastically alter the fantasy value of all pass-catchers and runners in Miami, transforming the team's offensive ecosystem down the stretch.",
-        "accion": "Stay calm and avoid making impulsive roster moves based on market speculations.",
-        "en_us": true
+        "contexto": "The official status report lists Tony Pollard as Questionable for Week 15 due to an ankle issue. Despite being a cornerstone of the Titans' ground attack, his lack of full practice this week raises serious doubts about his ability to handle his usual workload in a crucial matchup.",
+        "fantasy": "With an 18.5 pts projection, Pollard is a key lineup piece. However, with his questionable status, his carry volume could be drastically reduced or non-existent. If there is no positive news before kickoff, consider safer alternatives to avoid a zero at the RB spot.",
+        "equipo_impacto": "Pollard's limitation would force the Titans to rotate their backfield, decreasing ground attack consistency and increasing pressure on the passing game to move the chains.",
+        "accion": "Monitor pre-game reports and have a backup ready on your bench."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "MIA",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "TEN",
       "equipos": [
-        "MIA",
-        "GB",
-        "BAL"
+        "TEN"
       ],
       "jugadores": [
-        "4881"
+        "5967"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/miami-dolphins-news-roundup-packers-123838628.html",
-          "t": "Miami Dolphins news roundup: Packers preview, injury updates, Lamar Jackson rumors"
+          "m": "ESPN",
+          "u": "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
+          "t": "Fantasy playbook: Week 15's lineup locks and projected scores for each game"
         }
       ],
       "menciona": []
@@ -248,7 +245,7 @@
     "1373",
     "10218",
     "GB",
-    "12533"
+    "11435"
   ],
   "soltados": [
     "11729",
