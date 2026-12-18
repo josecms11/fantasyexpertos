@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T20:52:51.425Z",
+  "actualizado": "2026-12-18T20:57:50.766Z",
   "ultimaIA": "2026-12-18T14:57:29.997Z",
   "semana": 15,
   "semanaStats": 15,
@@ -89,10 +89,6 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9221",
-      "estatus": "Duda"
-    },
-    {
       "id": "12512",
       "estatus": "Fuera"
     },
@@ -125,12 +121,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "12517",
-      "estatus": "Fuera"
-    },
-    {
       "id": "11604",
       "estatus": "Duda"
+    },
+    {
+      "id": "12517",
+      "estatus": "Fuera"
     },
     {
       "id": "9753",
@@ -159,10 +155,6 @@
     {
       "id": "4881",
       "estatus": "Fuera"
-    },
-    {
-      "id": "12490",
-      "estatus": "Duda"
     },
     {
       "id": "7567",
@@ -219,6 +211,14 @@
     {
       "id": "7083",
       "estatus": "Fuera"
+    },
+    {
+      "id": "13287",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "9486",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
@@ -243,10 +243,10 @@
     "NYJ",
     "4144",
     "12469",
-    "13414",
     "13424",
+    "13414",
     "5995",
-    "13276"
+    "8134"
   ],
   "soltados": [
     "11729",
