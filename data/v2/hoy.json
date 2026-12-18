@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T10:07:09.111Z",
-  "ultimaIA": "2026-12-18T08:32:07.775Z",
+  "actualizado": "2026-12-18T10:12:09.030Z",
+  "ultimaIA": "2026-12-18T10:12:09.030Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261218083200",
-      "fecha": "2026-12-18T08:32:07.775Z",
+      "id": "n20261218101200",
+      "fecha": "2026-12-18T10:12:09.030Z",
       "semana": 15,
-      "titulo": "Línea de Lions mermada impulsa a Vikings D/ST",
+      "titulo": "Kyle Shanahan exhibe caos de Chargers en SoFi",
       "claves": [
-        "Detroit llega con la línea ofensiva severamente mermada",
-        "Duelo de récord 10-3 por la división en domingo",
-        "Revancha del cerrado 19-15 de noviembre apunta a pocos puntos"
+        "Kyle Shanahan afirmó que nunca escuchó tanto ruido para un visitante.",
+        "Chargers usaron cuenta silenciosa toda la noche en su propio estadio.",
+        "La invasión de aficionados de 49ers complicó la ofensiva angelina."
       ],
-      "contexto": "Minnesota recibe a Detroit en Sunday Night Football con ambos equipos presumiendo marca de 10-3. Este compromiso representa la revancha del cerrado duelo del 1 de noviembre que concluyó 19-15. La gran alerta para la semana 15 radica en el estado físico de los Lions, quienes llegan bastante mermados, particularmente en su línea ofensiva, lo que podría condicionar por completo el desarrollo del partido estelar en territorio de Minnesota.",
-      "fantasy": "Una línea ofensiva mermada de Detroit eleva considerablemente el techo de la defensiva de Minnesota en ligas estándar y formatos PPR. En un duelo que históricamente ya demostró ser de pocas anotaciones tras el 19-15 de noviembre, las capturas y entregas de balón podrían multiplicarse. Coloca a Vikings D/ST como una opción viable de arranque en playoffs, mientras que modera proyecciones para el ataque terrestre y aéreo visitante.",
-      "equipo_impacto": "El desgaste en la protección de Detroit amenaza con ralentizar el ritmo anotador del conjunto visitante. Minnesota buscará aprovechar la localía y la debilidad en las trincheras rivales para controlar los tiempos, forzar errores y pelear la cima divisional si Chicago cae ante Buffalo el sábado.",
-      "accion": "Alinea a Vikings D/ST si buscas una defensiva con alto potencial de capturas para la semana 15.",
-      "en": {
-        "titulo": "Banged Up Lions Line Boosts Vikings D/ST",
-        "claves": [
-          "Detroit arrives with a heavily banged up offensive line",
-          "Crucial 10-3 division clash on Sunday Night Football",
-          "Rematch of November 1 low-scoring 19-15 game"
-        ],
-        "contexto": "Minnesota hosts Detroit on Sunday Night Football with both squads boasting 10-3 records. This matchup marks a high-stakes rematch of their November 1 clash that finished 19-15. The critical factor heading into week 15 is Detroit's health, as the Lions arrive banged up, particularly along their offensive line, setting up tough pass protection challenges on the road in Minnesota.",
-        "fantasy": "Detroit's banged up offensive line significantly elevates the fantasy ceiling for Minnesota's defense in all formats. Following their low-scoring 19-15 battle on November 1, pressure and turnover opportunities should increase on Sunday night. Vikings D/ST becomes a viable streaming or starting option for fantasy playoffs, while fantasy managers should slightly temper expectations for Detroit's offensive efficiency in a hostile road environment.",
-        "equipo_impacto": "Protection issues threaten to slow down Detroit's offensive rhythm on the road. Minnesota will aim to exploit the visitor's compromised trenches to control the game pace, generate defensive stops, and potentially claim first place if Chicago loses to Buffalo on Saturday night.",
-        "accion": "Start Vikings D/ST if you need a high-upside defensive streamer for week 15 fantasy playoffs."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "MIN",
-      "equipos": [
-        "MIN",
-        "DET"
-      ],
-      "jugadores": [],
+      "contexto": "Kyle Shanahan aseguró en conferencia que jamás había presenciado un estadio tan ruidoso a favor del conjunto visitante como ocurrió con la afición de 49ers en SoFi Stadium. La masiva presencia de seguidores de San Francisco obligó a Chargers a utilizar cuentas silenciosas durante toda la noche en su propia casa, un factor inusual que desarmó por completo cualquier ventaja de localía para el conjunto angelino en esta recta decisiva de semana 15.",
+      "fantasy": "Tener que recurrir a conteos silenciosos en casa destruye el ritmo de cualquier ofensiva. Este ambiente hostil reduce drásticamente el valor de todas las opciones ofensivas de Chargers en ligas redraft y formatos PPR estándar. Cuando no existe ventaja de campo, bajan las probabilidades de sostener series largas y anotar en zona roja. Evita asumir que jugar como local ofrece piso seguro para los atacantes angelinos en estos playoffs de semana 15.",
+      "equipo_impacto": "Para Chargers, perder el control del ambiente en su propio inmueble provoca castigos de procedimiento y desajustes de protección. En contraste, San Francisco confirma su capacidad de dominar logística y anímicamente duelos clave fuera de casa, respaldando la ejecución del plan diseñado por el cuerpo técnico.",
+      "accion": "Reevalúa a tus titulares de Chargers y no confíes a ciegas en su supuesta localía en playoffs.",
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/vikes-views-ya-got-detroit-081900115.html",
-          "t": "Vikes Views: Who Ya Got? Detroit Lions at Minnesota Vikings on Sunday Night Football"
+          "u": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-ive-never-heard-100242582.html",
+          "t": "Kyle Shanahan: I&#39;ve never heard a stadium as loud for the road team as 49ers fans made SoFi"
         }
       ],
+      "en": {
+        "titulo": "Kyle Shanahan Details Chargers Silent Count at SoFi",
+        "claves": [
+          "Shanahan praised unprecedented road crowd noise from 49ers fans.",
+          "Chargers operated on silent snap counts all night at home.",
+          "Lack of home-field advantage directly derailed Los Angeles offensive timing."
+        ],
+        "contexto": "Kyle Shanahan stated that he had never experienced a road stadium as overwhelmingly loud as 49ers fans made SoFi Stadium. The massive wave of visiting San Francisco supporters forced the Chargers to use silent counts on offense throughout the entire matchup on their own home field. This unusual situation completely erased any home-field advantage for Los Angeles, creating chaotic operational conditions during a pivotal week 15 contest.",
+        "fantasy": "Using silent snap counts at home severely lowers the floor of Chargers offensive assets across standard PPR and redraft leagues. Communication breakdowns lead to drive-killing mistakes, fewer red zone trips, and diminished scoring efficiency. Fantasy managers should downgrade expectations for Los Angeles players when opposing fanbases neutralize their venue. Never assume home matchups automatically yield favorable fantasy scripts for this offense during critical week 15 playoff rounds.",
+        "equipo_impacto": "For the Chargers, hostile home environments cause protection breakdowns and pre-snap penalties that stall drives. Conversely, San Francisco demonstrated elite road composure and traveling support, reinforcing total trust in the offensive structure and system built by Kyle Shanahan.",
+        "accion": "Downgrade your Chargers starters and do not blindly trust home-field splits in fantasy playoffs."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "BAJA",
+      "equipo": "SF",
+      "equipos": [
+        "SF",
+        "LAC"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
