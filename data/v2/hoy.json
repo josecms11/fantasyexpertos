@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T14:52:28.988Z",
-  "ultimaIA": "2026-12-18T14:32:29.767Z",
+  "actualizado": "2026-12-18T14:57:29.997Z",
+  "ultimaIA": "2026-12-18T14:57:29.997Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,52 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261218143201",
-      "fecha": "2026-12-18T14:32:29.767Z",
+      "id": "n20261218145701",
+      "fecha": "2026-12-18T14:57:29.997Z",
       "semana": 15,
-      "titulo": "Shedeur Sanders enfrenta prueba complicada en semana 15",
+      "titulo": "Kyle Shanahan defiende a Eddy Pineiro tras bloqueo",
       "claves": [
-        "CBS Sports anticipa juego difícil ante la defensiva de Giants.",
-        "Reportes de Yahoo Sports analizan su futuro como pasador en 2027.",
-        "Harold Fannin Jr. proyecta 11.9 pts como opción en semana 15."
+        "Kyle Shanahan aclaró que el gol de campo bloqueado no fue fallo de Pineiro",
+        "La patada bloqueada ocurrió por un fuera de juego defensivo de Chargers",
+        "Pineiro mantiene el respaldo del entrenador para la semana 15"
       ],
-      "contexto": "Shedeur Sanders se encuentra bajo el reflector tras las predicciones de la semana 15 de CBS Sports, donde se advierte un duro choque de realidad ante los Giants. Además, reportes de Yahoo Sports proyectan un panorama a futuro donde Cleveland fortalecería la plantilla a su alrededor, analizando su perfil como mariscal titular de la franquicia rumbo a 2027.",
-      "fantasy": "Para la semana 15, la proyección sobre Shedeur Sanders sugiere prudencia en ligas redraft de 1 QB. El duelo ante New York amenaza su piso de puntos en instancias finales de fantasy. Aunque conserva valor sustancial en formatos Dynasty y Superflex, alinear al pasador novato en esta jornada representa un riesgo innecesario para tu alineación titular.",
-      "equipo_impacto": "Una jornada floja de Shedeur Sanders limitaría las oportunidades de pase para las alas cerradas, incluyendo a Harold Fannin Jr., cuestionable por ingle pero proyectado con 11.9 pts en semana 15. Cleveland busca mayor equilibrio ofensivo.",
-      "accion": "Manten a Shedeur Sanders en la banca en formatos tradicionales de 1 QB.",
+      "contexto": "El entrenador de 49ers, Kyle Shanahan, salió en defensa del pateador Eddy Pineiro tras el gol de campo bloqueado en el juego del jueves ante Chargers. Shanahan explicó que la jugada no fue una falla técnica de Pineiro, sino consecuencia directa de un fuera de juego no marcado por la defensiva rival. A pesar de sus altibajos esta temporada, el respaldo de la gerencia hacia Pineiro permanece intacto.",
+      "fantasy": "La aclaración de Kyle Shanahan brinda estabilidad al trabajo de Eddy Pineiro de cara a la semana 15. Si bien Pineiro figura entre los pateadores más irregulares del año en fantasy football, la confianza de su entrenador le garantiza oportunidades de anotar en una ofensiva de 49ers que promedia alto volumen de puntos. Considera a Pineiro como una opción K1 de nivel medio en ligas profundas.",
+      "equipo_impacto": "La defensiva de 49ers sostiene el ritmo del equipo mientras la unidad de equipos especiales busca corregir bloqueos en la línea de golpeo. Mantener a Pineiro evita distracciones en la rotación de pateadores para la recta final.",
+      "accion": "Mantén a Eddy Pineiro como pateador titular en ligas de 12 o más equipos en la semana 15.",
       "en": {
-        "titulo": "Shedeur Sanders Faces Tough Reality Check in Week 15",
+        "titulo": "Kyle Shanahan Defends Eddy Pineiro After Blocked Kick",
         "claves": [
-          "CBS Sports predicts a difficult matchup against the Giants defense.",
-          "Yahoo Sports reports analyze Cleveland building around him for 2027.",
-          "TE Harold Fannin Jr. is projected for 11.9 fantasy pts."
+          "Kyle Shanahan clarified the blocked field goal was not Pineiro's fault",
+          "Offside by Chargers defense led directly to the blocked kick",
+          "Pineiro retains head coach backing heading into week 15"
         ],
-        "contexto": "Shedeur Sanders is in the spotlight following Week 15 predictions from CBS Sports, which anticipate a tough reality check against New York. Meanwhile, reports from Yahoo Sports examine future draft scenarios where Cleveland builds its roster around him, evaluating his long-term viability as the team's franchise quarterback heading toward 2027.",
-        "fantasy": "For Week 15, projections for Shedeur Sanders recommend caution in standard 1 QB redraft leagues. Facing the Giants defense lowers his projected fantasy floor during the playoffs. While he holds solid long-term value in Dynasty and Superflex formats, starting the rookie quarterback this week presents unnecessary risk for fantasy rosters.",
-        "equipo_impacto": "A quiet performance from Shedeur Sanders would cap the ceiling for targets like Harold Fannin Jr., listed as questionable with a groin issue but projected for 11.9 pts in Week 15. Cleveland needs cleaner passing execution.",
-        "accion": "Keep Shedeur Sanders on your bench in standard 1 QB formats."
+        "contexto": "49ers head coach Kyle Shanahan defended kicker Eddy Pineiro following a blocked field goal during Thursday night's victory over the Chargers. Shanahan explained that the outcome was not an execution error by Pineiro, but rather the result of an offside penalty by the Chargers defense. Despite inconsistent performance throughout the season, Pineiro retains full coaching support heading into week 15.",
+        "fantasy": "Shanahan's public backing provides short-term job security for Eddy Pineiro in week 15. While Pineiro has been one of the less reliable kicking options in fantasy football this season, playing for a high-scoring 49ers offense ensures steady field goal and extra point opportunities. View him as a streamer or low-end K1 option in deep fantasy leagues.",
+        "equipo_impacto": "The 49ers special teams unit aims to fix protection issues at the line of scrimmage while keeping Pineiro confident. Avoiding a kicker change provides stability as San Francisco pushes through the fantasy playoffs.",
+        "accion": "Stream Eddy Pineiro as a baseline K1 option in 12-team leagues for week 15."
       },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "CLE",
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "SF",
       "equipos": [
-        "CLE",
-        "NYG"
+        "SF",
+        "LAC"
       ],
       "jugadores": [
-        "12524",
-        "12506"
+        "5189"
       ],
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/",
-          "t": "\n                        NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders\n              "
-        },
-        {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/browns-2027-mock-draft-shedeur-142455430.html",
-          "t": "Browns 2027 Mock Draft: What if Shedeur Sanders is the guy?"
+          "u": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-blocked-field-goal-144252851.html",
+          "t": "Kyle Shanahan: Blocked field goal wasn&#39;t a miss by Eddy Pineiro, Chargers were offside"
         }
       ],
       "menciona": []
