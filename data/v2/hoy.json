@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T00:55:56.362Z",
-  "ultimaIA": "2026-12-18T00:30:56.176Z",
+  "actualizado": "2026-12-18T01:00:55.439Z",
+  "ultimaIA": "2026-12-18T01:00:55.439Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261218003000",
-      "fecha": "2026-12-18T00:30:56.176Z",
+      "id": "n20261218010000",
+      "fecha": "2026-12-18T01:00:55.439Z",
       "semana": 15,
-      "titulo": "Sonny Styles busca frenar ataque terrestre de Atlanta",
+      "titulo": "Steelers firman a Pierre Strong para semana 15",
       "claves": [
-        "Washington confía en el novato Sonny Styles en semana 15",
-        "Fue seleccionado en el pick 7 del draft de NFL",
-        "El objetivo principal es frenar la carrera de Falcons"
+        "Pittsburgh Steelers firma al corredor Pierre Strong como agente libre",
+        "El excorredor de Cleveland Browns refuerza la profundidad del backfield",
+        "Sin valor en ligas tradicionales de fantasy para playoffs"
       ],
-      "contexto": "Los Washington Commanders tienen altas expectativas puestas en su apoyador novato Sonny Styles, seleccionado en el pick 7 del draft de la NFL. Para el duelo de la semana 15, el equipo confía en que Styles sea la pieza clave para frenar el ataque terrestre de los Falcons, un enfrentamiento importante que pondrá a prueba la solidez defensiva del conjunto capitalino.",
-      "fantasy": "El impacto en fantasy football se refleja en la defensiva Commanders D/ST, proyectada con 8.2 pts en semana 15. Si Styles logra contener la carrera de Atlanta, aumenta el valor de Washington como opción en WAIVER o streaming. Asimismo, esta situación complica el panorama para los corredores de los Falcons, limitando su techo de producción en sus alineaciones titulares.",
-      "equipo_impacto": "La presencia de Sonny Styles fortalece el centro de la defensiva de Washington. Su capacidad para cerrar huecos ayuda a la línea a frenar acarreos cortos y forzar situaciones de pase en terceras oportunidades.",
-      "accion": "Considera a Commanders D/ST como opción de streaming en ligas profundas para la semana 15.",
-      "en": {
-        "titulo": "Sonny Styles aims to stop Falcons running game",
-        "claves": [
-          "Washington relies on rookie linebacker Sonny Styles in Week 15",
-          "Selected with pick 7 in the NFL draft",
-          "Primary goal is shutting down Atlanta ground attack"
-        ],
-        "contexto": "The Washington Commanders hold high expectations for rookie linebacker Sonny Styles, chosen with pick 7 in the NFL draft. Heading into Week 15, Washington relies on Styles to spearhead their defensive effort in stopping the Atlanta Falcons running game, serving as a key test for the defense.",
-        "fantasy": "From a fantasy football perspective, this matchup impacts Commanders D/ST, currently projected at 8.2 pts in Week 15. If Styles and Washington successfully contain the rushing attack, Commanders D/ST gains value as a WAIVER or streaming option. Conversely, it lowers the fantasy ceiling for Atlanta running backs.",
-        "equipo_impacto": "Sonny Styles anchors the middle of Washington defense. His ability to plug rush lanes simplifies duties for the front unit, creating long third-down situations for opposing offenses.",
-        "accion": "Stream Commanders D/ST in deeper fantasy leagues for Week 15 if you need defensive upside."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "WAS",
-      "equipos": [
-        "WAS",
-        "ATL"
-      ],
-      "jugadores": [],
+      "contexto": "Yahoo Sports reportó que Pittsburgh Steelers firmó al corredor Pierre Strong de cara al cierre de la temporada. Strong, exjugador de Cleveland Browns, llega para reforzar la profundidad del backfield acerero ante la recta final del calendario en la AFC North. El movimiento aporta velocidad y profundidad inmediata ante cualquier contingencia en la rotación terrestre titular durante la semana 15.",
+      "fantasy": "En términos de fantasy football, la llegada de Pierre Strong no tiene un impacto inmediato en tus alineaciones de playoffs. En ligas estándar, PPR y formatos de 10 o 12 equipos, debe permanecer completamente fuera del radar y en waivers. Únicamente en ligas de dinastía muy profundas podría considerarse una póliza remota, pues difícilmente tendrá toques ofensivos en semana 15.",
+      "equipo_impacto": "Pittsburgh suma piernas frescas y conocimiento de un rival divisional directo como Cleveland en una carrera divisional apretada. El esquema ofensivo de Steelers mantendrá su estructura habitual sin cambios en el reparto de volumen terrestre primario, dejando a Strong como seguro de emergencia en equipos especiales.",
+      "accion": "Déjalo libre en la agencia libre de tu liga en esta semana 15.",
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/preview?gameId=401873127",
-          "t": "Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/steelers-sign-former-browns-running-005013884.html",
+          "t": "Steelers sign former Browns running back as AFC North competition ramps up"
         }
+      ],
+      "en": {
+        "titulo": "Steelers sign Pierre Strong for week 15",
+        "claves": [
+          "Pittsburgh Steelers sign running back Pierre Strong as free agent",
+          "Former Cleveland Browns rusher adds depth to the backfield",
+          "Zero fantasy value in traditional redraft playoff leagues"
+        ],
+        "contexto": "Yahoo Sports reported that the Pittsburgh Steelers signed running back Pierre Strong down the stretch of the season. Strong, formerly of the Cleveland Browns, arrives to bolster backfield depth as AFC North rivalries heat up late in the year. The transaction gives Pittsburgh speed and insurance across their depth chart ahead of the crucial week 15 clash without changing their current offensive hierarchy.",
+        "fantasy": "From a fantasy perspective, Pierre Strong signing carries no direct value for your playoff starting lineups. Across standard, PPR, and shallow 10 or 12 team formats, he belongs on waivers and outside of fantasy consideration. Only managers in extraordinarily deep dynasty leagues should monitor his status, as he will not command meaningful touches barring drastic emergency scenarios in Pittsburgh during week 15.",
+        "equipo_impacto": "Pittsburgh gains depth and inside familiarity regarding an AFC North rival during the playoff push. The offensive game plan will remain untouched, relegating Strong primarily to insurance roles and special teams support if active.",
+        "accion": "Leave Pierre Strong on waivers across all standard fantasy formats."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "NEUTRO",
+      "equipo": "PIT",
+      "equipos": [
+        "PIT",
+        "CLE"
+      ],
+      "jugadores": [
+        "8116"
       ],
       "menciona": []
     }
@@ -239,9 +241,9 @@
     "4144",
     "13276",
     "1373",
+    "NYJ",
     "8134",
     "8205",
-    "NYJ",
     "5995",
     "12533",
     "13414"
