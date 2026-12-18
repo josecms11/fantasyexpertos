@@ -1,12 +1,16 @@
 {
-  "fecha": "2026-12-18T06:11:36.868Z",
+  "fecha": "2026-12-18T06:17:23.089Z",
   "log": [
     "[0.0s] Inicio",
     "[0.5s] YouTube: 0 nuevos, 48 en total",
-    "[1.1s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[3.1s] ESPN: lesiones 799 · noticias 50",
-    "[3.2s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.5s] Fuentes nuevas: 5 · horario normal · toca IA: false",
-    "[4.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 765 · semana de juego 15 · IA usada hoy 12/40"
+    "[1.2s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[3.5s] ESPN: lesiones 799 · noticias 50",
+    "[3.5s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.8s] Fuentes nuevas: 5 · horario normal · toca IA: true",
+    "[3.9s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[49.7s] IA OK con gemini-3.8-flash",
+    "[49.7s] Descartada: Mike Evans enciende alarmas tras lesión de Aquiles → duplicada",
+    "[49.7s] Noticias nuevas verificadas: 0",
+    "[50.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 765 · semana de juego 15 · IA usada hoy 13/40"
   ]
 }
