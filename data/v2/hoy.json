@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T11:42:08.375Z",
-  "ultimaIA": "2026-12-18T10:12:09.030Z",
+  "actualizado": "2026-12-18T11:47:08.965Z",
+  "ultimaIA": "2026-12-18T11:47:08.965Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,97 @@
   ],
   "noticias": [
     {
-      "id": "n20261218101200",
-      "fecha": "2026-12-18T10:12:09.030Z",
+      "id": "n20261218114700",
+      "fecha": "2026-12-18T11:47:08.965Z",
       "semana": 15,
-      "titulo": "Kyle Shanahan exhibe caos de Chargers en SoFi",
+      "titulo": "J.K. Dobbins lidera el ataque terrestre de Jaguars",
       "claves": [
-        "Kyle Shanahan afirmó que nunca escuchó tanto ruido para un visitante.",
-        "Chargers usaron cuenta silenciosa toda la noche en su propio estadio.",
-        "La invasión de aficionados de 49ers complicó la ofensiva angelina."
+        "Jaguars mostraron gran nivel terrestre tras vencer a Steelers",
+        "Afrontan duelo clave ante Texans en la semana 15",
+        "Bhayshul Tuten llega en duda por lesión de tobillo"
       ],
-      "contexto": "Kyle Shanahan aseguró en conferencia que jamás había presenciado un estadio tan ruidoso a favor del conjunto visitante como ocurrió con la afición de 49ers en SoFi Stadium. La masiva presencia de seguidores de San Francisco obligó a Chargers a utilizar cuentas silenciosas durante toda la noche en su propia casa, un factor inusual que desarmó por completo cualquier ventaja de localía para el conjunto angelino en esta recta decisiva de semana 15.",
-      "fantasy": "Tener que recurrir a conteos silenciosos en casa destruye el ritmo de cualquier ofensiva. Este ambiente hostil reduce drásticamente el valor de todas las opciones ofensivas de Chargers en ligas redraft y formatos PPR estándar. Cuando no existe ventaja de campo, bajan las probabilidades de sostener series largas y anotar en zona roja. Evita asumir que jugar como local ofrece piso seguro para los atacantes angelinos en estos playoffs de semana 15.",
-      "equipo_impacto": "Para Chargers, perder el control del ambiente en su propio inmueble provoca castigos de procedimiento y desajustes de protección. En contraste, San Francisco confirma su capacidad de dominar logística y anímicamente duelos clave fuera de casa, respaldando la ejecución del plan diseñado por el cuerpo técnico.",
-      "accion": "Reevalúa a tus titulares de Chargers y no confíes a ciegas en su supuesta localía en playoffs.",
+      "contexto": "Los Jaguars demostraron el impacto de su ataque terrestre en el duelo ante los Steelers. El ataque terrestre busca mantener ese mismo ritmo positivo frente a los Texans en la semana 15 y durante el cierre de temporada. Con Bhayshul Tuten en la lista de estatus como duda por lesión de tobillo, la carga de trabajo en el backfield tomará un rol protagonista para mantener el control ofensivo.",
+      "fantasy": "J.K. Dobbins gana un valor importante como RB2 o Flex en ligas PPR y formato estándar para la semana 15. Si Tuten no logra estar al 100% por su problema físico, Dobbins absorberá un volumen sustancial de acarreos frente a la defensiva de Houston. Su piso de puntos sube considerablemente en rondas de playoffs, convirtiéndolo en una opción sólida para arrancar en tu alineación titular.",
+      "equipo_impacto": "El juego por tierra de Jacksonville quita presión a la ofensiva aérea. La presencia de Dobbins permite mantener series ofensivas largas, favoreciendo la posesión de balón y el ritmo de juego colectivo del equipo.",
+      "accion": "Alinea a J.K. Dobbins como RB2 o Flex seguro en la semana 15.",
+      "en": {
+        "titulo": "J.K. Dobbins Leads Strong Jaguars Rushing Attack",
+        "claves": [
+          "Jaguars ground game impressed against the Steelers",
+          "Matchup against Texans awaits in Week 15",
+          "Bhayshul Tuten is questionable with an ankle injury"
+        ],
+        "contexto": "The Jaguars showcased an effective rushing attack during their recent matchup against the Steelers. Jacksonville hopes to maintain this ground momentum against the Texans in Week 15 and throughout the stretch run. With Bhayshul Tuten listed as questionable due to an ankle injury, the workload in the backfield will play a central role in maintaining overall offensive success.",
+        "fantasy": "J.K. Dobbins gains notable value as an RB2 or Flex option in PPR and standard formats for Week 15. If Tuten is limited by his ankle issue, Dobbins should absorb a substantial volume of carries against Houston. His fantasy floor increases significantly for fantasy playoff matchups, making him a dependable starting candidate.",
+        "equipo_impacto": "Jacksonville's ground success reduces pressure on the passing game. Dobbins' presence helps sustain long drives, improving time of possession and overall team rhythm.",
+        "accion": "Start J.K. Dobbins as a solid RB2 or Flex in Week 15."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "JAX",
+      "equipos": [
+        "JAX",
+        "HOU",
+        "PIT"
+      ],
+      "jugadores": [
+        "6806",
+        "12490"
+      ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-ive-never-heard-100242582.html",
-          "t": "Kyle Shanahan: I&#39;ve never heard a stadium as loud for the road team as 49ers fans made SoFi"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins",
+          "t": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins"
         }
       ],
-      "en": {
-        "titulo": "Kyle Shanahan Details Chargers Silent Count at SoFi",
-        "claves": [
-          "Shanahan praised unprecedented road crowd noise from 49ers fans.",
-          "Chargers operated on silent snap counts all night at home.",
-          "Lack of home-field advantage directly derailed Los Angeles offensive timing."
-        ],
-        "contexto": "Kyle Shanahan stated that he had never experienced a road stadium as overwhelmingly loud as 49ers fans made SoFi Stadium. The massive wave of visiting San Francisco supporters forced the Chargers to use silent counts on offense throughout the entire matchup on their own home field. This unusual situation completely erased any home-field advantage for Los Angeles, creating chaotic operational conditions during a pivotal week 15 contest.",
-        "fantasy": "Using silent snap counts at home severely lowers the floor of Chargers offensive assets across standard PPR and redraft leagues. Communication breakdowns lead to drive-killing mistakes, fewer red zone trips, and diminished scoring efficiency. Fantasy managers should downgrade expectations for Los Angeles players when opposing fanbases neutralize their venue. Never assume home matchups automatically yield favorable fantasy scripts for this offense during critical week 15 playoff rounds.",
-        "equipo_impacto": "For the Chargers, hostile home environments cause protection breakdowns and pre-snap penalties that stall drives. Conversely, San Francisco demonstrated elite road composure and traveling support, reinforcing total trust in the offensive structure and system built by Kyle Shanahan.",
-        "accion": "Downgrade your Chargers starters and do not blindly trust home-field splits in fantasy playoffs."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "SF",
-      "equipos": [
-        "SF",
-        "LAC"
+      "menciona": []
+    },
+    {
+      "id": "n20261218114701",
+      "fecha": "2026-12-18T11:47:08.965Z",
+      "semana": 15,
+      "titulo": "Amon-Ra St. Brown consolida su dominio físico ofensivo",
+      "claves": [
+        "Destaca entre los receptores más físicos de la NFL",
+        "Proyección de 17.9 pts PPR para la semana 15",
+        "Volumen de pases constante asegurado en playoffs fantasy"
       ],
-      "jugadores": [],
+      "contexto": "Amon-Ra St. Brown reafirma su estatus de receptor elite en la NFL gracias a un estilo de juego caracterizado por la fisicalidad y el bloqueo agresivo. Al lado de figuras como Cooper Kupp, St. Brown destaca por su habilidad para ganar yardas difíciles tras el contacto. Su entrega en cada jugada lo mantiene como la piedra angular del esquema aéreo de Detroit.",
+      "fantasy": "El modelo de proyecciones le otorga 17.9 pts en formato PPR para la semana 15, colocándolo firme como un WR1 titular en cualquier liga de fantasy football. Su capacidad para asegurar dianas de alto porcentaje le garantiza un piso elevado y un techo amplio. En plenos playoffs de fantasy, es una pieza intocable que debes alinear en todas tus ligas sin dudarlo.",
+      "equipo_impacto": "Su agresividad física contagia a toda la unidad ofensiva de Detroit. Al arrastrar marcas y hacer bloqueos clave, abre espacios importantes para sus compañeros y otorga tranquilidad a su mariscal de campo.",
+      "accion": "Alinea a Amon-Ra St. Brown como tu WR1 titular en semana 15.",
+      "en": {
+        "titulo": "Amon-Ra St. Brown Dominates with Elite Physical Play",
+        "claves": [
+          "Ranked among the most physical receivers in the NFL",
+          "Projected for 17.9 PPR points in Week 15",
+          "Consistently high target volume guaranteed for fantasy playoffs"
+        ],
+        "contexto": "Amon-Ra St. Brown reinforces his status as an elite NFL receiver through a play style defined by physical toughness and aggressive blocking. Alongside players like Cooper Kupp, St. Brown stands out for gaining tough yards after contact. His intensity on every snap keeps him as the cornerstone of Detroit's passing attack.",
+        "fantasy": "Fantasy Expertos projections assign him 17.9 PPR points for Week 15, solidifying him as an undisputed WR1 in all fantasy football leagues. His ability to secure high-percentage targets provides a strong floor and high ceiling. Heading into fantasy playoffs, he remains a set-it-and-forget-it starter across all formats.",
+        "equipo_impacto": "His physical play sets a tough tone for Detroit's offense. By drawing coverage and making key downfield blocks, he creates space for teammates and eases pressure on his quarterback.",
+        "accion": "Start Amon-Ra St. Brown as your locked-in WR1 in Week 15."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "DET",
+      "equipos": [
+        "DET",
+        "LAR",
+        "SEA"
+      ],
+      "jugadores": [
+        "7547",
+        "4039"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
+          "t": "Pancakes, a broken helmet and the art of being a physical WR"
+        }
+      ],
       "menciona": []
     }
   ],
