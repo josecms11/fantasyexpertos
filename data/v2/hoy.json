@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T16:42:30.304Z",
+  "actualizado": "2026-12-18T16:47:31.382Z",
   "ultimaIA": "2026-12-18T14:57:29.997Z",
   "semana": 15,
   "semanaStats": 15,
@@ -61,6 +61,10 @@
   ],
   "lesionados": [
     {
+      "id": "11584",
+      "estatus": "Fuera"
+    },
+    {
       "id": "7523",
       "estatus": "Fuera"
     },
@@ -107,10 +111,6 @@
     {
       "id": "9484",
       "estatus": "Fuera"
-    },
-    {
-      "id": "11584",
-      "estatus": "Duda"
     },
     {
       "id": "2133",
