@@ -1,12 +1,20 @@
 {
-  "fecha": "2026-12-18T02:25:58.757Z",
+  "fecha": "2026-12-18T02:35:44.569Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 15 nuevos, 48 en total",
     "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[3.6s] ESPN: lesiones 799 · noticias 50",
-    "[3.6s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[4.2s] Fuentes nuevas: 0 · horario pico · toca IA: false",
-    "[4.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 764 · semana de juego 15 · IA usada hoy 7/40"
+    "[2.9s] ESPN: lesiones 799 · noticias 50",
+    "[2.9s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.7s] Fuentes nuevas: 0 · horario pico · toca IA: false",
+    "[4.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[7.5s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[82.5s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
+    "[147.1s] IA OK con gemini-3.6-flash",
+    "[147.1s] Blog: ¿Zach Charbonnet juega en la semana 15? Lesión y fantasy / Zach Charbonnet injury update: Week 15 status & fantasy impact",
+    "[222.1s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
+    "[290.8s] IA OK con gemini-3.5-flash",
+    "[290.8s] Blog: ¿Vender o aguantar a Darren Waller? Valor de trade semana 15 / Should you sell or hold Darren Waller? Week 15 trade value",
+    "[290.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 764 · semana de juego 15 · IA usada hoy 9/40"
   ]
 }
