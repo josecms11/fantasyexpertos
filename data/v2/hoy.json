@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T13:57:29.495Z",
-  "ultimaIA": "2026-12-18T13:22:09.707Z",
+  "actualizado": "2026-12-18T14:02:30.073Z",
+  "ultimaIA": "2026-12-18T14:02:30.073Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,48 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261218132200",
-      "fecha": "2026-12-18T13:22:09.707Z",
+      "id": "n20261218140200",
+      "fecha": "2026-12-18T14:02:30.073Z",
       "semana": 15,
-      "titulo": "Joe Burrow apunta a explotar en semana 15",
+      "titulo": "Dak Prescott surge como recomendación para semana 15",
       "claves": [
-        "CBS Sports proyecta sólida actuación y triunfos consecutivos de Bengals.",
-        "Burrow llega como cuestionable por costillas pero proyecta 23 pts.",
-        "Ja'Marr Chase y Tee Higgins garantizan volumen aéreo de élite."
+        "Adam Rank recomienda alinear a Dak Prescott en semana 15.",
+        "Prescott ofrece piso sólido en formatos 1 QB y Superflex.",
+        "Harvey destaca entre las impresiones positivas de la jornada."
       ],
-      "contexto": "CBS Sports destacó a Joe Burrow como una de sus apuestas principales para la semana 15, pronosticando que el mariscal tendrá una actuación dominante para sellar victorias consecutivas con Cincinnati. A pesar de aparecer en el reporte de lesionados como cuestionable por una molestia en las costillas, la expectativa en los análisis de expertos apunta a que liderará una ofensiva agresiva y productiva sin restricciones significativas en el terreno de juego.",
-      "fantasy": "Burrow sube a la categoría de QB1 imprescindible con una proyección estelar de 23 pts en la semana 15. En ligas de 10 y 12 equipos, así como en formatos Superflex, debes alinearlo con total confianza si supera las pruebas físicas previas al juego. Su producción elevará inmediatamente los techos de Ja'Marr Chase, proyectado con 19.2 pts, y Tee Higgins, estimado en 16.8 pts en formatos PPR.",
-      "equipo_impacto": "El ritmo aéreo de Cincinnati depende enteramente de la precisión de Burrow en la bolsa de protección. Con Samaje Perine lidiando con molestias de cadera, los Bengals deberán apoyarse más en el brazo de Burrow, beneficiando directamente las rutas intermedias y profundas de sus receptores estelares.",
-      "accion": "Alinea a Joe Burrow como tu QB1 sin dudarlo esta semana 15.",
-      "fuentes": [
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/",
-          "t": "\n                        NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins\n       "
-        }
-      ],
+      "contexto": "Adam Rank de ESPN destaca las decisiones clave para la semana 15, recomendando confiar en Prescott y Bryant para las alineaciones titulares, además de resaltar el desempeño que ha mostrado Harvey. En plena fase de playoffs de fantasy football, los analistas sugieren aprovechar la consistencia de Prescott para asegurar un lugar en las siguientes rondas de eliminación directa de la temporada.",
+      "fantasy": "Dak Prescott se consolida como una opción recomendable para arrancar en la semana 15 dentro de ligas formato PPR, 1 QB y Superflex. El pasador de Dallas ofrece un piso elevado de puntos que beneficia a los equipos necesitados de victorias en postemporada. Su proyección para este juego lo sitúa entre los pasadores con mayor potencial de producir puntos decisivos.",
+      "equipo_impacto": "El nivel constante mostrado por Dak Prescott eleva las proyecciones de la ofensiva de Dallas en la semana 15. Su rendimiento estabiliza el volumen aéreo para sus armas principales en el terreno de juego.",
+      "accion": "Alinea a Dak Prescott como tu QB titular en la semana 15.",
       "en": {
-        "titulo": "Joe Burrow poised to go off Week 15",
+        "titulo": "Dak Prescott Highlighted as Week 15 Start Option",
         "claves": [
-          "CBS Sports predicts a dominant outing and consecutive Bengals wins.",
-          "Burrow is questionable with ribs but projected for 23 pts.",
-          "Ja'Marr Chase and Tee Higgins offer elite receiving upside."
+          "Adam Rank recommends starting Dak Prescott in Week 15.",
+          "Prescott offers high floor in 1 QB and Superflex formats.",
+          "Harvey impresses as key player heading into playoff matchups."
         ],
-        "contexto": "CBS Sports highlighted Joe Burrow as one of its top best bets for Week 15, forecasting a huge performance to secure back-to-back victories for Cincinnati. Despite carrying a questionable tag due to a ribs injury on the official report, expert analysis points toward him directing an aggressive, high-scoring offensive attack without notable limitations on game day.",
-        "fantasy": "Burrow rises as a must-start QB1 with a 23 pts projection for Week 15 matchups. In 10-team and 12-team leagues, as well as Superflex formats, lock him into lineups once active. His high passing ceiling also directly boosts wide receivers Ja'Marr Chase, projected at 19.2 pts, and Tee Higgins, who enters with a 16.8 pts projection in full PPR scoring.",
-        "equipo_impacto": "Cincinnati's offensive rhythm relies entirely on Burrow's accuracy from the pocket. With Samaje Perine nursing a hip issue, the Bengals should lean heavily on Burrow's arm, heavily targeting their elite perimeter playmakers all game.",
-        "accion": "Start Joe Burrow as an elite QB1 this Week 15."
+        "contexto": "Adam Rank from ESPN highlights crucial Week 15 lineup decisions, recommending fantasy managers rely on Prescott and Bryant while noting Harvey's recent impressive performance. As fantasy playoffs heat up, these expert insights help managers navigate tough roster choices and maximize point production during single-elimination playoff matchups across all fantasy leagues.",
+        "fantasy": "Dak Prescott projects as a reliable start option for Week 15 across standard 1 QB and Superflex PPR leagues. Fantasy managers looking for quarterback stability during playoff elimination games should feel confident slotting him into lineups. His consistent passing volume provides a safe floor to advance toward championship matchups this week.",
+        "equipo_impacto": "Dak Prescott's solid performance stabilizes the Dallas offensive rhythm for Week 15, directly benefitting his primary receiving targets and maintaining high overall scoring potential for the entire Cowboys unit.",
+        "accion": "Start Dak Prescott as your main QB in Week 15."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "CIN",
+      "equipo": "DAL",
       "equipos": [
-        "CIN"
+        "DAL"
       ],
       "jugadores": [
-        "6770",
-        "7564",
-        "6801"
+        "3294"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+          "t": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses"
+        }
       ],
       "menciona": []
     }
