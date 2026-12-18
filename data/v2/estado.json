@@ -1,17 +1,19 @@
 {
-  "fecha": "2026-12-18T14:29:39.835Z",
+  "fecha": "2026-12-18T14:34:52.795Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.0s] ESPN: lesiones 799 · noticias 50",
-    "[2.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.4s] Fuentes nuevas: 3 · horario pico · toca IA: true",
-    "[2.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[77.5s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
-    "[131.8s] IA OK con gemini-3.7-flash",
-    "[131.8s] Descartada: Josh Allen desata su magia terrestre en semana 15 → duplicada",
-    "[131.8s] Noticias nuevas verificadas: 0",
-    "[132.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 771 · semana de juego 15 · IA usada hoy 27/40"
+    "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.6s] Fuentes nuevas: 2 · horario pico · toca IA: true",
+    "[2.6s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[8.4s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[11.5s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[86.5s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
+    "[144.8s] IA OK con gemini-3.5-flash",
+    "[144.8s] Descartada: Patrick Mahomes busca evitar registro negativo en semana 15 → duplicada",
+    "[144.8s] Noticias nuevas verificadas: 1",
+    "[145.4s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 772 · semana de juego 15 · IA usada hoy 28/40"
   ]
 }

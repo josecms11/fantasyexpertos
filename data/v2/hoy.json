@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T14:27:29.840Z",
-  "ultimaIA": "2026-12-18T14:02:30.073Z",
+  "actualizado": "2026-12-18T14:32:29.767Z",
+  "ultimaIA": "2026-12-18T14:32:29.767Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,52 @@
   ],
   "noticias": [
     {
-      "id": "n20261218140200",
-      "fecha": "2026-12-18T14:02:30.073Z",
+      "id": "n20261218143201",
+      "fecha": "2026-12-18T14:32:29.767Z",
       "semana": 15,
-      "titulo": "Dak Prescott surge como recomendación para semana 15",
+      "titulo": "Shedeur Sanders enfrenta prueba complicada en semana 15",
       "claves": [
-        "Adam Rank recomienda alinear a Dak Prescott en semana 15.",
-        "Prescott ofrece piso sólido en formatos 1 QB y Superflex.",
-        "Harvey destaca entre las impresiones positivas de la jornada."
+        "CBS Sports anticipa juego difícil ante la defensiva de Giants.",
+        "Reportes de Yahoo Sports analizan su futuro como pasador en 2027.",
+        "Harold Fannin Jr. proyecta 11.9 pts como opción en semana 15."
       ],
-      "contexto": "Adam Rank de ESPN destaca las decisiones clave para la semana 15, recomendando confiar en Prescott y Bryant para las alineaciones titulares, además de resaltar el desempeño que ha mostrado Harvey. En plena fase de playoffs de fantasy football, los analistas sugieren aprovechar la consistencia de Prescott para asegurar un lugar en las siguientes rondas de eliminación directa de la temporada.",
-      "fantasy": "Dak Prescott se consolida como una opción recomendable para arrancar en la semana 15 dentro de ligas formato PPR, 1 QB y Superflex. El pasador de Dallas ofrece un piso elevado de puntos que beneficia a los equipos necesitados de victorias en postemporada. Su proyección para este juego lo sitúa entre los pasadores con mayor potencial de producir puntos decisivos.",
-      "equipo_impacto": "El nivel constante mostrado por Dak Prescott eleva las proyecciones de la ofensiva de Dallas en la semana 15. Su rendimiento estabiliza el volumen aéreo para sus armas principales en el terreno de juego.",
-      "accion": "Alinea a Dak Prescott como tu QB titular en la semana 15.",
+      "contexto": "Shedeur Sanders se encuentra bajo el reflector tras las predicciones de la semana 15 de CBS Sports, donde se advierte un duro choque de realidad ante los Giants. Además, reportes de Yahoo Sports proyectan un panorama a futuro donde Cleveland fortalecería la plantilla a su alrededor, analizando su perfil como mariscal titular de la franquicia rumbo a 2027.",
+      "fantasy": "Para la semana 15, la proyección sobre Shedeur Sanders sugiere prudencia en ligas redraft de 1 QB. El duelo ante New York amenaza su piso de puntos en instancias finales de fantasy. Aunque conserva valor sustancial en formatos Dynasty y Superflex, alinear al pasador novato en esta jornada representa un riesgo innecesario para tu alineación titular.",
+      "equipo_impacto": "Una jornada floja de Shedeur Sanders limitaría las oportunidades de pase para las alas cerradas, incluyendo a Harold Fannin Jr., cuestionable por ingle pero proyectado con 11.9 pts en semana 15. Cleveland busca mayor equilibrio ofensivo.",
+      "accion": "Manten a Shedeur Sanders en la banca en formatos tradicionales de 1 QB.",
       "en": {
-        "titulo": "Dak Prescott Highlighted as Week 15 Start Option",
+        "titulo": "Shedeur Sanders Faces Tough Reality Check in Week 15",
         "claves": [
-          "Adam Rank recommends starting Dak Prescott in Week 15.",
-          "Prescott offers high floor in 1 QB and Superflex formats.",
-          "Harvey impresses as key player heading into playoff matchups."
+          "CBS Sports predicts a difficult matchup against the Giants defense.",
+          "Yahoo Sports reports analyze Cleveland building around him for 2027.",
+          "TE Harold Fannin Jr. is projected for 11.9 fantasy pts."
         ],
-        "contexto": "Adam Rank from ESPN highlights crucial Week 15 lineup decisions, recommending fantasy managers rely on Prescott and Bryant while noting Harvey's recent impressive performance. As fantasy playoffs heat up, these expert insights help managers navigate tough roster choices and maximize point production during single-elimination playoff matchups across all fantasy leagues.",
-        "fantasy": "Dak Prescott projects as a reliable start option for Week 15 across standard 1 QB and Superflex PPR leagues. Fantasy managers looking for quarterback stability during playoff elimination games should feel confident slotting him into lineups. His consistent passing volume provides a safe floor to advance toward championship matchups this week.",
-        "equipo_impacto": "Dak Prescott's solid performance stabilizes the Dallas offensive rhythm for Week 15, directly benefitting his primary receiving targets and maintaining high overall scoring potential for the entire Cowboys unit.",
-        "accion": "Start Dak Prescott as your main QB in Week 15."
+        "contexto": "Shedeur Sanders is in the spotlight following Week 15 predictions from CBS Sports, which anticipate a tough reality check against New York. Meanwhile, reports from Yahoo Sports examine future draft scenarios where Cleveland builds its roster around him, evaluating his long-term viability as the team's franchise quarterback heading toward 2027.",
+        "fantasy": "For Week 15, projections for Shedeur Sanders recommend caution in standard 1 QB redraft leagues. Facing the Giants defense lowers his projected fantasy floor during the playoffs. While he holds solid long-term value in Dynasty and Superflex formats, starting the rookie quarterback this week presents unnecessary risk for fantasy rosters.",
+        "equipo_impacto": "A quiet performance from Shedeur Sanders would cap the ceiling for targets like Harold Fannin Jr., listed as questionable with a groin issue but projected for 11.9 pts in Week 15. Cleveland needs cleaner passing execution.",
+        "accion": "Keep Shedeur Sanders on your bench in standard 1 QB formats."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "DAL",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "CLE",
       "equipos": [
-        "DAL"
+        "CLE",
+        "NYG"
       ],
       "jugadores": [
-        "3294"
+        "12524",
+        "12506"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
-          "t": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/",
+          "t": "\n                        NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders\n              "
+        },
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/browns-2027-mock-draft-shedeur-142455430.html",
+          "t": "Browns 2027 Mock Draft: What if Shedeur Sanders is the guy?"
         }
       ],
       "menciona": []
@@ -239,8 +246,8 @@
     "421",
     "1373",
     "NYJ",
-    "4144",
     "13414",
+    "4144",
     "8134",
     "13276",
     "12533",
