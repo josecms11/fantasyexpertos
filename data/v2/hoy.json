@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-17T23:55:56.539Z",
-  "ultimaIA": "2026-12-17T14:20:16.518Z",
+  "actualizado": "2026-12-18T00:00:55.822Z",
+  "ultimaIA": "2026-12-18T00:00:55.822Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261217142000",
-      "fecha": "2026-12-17T14:20:16.518Z",
+      "id": "n20261218000000",
+      "fecha": "2026-12-18T00:00:55.822Z",
       "semana": 15,
-      "titulo": "Chase Brown apunta a juego de 100 yardas",
+      "titulo": "Zach Charbonnet apunta a jugar ante Eagles",
       "claves": [
-        "Chase Brown lidera el ataque terrestre de Cincinnati",
-        "Enfrentamiento favorable contra la defensiva de Carolina",
-        "Posibilidad real de superar 100 yardas por primera vez"
+        "Charbonnet enfrenta a Eagles en semana 15",
+        "Problema en la rodilla no se considera grave",
+        "Seattle espera contar con su corredor titular"
       ],
-      "contexto": "Los Bengals buscan capitalizar el enfrentamiento contra los Panthers en la semana 15. El reporte indica que Chase Brown es la pieza central del ataque terrestre de Cincinnati, y todo está alineado para que tenga una carga de trabajo pesada, buscando explotar las debilidades defensivas de Carolina para lograr su primer partido de 100 yardas terrestres en la temporada.",
-      "fantasy": "Chase Brown sube drásticamente su valor para la semana 15. Es una opción sólida como RB2 o incluso RB1 en ligas profundas. Con el volumen proyectado, su piso de puntos es seguro, convirtiéndolo en una pieza clave para quienes buscan consistencia en el inicio de los playoffs de fantasy.",
-      "equipo_impacto": "La ofensiva de los Bengals se vuelve más equilibrada, permitiendo que el juego aéreo de Joe Burrow tenga más espacios al obligar a la defensiva rival a respetar el acarreo.",
-      "accion": "Asegúrate de tener a Chase Brown en tu alineación titular esta semana.",
+      "contexto": "El corredor de los Seahawks, Zach Charbonnet, aparece en el reporte de lesionados con una molestia en la rodilla de cara al duelo del sábado contra los Eagles. Sin embargo, los reportes médicos indican que la lesión no es de gravedad, por lo que se espera que tenga acción en el emparrillado de Philadelphia.",
+      "fantasy": "Si planeas alinear a Zach Charbonnet en tus ligas de fantasy, su inminente participación te da luz verde para mantenerlo en tu alineación titular como RB2 o flex. Con una proyección sólida y el visto bueno médico, su impacto en formatos PPR y estándar se mantiene intacto para esta semana 15.",
+      "equipo_impacto": "La presencia de Charbonnet estabiliza el backfield de Seattle y asegura que la ofensiva mantenga el equilibrio terrestre frente a la defensiva de los Eagles, evitando repartos inesperados de acarreos.",
+      "accion": "Mantén a Zach Charbonnet en tu alineación titular sin dudarlo para el partido del sábado.",
       "en": {
-        "titulo": "Chase Brown poised for 100-yard rushing game",
+        "titulo": "Zach Charbonnet expected to play against Eagles",
         "claves": [
-          "Chase Brown leads Cincinnati's ground attack",
-          "Favorable matchup against the Panthers defense",
-          "Real chance to exceed 100 yards for the first time"
+          "Charbonnet faces Eagles in Week 15",
+          "Knee issue is not considered serious",
+          "Seattle expects to have their running back"
         ],
-        "contexto": "The Bengals are looking to capitalize on their Week 15 matchup against the Panthers. Reports indicate Chase Brown is the focal point of Cincinnati's ground game, and everything is aligned for a heavy workload, aiming to exploit Carolina's defensive weaknesses to secure his first 100-yard rushing game of the season.",
-        "fantasy": "Chase Brown's value rises significantly for Week 15. He is a solid RB2 or even RB1 option in deep leagues. With his projected volume, his point floor is safe, making him a key piece for those seeking consistency at the start of fantasy playoffs.",
-        "equipo_impacto": "The Bengals' offense becomes more balanced, allowing Joe Burrow's passing game more room by forcing the opposing defense to respect the run.",
-        "accion": "Make sure to have Chase Brown in your starting lineup this week."
+        "contexto": "Seahawks running back Zach Charbonnet is listed on the injury report with a knee issue ahead of Saturday's matchup against the Eagles. However, medical reports indicate the injury is not serious, and he is expected to suit up at Lincoln Financial Field.",
+        "fantasy": "If you plan to start Zach Charbonnet in your fantasy leagues, his expected availability gives you the green light to keep him as an RB2 or flex option. With a solid projection and medical clearance, his impact in PPR and standard formats remains intact for Week 15.",
+        "equipo_impacto": "Charbonnet's presence stabilizes Seattle's backfield and ensures the offense maintains its ground balance against the Eagles' defense, preventing unexpected carries splits.",
+        "accion": "Keep Zach Charbonnet locked into your starting lineup for Saturday's game."
       },
       "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CIN",
+      "impacto": "NEUTRO",
+      "equipo": "SEA",
       "equipos": [
-        "CIN",
-        "CAR"
+        "SEA",
+        "PHI"
       ],
       "jugadores": [
-        "9224",
-        "6770"
+        "9753"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/3-keys-bengals-victory-vs-140500572.html",
-          "t": "3 keys to a Bengals victory vs. Panthers"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
+          "t": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious"
         }
       ],
       "menciona": []
@@ -278,10 +277,10 @@
   ],
   "duelo": {
     "a": "Kenneth Walker III",
-    "b": "Christian McCaffrey",
-    "veredicto": "Arranca a Kenneth Walker III en semana 15. Lidera las proyecciones de RB con 23 pts PPR gracias a su volumen masivo por tierra y aire, superando los 21.3 pts de McCaffrey en un duelo clave de playoffs."
+    "b": "Jahmyr Gibbs",
+    "veredicto": "Arranca a Kenneth Walker III por su alta proyección de 23 pts y ausencia de riesgos físicos recientes, aunque Jahmyr Gibbs (21.6 pts) también es una gran opción si confirma su regreso."
   },
-  "dueloFecha": "2026-12-17T00:04:42.504Z",
+  "dueloFecha": "2026-12-18T00:00:55.822Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
