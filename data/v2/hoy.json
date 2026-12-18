@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T00:25:55.653Z",
-  "ultimaIA": "2026-12-18T00:00:55.822Z",
+  "actualizado": "2026-12-18T00:30:56.176Z",
+  "ultimaIA": "2026-12-18T00:30:56.176Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261218000000",
-      "fecha": "2026-12-18T00:00:55.822Z",
+      "id": "n20261218003000",
+      "fecha": "2026-12-18T00:30:56.176Z",
       "semana": 15,
-      "titulo": "Zach Charbonnet apunta a jugar ante Eagles",
+      "titulo": "Sonny Styles busca frenar ataque terrestre de Atlanta",
       "claves": [
-        "Charbonnet enfrenta a Eagles en semana 15",
-        "Problema en la rodilla no se considera grave",
-        "Seattle espera contar con su corredor titular"
+        "Washington confía en el novato Sonny Styles en semana 15",
+        "Fue seleccionado en el pick 7 del draft de NFL",
+        "El objetivo principal es frenar la carrera de Falcons"
       ],
-      "contexto": "El corredor de los Seahawks, Zach Charbonnet, aparece en el reporte de lesionados con una molestia en la rodilla de cara al duelo del sábado contra los Eagles. Sin embargo, los reportes médicos indican que la lesión no es de gravedad, por lo que se espera que tenga acción en el emparrillado de Philadelphia.",
-      "fantasy": "Si planeas alinear a Zach Charbonnet en tus ligas de fantasy, su inminente participación te da luz verde para mantenerlo en tu alineación titular como RB2 o flex. Con una proyección sólida y el visto bueno médico, su impacto en formatos PPR y estándar se mantiene intacto para esta semana 15.",
-      "equipo_impacto": "La presencia de Charbonnet estabiliza el backfield de Seattle y asegura que la ofensiva mantenga el equilibrio terrestre frente a la defensiva de los Eagles, evitando repartos inesperados de acarreos.",
-      "accion": "Mantén a Zach Charbonnet en tu alineación titular sin dudarlo para el partido del sábado.",
+      "contexto": "Los Washington Commanders tienen altas expectativas puestas en su apoyador novato Sonny Styles, seleccionado en el pick 7 del draft de la NFL. Para el duelo de la semana 15, el equipo confía en que Styles sea la pieza clave para frenar el ataque terrestre de los Falcons, un enfrentamiento importante que pondrá a prueba la solidez defensiva del conjunto capitalino.",
+      "fantasy": "El impacto en fantasy football se refleja en la defensiva Commanders D/ST, proyectada con 8.2 pts en semana 15. Si Styles logra contener la carrera de Atlanta, aumenta el valor de Washington como opción en WAIVER o streaming. Asimismo, esta situación complica el panorama para los corredores de los Falcons, limitando su techo de producción en sus alineaciones titulares.",
+      "equipo_impacto": "La presencia de Sonny Styles fortalece el centro de la defensiva de Washington. Su capacidad para cerrar huecos ayuda a la línea a frenar acarreos cortos y forzar situaciones de pase en terceras oportunidades.",
+      "accion": "Considera a Commanders D/ST como opción de streaming en ligas profundas para la semana 15.",
       "en": {
-        "titulo": "Zach Charbonnet expected to play against Eagles",
+        "titulo": "Sonny Styles aims to stop Falcons running game",
         "claves": [
-          "Charbonnet faces Eagles in Week 15",
-          "Knee issue is not considered serious",
-          "Seattle expects to have their running back"
+          "Washington relies on rookie linebacker Sonny Styles in Week 15",
+          "Selected with pick 7 in the NFL draft",
+          "Primary goal is shutting down Atlanta ground attack"
         ],
-        "contexto": "Seahawks running back Zach Charbonnet is listed on the injury report with a knee issue ahead of Saturday's matchup against the Eagles. However, medical reports indicate the injury is not serious, and he is expected to suit up at Lincoln Financial Field.",
-        "fantasy": "If you plan to start Zach Charbonnet in your fantasy leagues, his expected availability gives you the green light to keep him as an RB2 or flex option. With a solid projection and medical clearance, his impact in PPR and standard formats remains intact for Week 15.",
-        "equipo_impacto": "Charbonnet's presence stabilizes Seattle's backfield and ensures the offense maintains its ground balance against the Eagles' defense, preventing unexpected carries splits.",
-        "accion": "Keep Zach Charbonnet locked into your starting lineup for Saturday's game."
+        "contexto": "The Washington Commanders hold high expectations for rookie linebacker Sonny Styles, chosen with pick 7 in the NFL draft. Heading into Week 15, Washington relies on Styles to spearhead their defensive effort in stopping the Atlanta Falcons running game, serving as a key test for the defense.",
+        "fantasy": "From a fantasy football perspective, this matchup impacts Commanders D/ST, currently projected at 8.2 pts in Week 15. If Styles and Washington successfully contain the rushing attack, Commanders D/ST gains value as a WAIVER or streaming option. Conversely, it lowers the fantasy ceiling for Atlanta running backs.",
+        "equipo_impacto": "Sonny Styles anchors the middle of Washington defense. His ability to plug rush lanes simplifies duties for the front unit, creating long third-down situations for opposing offenses.",
+        "accion": "Stream Commanders D/ST in deeper fantasy leagues for Week 15 if you need defensive upside."
       },
-      "etiqueta": "START",
-      "impacto": "NEUTRO",
-      "equipo": "SEA",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "WAS",
       "equipos": [
-        "SEA",
-        "PHI"
+        "WAS",
+        "ATL"
       ],
-      "jugadores": [
-        "9753"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
-          "t": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious"
+          "u": "http://www.espn.com/nfl/preview?gameId=401873127",
+          "t": "Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game"
         }
       ],
       "menciona": []
@@ -239,8 +237,8 @@
     "TB",
     "421",
     "4144",
-    "8205",
     "13276",
+    "8205",
     "8134",
     "1373",
     "NYJ",
