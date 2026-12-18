@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T08:27:08.740Z",
-  "ultimaIA": "2026-12-18T04:41:37.178Z",
+  "actualizado": "2026-12-18T08:32:07.775Z",
+  "ultimaIA": "2026-12-18T08:32:07.775Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,48 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261218044100",
-      "fecha": "2026-12-18T04:41:37.178Z",
+      "id": "n20261218083200",
+      "fecha": "2026-12-18T08:32:07.775Z",
       "semana": 15,
-      "titulo": "Christian McCaffrey y 49ers sellan marca 13-1",
+      "titulo": "Línea de Lions mermada impulsa a Vikings D/ST",
       "claves": [
-        "49ers vencieron a Chargers para colocar récord 13-1 [1].",
-        "Christian McCaffrey lidera con 21.2 pts proyectados en semana 15.",
-        "San Francisco consolida su dominio en la temporada con 13-1 [1]."
+        "Detroit llega con la línea ofensiva severamente mermada",
+        "Duelo de récord 10-3 por la división en domingo",
+        "Revancha del cerrado 19-15 de noviembre apunta a pocos puntos"
       ],
-      "contexto": "San Francisco venció a Los Angeles Chargers y mejoró su marca a 13-1 en la temporada regular tras el inicio de la semana 15 [1]. La ofensiva de los 49ers mantuvo su dominio colectivo frente a unos Chargers que llegaron mermados sin Kimani Vidal ni Tre' Harris por lesión. El resultado ratifica a los 49ers como la máxima potencia de la conferencia rumbo a la postemporada.",
-      "fantasy": "Christian McCaffrey encabezó las proyecciones del modelo FX con 21.2 pts para la semana 15 como RB1 de élite. Si alineaste a McCaffrey en ligas redraft o dynasty, cumpliste con la regla básica de playoffs al activar a tus estrellas. Para las semanas restantes, el volumen del estelar corredor de San Francisco se mantiene intocable en todos los formatos con San Francisco buscando asegurar la cima con marca 13-1 [1].",
-      "equipo_impacto": "El triunfo 13-1 de San Francisco consolida el esquema ofensivo que también respalda a George Kittle con 13.4 pts proyectados [1]. Chargers, por su parte, sufre la baja de armas clave en su estructura.",
-      "accion": "Mantén a Christian McCaffrey como titular indiscutible en todas tus alineaciones de playoffs.",
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50815370/49ers-take-chargers-improve-13-1",
-          "t": "49ers take down Chargers to improve to 13-1"
-        }
-      ],
+      "contexto": "Minnesota recibe a Detroit en Sunday Night Football con ambos equipos presumiendo marca de 10-3. Este compromiso representa la revancha del cerrado duelo del 1 de noviembre que concluyó 19-15. La gran alerta para la semana 15 radica en el estado físico de los Lions, quienes llegan bastante mermados, particularmente en su línea ofensiva, lo que podría condicionar por completo el desarrollo del partido estelar en territorio de Minnesota.",
+      "fantasy": "Una línea ofensiva mermada de Detroit eleva considerablemente el techo de la defensiva de Minnesota en ligas estándar y formatos PPR. En un duelo que históricamente ya demostró ser de pocas anotaciones tras el 19-15 de noviembre, las capturas y entregas de balón podrían multiplicarse. Coloca a Vikings D/ST como una opción viable de arranque en playoffs, mientras que modera proyecciones para el ataque terrestre y aéreo visitante.",
+      "equipo_impacto": "El desgaste en la protección de Detroit amenaza con ralentizar el ritmo anotador del conjunto visitante. Minnesota buscará aprovechar la localía y la debilidad en las trincheras rivales para controlar los tiempos, forzar errores y pelear la cima divisional si Chicago cae ante Buffalo el sábado.",
+      "accion": "Alinea a Vikings D/ST si buscas una defensiva con alto potencial de capturas para la semana 15.",
       "en": {
-        "titulo": "Christian McCaffrey, 49ers Secure 13-1 Record",
+        "titulo": "Banged Up Lions Line Boosts Vikings D/ST",
         "claves": [
-          "49ers defeat Chargers to advance to 13-1 this season [1].",
-          "Christian McCaffrey projected 21.2 pts in Week 15 model.",
-          "San Francisco strengthens playoff positioning following Thursday night victory [1]."
+          "Detroit arrives with a heavily banged up offensive line",
+          "Crucial 10-3 division clash on Sunday Night Football",
+          "Rematch of November 1 low-scoring 19-15 game"
         ],
-        "contexto": "San Francisco defeated the Los Angeles Chargers to improve to 13-1 on the season at the start of Week 15 [1]. The 49ers offense maintained control against a Chargers squad missing Kimani Vidal and Tre' Harris due to injuries. The victory cements San Francisco as a dominant powerhouse in the conference as the regular season enters its critical final stretch.",
-        "fantasy": "Christian McCaffrey entered Week 15 projected for 21.2 pts in the FX model as an elite RB1. Managers who locked McCaffrey into lineups across redraft and dynasty leagues executed the premier playoff strategy by starting their top studs. Looking ahead, McCaffrey retains unmatched weekly volume in all fantasy formats as San Francisco pushes forward with their 13-1 record intact [1].",
-        "equipo_impacto": "San Francisco moving to 13-1 stabilizes high-floor value for George Kittle, who carried 13.4 projected pts into Week 15 [1]. Meanwhile, Los Angeles continues adjusting offensively amid key skill-position absences.",
-        "accion": "Keep Christian McCaffrey locked into your starting lineup across all fantasy playoff leagues."
+        "contexto": "Minnesota hosts Detroit on Sunday Night Football with both squads boasting 10-3 records. This matchup marks a high-stakes rematch of their November 1 clash that finished 19-15. The critical factor heading into week 15 is Detroit's health, as the Lions arrive banged up, particularly along their offensive line, setting up tough pass protection challenges on the road in Minnesota.",
+        "fantasy": "Detroit's banged up offensive line significantly elevates the fantasy ceiling for Minnesota's defense in all formats. Following their low-scoring 19-15 battle on November 1, pressure and turnover opportunities should increase on Sunday night. Vikings D/ST becomes a viable streaming or starting option for fantasy playoffs, while fantasy managers should slightly temper expectations for Detroit's offensive efficiency in a hostile road environment.",
+        "equipo_impacto": "Protection issues threaten to slow down Detroit's offensive rhythm on the road. Minnesota will aim to exploit the visitor's compromised trenches to control the game pace, generate defensive stops, and potentially claim first place if Chicago loses to Buffalo on Saturday night.",
+        "accion": "Start Vikings D/ST if you need a high-upside defensive streamer for week 15 fantasy playoffs."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "SF",
+      "equipo": "MIN",
       "equipos": [
-        "SF",
-        "LAC"
+        "MIN",
+        "DET"
       ],
-      "jugadores": [
-        "4034",
-        "4217"
+      "jugadores": [],
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/vikes-views-ya-got-detroit-081900115.html",
+          "t": "Vikes Views: Who Ya Got? Detroit Lions at Minnesota Vikings on Sunday Night Football"
+        }
       ],
       "menciona": []
     }
