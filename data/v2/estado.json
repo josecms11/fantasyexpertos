@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-19T14:59:22.458Z",
+  "fecha": "2026-12-19T15:04:31.411Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[0.8s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[5.1s] ESPN: lesiones 799 · noticias 50",
-    "[5.2s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[5.5s] Fuentes nuevas: 4 · horario pico · toca IA: false",
-    "[6.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 784 · semana de juego 15 · IA usada hoy 32/40"
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[3.4s] ESPN: lesiones 799 · noticias 50",
+    "[3.4s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[4.0s] Fuentes nuevas: 9 · horario pico · toca IA: false",
+    "[5.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[10.7s] IA OK con gemini-3.5-flash-lite",
+    "[10.7s] Blog descartado por verificación: Denzel Boston → cifras que no están en los datos: 3.3",
+    "[16.0s] IA OK con gemini-3.5-flash-lite",
+    "[16.0s] Blog: ¿Vale la pena agregar a Matthew Stafford en la semana 15? / Should you pick up Matthew Stafford in Week 15?",
+    "[16.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 784 · semana de juego 15 · IA usada hoy 34/40"
   ]
 }
