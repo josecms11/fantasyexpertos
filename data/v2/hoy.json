@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-19T11:08:54.173Z",
-  "ultimaIA": "2026-12-19T02:48:14.274Z",
+  "actualizado": "2026-12-19T11:13:55.426Z",
+  "ultimaIA": "2026-12-19T11:13:55.426Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,43 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261219024800",
-      "fecha": "2026-12-19T02:48:14.274Z",
+      "id": "n20261219111300",
+      "fecha": "2026-12-19T11:13:55.426Z",
       "semana": 15,
-      "titulo": "Abdul Carter motiva a la afición de los Giants",
+      "titulo": "Eagles evalúan salud de Jalen Hurts tras cambios",
       "claves": [
-        "Abdul Carter busca apoyo total del MetLife Stadium",
-        "El impacto defensivo es vital para las aspiraciones de Giants",
-        "La energía de la grada busca influir en el juego"
+        "Jalen Hurts presenta dudas en su salud",
+        "Doctor del equipo de Eagles toma permiso",
+        "Eagles analizan impacto en su ofensiva"
       ],
-      "contexto": "Abdul Carter ha lanzado un llamado directo a los aficionados de los New York Giants, instándolos a hacerse sentir en el estadio durante la semana 15. Según reportes de Yahoo Sports, el jugador busca que la intensidad del público sea un factor determinante para complicar la comunicación de la ofensiva rival, creando un ambiente hostil que favorezca a la defensiva local en momentos críticos del encuentro.",
-      "fantasy": "El impacto en fantasy es indirecto pero relevante para quienes alinean a la defensiva de los Giants. Si el factor ambiental presiona al QB rival y provoca errores, capturas o entregas de balón, el valor de la unidad defensiva sube ligeramente en ligas profundas. No afecta el valor individual de los IDP, pero sí mejora el piso proyectado para la defensa como equipo.",
-      "equipo_impacto": "La cohesión defensiva de los Giants se fortalece cuando el estadio ejerce presión. Esto facilita que los esquemas de blitz funcionen mejor, permitiendo que el front-seven tenga más oportunidades de generar jugadas grandes contra el quarterback contrario.",
-      "accion": "Considera a la defensiva de Giants como una opción viable para streaming si tu defensa titular tiene un enfrentamiento complicado.",
+      "contexto": "La salud de Jalen Hurts genera incertidumbre en Philadelphia tras darse a conocer que el doctor del equipo tomó un permiso de ausencia. La situación médica del mariscal de campo mantiene en alerta al cuerpo técnico de cara a los siguientes compromisos de la temporada.",
+      "fantasy": "La incertidumbre sobre Jalen Hurts obliga a tener un plan de respaldo en los fantasy leagues. Si cuentas con él en ligas de formato superflex o de una sola quarterback, monitorea los reportes de última hora para evitar sorpresas en tu alineación titular.",
+      "equipo_impacto": "La ausencia del personal médico titular y la condición de Jalen Hurts alteran la estabilidad en la ofensiva de Philadelphia, afectando el ritmo de juego y la confianza de sus armas terrestres y aéreas.",
+      "accion": "Busca un mariscal de reserva en la agencia libre de inmediato para proteger tu alineación.",
       "en": {
-        "titulo": "Abdul Carter rallies Giants fans for home game",
+        "titulo": "Eagles evaluate Jalen Hurts health after changes",
         "claves": [
-          "Abdul Carter urges fans to create loud atmosphere",
-          "Crowd noise is expected to disrupt opposing offense",
-          "Defensive unit looks to capitalize on home field advantage"
+          "Jalen Hurts health status creates questions",
+          "Eagles team doctor takes leave of absence",
+          "Philadelphia monitors offensive stability moving forward"
         ],
-        "contexto": "Abdul Carter has issued a direct call to New York Giants fans to bring maximum intensity to MetLife Stadium for Week 15. According to Yahoo Sports, the goal is to create a hostile environment that forces the opposing offense into communication errors, giving the Giants' defense a significant tactical edge during crucial drives.",
-        "fantasy": "The fantasy impact is secondary but meaningful for those streaming the Giants' D/ST. A loud home crowd can lead to more sacks and turnovers, boosting the unit's projected floor. It doesn't significantly change IDP values but makes the defense a more attractive play in deeper formats.",
-        "equipo_impacto": "The Giants' defensive unit thrives on momentum, and crowd support helps the front-seven execute blitz packages more effectively by disrupting the opposing signal-calling.",
-        "accion": "Keep the Giants D/ST in mind as a solid streaming option if your primary defense has a tough matchup."
+        "contexto": "Uncertainty surrounds Jalen Hurts in Philadelphia after reports emerged that the team doctor took a leave of absence. The quarterback's medical situation keeps the coaching staff on alert ahead of upcoming matchups.",
+        "fantasy": "The questions surrounding Jalen Hurts require having a backup plan in your fantasy leagues. If you roster him in superflex or single-qb formats, monitor late reports to avoid surprises in your starting lineup.",
+        "equipo_impacto": "The absence of the primary medical staff and Jalen Hurts' condition disrupt stability within the Philadelphia offense, affecting game rhythm and confidence in playmakers.",
+        "accion": "Pick up a backup quarterback from the waiver wire immediately to protect your lineup."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NYG",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "PHI",
       "equipos": [
-        "NYG"
+        "PHI"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "6904"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/giants-fans-ready-answer-abdul-021922771.html",
-          "t": "Giants fans are ready to answer Abdul Carter’s call to action"
+          "u": "https://sports.yahoo.com/nfl/articles/happened-jalen-hurts-latest-updates-110235828.html",
+          "t": "What happened to Jalen Hurts? Latest updates as Eagles team doctor takes leave"
         }
       ],
       "menciona": []
@@ -242,8 +244,8 @@
     "1433",
     "TB",
     "11648",
-    "9228",
-    "5995"
+    "5995",
+    "9228"
   ],
   "soltados": [
     "8205",
@@ -263,13 +265,13 @@
     "11435",
     "13269",
     "13322",
-    "11557",
     "3271",
+    "11557",
     "4035",
     "13281",
     "LV",
-    "11539",
     "4147",
+    "11539",
     "6650"
   ],
   "duelo": {
