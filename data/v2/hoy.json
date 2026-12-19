@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-18T23:57:53.803Z",
-  "ultimaIA": "2026-12-18T14:57:29.997Z",
+  "actualizado": "2026-12-19T00:02:53.498Z",
+  "ultimaIA": "2026-12-19T00:02:53.498Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,112 @@
   ],
   "noticias": [
     {
-      "id": "n20261218145701",
-      "fecha": "2026-12-18T14:57:29.997Z",
+      "id": "n20261219000200",
+      "fecha": "2026-12-19T00:02:53.498Z",
       "semana": 15,
-      "titulo": "Kyle Shanahan defiende a Eddy Pineiro tras bloqueo",
+      "titulo": "Quinn Ewers será titular ante Texans por Jaguars",
       "claves": [
-        "Kyle Shanahan aclaró que el gol de campo bloqueado no fue fallo de Pineiro",
-        "La patada bloqueada ocurrió por un fuera de juego defensivo de Chargers",
-        "Pineiro mantiene el respaldo del entrenador para la semana 15"
+        "Trevor Lawrence fuera por protocolo de conmoción",
+        "Ewers toma el mando para buscar título divisional",
+        "Oportunidad clave para la ofensiva de Jacksonville"
       ],
-      "contexto": "El entrenador de 49ers, Kyle Shanahan, salió en defensa del pateador Eddy Pineiro tras el gol de campo bloqueado en el juego del jueves ante Chargers. Shanahan explicó que la jugada no fue una falla técnica de Pineiro, sino consecuencia directa de un fuera de juego no marcado por la defensiva rival. A pesar de sus altibajos esta temporada, el respaldo de la gerencia hacia Pineiro permanece intacto.",
-      "fantasy": "La aclaración de Kyle Shanahan brinda estabilidad al trabajo de Eddy Pineiro de cara a la semana 15. Si bien Pineiro figura entre los pateadores más irregulares del año en fantasy football, la confianza de su entrenador le garantiza oportunidades de anotar en una ofensiva de 49ers que promedia alto volumen de puntos. Considera a Pineiro como una opción K1 de nivel medio en ligas profundas.",
-      "equipo_impacto": "La defensiva de 49ers sostiene el ritmo del equipo mientras la unidad de equipos especiales busca corregir bloqueos en la línea de golpeo. Mantener a Pineiro evita distracciones en la rotación de pateadores para la recta final.",
-      "accion": "Mantén a Eddy Pineiro como pateador titular en ligas de 12 o más equipos en la semana 15.",
+      "contexto": "Tras confirmarse que Trevor Lawrence no superó el protocolo de conmociones, los Jaguars han designado a Quinn Ewers como el quarterback titular para el crucial enfrentamiento de la semana 15 contra los Texans. El equipo busca asegurar el título de la AFC Sur con este cambio en los controles.",
+      "fantasy": "Impacto negativo inmediato para los receptores de Jaguars, cuya consistencia cae ante un QB novato. Ewers es una opción de streaming arriesgada solo en ligas superflex o de 2 QB, pues su techo es incierto en un partido de alta presión.",
+      "equipo_impacto": "La ofensiva de Jacksonville pierde la veteranía de Lawrence, lo que podría limitar el volumen de juego y la eficiencia en zona roja. Los receptores dependerán de la capacidad de Ewers para conectar pases bajo presión.",
+      "accion": "Busca mejores opciones en waivers si dependías de la producción estable de Lawrence.",
       "en": {
-        "titulo": "Kyle Shanahan Defends Eddy Pineiro After Blocked Kick",
+        "titulo": "Quinn Ewers to start for Jaguars against Texans",
         "claves": [
-          "Kyle Shanahan clarified the blocked field goal was not Pineiro's fault",
-          "Offside by Chargers defense led directly to the blocked kick",
-          "Pineiro retains head coach backing heading into week 15"
+          "Trevor Lawrence out with concussion protocol",
+          "Ewers leads team for division title shot",
+          "High-stakes opportunity for Jacksonville's offense"
         ],
-        "contexto": "49ers head coach Kyle Shanahan defended kicker Eddy Pineiro following a blocked field goal during Thursday night's victory over the Chargers. Shanahan explained that the outcome was not an execution error by Pineiro, but rather the result of an offside penalty by the Chargers defense. Despite inconsistent performance throughout the season, Pineiro retains full coaching support heading into week 15.",
-        "fantasy": "Shanahan's public backing provides short-term job security for Eddy Pineiro in week 15. While Pineiro has been one of the less reliable kicking options in fantasy football this season, playing for a high-scoring 49ers offense ensures steady field goal and extra point opportunities. View him as a streamer or low-end K1 option in deep fantasy leagues.",
-        "equipo_impacto": "The 49ers special teams unit aims to fix protection issues at the line of scrimmage while keeping Pineiro confident. Avoiding a kicker change provides stability as San Francisco pushes through the fantasy playoffs.",
-        "accion": "Stream Eddy Pineiro as a baseline K1 option in 12-team leagues for week 15."
+        "contexto": "With Trevor Lawrence officially sidelined due to concussion protocol, the Jaguars have named Quinn Ewers as the starter for their critical Week 15 matchup against the Texans. The team is looking to clinch the AFC South under his leadership.",
+        "fantasy": "Immediate downgrade for Jaguars pass-catchers as consistency becomes a concern. Ewers is a risky desperation start in Superflex or 2-QB leagues given his unproven floor in a high-pressure environment.",
+        "equipo_impacto": "The offense loses Lawrence's veteran presence, which could hamper efficiency and red-zone production. Receivers must now adjust to Ewers' rhythm and decision-making under pressure.",
+        "accion": "Look for safer streaming alternatives if you were relying on Lawrence's production."
       },
       "etiqueta": "START",
-      "impacto": "NEUTRO",
-      "equipo": "SF",
+      "impacto": "BAJA",
+      "equipo": "JAX",
       "equipos": [
-        "SF",
-        "LAC"
+        "JAX",
+        "HOU"
       ],
       "jugadores": [
-        "5189"
+        "12500",
+        "7523"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-blocked-field-goal-144252851.html",
-          "t": "Kyle Shanahan: Blocked field goal wasn&#39;t a miss by Eddy Pineiro, Chargers were offside"
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50818758/quinn-ewers-start-jags-trevor-lawrence-ruled-out",
+          "t": "Quinn Ewers to start for Jags after Trevor Lawrence is ruled out"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+          "t": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
+          "t": "\n                        Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start\n              "
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261219000201",
+      "fecha": "2026-12-19T00:02:53.498Z",
+      "semana": 15,
+      "titulo": "Bucky Irving fuera; futuro en NFL incierto",
+      "claves": [
+        "Irving descartado contra Saints por bienestar",
+        "Jugador sugiere posible retiro del fútbol americano",
+        "Situación financiera y personal bajo escrutinio"
+      ],
+      "contexto": "El corredor de los Buccaneers, Bucky Irving, no jugará en la semana 15. La organización ha priorizado su seguridad y bienestar, mientras que el propio jugador declaró en redes sociales que ya no se considera un jugador de fútbol, alimentando rumores sobre un retiro prematuro.",
+      "fantasy": "Irving está fuera de toda alineación. Quienes lo tenían como pieza de profundidad deben buscar reemplazos inmediatos en waivers, ya que su disponibilidad futura es nula y su estatus en el equipo es sumamente volátil.",
+      "equipo_impacto": "Tampa Bay pierde rotación en el backfield. La carga de trabajo recaerá en el resto del comité, obligando a los Buccaneers a ajustar su esquema terrestre ante los Saints.",
+      "accion": "Corta a Bucky Irving de tu roster; no hay valor a largo plazo.",
+      "en": {
+        "titulo": "Bucky Irving out; NFL future in doubt",
+        "claves": [
+          "Irving ruled out vs. Saints for safety",
+          "Player hints at potential early retirement",
+          "Financial and personal situation under review"
+        ],
+        "contexto": "Buccaneers running back Bucky Irving will miss Week 15. The team cited safety and well-being as the priority, while Irving himself stated on social media he is no longer a football player, fueling speculation of an imminent retirement.",
+        "fantasy": "Irving is a drop in all formats. Managers relying on him for depth must find immediate replacements, as his future availability is non-existent and his status remains highly volatile.",
+        "equipo_impacto": "Tampa Bay loses backfield depth. The remaining running back committee must now absorb his carries as the Buccaneers adjust their ground attack against the Saints.",
+        "accion": "Drop Bucky Irving from your roster as there is no long-term value."
+      },
+      "etiqueta": "LESION",
+      "impacto": "BAJA",
+      "equipo": "TB",
+      "equipos": [
+        "TB",
+        "NO"
+      ],
+      "jugadores": [
+        "11584"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+          "t": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
+          "t": "\n                        Agent&#039;s Take: The economic fallout of a potential Bucky Irving retirement\n                    "
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026/",
+          "t": "\n                        Buccaneers&#039; Bucky Irving says he&#039;s &#039;not a football player no more,&#039; will not play vs. Saints in"
         }
       ],
       "menciona": []
@@ -278,9 +344,9 @@
   "duelo": {
     "a": "Kenneth Walker III",
     "b": "Jahmyr Gibbs",
-    "veredicto": "Arranca a Kenneth Walker III por su alta proyección de 23 pts y ausencia de riesgos físicos recientes, aunque Jahmyr Gibbs (21.6 pts) también es una gran opción si confirma su regreso."
+    "veredicto": "Arranca a Kenneth Walker III. Con una proyección de 22 pts frente a los 21.1 pts de Gibbs, Walker tiene un techo más alto en el ataque de Seattle para esta semana."
   },
-  "dueloFecha": "2026-12-18T00:00:55.822Z",
+  "dueloFecha": "2026-12-19T00:02:53.498Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
