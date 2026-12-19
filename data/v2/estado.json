@@ -1,18 +1,12 @@
 {
-  "fecha": "2026-12-19T02:33:28.650Z",
+  "fecha": "2026-12-19T02:38:19.801Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
     "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.2s] ESPN: lesiones 799 · noticias 50",
-    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.6s] Fuentes nuevas: 0 · horario pico · toca IA: false",
-    "[3.3s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[5.5s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[11.1s] IA OK con gemini-3.1-flash-lite",
-    "[11.1s] Blog descartado por verificación: Matthew Stafford → matchup contradice la calificación (FÁCIL)",
-    "[17.3s] IA OK con gemini-3.1-flash-lite",
-    "[17.3s] Blog: T.J. Hockenson: ¿juega en la semana 15 y qué hacer en fantasy? / T.J. Hockenson injury update: will he play in Week 15?",
-    "[17.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 779 · semana de juego 15 · IA usada hoy 14/40"
+    "[7.0s] ESPN: lesiones 799 · noticias 50",
+    "[7.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[7.6s] Fuentes nuevas: 0 · horario pico · toca IA: false",
+    "[8.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 779 · semana de juego 15 · IA usada hoy 14/40"
   ]
 }
