@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-19T12:39:23.044Z",
-  "ultimaIA": "2026-12-19T11:13:55.426Z",
+  "actualizado": "2026-12-19T12:44:19.327Z",
+  "ultimaIA": "2026-12-19T12:44:19.327Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,162 @@
   ],
   "noticias": [
     {
-      "id": "n20261219111300",
-      "fecha": "2026-12-19T11:13:55.426Z",
+      "id": "n20261219124400",
+      "fecha": "2026-12-19T12:44:19.327Z",
       "semana": 15,
-      "titulo": "Eagles evalúan salud de Jalen Hurts tras cambios",
+      "titulo": "Derrick Henry asume culpa por bache en Baltimore",
       "claves": [
-        "Jalen Hurts presenta dudas en su salud",
-        "Doctor del equipo de Eagles toma permiso",
-        "Eagles analizan impacto en su ofensiva"
+        "Derrick Henry promedia 3.9 yardas por acarreo",
+        "El corredor reconoce que la mala racha recae en él",
+        "El equipo señala que es un esfuerzo colectivo"
       ],
-      "contexto": "La salud de Jalen Hurts genera incertidumbre en Philadelphia tras darse a conocer que el doctor del equipo tomó un permiso de ausencia. La situación médica del mariscal de campo mantiene en alerta al cuerpo técnico de cara a los siguientes compromisos de la temporada.",
-      "fantasy": "La incertidumbre sobre Jalen Hurts obliga a tener un plan de respaldo en los fantasy leagues. Si cuentas con él en ligas de formato superflex o de una sola quarterback, monitorea los reportes de última hora para evitar sorpresas en tu alineación titular.",
-      "equipo_impacto": "La ausencia del personal médico titular y la condición de Jalen Hurts alteran la estabilidad en la ofensiva de Philadelphia, afectando el ritmo de juego y la confianza de sus armas terrestres y aéreas.",
-      "accion": "Busca un mariscal de reserva en la agencia libre de inmediato para proteger tu alineación.",
+      "contexto": "El corredor estrella de los Ravens, Derrick Henry, atraviesa una etapa complicada al registrar un promedio de 3.9 yardas por corrida, el peor de su trayectoria profesional. Aunque las opiniones internas apuntan a un problema de ejecución grupal, el propio jugador da la cara y asume la responsabilidad total de este bache ofensivo en Baltimore.",
+      "fantasy": "Para tus alineaciones de fantasy en la semana 15, este bache en la eficiencia de Derrick Henry genera ciertas dudas en ligas PPR, aunque su volumen de trabajo suele mantenerlo como opción viable. Vigila de cerca su participación, ya que su baja productividad por jugada limita un poco su techo proyectado.",
+      "equipo_impacto": "La ofensiva terrestre de los Ravens sufre cuando su pieza principal no encuentra espacios claros, obligando al cuerpo técnico a reevaluar sus esquemas de bloqueo y la repartición de jugadas en momentos clave.",
+      "accion": "Mantén a Derrick Henry en tu alineación titular por volumen, pero ajusta tus expectativas de puntos.",
       "en": {
-        "titulo": "Eagles evaluate Jalen Hurts health after changes",
+        "titulo": "Derrick Henry takes blame for Baltimore slump",
         "claves": [
-          "Jalen Hurts health status creates questions",
-          "Eagles team doctor takes leave of absence",
-          "Philadelphia monitors offensive stability moving forward"
+          "Derrick Henry averages 3.9 yards per carry",
+          "The running back takes personal blame for struggles",
+          "Teammates call the slump a collective effort"
         ],
-        "contexto": "Uncertainty surrounds Jalen Hurts in Philadelphia after reports emerged that the team doctor took a leave of absence. The quarterback's medical situation keeps the coaching staff on alert ahead of upcoming matchups.",
-        "fantasy": "The questions surrounding Jalen Hurts require having a backup plan in your fantasy leagues. If you roster him in superflex or single-qb formats, monitor late reports to avoid surprises in your starting lineup.",
-        "equipo_impacto": "The absence of the primary medical staff and Jalen Hurts' condition disrupt stability within the Philadelphia offense, affecting game rhythm and confidence in playmakers.",
-        "accion": "Pick up a backup quarterback from the waiver wire immediately to protect your lineup."
+        "contexto": "Baltimore Ravens running back Derrick Henry is facing a tough stretch while averaging a career-low 3.9 yards per carry. While others within the organization view the issue as a collective offensive struggle, Henry has publicly shouldered the blame for his recent lack of explosive production.",
+        "fantasy": "This dip in efficiency impacts fantasy managers relying on Derrick Henry for elite numbers in week 15 formats, though his sheer workload keeps him in consideration. Lower your ceiling expectations slightly until efficiency improves.",
+        "equipo_impacto": "The Ravens ground game feels the pressure when their primary weapon is slowed down, forcing the coaching staff to look for immediate solutions in blocking.",
+        "accion": "Keep Derrick Henry in your starting lineup based on volume while monitoring efficiency.",
+        "etiqueta": "TENDENCIA",
+        "impacto": "BAJA",
+        "equipo": "BAL",
+        "equipos": [
+          "BAL"
+        ],
+        "jugadores": [
+          "Derrick Henry"
+        ]
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "TENDENCIA",
       "impacto": "BAJA",
-      "equipo": "PHI",
+      "equipo": "BAL",
       "equipos": [
-        "PHI"
+        "BAL"
       ],
       "jugadores": [
-        "6904"
+        "3198"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/happened-jalen-hurts-latest-updates-110235828.html",
-          "t": "What happened to Jalen Hurts? Latest updates as Eagles team doctor takes leave"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective",
+          "t": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261219124401",
+      "fecha": "2026-12-19T12:44:19.327Z",
+      "semana": 15,
+      "titulo": "Bills potencian ataque con llegada de DJ Moore",
+      "claves": [
+        "Buffalo adquiere a DJ Moore vía intercambio",
+        "Los Bills cubren su necesidad de un WR1",
+        "El receptor llega tras tres años con Chicago"
+      ],
+      "contexto": "En un movimiento estratégico importante, los Bills concretaron el traspaso para sumar al receptor DJ Moore, cubriendo de inmediato su urgencia por contar con un referente estelar en la posición de WR1 tras su paso de tres temporadas con la organización de Chicago.",
+      "fantasy": "La llegada de DJ Moore sacude el panorama de fantasy football para la semana 15, elevando el valor ofensivo de Buffalo y dándole un arma de jerarquía a tu quarterback. Analiza cómo encaja en el esquema de inmediato para decidir si puedes arriesgarte a usarlo en duelos cruciales.",
+      "equipo_impacto": "Este cambio reestructura por completo el cuerpo de receptores de los Bills y le otorga una nueva dimensión explosiva al juego aéreo del equipo.",
+      "accion": "Monitorea su aclimatación al libro de jugadas antes de arriesgarte a alinearlo.",
+      "en": {
+        "titulo": "Bills boost offense with trade for DJ Moore",
+        "claves": [
+          "Buffalo acquires wide receiver DJ Moore",
+          "The trade fills the team's need for a WR1",
+          "Moore arrives after three years in Chicago"
+        ],
+        "contexto": "In a major roster shift, the Buffalo Bills successfully traded for wide receiver DJ Moore, finally fulfilling their glaring need for a true number-one receiving option following his three-year tenure with Chicago.",
+        "fantasy": "DJ Moore's arrival drastically alters fantasy landscapes for week 15, injecting immediate upside into the Buffalo passing attack. Evaluate his integration speed before trusting him in starting lineups.",
+        "equipo_impacto": "This acquisition reshuffles the Bills wide receiver hierarchy and gives their aerial attack a major playmaker.",
+        "accion": "Monitor his practice involvement and playbook assimilation before locking him into fantasy lineups.",
+        "etiqueta": "TENDENCIA",
+        "impacto": "SUBE",
+        "equipo": "BUF",
+        "equipos": [
+          "BUF",
+          "CHI"
+        ],
+        "jugadores": [
+          "DJ Moore"
+        ]
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "BUF",
+      "equipos": [
+        "BUF",
+        "CHI"
+      ],
+      "jugadores": [
+        "4983"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
+          "t": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261219124402",
+      "fecha": "2026-12-19T12:44:19.327Z",
+      "semana": 15,
+      "titulo": "Jordyn Tyson impresiona en entrenamientos de los Saints",
+      "claves": [
+        "El receptor novato Jordyn Tyson muestra gran nivel",
+        "Keith Williams destaca su potencial de superestrella",
+        "El jugador mantiene una trayectoria muy prometedora"
+      ],
+      "contexto": "El cuerpo técnico de los New Orleans Saints, encabezado por el coach de receptores Keith Williams, ha notado el crecimiento sobresaliente del novato Jordyn Tyson, señalando que el joven elemento posee todas las condiciones necesarias para convertirse en un jugador estelar si mantiene esta línea de trabajo.",
+      "fantasy": "Para las ligas de dynasty y formatos profundos de fantasy, Jordyn Tyson se convierte en un nombre obligado de seguir de cerca rumbo al cierre de temporada y el futuro. Su impacto inmediato en los partidos de esta semana 15 aún requiere cautela, pero su proyección a largo plazo va en ascenso.",
+      "equipo_impacto": "La ofensiva de los Saints gana profundidad y opciones interesantes a futuro en el juego por aire gracias al desarrollo positivo de sus piezas jóvenes.",
+      "accion": "Añade a Jordyn Tyson en ligas de dinastía como una apuesta a futuro.",
+      "en": {
+        "titulo": "Jordyn Tyson turns heads in Saints practices",
+        "claves": [
+          "Saints rookie wide receiver Jordyn Tyson shines",
+          "Coach Keith Williams praises his high ceiling",
+          "The young wideout maintains a strong trajectory"
+        ],
+        "contexto": "New Orleans Saints wide receivers coach Keith Williams highlighted the impressive development of rookie Jordyn Tyson, noting that the young pass-catcher has the tools and trajectory to blossom into a truly elite player in the league.",
+        "fantasy": "Jordyn Tyson is an intriguing watchlist candidate for dynasty formats and deep fantasy leagues heading into week 15. While redraft managers should exercise patience, his upward trend points to future fantasy relevance.",
+        "equipo_impacto": "The Saints passing offense benefits from the rapid development of promising young talent within the wide receiver room.",
+        "accion": "Stash Jordyn Tyson in dynasty formats as a high-upside investment.",
+        "etiqueta": "WAIVER",
+        "impacto": "SUBE",
+        "equipo": "NO",
+        "equipos": [
+          "NO"
+        ],
+        "jugadores": [
+          "Jordyn Tyson"
+        ]
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "NO",
+      "equipos": [
+        "NO"
+      ],
+      "jugadores": [
+        "13281"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy",
+          "t": "Healthy and primed, watch out for Saints WR Jordyn Tyson"
         }
       ],
       "menciona": []
@@ -227,9 +344,9 @@
     "12500",
     "9506",
     "11435",
-    "WAS",
-    "5119",
     "12524",
+    "5119",
+    "WAS",
     "13317",
     "8111",
     "12718",
@@ -244,8 +361,8 @@
     "1433",
     "TB",
     "11648",
-    "9228",
-    "5995"
+    "5995",
+    "9228"
   ],
   "soltados": [
     "8205",
