@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-19T01:28:14.770Z",
-  "ultimaIA": "2026-12-19T00:48:14.535Z",
+  "actualizado": "2026-12-19T01:33:14.716Z",
+  "ultimaIA": "2026-12-19T01:33:14.716Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,58 @@
   ],
   "noticias": [
     {
-      "id": "n20261219004800",
-      "fecha": "2026-12-19T00:48:14.535Z",
+      "id": "n20261219013300",
+      "fecha": "2026-12-19T01:33:14.716Z",
       "semana": 15,
-      "titulo": "Raiders buscan repetir éxito terrestre en semana 15",
+      "titulo": "Browns y Giants definen mapa de TV",
       "claves": [
-        "Mejor actuación por tierra fue en semana 11",
-        "Duda sobre repetir efectividad con Jeanty y Washington",
-        "Impacto decisivo para playoffs fantasy en semana 15"
+        "El juego de semana 15 tiene cobertura televisiva definida.",
+        "Cleveland enfrenta a New York en la jornada.",
+        "Yahoo Sports publica el mapa de transmisiones."
       ],
-      "contexto": "Los Raiders tuvieron en la semana 11 su mejor actuación por tierra en toda la temporada. Rumbo a la semana 15, la gran interrogante para Las Vegas es si Jeanty y Washington podrán replicar esa efectividad terrestre frente a su siguiente rival. El ataque por tierra busca consolidar el impulso mostrado a mitad del torneo para cerrar con solidez en la recta final del calendario.",
-      "fantasy": "El desempeño terrestre de los Raiders genera debate sobre el valor fantasy de sus corredores para la semana 15. Si logran mantener el ritmo visto en la semana 11, Jeanty se convierte en una opción utilizable en formatos PPR y estándar. Sin embargo, la inconsistencia del equipo exige cautela en ligas de 10 u 12 equipos antes de confirmarlo en tu alineación titular durante las finales de fantasy.",
-      "equipo_impacto": "Un juego terrestre productivo abre espacios para el esquema ofensivo de Las Vegas en la semana 15. La repartición de acarreos entre Jeanty y Washington determina la fluidez del ataque y quita presión al mariscal de campo en momentos clave.",
-      "accion": "Evalúa el enfrentamiento de la semana 15 antes de decidir si alineas a Jeanty como RB2 o FLEX en tu liga.",
+      "contexto": "De cara a la semana 15, Yahoo Sports dio a conocer el mapa de televisión que detalla qué ciudades podrán sintonizar el enfrentamiento entre los Cleveland Browns y los New York Giants en sus pantallas.",
+      "fantasy": "Este reporte no altera las proyecciones PPR de nuestros modelos ni cambia las decisiones de alineación en las ligas de fantasy, ya que se trata estrictamente de un tema de distribución televisiva y no de reportes médicos.",
+      "equipo_impacto": "La noticia no genera modificaciones en el esquema táctico ni en el reparto de balones dentro de las ofensivas de ambos equipos.",
+      "accion": "Ignora este reporte de transmisión al momento de configurar tu alineación titular.",
       "en": {
-        "titulo": "Ashton Jeanty and Raiders ground game face Week 15 test",
+        "titulo": "Browns and Giants TV map released",
         "claves": [
-          "Raiders had their best rushing performance in Week 11",
-          "Questions remain if Jeanty and Washington can replicate success",
-          "Fantasy value at stake for Week 15 matchups"
+          "Week 15 game has defined TV coverage.",
+          "Cleveland faces New York this week.",
+          "Yahoo Sports publishes the broadcast map."
         ],
-        "contexto": "The Raiders recorded their best rushing performance of the season back in Week 11. Heading into Week 15, the main question surrounding Las Vegas is whether Jeanty and Washington can recreate that ground efficiency against their upcoming opponent. Establishing a consistent run attack remains critical for the team as they look to build on past success down the stretch of the regular season.",
-        "fantasy": "The potential repeatability of the Raiders ground game impacts fantasy decisions for Week 15. If the offense reproduces its Week 11 rushing production, Jeanty offers viable fantasy value across PPR and standard formats. However, past variance requires managers in 10-team and 12-team leagues to carefully analyze the defensive matchup before locking any Las Vegas running back into starting lineups during playoff rounds.",
-        "equipo_impacto": "A successful ground attack elevates the entire Las Vegas offense in Week 15. Splitting touches effectively between Jeanty and Washington maintains drive continuity and takes pressure off the passing game during crucial situations.",
-        "accion": "Evaluate the Week 15 matchup carefully before deciding to start Jeanty as an RB2 or FLEX."
+        "contexto": "Ahead of week 15, Yahoo Sports released the television map detailing which cities will broadcast the matchup between the Cleveland Browns and the New York Giants.",
+        "fantasy": "This report does not impact our model projections or fantasy starting decisions since it focuses strictly on TV distribution rather than injuries.",
+        "equipo_impacto": "The update brings no tactical changes or shifts in offensive workloads for either franchise.",
+        "accion": "Ignore this broadcast report when setting your fantasy starting lineup.",
+        "etiqueta": "TENDENCIA",
+        "impacto": "NEUTRO",
+        "equipo": "CLE",
+        "equipos": [
+          "CLE",
+          "NYG"
+        ],
+        "jugadores": [
+          "Denzel Boston"
+        ]
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "LV",
+      "equipo": "CLE",
       "equipos": [
-        "LV"
+        "CLE",
+        "NYG"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/game-day-feed-topic-jeanty-003300507.html",
-          "t": "Game day FEED Topic: Can Jeanty, Washington have success again?"
+          "u": "https://sports.yahoo.com/nfl/articles/cleveland-browns-vs-york-giants-012610473.html",
+          "t": "Cleveland Browns vs. New York Giants Week 15 TV Map"
         }
       ],
       "menciona": [
-        "12527"
+        "13346"
       ]
     }
   ],
@@ -253,26 +264,26 @@
     "2505",
     "10219",
     "9484",
+    "9480",
     "CLE",
     "6130",
-    "9480",
     "JAX",
     "13337",
     "DET",
     "LV",
-    "11557",
     "11603",
     "9482",
     "13269",
+    "11557",
+    "12787",
     "12472",
     "13322",
     "11539",
-    "12787",
     "4035",
+    "11435",
     "3271",
     "7553",
-    "6650",
-    "11435"
+    "6650"
   ],
   "duelo": {
     "a": "Kenneth Walker III",
