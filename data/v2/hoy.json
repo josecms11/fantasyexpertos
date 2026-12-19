@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-19T00:42:54.224Z",
-  "ultimaIA": "2026-12-19T00:22:53.409Z",
+  "actualizado": "2026-12-19T00:48:14.535Z",
+  "ultimaIA": "2026-12-19T00:48:14.535Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,91 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261219002200",
-      "fecha": "2026-12-19T00:22:53.409Z",
+      "id": "n20261219004800",
+      "fecha": "2026-12-19T00:48:14.535Z",
       "semana": 15,
-      "titulo": "Jets D/ST toma fuerza con 37 capturas acumuladas",
+      "titulo": "Raiders buscan repetir éxito terrestre en semana 15",
       "claves": [
-        "Jets presumen 37 capturas en la campaña, top 5 de la NFL",
-        "El liniero Jowon Briggs de 313 libras emerge como figura clave",
-        "Proyección de 8.1 pts en semana 15 para la defensiva"
+        "Mejor actuación por tierra fue en semana 11",
+        "Duda sobre repetir efectividad con Jeanty y Washington",
+        "Impacto decisivo para playoffs fantasy en semana 15"
       ],
-      "contexto": "La defensiva de New York está presionando al mariscal con enorme eficacia. Con 37 capturas registradas este año, únicamente 4 franquicias en toda la NFL superan sus números en ese departamento. Gran parte del mérito recae en el novato cazador de cabezas David Bailey y la reciente irrupción de Jowon Briggs, un liniero de 313 libras que está causando estragos en las trincheras contrarias para consolidar una unidad feroz.",
-      "fantasy": "Con una sólida proyección de 8.1 pts para la semana 15, la defensiva de Jets D/ST se coloca como una opción titular perfectamente viable en ligas de 10 y 12 equipos. La presión constante al pasador se traduce directo en capturas y entregas de balón en formatos estándar y PPR. Si buscas defensiva para la primera ronda de playoffs, New York te ofrece un piso confiable gracias a su volumen de capturas.",
-      "equipo_impacto": "El dominio de Jowon Briggs en la línea alivia la carga de David Bailey en las esquinas, permitiendo que la defensiva de New York mantenga el ritmo sin desgastar a sus coberturas secundarias.",
-      "accion": "Alinea a Jets D/ST con tranquilidad en ligas de 12 equipos esta semana 15.",
+      "contexto": "Los Raiders tuvieron en la semana 11 su mejor actuación por tierra en toda la temporada. Rumbo a la semana 15, la gran interrogante para Las Vegas es si Jeanty y Washington podrán replicar esa efectividad terrestre frente a su siguiente rival. El ataque por tierra busca consolidar el impulso mostrado a mitad del torneo para cerrar con solidez en la recta final del calendario.",
+      "fantasy": "El desempeño terrestre de los Raiders genera debate sobre el valor fantasy de sus corredores para la semana 15. Si logran mantener el ritmo visto en la semana 11, Jeanty se convierte en una opción utilizable en formatos PPR y estándar. Sin embargo, la inconsistencia del equipo exige cautela en ligas de 10 u 12 equipos antes de confirmarlo en tu alineación titular durante las finales de fantasy.",
+      "equipo_impacto": "Un juego terrestre productivo abre espacios para el esquema ofensivo de Las Vegas en la semana 15. La repartición de acarreos entre Jeanty y Washington determina la fluidez del ataque y quita presión al mariscal de campo en momentos clave.",
+      "accion": "Evalúa el enfrentamiento de la semana 15 antes de decidir si alineas a Jeanty como RB2 o FLEX en tu liga.",
       "en": {
-        "titulo": "Jets D/ST gains value behind 37 total sacks",
+        "titulo": "Ashton Jeanty and Raiders ground game face Week 15 test",
         "claves": [
-          "Jets boast 37 sacks this season, top 5 in NFL",
-          "313-pound lineman Jowon Briggs emerges as a disruptive force",
-          "Projected for 8.1 pts in Week 15 fantasy matchups"
+          "Raiders had their best rushing performance in Week 11",
+          "Questions remain if Jeanty and Washington can replicate success",
+          "Fantasy value at stake for Week 15 matchups"
         ],
-        "contexto": "New York's pass rush is causing serious problems for opposing quarterbacks. With 37 sacks recorded this season, only 4 teams in the entire NFL have tallied more. While rookie quarterback hunter David Bailey has earned plenty of attention, 313-pound interior lineman Jowon Briggs has emerged as the latest standout in the trenches, giving this defense relentless pressure up front heading into Week 15.",
-        "fantasy": "Carrying an 8.1 pts projection in our FX model for Week 15, Jets D/ST is a legitimate starting candidate in 10-team and 12-team leagues. Consistent pressure translates directly into sacks and turnover opportunities in fantasy playoffs. If you need a reliable streaming unit with a high floor, New York's disruptive pass rush offers exactly what you need to advance this postseason.",
-        "equipo_impacto": "The emergence of Jowon Briggs inside frees up rookie pass rusher David Bailey, creating constant mismatches along the defensive front that keep New York's unit aggressive and effective all game long.",
-        "accion": "Start Jets D/ST with confidence in 12-team formats for Week 15."
+        "contexto": "The Raiders recorded their best rushing performance of the season back in Week 11. Heading into Week 15, the main question surrounding Las Vegas is whether Jeanty and Washington can recreate that ground efficiency against their upcoming opponent. Establishing a consistent run attack remains critical for the team as they look to build on past success down the stretch of the regular season.",
+        "fantasy": "The potential repeatability of the Raiders ground game impacts fantasy decisions for Week 15. If the offense reproduces its Week 11 rushing production, Jeanty offers viable fantasy value across PPR and standard formats. However, past variance requires managers in 10-team and 12-team leagues to carefully analyze the defensive matchup before locking any Las Vegas running back into starting lineups during playoff rounds.",
+        "equipo_impacto": "A successful ground attack elevates the entire Las Vegas offense in Week 15. Splitting touches effectively between Jeanty and Washington maintains drive continuity and takes pressure off the passing game during crucial situations.",
+        "accion": "Evaluate the Week 15 matchup carefully before deciding to start Jeanty as an RB2 or FLEX."
       },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "LV",
+      "equipos": [
+        "LV"
+      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/313-pound-jowon-briggs-latest-001148938.html",
-          "t": "313-pound Jowon Briggs is the latest standout on Jets defense"
+          "u": "https://sports.yahoo.com/nfl/articles/game-day-feed-topic-jeanty-003300507.html",
+          "t": "Game day FEED Topic: Can Jeanty, Washington have success again?"
         }
       ],
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "NYJ",
-      "equipos": [
-        "NYJ"
-      ],
-      "jugadores": [],
-      "menciona": []
-    },
-    {
-      "id": "n20261219002201",
-      "fecha": "2026-12-19T00:22:53.409Z",
-      "semana": 15,
-      "titulo": "Dallas Goedert queda fuera por lesión de hombro",
-      "claves": [
-        "Goedert es baja oficial de Eagles por lesión de hombro",
-        "Prohibido alinearlo en cualquier formato para la semana 15",
-        "Sin Hurts ni Goedert la ofensiva pierde dos titulares"
-      ],
-      "contexto": "El reporte oficial de inactivos para la semana 15 confirmó que Dallas Goedert está fuera por una lesión de hombro. El ala cerrada de Philadelphia no podrá vestirse para el encuentro de esta semana, sumándose a los problemas médicos del conjunto de Eagles que ya tiene a su mariscal titular Jalen Hurts en la lista de reservas lesionados debido a una molestia en la pantorrilla.",
-      "fantasy": "Impacto inmediato y crítico: debes mandar a Dallas Goedert a la banca o moverlo a tu espacio de lesionados de inmediato en ligas de 10, 12 y 14 equipos. Al quedar fuera, no sumará ningún punto. Su ausencia te obliga a buscar reemplazos viables en el waiver como Cade Otton o Tommy Tremble, quienes están disponibles tras ser de los más agregados para esta decisiva semana 15 de playoffs.",
-      "equipo_impacto": "Sin Goedert en el campo ni Jalen Hurts en los controles, el plan aéreo de Eagles queda notablemente limitado, reduciendo la efectividad general del ataque y dejando huecos enormes en terceras oportunidades.",
-      "accion": "Mueve a Dallas Goedert a la banca de inmediato y busca un ala cerrada en waivers.",
-      "en": {
-        "titulo": "Dallas Goedert ruled out with shoulder injury",
-        "claves": [
-          "Goedert officially ruled out for Eagles with shoulder injury",
-          "Must be benched across all fantasy formats in Week 15",
-          "Eagles offense without Goedert and Hurts on IR"
-        ],
-        "contexto": "The official Week 15 inactives report confirmed that tight end Dallas Goedert has been ruled out due to a shoulder injury. The Philadelphia pass catcher will not suit up this week, compounding offensive issues for an Eagles team that already placed starting quarterback Jalen Hurts on injured reserve with a calf problem earlier this month.",
-        "fantasy": "Immediate fantasy ramifications: move Dallas Goedert straight to your bench or IR slot across all 10-team, 12-team, and 14-team leagues. With zero fantasy output guaranteed, managers must pivot quickly on the waiver wire to streaming options like Cade Otton or Tommy Tremble, both of whom have been widely added ahead of this crucial Week 15 matchup.",
-        "equipo_impacto": "Missing both Dallas Goedert over the middle and Jalen Hurts under center severely hampers Philadelphia's offensive rhythm, hurting their third-down conversions and red-zone touchdown efficiency on Sunday.",
-        "accion": "Bench Dallas Goedert immediately and stream an available tight end off waivers."
-      },
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
-          "t": "Fantasy football Week 15 inactives: Who's in and who's out?"
-        }
-      ],
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "PHI",
-      "equipos": [
-        "PHI"
-      ],
-      "jugadores": [
-        "5022",
-        "6904"
-      ],
-      "menciona": []
+      "menciona": [
+        "12527"
+      ]
     }
   ],
   "lesionados": [
