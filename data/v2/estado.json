@@ -1,12 +1,16 @@
 {
-  "fecha": "2026-12-19T13:59:18.919Z",
+  "fecha": "2026-12-19T14:04:21.392Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[0.7s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.0s] ESPN: lesiones 799 · noticias 50",
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.1s] ESPN: lesiones 799 · noticias 50",
     "[2.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.7s] Fuentes nuevas: 2 · horario normal · toca IA: false",
-    "[3.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 784 · semana de juego 15 · IA usada hoy 31/40"
+    "[2.4s] Fuentes nuevas: 4 · horario pico · toca IA: true",
+    "[2.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[4.8s] IA OK con gemini-3.5-flash-lite",
+    "[4.8s] Descartada: Jahmyr Gibbs apunta a regresar en semana 15 → duplicada",
+    "[4.8s] Noticias nuevas verificadas: 0",
+    "[5.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 784 · semana de juego 15 · IA usada hoy 32/40"
   ]
 }
