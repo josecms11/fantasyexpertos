@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-19T02:43:14.015Z",
-  "ultimaIA": "2026-12-19T01:33:14.716Z",
+  "actualizado": "2026-12-19T02:48:14.274Z",
+  "ultimaIA": "2026-12-19T02:48:14.274Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,59 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261219013300",
-      "fecha": "2026-12-19T01:33:14.716Z",
+      "id": "n20261219024800",
+      "fecha": "2026-12-19T02:48:14.274Z",
       "semana": 15,
-      "titulo": "Browns y Giants definen mapa de TV",
+      "titulo": "Abdul Carter motiva a la afición de los Giants",
       "claves": [
-        "El juego de semana 15 tiene cobertura televisiva definida.",
-        "Cleveland enfrenta a New York en la jornada.",
-        "Yahoo Sports publica el mapa de transmisiones."
+        "Abdul Carter busca apoyo total del MetLife Stadium",
+        "El impacto defensivo es vital para las aspiraciones de Giants",
+        "La energía de la grada busca influir en el juego"
       ],
-      "contexto": "De cara a la semana 15, Yahoo Sports dio a conocer el mapa de televisión que detalla qué ciudades podrán sintonizar el enfrentamiento entre los Cleveland Browns y los New York Giants en sus pantallas.",
-      "fantasy": "Este reporte no altera las proyecciones PPR de nuestros modelos ni cambia las decisiones de alineación en las ligas de fantasy, ya que se trata estrictamente de un tema de distribución televisiva y no de reportes médicos.",
-      "equipo_impacto": "La noticia no genera modificaciones en el esquema táctico ni en el reparto de balones dentro de las ofensivas de ambos equipos.",
-      "accion": "Ignora este reporte de transmisión al momento de configurar tu alineación titular.",
+      "contexto": "Abdul Carter ha lanzado un llamado directo a los aficionados de los New York Giants, instándolos a hacerse sentir en el estadio durante la semana 15. Según reportes de Yahoo Sports, el jugador busca que la intensidad del público sea un factor determinante para complicar la comunicación de la ofensiva rival, creando un ambiente hostil que favorezca a la defensiva local en momentos críticos del encuentro.",
+      "fantasy": "El impacto en fantasy es indirecto pero relevante para quienes alinean a la defensiva de los Giants. Si el factor ambiental presiona al QB rival y provoca errores, capturas o entregas de balón, el valor de la unidad defensiva sube ligeramente en ligas profundas. No afecta el valor individual de los IDP, pero sí mejora el piso proyectado para la defensa como equipo.",
+      "equipo_impacto": "La cohesión defensiva de los Giants se fortalece cuando el estadio ejerce presión. Esto facilita que los esquemas de blitz funcionen mejor, permitiendo que el front-seven tenga más oportunidades de generar jugadas grandes contra el quarterback contrario.",
+      "accion": "Considera a la defensiva de Giants como una opción viable para streaming si tu defensa titular tiene un enfrentamiento complicado.",
       "en": {
-        "titulo": "Browns and Giants TV map released",
+        "titulo": "Abdul Carter rallies Giants fans for home game",
         "claves": [
-          "Week 15 game has defined TV coverage.",
-          "Cleveland faces New York this week.",
-          "Yahoo Sports publishes the broadcast map."
+          "Abdul Carter urges fans to create loud atmosphere",
+          "Crowd noise is expected to disrupt opposing offense",
+          "Defensive unit looks to capitalize on home field advantage"
         ],
-        "contexto": "Ahead of week 15, Yahoo Sports released the television map detailing which cities will broadcast the matchup between the Cleveland Browns and the New York Giants.",
-        "fantasy": "This report does not impact our model projections or fantasy starting decisions since it focuses strictly on TV distribution rather than injuries.",
-        "equipo_impacto": "The update brings no tactical changes or shifts in offensive workloads for either franchise.",
-        "accion": "Ignore this broadcast report when setting your fantasy starting lineup.",
-        "etiqueta": "TENDENCIA",
-        "impacto": "NEUTRO",
-        "equipo": "CLE",
-        "equipos": [
-          "CLE",
-          "NYG"
-        ],
-        "jugadores": [
-          "Denzel Boston"
-        ]
+        "contexto": "Abdul Carter has issued a direct call to New York Giants fans to bring maximum intensity to MetLife Stadium for Week 15. According to Yahoo Sports, the goal is to create a hostile environment that forces the opposing offense into communication errors, giving the Giants' defense a significant tactical edge during crucial drives.",
+        "fantasy": "The fantasy impact is secondary but meaningful for those streaming the Giants' D/ST. A loud home crowd can lead to more sacks and turnovers, boosting the unit's projected floor. It doesn't significantly change IDP values but makes the defense a more attractive play in deeper formats.",
+        "equipo_impacto": "The Giants' defensive unit thrives on momentum, and crowd support helps the front-seven execute blitz packages more effectively by disrupting the opposing signal-calling.",
+        "accion": "Keep the Giants D/ST in mind as a solid streaming option if your primary defense has a tough matchup."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "CLE",
+      "equipo": "NYG",
       "equipos": [
-        "CLE",
         "NYG"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/cleveland-browns-vs-york-giants-012610473.html",
-          "t": "Cleveland Browns vs. New York Giants Week 15 TV Map"
+          "u": "https://sports.yahoo.com/nfl/articles/giants-fans-ready-answer-abdul-021922771.html",
+          "t": "Giants fans are ready to answer Abdul Carter’s call to action"
         }
       ],
-      "menciona": [
-        "13346"
-      ]
+      "menciona": []
     }
   ],
   "lesionados": [
