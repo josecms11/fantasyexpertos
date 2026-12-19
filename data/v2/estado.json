@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-19T07:28:51.723Z",
+  "fecha": "2026-12-19T07:34:03.905Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[0.7s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.2s] ESPN: lesiones 799 · noticias 50",
-    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.6s] Fuentes nuevas: 0 · horario normal · toca IA: false",
-    "[3.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 780 · semana de juego 15 · IA usada hoy 20/40"
+    "[0.8s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[1.8s] ESPN: lesiones 799 · noticias 50",
+    "[1.9s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.5s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[3.1s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[8.8s] IA OK con gemini-3.5-flash-lite",
+    "[8.8s] Blog: Lesión de Ollie Gordon II en semana 15: ¿Juega y qué hacer? / Ollie Gordon II injury update: Week 15 status and fantasy impact",
+    "[15.4s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"¿Vender o aguantar a Chris Rodriguez Jr.? Valor en semana 15\",\n    \"descripcion\": \"Analizamos si debes retener o traspasar a Chris Ro",
+    "[15.4s] Blog: respuesta incompleta para Chris Rodriguez Jr.",
+    "[15.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 780 · semana de juego 15 · IA usada hoy 22/40"
   ]
 }
