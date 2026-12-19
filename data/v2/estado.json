@@ -1,17 +1,12 @@
 {
-  "fecha": "2026-12-19T17:34:54.709Z",
+  "fecha": "2026-12-19T17:39:40.218Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 15 nuevos, 48 en total",
     "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[4.9s] ESPN: lesiones 799 · noticias 50",
-    "[5.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[5.2s] Fuentes nuevas: 14 · horario pico · toca IA: false",
-    "[6.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[11.9s] IA OK con gemini-3.5-flash-lite",
-    "[11.9s] Blog: ¿Vale la pena agregar a Dylan Sampson en la semana 15? / Should you pick up Dylan Sampson in Week 15?",
-    "[17.6s] IA OK con gemini-3.5-flash-lite",
-    "[17.6s] Blog: ¿Arrancar o sentar a Jacory Croskey-Merritt en la semana 15? / Should you start Jacory Croskey-Merritt in Week 15?",
-    "[17.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 784 · semana de juego 15 · IA usada hoy 37/40"
+    "[2.5s] ESPN: lesiones 799 · noticias 50",
+    "[2.6s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.0s] Fuentes nuevas: 14 · horario pico · toca IA: false",
+    "[3.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 784 · semana de juego 15 · IA usada hoy 37/40"
   ]
 }
