@@ -1,18 +1,12 @@
 {
-  "fecha": "2026-12-20T15:06:05.775Z",
+  "fecha": "2026-12-20T15:10:49.916Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
     "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[1.8s] ESPN: lesiones 799 · noticias 50",
-    "[1.9s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.2s] Fuentes nuevas: 13 · horario pico · toca IA: false",
-    "[2.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[9.5s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"¿Vale la pena agregar a Tyler Higbee en la semana 15?\",\n    \"descripcion\": \"Análisis de Tyler Higbee para la semana 15 de fantasy foo",
-    "[9.5s] Blog: respuesta incompleta para Tyler Higbee",
-    "[11.6s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[17.6s] IA OK con gemini-3.1-flash-lite",
-    "[17.6s] Blog: Joe Milton: ¿juega en la semana 15 y qué hacer en fantasy? / Joe Milton injury update: will he play in Week 15? Fantasy impact",
-    "[17.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 36/40"
+    "[2.0s] ESPN: lesiones 799 · noticias 50",
+    "[2.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.3s] Fuentes nuevas: 13 · horario pico · toca IA: false",
+    "[2.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 36/40"
   ]
 }
