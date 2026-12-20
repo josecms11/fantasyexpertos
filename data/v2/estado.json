@@ -1,18 +1,16 @@
 {
-  "fecha": "2026-12-20T07:10:33.601Z",
+  "fecha": "2026-12-20T07:15:34.811Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 0 nuevos, 48 en total",
     "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.0s] ESPN: lesiones 799 · noticias 50",
-    "[2.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.7s] Fuentes nuevas: 4 · horario normal · toca IA: true",
-    "[2.9s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[3.1s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[3.3s] Modelo sin cuota hoy gemini-3.5-flash 429",
-    "[5.9s] IA OK con gemini-3.5-flash-lite",
-    "[5.9s] Descartada: Bills vencen a Bears y dominan el norte → duplicada",
-    "[5.9s] Noticias nuevas verificadas: 0",
-    "[6.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 796 · semana de juego 15 · IA usada hoy 24/40"
+    "[1.9s] ESPN: lesiones 799 · noticias 50",
+    "[2.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.9s] Fuentes nuevas: 1 · horario normal · toca IA: true",
+    "[3.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[3.2s] Modelo sin cuota hoy gemini-3.6-flash 429",
+    "[6.5s] IA OK con gemini-3.5-flash-lite",
+    "[6.5s] Noticias nuevas verificadas: 1",
+    "[7.1s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 25/40"
   ]
 }

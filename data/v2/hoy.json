@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T07:10:29.336Z",
-  "ultimaIA": "2026-12-20T05:40:29.736Z",
+  "actualizado": "2026-12-20T07:15:29.718Z",
+  "ultimaIA": "2026-12-20T07:15:29.718Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,43 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261220054000",
-      "fecha": "2026-12-20T05:40:29.736Z",
+      "id": "n20261220071500",
+      "fecha": "2026-12-20T07:15:29.718Z",
       "semana": 15,
-      "titulo": "Mark Fletcher Jr. destaca en el College Football Playoff",
+      "titulo": "Rome Odunze brilla con gran partido ante Bills",
       "claves": [
-        "Miami vence 35-33 a Texas Tech en doble tiempo extra.",
-        "Mark Fletcher Jr. anotó 1 TD en el 2º cuarto.",
-        "Monitorea su valor para futuros drafts de novatos Dynasty."
+        "Rome Odunze supera las 100 yardas contra Buffalo",
+        "Es su segundo juego rebasando esa cifra en tres semanas",
+        "Muestra un fuerte cierre de temporada en semana 15"
       ],
-      "contexto": "Los Miami Hurricanes superaron 35-33 a Texas Tech Red Raiders en un electrizante partido de doble tiempo extra durante la primera ronda del College Football Playoff en Hard Rock Stadium. El corredor Mark Fletcher Jr. destacó al anotar 1 TD en el 2º cuarto para impulsar a su equipo hacia el Fiesta Bowl en este duelo decisivo.",
-      "fantasy": "Para los managers de ligas Dynasty, el rendimiento en escenarios de alta presión como el College Football Playoff es clave. Aunque esta actuación no afecta tus alineaciones de la semana 15 en ligas redraft tradicionales, mantiene a Mark Fletcher Jr. en el radar para futuros drafts de novatos. Monitorea su desarrollo en formatos Dynasty de cara a las próximas temporadas mientras Miami avanza en el torneo.",
-      "equipo_impacto": "El ataque terrestre de Miami gana una gran relevancia en su camino al Fiesta Bowl. Las actuaciones individuales en la postemporada colegial sirven a los visores para evaluar el talento emergente que pronto llegará a la NFL.",
-      "accion": "Guarda a Mark Fletcher Jr. en tu lista de seguimiento para drafts Dynasty futuros.",
+      "contexto": "Rome Odunze sigue encendido en el tramo final de la campaña al registrar más de 100 yardas en su enfrentamiento de la semana 15 frente a los Bills. Este rendimiento confirma su crecimiento y consolidación como una pieza peligrosa en el ataque, logrando rebasar la barrera centenaria por segunda ocasión en un lapso de tres partidos.",
+      "fantasy": "El impacto en fantasy es directo para ligas profundas y formatos PPR, donde Odunze se eleva como un flexible sumamente atractivo con un techo alto de puntos. Su inercia positiva obliga a considerarlo seriamente en los alineaciones semanales mientras mantenga este ritmo de producción.",
+      "equipo_impacto": "Su gran nivel aporta una opción explosiva adicional por aire, complicando la cobertura de las defensivas rivales y abriendo espacios para el resto de los receptores.",
+      "accion": "Pon a Rome Odunze en tu alineación como flexible para esta jornada.",
       "en": {
-        "titulo": "Mark Fletcher Jr. shines in College Football Playoff",
+        "titulo": "Rome Odunze shines with massive game versus Bills",
         "claves": [
-          "Miami beats Texas Tech 35-33 in double overtime.",
-          "Mark Fletcher Jr. scored 1 TD in 2nd quarter.",
-          "Track his value for future Dynasty rookie drafts."
+          "Rome Odunze tops 100 yards against Buffalo",
+          "Second time surpassing this mark in three weeks",
+          "Shows a strong late-season surge in week 15"
         ],
-        "contexto": "The Miami Hurricanes defeated the Texas Tech Red Raiders 35-33 in double overtime during the first round of the College Football Playoff at Hard Rock Stadium. Running back Mark Fletcher Jr. stood out by scoring 1 TD in the 2nd quarter, helping propel his team to the Fiesta Bowl in a thrilling postseason showdown.",
-        "fantasy": "For Dynasty league managers, performances in high-pressure games like the College Football Playoff provide critical scouting data. While this result has no impact on redraft lineups for week 15, it keeps Mark Fletcher Jr. on the radar for future rookie drafts. Track his progress in Dynasty formats as Miami moves forward in the tournament.",
-        "equipo_impacto": "Miami's rushing attack gains momentum advancing to the Fiesta Bowl. Postseason collegiate performances offer valuable evaluation opportunities for prospect talent preparing for their eventual transition to the NFL.",
-        "accion": "Keep Mark Fletcher Jr. on your watch list for future Dynasty rookie drafts."
+        "contexto": "Rome Odunze keeps rolling down the stretch by posting over 100 yards in his week 15 matchup against the Bills. This performance confirms his growth and emergence as a dangerous weapon in the passing game, clearing the century mark for the second time in a three-game span.",
+        "fantasy": "The fantasy impact is real for deeper leagues and PPR formats, raising Odunze into a very appealing flex option with a high ceiling. His positive momentum makes him a strong consideration for starting lineups while this production continues.",
+        "equipo_impacto": "His high level adds an explosive passing option, forcing opposing defenses to spread out and opening up room for other pass catchers.",
+        "accion": "Start Rome Odunze in your lineup as a flex option this week."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "MIA",
+      "impacto": "SUBE",
+      "equipo": "CHI",
       "equipos": [
-        "MIA"
+        "CHI",
+        "BUF"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "11620"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-rally-beat-texas-053529077.html",
-          "t": "Miami Hurricanes rally to beat Texas Tech 35-33 in double overtime, advance to Fiesta Bowl"
+          "u": "https://sports.yahoo.com/nfl/articles/rome-odunze-continues-season-surge-070343490.html",
+          "t": "Rome Odunze continues late-season surge with 102 yards vs. BUF"
         }
       ],
       "menciona": []
