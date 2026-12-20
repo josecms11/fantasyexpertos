@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T03:35:10.076Z",
-  "ultimaIA": "2026-12-20T03:15:08.901Z",
+  "actualizado": "2026-12-20T03:40:09.439Z",
+  "ultimaIA": "2026-12-20T03:40:09.439Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,49 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261220031500",
-      "fecha": "2026-12-20T03:15:08.901Z",
+      "id": "n20261220034000",
+      "fecha": "2026-12-20T03:40:09.439Z",
       "semana": 15,
-      "titulo": "Dillon Thieneman fuera por conmoción en semana 15",
+      "titulo": "Byron Murphy II brilla con defensiva de Seahawks",
       "claves": [
-        "Dillon Thieneman sufre conmoción cerebral en jugada polémica",
-        "Los oficiales validaron la intercepción ante Josh Allen",
-        "El defensivo queda descartado para futuros partidos"
+        "Byron Murphy II destacó en el triunfo apretado sobre Eagles.",
+        "La defensiva de Seahawks suma 9 pts proyectados para semana 15.",
+        "Desempeño dominante del liniero impulsa la unidad de Seattle."
       ],
-      "contexto": "Durante el enfrentamiento, el defensivo Dillon Thieneman logró una intercepción ante Josh Allen en una jugada sumamente polémica donde mostró una postura de esgrima antes de soltar el ovoide. Pese a la controversia, los oficiales validaron la jugada, pero el impacto físico cobró factura y el jugador fue oficialmente descartado por el protocolo de conmociones cerebrales.",
-      "fantasy": "Para el fantasy football, esta baja no altera las alineaciones ofensivas de forma directa, pero los gerentes en ligas defensivas IDP deben buscar un reemplazo inmediato ante su ausencia obligatoria en el emparrillado.",
-      "equipo_impacto": "La defensiva de los Bears pierde profundidad en la cobertura secundaria, obligando al cuerpo técnico a realizar ajustes urgentes para la semana 15.",
-      "accion": "Saca a Dillon Thieneman de tus alineaciones IDP y busca opciones disponibles en waivers.",
+      "contexto": "El triunfo de Seattle sobre Philadelphia resultó más complicado de lo previsto, pero los Seahawks sacaron el resultado. Byron Murphy II firmó una actuación destacada en la trinchera, consolidándose como pieza clave de la unidad. El liniero defensivo elevó el nivel del equipo en un duelo exigente, demostrando su valor en momentos críticos ante una ofensiva rival mermada durante el choque de la semana 15.",
+      "fantasy": "El gran nivel de Byron Murphy II beneficia directamente a la unidad de Seahawks D/ST, proyectada con 9 pts para la semana 15. En formatos IDP que premian capturas y tacleadas para pérdida de yardaje, Murphy II se convierte en una opción atractiva en waivers. Su impacto en la línea sostiene el valor fantasy de toda la defensiva de Seattle frente a rivales con problemas en la protección de sus mariscales de campo.",
+      "equipo_impacto": "La presencia de Byron Murphy II transforma la trinchera de Seattle. Su capacidad para colapsar el bolsillo libera espacio para los apoyadores y frena el juego terrestre enemigo. Esto le da mayor solidez al esquema defensivo completo de los Seahawks en el cierre de temporada.",
+      "accion": "Suma a Seahawks D/ST o a Byron Murphy II en ligas IDP para la semana 15.",
       "en": {
-        "titulo": "Dillon Thieneman ruled out with concussion in week 15",
+        "titulo": "Byron Murphy II shines for Seahawks defense",
         "claves": [
-          "Dillon Thieneman suffers concussion on controversial play",
-          "Officials upheld the interception against Josh Allen",
-          "The defensive back is ruled out for upcoming games"
+          "Byron Murphy II stood out in tight win over Eagles.",
+          "Seahawks D/ST projects 9 pts for week 15 action.",
+          "Dominant defensive line play boosts Seattle fantasy profile."
         ],
-        "contexto": "During the matchup, defensive back Dillon Thieneman secured an interception against Josh Allen on a controversial play where he appeared to show fencing posture before dropping the ball. Despite the debate, officials upheld the catch, but the physical toll was too high and he was ruled out under concussion protocols.",
-        "fantasy": "For fantasy football, this absence does not directly affect offensive starting lineups, but IDP managers must immediately look for a replacement on the waiver wire.",
-        "equipo_impacto": "The Bears defense loses secondary depth, forcing the coaching staff to make quick adjustments for week 15.",
-        "accion": "Bench Dillon Thieneman in IDP leagues and find a reliable replacement on waivers."
+        "contexto": "Seattle secured a hard-fought victory against Philadelphia, where Byron Murphy II delivered a standout performance along the defensive line. Despite a tougher contest than anticipated, the defensive tackle controlled the trenches and made crucial plays. His dominant outing helped Seattle earn the win and highlighted his growing role as a game-disrupting force within the defensive front in week 15.",
+        "fantasy": "Byron Murphy II boosting the trenches directly uplifts the Seahawks D/ST, which holds a 9 pts projection for week 15. In IDP formats that reward tackles for loss and quarterback pressures, Murphy II becomes a viable waiver pickup. The entire Seattle defense gains consistency with his interior pressure, making them a solid streaming start against vulnerable offensive lines.",
+        "equipo_impacto": "Murphy II dominating inside frees up linebackers to make plays and limits opponents on ground downs. His disruption makes Seattle defense far more physical and cohesive down the stretch of the 2025 fantasy playoffs.",
+        "accion": "Target Seahawks D/ST or Byron Murphy II in IDP formats for week 15."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "CHI",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "SEA",
       "equipos": [
-        "CHI",
-        "BUF"
+        "SEA",
+        "PHI"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/bears-db-dillon-thieneman-ruled-out-with-concussion-after-controversial-interception-on-josh-allen-is-upheld-030829176.html",
-          "t": "Bears DB Dillon Thieneman ruled out with concussion after controversial interception on Josh Allen is upheld"
+          "u": "https://sports.yahoo.com/nfl/articles/winners-losers-seahawks-vs-eagles-032808290.html",
+          "t": "Winners and Losers from Seahawks vs. Eagles: Byron Murphy II is gonna get paid"
         }
       ],
-      "menciona": [
-        "4984"
-      ]
+      "menciona": []
     }
   ],
   "lesionados": [
@@ -236,8 +234,8 @@
     "13424",
     "1433",
     "12718",
-    "12492",
     "HOU",
+    "12492",
     "3271",
     "13296",
     "TB",
