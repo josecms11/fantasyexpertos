@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T05:35:30.102Z",
-  "ultimaIA": "2026-12-20T03:40:09.439Z",
+  "actualizado": "2026-12-20T05:40:29.736Z",
+  "ultimaIA": "2026-12-20T05:40:29.736Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,44 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261220034000",
-      "fecha": "2026-12-20T03:40:09.439Z",
+      "id": "n20261220054000",
+      "fecha": "2026-12-20T05:40:29.736Z",
       "semana": 15,
-      "titulo": "Byron Murphy II brilla con defensiva de Seahawks",
+      "titulo": "Mark Fletcher Jr. destaca en el College Football Playoff",
       "claves": [
-        "Byron Murphy II destacó en el triunfo apretado sobre Eagles.",
-        "La defensiva de Seahawks suma 9 pts proyectados para semana 15.",
-        "Desempeño dominante del liniero impulsa la unidad de Seattle."
+        "Miami vence 35-33 a Texas Tech en doble tiempo extra.",
+        "Mark Fletcher Jr. anotó 1 TD en el 2º cuarto.",
+        "Monitorea su valor para futuros drafts de novatos Dynasty."
       ],
-      "contexto": "El triunfo de Seattle sobre Philadelphia resultó más complicado de lo previsto, pero los Seahawks sacaron el resultado. Byron Murphy II firmó una actuación destacada en la trinchera, consolidándose como pieza clave de la unidad. El liniero defensivo elevó el nivel del equipo en un duelo exigente, demostrando su valor en momentos críticos ante una ofensiva rival mermada durante el choque de la semana 15.",
-      "fantasy": "El gran nivel de Byron Murphy II beneficia directamente a la unidad de Seahawks D/ST, proyectada con 9 pts para la semana 15. En formatos IDP que premian capturas y tacleadas para pérdida de yardaje, Murphy II se convierte en una opción atractiva en waivers. Su impacto en la línea sostiene el valor fantasy de toda la defensiva de Seattle frente a rivales con problemas en la protección de sus mariscales de campo.",
-      "equipo_impacto": "La presencia de Byron Murphy II transforma la trinchera de Seattle. Su capacidad para colapsar el bolsillo libera espacio para los apoyadores y frena el juego terrestre enemigo. Esto le da mayor solidez al esquema defensivo completo de los Seahawks en el cierre de temporada.",
-      "accion": "Suma a Seahawks D/ST o a Byron Murphy II en ligas IDP para la semana 15.",
+      "contexto": "Los Miami Hurricanes superaron 35-33 a Texas Tech Red Raiders en un electrizante partido de doble tiempo extra durante la primera ronda del College Football Playoff en Hard Rock Stadium. El corredor Mark Fletcher Jr. destacó al anotar 1 TD en el 2º cuarto para impulsar a su equipo hacia el Fiesta Bowl en este duelo decisivo.",
+      "fantasy": "Para los managers de ligas Dynasty, el rendimiento en escenarios de alta presión como el College Football Playoff es clave. Aunque esta actuación no afecta tus alineaciones de la semana 15 en ligas redraft tradicionales, mantiene a Mark Fletcher Jr. en el radar para futuros drafts de novatos. Monitorea su desarrollo en formatos Dynasty de cara a las próximas temporadas mientras Miami avanza en el torneo.",
+      "equipo_impacto": "El ataque terrestre de Miami gana una gran relevancia en su camino al Fiesta Bowl. Las actuaciones individuales en la postemporada colegial sirven a los visores para evaluar el talento emergente que pronto llegará a la NFL.",
+      "accion": "Guarda a Mark Fletcher Jr. en tu lista de seguimiento para drafts Dynasty futuros.",
       "en": {
-        "titulo": "Byron Murphy II shines for Seahawks defense",
+        "titulo": "Mark Fletcher Jr. shines in College Football Playoff",
         "claves": [
-          "Byron Murphy II stood out in tight win over Eagles.",
-          "Seahawks D/ST projects 9 pts for week 15 action.",
-          "Dominant defensive line play boosts Seattle fantasy profile."
+          "Miami beats Texas Tech 35-33 in double overtime.",
+          "Mark Fletcher Jr. scored 1 TD in 2nd quarter.",
+          "Track his value for future Dynasty rookie drafts."
         ],
-        "contexto": "Seattle secured a hard-fought victory against Philadelphia, where Byron Murphy II delivered a standout performance along the defensive line. Despite a tougher contest than anticipated, the defensive tackle controlled the trenches and made crucial plays. His dominant outing helped Seattle earn the win and highlighted his growing role as a game-disrupting force within the defensive front in week 15.",
-        "fantasy": "Byron Murphy II boosting the trenches directly uplifts the Seahawks D/ST, which holds a 9 pts projection for week 15. In IDP formats that reward tackles for loss and quarterback pressures, Murphy II becomes a viable waiver pickup. The entire Seattle defense gains consistency with his interior pressure, making them a solid streaming start against vulnerable offensive lines.",
-        "equipo_impacto": "Murphy II dominating inside frees up linebackers to make plays and limits opponents on ground downs. His disruption makes Seattle defense far more physical and cohesive down the stretch of the 2025 fantasy playoffs.",
-        "accion": "Target Seahawks D/ST or Byron Murphy II in IDP formats for week 15."
+        "contexto": "The Miami Hurricanes defeated the Texas Tech Red Raiders 35-33 in double overtime during the first round of the College Football Playoff at Hard Rock Stadium. Running back Mark Fletcher Jr. stood out by scoring 1 TD in the 2nd quarter, helping propel his team to the Fiesta Bowl in a thrilling postseason showdown.",
+        "fantasy": "For Dynasty league managers, performances in high-pressure games like the College Football Playoff provide critical scouting data. While this result has no impact on redraft lineups for week 15, it keeps Mark Fletcher Jr. on the radar for future rookie drafts. Track his progress in Dynasty formats as Miami moves forward in the tournament.",
+        "equipo_impacto": "Miami's rushing attack gains momentum advancing to the Fiesta Bowl. Postseason collegiate performances offer valuable evaluation opportunities for prospect talent preparing for their eventual transition to the NFL.",
+        "accion": "Keep Mark Fletcher Jr. on your watch list for future Dynasty rookie drafts."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "SEA",
+      "impacto": "NEUTRO",
+      "equipo": "MIA",
       "equipos": [
-        "SEA",
-        "PHI"
+        "MIA"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/winners-losers-seahawks-vs-eagles-032808290.html",
-          "t": "Winners and Losers from Seahawks vs. Eagles: Byron Murphy II is gonna get paid"
+          "u": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-rally-beat-texas-053529077.html",
+          "t": "Miami Hurricanes rally to beat Texas Tech 35-33 in double overtime, advance to Fiesta Bowl"
         }
       ],
       "menciona": []
@@ -235,15 +234,15 @@
     "1433",
     "12718",
     "HOU",
-    "12492",
     "3271",
+    "12492",
     "13296",
     "TB",
     "11562",
     "421",
     "12533",
-    "CLE",
     "8134",
+    "CLE",
     "11762"
   ],
   "soltados": [
