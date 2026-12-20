@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T02:00:09.227Z",
-  "ultimaIA": "2026-12-20T01:34:59.936Z",
+  "actualizado": "2026-12-20T02:05:08.852Z",
+  "ultimaIA": "2026-12-20T02:05:08.852Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,45 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261220013400",
-      "fecha": "2026-12-20T01:34:59.936Z",
+      "id": "n20261220020500",
+      "fecha": "2026-12-20T02:05:08.852Z",
       "semana": 15,
-      "titulo": "Zach Ertz empata histórico récord en Philadelphia",
+      "titulo": "DK Metcalf y Travis Hunter escapan de multas",
       "claves": [
-        "Zach Ertz iguala marca de recepciones de Harold Carmichael",
-        "Hito histórico alcanzado con los Eagles",
-        "Impacto sólido en la ofensiva de Philadelphia"
+        "Incidente ocurrió en lunes por la noche",
+        "NFL no aplicó sanciones económicas",
+        "Ambos jugadores mantienen disponibilidad total"
       ],
-      "contexto": "Durante el enfrentamiento más reciente, el veterano ala cerrada Zach Ertz logró una marca histórica para la franquicia de Philadelphia al empatar el récord de recepciones de todos los tiempos que le pertenecía a Harold Carmichael, consolidando su legado en el equipo.",
-      "fantasy": "Para efectos de fantasy football, este hito confirma la confianza constante que recibe Zach Ertz en el esquema ofensivo, manteniéndolo como una opción viable y segura para ligas profundas en la posición de ala cerrada de cara al cierre de temporada.",
-      "equipo_impacto": "Esta marca histórica demuestra la capacidad de resiliencia y liderazgo dentro del grupo de receptores y alas cerradas de los Eagles, aportando veteranía en momentos clave de los partidos.",
-      "accion": "Monitorea su participación en los entrenamientos semanales para asegurar su lugar en tu alineación titular.",
+      "contexto": "Durante el enfrentamiento del lunes por la noche, el receptor DK Metcalf y el esquinero Travis Hunter protagonizaron un conato de bronca en el terreno de juego. La liga revisó las acciones y decidió no imponer multas económicas a ninguno de los dos involucrados tras el altercado.",
+      "fantasy": "Esta noticia es neutral para tus alineaciones de la semana 15. Al no existir suspensiones ni castigos monetarios, tanto DK Metcalf como Travis Hunter conservan su estatus habitual sin alterar las proyecciones de sus equipos para losfantasy managers en ligas estándar y PPR.",
+      "equipo_impacto": "La disciplina se mantiene intacta en las plantillas y los cuerpos técnicos pueden respirar tranquilos al contar con sus piezas sin distracciones disciplinarias adicionales de cara a los siguientes compromisos de la temporada.",
+      "accion": "Conserva a tus jugadores en el roster sin preocuparte por sanciones disciplinarias.",
       "en": {
-        "titulo": "Zach Ertz ties historic record in Philadelphia",
+        "titulo": "DK Metcalf and Travis Hunter avoid fines",
         "claves": [
-          "Zach Ertz equals Harold Carmichael reception mark",
-          "Historic milestone achieved with the Eagles",
-          "Solid impact in Philadelphia offense"
+          "Incident happened on Monday night",
+          "NFL applied no financial penalties",
+          "Both players maintain full availability"
         ],
-        "contexto": "During the most recent matchup, veteran tight end Zach Ertz achieved a historic franchise milestone by tying Harold Carmichael's all-time reception record, cementing his legacy with the team.",
-        "fantasy": "For fantasy football purposes, this milestone confirms the consistent trust Zach Ertz receives in the offensive scheme, keeping him as a viable and safe option for deep leagues at the tight end position down the stretch.",
-        "equipo_impacto": "This historic mark demonstrates resilience and leadership within the Eagles' receiving and tight end corps, providing veteran presence in key moments.",
-        "accion": "Monitor his participation in weekly practices to secure his spot in your starting lineup."
+        "contexto": "During Monday night's game, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter got into an on-field scuffle. The league reviewed the actions and decided against issuing any financial fines to either player following the altercation.",
+        "fantasy": "This news is neutral for your week 15 lineups. With no suspensions or financial punishments handed down, both DK Metcalf and Travis Hunter retain their usual status without altering projections for fantasy managers in standard and PPR leagues.",
+        "equipo_impacto": "Discipline remains intact on the rosters, and coaching staffs can breathe easy knowing they have their key pieces without any additional disciplinary distractions moving forward in the season.",
+        "accion": "Keep your players in your roster without worrying about disciplinary penalties."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "NEUTRO",
       "impacto": "NEUTRO",
-      "equipo": "PHI",
+      "equipo": "PIT",
       "equipos": [
-        "PHI"
+        "PIT",
+        "JAX"
       ],
       "jugadores": [
-        "1339"
+        "5846"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/zach-ertz-ties-harold-carmichael-012309812.html",
-          "t": "Zach Ertz ties Harold Carmichael for Eagles franchise reception record"
+          "u": "https://sports.yahoo.com/nfl/articles/dk-metcalf-travis-hunter-draw-015442153.html",
+          "t": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation"
         }
       ],
       "menciona": []
@@ -268,8 +269,8 @@
     "13322",
     "4035",
     "3271",
-    "13269",
     "8161",
+    "13269",
     "11603",
     "6650",
     "1945"
