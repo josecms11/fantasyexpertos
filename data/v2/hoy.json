@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T01:09:59.504Z",
-  "ultimaIA": "2026-12-20T00:50:00.652Z",
+  "actualizado": "2026-12-20T01:14:58.981Z",
+  "ultimaIA": "2026-12-20T01:14:58.981Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,54 @@
   ],
   "noticias": [
     {
-      "id": "n20261220005000",
-      "fecha": "2026-12-20T00:50:00.652Z",
+      "id": "n20261220011400",
+      "fecha": "2026-12-20T01:14:58.981Z",
       "semana": 15,
-      "titulo": "Joe Milton sufre lesión y sale en carrito",
+      "titulo": "Sam Darnold guía remontada de Seahawks sobre Eagles",
       "claves": [
-        "Joe Milton abandona el partido en carrito",
-        "Eagles sufren nueva baja en la posición de mariscal",
-        "El estado físico del quarterback genera preocupación"
+        "Lanzó pases de anotación a Smith-Njigba y Kupp.",
+        "Seattle venció 25-17 a Philadelphia como visitante.",
+        "Consolida su estatus como pasador confiable para playoffs."
       ],
-      "contexto": "La mala suerte de los Eagles en la posición de mariscal de campo continúa tras un cierre complicado ante los Seahawks. El mariscal de campo Joe Milton sufrió una lesión en el tobillo en la recta final del encuentro y tuvo que abandonar el terreno de juego en carrito, sumando un dolor de cabeza más para la franquicia.",
-      "fantasy": "Para los managers de fantasy football, esto confirma un panorama sumamente frágil en Philadelphia. Cualquier opción ofensiva asociada a este cuerpo de mariscales pierde valor inmediato en ligas estándar y profundas, obligando a buscar alternativas de emergencia.",
-      "equipo_impacto": "La salida de Joe Milton deja al equipo sin variantes estables en los controles, afectando drásticamente el ritmo ofensivo y la confianza general del resto de los compañeros en el campo.",
-      "accion": "Evita a cualquier jugador ofensivo de los Eagles afectado por esta inestabilidad en los controles.",
-      "en": {
-        "titulo": "Joe Milton suffers ankle injury and carted off",
-        "claves": [
-          "Joe Milton leaves the game on a cart",
-          "Eagles suffer another blow at quarterback",
-          "Quarterback health status raises serious concerns"
-        ],
-        "contexto": "The quarterback misfortune for the Eagles continues following a tough finish against the Seahawks. Quarterback Joe Milton suffered an ankle injury late in the game and had to be carted off the field, adding another headache for the franchise.",
-        "fantasy": "For fantasy football managers, this confirms an extremely fragile outlook at the quarterback position in Philadelphia. Any offensive option tied to this passing game loses immediate value in standard and deep leagues, forcing managers to look elsewhere.",
-        "equipo_impacto": "The exit of Joe Milton leaves the team without stable options under center, drastically hurting the offensive rhythm and overall confidence of his teammates on the field.",
-        "accion": "Avoid relying on any Eagles offensive pieces affected by this instability at quarterback."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "PHI",
-      "equipos": [
-        "PHI",
-        "SEA"
-      ],
-      "jugadores": [
-        "11557"
-      ],
+      "contexto": "Sam Darnold comandó la reacción de Seattle para imponerse 25-17 a Philadelphia en la jornada de sábado de la semana 15. El mariscal de campo conectó envíos de anotación con Jaxon Smith-Njigba y Cooper Kupp, levantando a su equipo tras permitir jugadas explosivas al arranque. La victoria a domicilio mantiene vivas las esperanzas de postemporada del equipo y consolida el ritmo del ataque aéreo en momentos decisivos del calendario.",
+      "fantasy": "Darnold cumple con creces en la fase más crucial de la temporada. Conectar anotaciones con Jaxon Smith-Njigba y Cooper Kupp valida su perfil como un QB2 sumamente regular o titular confiable en formatos Superflex y ligas de 12 o 14 equipos. En ligas tradicionales de 1 mariscal de campo sigue como suplente de lujo, pero ofrece un piso sólido de puntos si enfrentas lesiones en la posición durante tus playoffs.",
+      "equipo_impacto": "La distribución de envíos en zona roja reafirma a Smith-Njigba y Kupp como los objetivos primarios indiscutibles de Seattle. Darnold demuestra serenidad en gira y sostiene el valor semanal de todas sus armas ofensivas sin caer en errores graves.",
+      "accion": "Mantén a Darnold firme en alineaciones de Superflex y como opción de emergencia confiable.",
       "fuentes": [
         {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873125",
+          "t": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes"
+        },
+        {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/eagles-qb-joe-milton-carted-off-with-ankle-injury-late-in-game-vs-seahawks-004347269.html",
-          "t": "Eagles QB Joe Milton carted off with ankle injury late in game vs. Seahawks"
+          "u": "https://sports.yahoo.com/nfl/live/seahawks-eagles-score-live-updates-inactives-highlights-stats-where-to-watch-203000510.html",
+          "t": "Sam Darnold leads Seahawks to an important comeback win, turning away Eagles&#39; upset bid"
         }
+      ],
+      "en": {
+        "titulo": "Sam Darnold Leads Seahawks Comeback Win Against Eagles",
+        "claves": [
+          "Threw touchdown passes to Smith-Njigba and Kupp.",
+          "Seattle rallied to beat Philadelphia 25-17 on road.",
+          "Solidifies fantasy QB2 value during the playoff run."
+        ],
+        "contexto": "Sam Darnold orchestrated Seattle's comeback in a 25-17 road victory over Philadelphia in week 15. Darnold delivered touchdown strikes to Jaxon Smith-Njigba and Cooper Kupp, enabling the Seahawks to bounce back after surrendering explosive plays early. The road victory aids Seattle's playoff aspirations while proving that Darnold can execute efficiently in high-leverage conference matchups down the stretch.",
+        "fantasy": "Darnold delivers steady production right when fantasy managers need it most. Finding both Jaxon Smith-Njigba and Cooper Kupp for touchdowns preserves his baseline as a reliable QB2 and stable starter in 12-team Superflex leagues. While not a must-start in 1-QB leagues, his red-zone command offers a dependable floor to survive postseason rounds if your starting passer is sidelined.",
+        "equipo_impacto": "Funneling scoring passes to Smith-Njigba and Kupp keeps Seattle's target tree concentrated and productive. Darnold's composure on the road maintains weekly fantasy scoring viability for all primary receiving options.",
+        "accion": "Start Darnold with confidence as your Superflex QB2 in the fantasy playoffs."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "SEA",
+      "equipos": [
+        "SEA",
+        "PHI"
+      ],
+      "jugadores": [
+        "4943",
+        "9488",
+        "4039"
       ],
       "menciona": []
     }
