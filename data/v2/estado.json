@@ -1,17 +1,19 @@
 {
-  "fecha": "2026-12-20T03:12:09.256Z",
+  "fecha": "2026-12-20T03:15:41.527Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[3.1s] ESPN: lesiones 799 · noticias 50",
-    "[3.2s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.5s] Fuentes nuevas: 1 · horario pico · toca IA: true",
-    "[3.6s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[78.6s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
-    "[121.4s] IA OK con gemini-3.7-flash",
-    "[121.4s] Descartada: Joe Milton agrava crisis ofensiva de Philadelphia → duplicada",
-    "[121.4s] Noticias nuevas verificadas: 0",
-    "[122.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 793 · semana de juego 15 · IA usada hoy 15/40"
+    "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.5s] ESPN: lesiones 799 · noticias 50",
+    "[2.6s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.9s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[3.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[3.3s] Modelo sin cuota hoy gemini-3.8-flash 429",
+    "[3.4s] Modelo sin cuota hoy gemini-3.7-flash 429",
+    "[31.2s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[32.9s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[34.9s] IA OK con gemini-3.5-flash-lite",
+    "[34.9s] Noticias nuevas verificadas: 1",
+    "[35.2s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 794 · semana de juego 15 · IA usada hoy 16/40"
   ]
 }

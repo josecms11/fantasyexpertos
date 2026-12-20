@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T03:10:10.082Z",
-  "ultimaIA": "2026-12-20T02:25:08.901Z",
+  "actualizado": "2026-12-20T03:15:08.901Z",
+  "ultimaIA": "2026-12-20T03:15:08.901Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,37 +14,30 @@
   ],
   "noticias": [
     {
-      "id": "n20261220022500",
-      "fecha": "2026-12-20T02:25:08.901Z",
+      "id": "n20261220031500",
+      "fecha": "2026-12-20T03:15:08.901Z",
       "semana": 15,
-      "titulo": "Kyler Gordon sufre lesión en calentamiento con Bears",
+      "titulo": "Dillon Thieneman fuera por conmoción en semana 15",
       "claves": [
-        "El esquinero fue descartado antes del duelo de semana 15.",
-        "Sufrió una molestia en el isquiotibial durante los calentamientos.",
-        "Baja sensible en la secundaria que favorece al ataque rival."
+        "Dillon Thieneman sufre conmoción cerebral en jugada polémica",
+        "Los oficiales validaron la intercepción ante Josh Allen",
+        "El defensivo queda descartado para futuros partidos"
       ],
-      "contexto": "Minutos antes de iniciar el enfrentamiento de semana 15 frente a Buffalo, el esquinero titular Kyler Gordon sufrió una lesión en el isquiotibial durante las rutinas de calentamiento. El cuerpo médico de Chicago determinó degradar su estatus inmediatamente a descartado. Esta baja repentina desarmó el plan de juego defensivo terrestre y aéreo justo antes de medirse a una de las ofensivas más peligrosas de toda la liga.",
-      "fantasy": "La ausencia de Kyler Gordon impacta directamente en ligas defensivas IDP individuales y castiga la viabilidad de Bears D/ST en playoffs de fantasy football. Sin su mejor esquinero de la ranura, Chicago concede mayores ventajas por el centro del campo, lo cual eleva el techo de anotación del mariscal rival Josh Allen, proyectado en 23.7 pts por el modelo FX, y beneficia a receptores que atacan las zonas cortas e intermedias.",
-      "equipo_impacto": "Chicago pierde a un tacleador clave cerca de la línea de golpeo y especialista en cobertura interior. Su secundaria se ve forzada a reorganizar rotaciones de emergencia, dejando espacios vulnerables que obligan a los profundos a jugar más contenidos, afectando la agresividad colectiva de la unidad defensiva de Bears.",
-      "accion": "Sienta a Bears D/ST de inmediato y remueve a Kyler Gordon de tus alineaciones de IDP.",
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
-          "t": "Bears CB Kyler Gordon scratched after injuring hamstring in pregame warmups"
-        }
-      ],
+      "contexto": "Durante el enfrentamiento, el defensivo Dillon Thieneman logró una intercepción ante Josh Allen en una jugada sumamente polémica donde mostró una postura de esgrima antes de soltar el ovoide. Pese a la controversia, los oficiales validaron la jugada, pero el impacto físico cobró factura y el jugador fue oficialmente descartado por el protocolo de conmociones cerebrales.",
+      "fantasy": "Para el fantasy football, esta baja no altera las alineaciones ofensivas de forma directa, pero los gerentes en ligas defensivas IDP deben buscar un reemplazo inmediato ante su ausencia obligatoria en el emparrillado.",
+      "equipo_impacto": "La defensiva de los Bears pierde profundidad en la cobertura secundaria, obligando al cuerpo técnico a realizar ajustes urgentes para la semana 15.",
+      "accion": "Saca a Dillon Thieneman de tus alineaciones IDP y busca opciones disponibles en waivers.",
       "en": {
-        "titulo": "Kyler Gordon Suffers Hamstring Injury During Pregame Warmups",
+        "titulo": "Dillon Thieneman ruled out with concussion in week 15",
         "claves": [
-          "The cornerback was ruled out prior to Week 15 kickoff.",
-          "He injured his hamstring during pregame warmups against Buffalo.",
-          "A major secondary absence that boosts the opposing pass offense."
+          "Dillon Thieneman suffers concussion on controversial play",
+          "Officials upheld the interception against Josh Allen",
+          "The defensive back is ruled out for upcoming games"
         ],
-        "contexto": "Just moments before kickoff in their Week 15 matchup against Buffalo, starting cornerback Kyler Gordon suffered a hamstring injury during pregame warmups. Chicago's medical staff quickly downgraded his status to out for the game. This unexpected late scratch disrupted the defensive game plan right before facing one of the most explosive and efficient offensive attacks across the entire league.",
-        "fantasy": "Losing Kyler Gordon carries a notable fantasy footprint, hurting Bears D/ST reliability during the fantasy football playoffs while rendering Gordon useless in IDP formats. Without their top slot corner, Chicago exposes the middle of the field, significantly increasing the fantasy floor and ceiling for opposing quarterback Josh Allen, projected for 23.7 pts by the FX model, while boosting target efficiency for opposing pass catchers.",
-        "equipo_impacto": "Chicago loses an impactful tackler near the line of scrimmage and a reliable interior coverage specialist. The secondary is forced into emergency rotations, opening soft spots in zone coverage and ultimately reducing the overall pressure and turnover upside of the entire Bears defensive unit.",
-        "accion": "Bench Bears D/ST immediately and remove Kyler Gordon from all active IDP lineups."
+        "contexto": "During the matchup, defensive back Dillon Thieneman secured an interception against Josh Allen on a controversial play where he appeared to show fencing posture before dropping the ball. Despite the debate, officials upheld the catch, but the physical toll was too high and he was ruled out under concussion protocols.",
+        "fantasy": "For fantasy football, this absence does not directly affect offensive starting lineups, but IDP managers must immediately look for a replacement on the waiver wire.",
+        "equipo_impacto": "The Bears defense loses secondary depth, forcing the coaching staff to make quick adjustments for week 15.",
+        "accion": "Bench Dillon Thieneman in IDP leagues and find a reliable replacement on waivers."
       },
       "etiqueta": "LESIÓN",
       "impacto": "BAJA",
@@ -54,7 +47,16 @@
         "BUF"
       ],
       "jugadores": [],
-      "menciona": []
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/article/bears-db-dillon-thieneman-ruled-out-with-concussion-after-controversial-interception-on-josh-allen-is-upheld-030829176.html",
+          "t": "Bears DB Dillon Thieneman ruled out with concussion after controversial interception on Josh Allen is upheld"
+        }
+      ],
+      "menciona": [
+        "4984"
+      ]
     }
   ],
   "lesionados": [
@@ -254,13 +256,13 @@
     "6130",
     "JAX",
     "9484",
-    "CLE",
     "12787",
+    "CLE",
     "13337",
     "4147",
     "DET",
-    "11435",
     "11539",
+    "11435",
     "9482",
     "LV",
     "4035",
