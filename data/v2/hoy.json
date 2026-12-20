@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T02:20:09.148Z",
-  "ultimaIA": "2026-12-20T02:05:08.852Z",
+  "actualizado": "2026-12-20T02:25:08.901Z",
+  "ultimaIA": "2026-12-20T02:25:08.901Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,48 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261220020500",
-      "fecha": "2026-12-20T02:05:08.852Z",
+      "id": "n20261220022500",
+      "fecha": "2026-12-20T02:25:08.901Z",
       "semana": 15,
-      "titulo": "DK Metcalf y Travis Hunter escapan de multas",
+      "titulo": "Kyler Gordon sufre lesión en calentamiento con Bears",
       "claves": [
-        "Incidente ocurrió en lunes por la noche",
-        "NFL no aplicó sanciones económicas",
-        "Ambos jugadores mantienen disponibilidad total"
+        "El esquinero fue descartado antes del duelo de semana 15.",
+        "Sufrió una molestia en el isquiotibial durante los calentamientos.",
+        "Baja sensible en la secundaria que favorece al ataque rival."
       ],
-      "contexto": "Durante el enfrentamiento del lunes por la noche, el receptor DK Metcalf y el esquinero Travis Hunter protagonizaron un conato de bronca en el terreno de juego. La liga revisó las acciones y decidió no imponer multas económicas a ninguno de los dos involucrados tras el altercado.",
-      "fantasy": "Esta noticia es neutral para tus alineaciones de la semana 15. Al no existir suspensiones ni castigos monetarios, tanto DK Metcalf como Travis Hunter conservan su estatus habitual sin alterar las proyecciones de sus equipos para losfantasy managers en ligas estándar y PPR.",
-      "equipo_impacto": "La disciplina se mantiene intacta en las plantillas y los cuerpos técnicos pueden respirar tranquilos al contar con sus piezas sin distracciones disciplinarias adicionales de cara a los siguientes compromisos de la temporada.",
-      "accion": "Conserva a tus jugadores en el roster sin preocuparte por sanciones disciplinarias.",
-      "en": {
-        "titulo": "DK Metcalf and Travis Hunter avoid fines",
-        "claves": [
-          "Incident happened on Monday night",
-          "NFL applied no financial penalties",
-          "Both players maintain full availability"
-        ],
-        "contexto": "During Monday night's game, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter got into an on-field scuffle. The league reviewed the actions and decided against issuing any financial fines to either player following the altercation.",
-        "fantasy": "This news is neutral for your week 15 lineups. With no suspensions or financial punishments handed down, both DK Metcalf and Travis Hunter retain their usual status without altering projections for fantasy managers in standard and PPR leagues.",
-        "equipo_impacto": "Discipline remains intact on the rosters, and coaching staffs can breathe easy knowing they have their key pieces without any additional disciplinary distractions moving forward in the season.",
-        "accion": "Keep your players in your roster without worrying about disciplinary penalties."
-      },
-      "etiqueta": "NEUTRO",
-      "impacto": "NEUTRO",
-      "equipo": "PIT",
-      "equipos": [
-        "PIT",
-        "JAX"
-      ],
-      "jugadores": [
-        "5846"
-      ],
+      "contexto": "Minutos antes de iniciar el enfrentamiento de semana 15 frente a Buffalo, el esquinero titular Kyler Gordon sufrió una lesión en el isquiotibial durante las rutinas de calentamiento. El cuerpo médico de Chicago determinó degradar su estatus inmediatamente a descartado. Esta baja repentina desarmó el plan de juego defensivo terrestre y aéreo justo antes de medirse a una de las ofensivas más peligrosas de toda la liga.",
+      "fantasy": "La ausencia de Kyler Gordon impacta directamente en ligas defensivas IDP individuales y castiga la viabilidad de Bears D/ST en playoffs de fantasy football. Sin su mejor esquinero de la ranura, Chicago concede mayores ventajas por el centro del campo, lo cual eleva el techo de anotación del mariscal rival Josh Allen, proyectado en 23.7 pts por el modelo FX, y beneficia a receptores que atacan las zonas cortas e intermedias.",
+      "equipo_impacto": "Chicago pierde a un tacleador clave cerca de la línea de golpeo y especialista en cobertura interior. Su secundaria se ve forzada a reorganizar rotaciones de emergencia, dejando espacios vulnerables que obligan a los profundos a jugar más contenidos, afectando la agresividad colectiva de la unidad defensiva de Bears.",
+      "accion": "Sienta a Bears D/ST de inmediato y remueve a Kyler Gordon de tus alineaciones de IDP.",
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/dk-metcalf-travis-hunter-draw-015442153.html",
-          "t": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
+          "t": "Bears CB Kyler Gordon scratched after injuring hamstring in pregame warmups"
         }
       ],
+      "en": {
+        "titulo": "Kyler Gordon Suffers Hamstring Injury During Pregame Warmups",
+        "claves": [
+          "The cornerback was ruled out prior to Week 15 kickoff.",
+          "He injured his hamstring during pregame warmups against Buffalo.",
+          "A major secondary absence that boosts the opposing pass offense."
+        ],
+        "contexto": "Just moments before kickoff in their Week 15 matchup against Buffalo, starting cornerback Kyler Gordon suffered a hamstring injury during pregame warmups. Chicago's medical staff quickly downgraded his status to out for the game. This unexpected late scratch disrupted the defensive game plan right before facing one of the most explosive and efficient offensive attacks across the entire league.",
+        "fantasy": "Losing Kyler Gordon carries a notable fantasy footprint, hurting Bears D/ST reliability during the fantasy football playoffs while rendering Gordon useless in IDP formats. Without their top slot corner, Chicago exposes the middle of the field, significantly increasing the fantasy floor and ceiling for opposing quarterback Josh Allen, projected for 23.7 pts by the FX model, while boosting target efficiency for opposing pass catchers.",
+        "equipo_impacto": "Chicago loses an impactful tackler near the line of scrimmage and a reliable interior coverage specialist. The secondary is forced into emergency rotations, opening soft spots in zone coverage and ultimately reducing the overall pressure and turnover upside of the entire Bears defensive unit.",
+        "accion": "Bench Bears D/ST immediately and remove Kyler Gordon from all active IDP lineups."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "CHI",
+      "equipos": [
+        "CHI",
+        "BUF"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
@@ -241,8 +239,8 @@
     "3271",
     "13296",
     "TB",
-    "11562",
     "421",
+    "11562",
     "12533",
     "CLE",
     "11762",
@@ -271,8 +269,8 @@
     "3271",
     "8161",
     "13269",
-    "11603",
     "6650",
+    "11603",
     "1945"
   ],
   "duelo": {
