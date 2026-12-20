@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T00:19:59.287Z",
-  "ultimaIA": "2026-12-20T00:04:59.657Z",
+  "actualizado": "2026-12-20T00:25:00.135Z",
+  "ultimaIA": "2026-12-20T00:25:00.135Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,141 +14,51 @@
   ],
   "noticias": [
     {
-      "id": "n20261220000400",
-      "fecha": "2026-12-20T00:04:59.657Z",
+      "id": "n20261220002500",
+      "fecha": "2026-12-20T00:25:00.135Z",
       "semana": 15,
-      "titulo": "Brian Robinson regresa de IR para semana 15",
+      "titulo": "Saquon Barkley sale lesionado ante Seahawks en semana 15",
       "claves": [
-        "Brian Robinson Jr. sale de la lista de lesionados",
-        "Estará disponible para el duelo ante Commanders",
-        "Impacto directo en el backfield de Atlanta"
+        "Barkley sufrió otro aguijonazo en el segundo cuarto ante Seattle.",
+        "El corredor estelar quedó completamente fuera del partido de sábado.",
+        "Un golpe durísimo para las aspiraciones en playoffs de fantasy."
       ],
-      "contexto": "El corredor Brian Robinson Jr. está listo para dejar la lista de reservas lesionados y se espera que tenga acción este domingo contra los Commanders. Esta incorporación aporta profundidad inmediata al ataque terrestre de los Falcons en un momento crucial de la temporada.",
-      "fantasy": "Su regreso agita las ligas de fantasy en formatos profundos. Aunque venía de la lista de lesionados, su rol operativo lo convierte en una opción interesante como flex de último minuto si necesitas volumen, bajando las expectativas de otros suplentes en el backfield.",
-      "equipo_impacto": "La ofensiva terrestre de los Falcons gana un elemento físico importante para desgastar a la defensiva rival, alterando la repartición de acarreos que se venía manejando.",
-      "accion": "Monitorea su carga de trabajo en el calentamiento y ponlo en tu flex solo si tienes dudas con tus titulares.",
+      "contexto": "Barkley sufrió un nuevo aguijonazo durante el segundo cuarto del duelo de sábado frente a Seattle Seahawks, lo que provocó que fuera descartado por el resto del encuentro. El estelar corredor de Philadelphia ha lidiado con este tipo de dolencias recurrentes a lo largo de la campaña 2026. La franquicia confirmó su baja inmediata en el compromiso, dejando al ataque sin su principal referente por tierra.",
+      "fantasy": "La salida de Barkley representa un golpe crítico en plena semana 15 para quienes compiten en los playoffs de fantasy football. Con 0 puntos adicionales posibles en este duelo y estatus oficial de fuera, los entrenadores deben asumir la pérdida inmediata de su corredor élite. Si tu liga contempla siguientes rondas, monitorea de cerca su evolución y busca alternativas urgentes en waivers.",
+      "equipo_impacto": "Sin Barkley en el emparrillado, el ataque de Philadelphia queda sumamente comprometido, considerando además las bajas de Jalen Hurts y Dallas Goedert. El juego terrestre recae en las opciones secundarias del comité, mientras los receptores tendrán que absorber mayor volumen aéreo.",
+      "accion": "Retira de inmediato a Saquon Barkley si aún no iniciaba tu duelo o asegura corredores suplentes en el waiver para la siguiente ronda de playoffs.",
       "en": {
-        "titulo": "Brian Robinson returns from IR for week 15",
+        "titulo": "Saquon Barkley ruled out with stinger against Seahawks",
         "claves": [
-          "Brian Robinson Jr. comes off injured reserve",
-          "Set to play against the Commanders",
-          "Direct impact on Atlanta's backfield"
+          "Barkley suffered another stinger in the second quarter versus Seattle.",
+          "Philadelphia quickly ruled out their star running back on Saturday.",
+          "Devastating blow for fantasy managers competing in week 15 playoffs."
         ],
-        "contexto": "Running back Brian Robinson Jr. will be activated off IR and is expected to play against the Commanders on Sunday. This addition brings immediate depth to the Falcons' ground attack at a crucial point in the season.",
-        "fantasy": "His return shakes up deep fantasy formats. Although returning from injury, his operational role makes him an interesting last-minute flex option if you need volume, lowering expectations for other backfield backups.",
-        "equipo_impacto": "The Falcons' rushing offense gains a physical element to wear down the opposing defense, altering the carry distribution.",
-        "accion": "Monitor his workload during warmups and plug him into your flex only if you have doubts about your starters."
+        "contexto": "Saquon Barkley suffered another stinger during the second quarter of Saturday's matchup against the Seattle Seahawks and was promptly ruled out for the remainder of the game. The Philadelphia running back has battled recurring stinger issues throughout the 2026 season. His early exit left the Eagles without their primary offensive engine, compounding existing injury woes across their offensive depth chart in a pivotal late-season contest.",
+        "fantasy": "Barkley's premature departure is an absolute catastrophe for fantasy managers counting on their RB1 in week 15 playoff matchups. With an official status of Out, his fantasy output is locked for this contest. Managers advancing to future playoff rounds must immediately evaluate waiver wire depth at running back while monitoring medical updates regarding his availability and potential recovery timeline.",
+        "equipo_impacto": "Losing Barkley forces Philadelphia to rely on backup rushers to salvage the ground game. With key starters like Jalen Hurts and Dallas Goedert already sidelined, the offense faces massive limitations that shift defensive focus heavily toward the remaining perimeter targets.",
+        "accion": "Move Saquon Barkley to your bench if eligible or aggressively target backup running backs on waivers for future playoff rounds."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "ATL",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "PHI",
       "equipos": [
-        "ATL",
-        "WAS"
+        "PHI",
+        "SEA"
       ],
       "jugadores": [
-        "8154"
+        "4866"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
-          "t": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261220000401",
-      "fecha": "2026-12-20T00:04:59.657Z",
-      "semana": 15,
-      "titulo": "Malik Willis regresa a la acción contra Packers",
-      "claves": [
-        "Malik Willis sale de la lista de lesionados",
-        "Superó su molestia en la ingle",
-        "Enfrentará a su exequipo este fin de semana"
-      ],
-      "contexto": "El mariscal de campo Malik Willis fue activado desde la lista de lesionados tras perderse los últimos 5 partidos por una lesión en la ingle. Su regreso se da justamente para enfrentar a los Packers, equipo donde militó anteriormente.",
-      "fantasy": "En ligas de Superflex o formatos profundos de 2 quarterbacks, su titularidad ofrece movilidad terrestre que siempre aporta un piso decente de puntos, aunque con un riesgo elevado por su inactividad reciente.",
-      "equipo_impacto": "La ofensiva aérea y terrestre de Miami cambia de dinámica con su presencia, obligando a la defensiva rival a vigilar sus corridas diseñadas.",
-      "accion": "Déjalo en la banca en ligas estándar de 1 quarterback y úsalo solo en caso de emergencia extrema en Superflex.",
-      "en": {
-        "titulo": "Malik Willis returns to action against Packers",
-        "claves": [
-          "Malik Willis activated from injured reserve",
-          "Overcame his groin injury",
-          "Will face his former team this weekend"
-        ],
-        "contexto": "Quarterback Malik Willis has been activated from injured reserve after missing the last 5 games due to a groin injury. His return comes just in time to face his former team, the Packers.",
-        "fantasy": "In Superflex or deep 2-QB formats, his starting presence offers rushing upside that provides a decent floor, though with high risk due to recent inactivity.",
-        "equipo_impacto": "Miami's offensive dynamic shifts with his presence, forcing the opposing defense to account for his rushing ability.",
-        "accion": "Keep him on your bench in standard 1-QB leagues and only use him as a desperation play in Superflex."
-      },
-      "etiqueta": "START",
-      "impacto": "NEUTRO",
-      "equipo": "MIA",
-      "equipos": [
-        "MIA",
-        "GB"
-      ],
-      "jugadores": [
-        "8161",
-        "6804"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
-          "t": "Dolphins QB Malik Willis returning to face Packers after IR activation"
+          "u": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+          "t": "Eagles' Saquon Barkley suffers another stinger, ruled out of game vs. Seahawks"
         },
         {
           "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
-          "t": "\n                        Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft\n                  "
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261220000402",
-      "fecha": "2026-12-20T00:04:59.657Z",
-      "semana": 15,
-      "titulo": "Spencer Shrader firma extensión multianual con Colts",
-      "claves": [
-        "Spencer Shrader asegura contrato hasta 2029",
-        "Confianza total de Indianapolos en su pierna",
-        "Excelente proyección para el cierre de temporada"
-      ],
-      "contexto": "Los Colts demostraron su absoluta confianza en el pateador Spencer Shrader al otorgarle una extensión de contrato multianual que lo mantendrá vinculado con la franquicia hasta la temporada 2029.",
-      "fantasy": "Con una proyección sólida de 10.1 puntos para la semana 15, se consolida como una de las mejores opciones en la posición de pateador para buscar el campeonato en tus ligas de fantasy.",
-      "equipo_impacto": "Asegura estabilidad en equipos especiales, dándole tranquilidad al cuerpo técnico para capitalizar series ofensivas en zona roja con goles de campo.",
-      "accion": "Asegúrate de tenerlo alineado como tu pateador titular indiscutible en esta jornada.",
-      "en": {
-        "titulo": "Spencer Shrader signs multiyear extension with Colts",
-        "claves": [
-          "Spencer Shrader locked in through 2029",
-          "Full confidence from Indianapolis in his leg",
-          "Great projection for the end of the season"
-        ],
-        "contexto": "The Colts showed absolute confidence in kicker Spencer Shrader by signing him to a multiyear contract extension that runs through the 2029 season.",
-        "fantasy": "With a solid projection of 10.1 points for Week 15, he solidifies his status as a top kicker option to help you chase a championship in your fantasy leagues.",
-        "equipo_impacto": "Secures stability on special teams, giving the coaching staff peace of mind to convert red zone drives into field goals.",
-        "accion": "Make sure you have him locked in as your undisputed starting kicker this week."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "IND",
-      "equipos": [
-        "IND"
-      ],
-      "jugadores": [
-        "12185"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
-          "t": "Colts commit to kicker Spencer Shrader with multiyear extension"
+          "u": "https://www.cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger/",
+          "t": "\n                        Saquon Barkley injury: Eagles running exits Seahawks game with stinger\n                    "
         }
       ],
       "menciona": []
@@ -362,8 +272,8 @@
     "9482",
     "13322",
     "11603",
-    "3271",
     "LV",
+    "3271",
     "4035",
     "13269",
     "6650",
