@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-20T07:30:30.938Z",
+  "fecha": "2026-12-20T07:35:45.241Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 0 nuevos, 48 en total",
-    "[1.2s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.3s] ESPN: lesiones 799 · noticias 50",
-    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.2s] Fuentes nuevas: 1 · horario normal · toca IA: false",
-    "[3.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 25/40"
+    "[0.1s] YouTube: 0 nuevos, 48 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.0s] ESPN: lesiones 799 · noticias 50",
+    "[2.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.5s] Fuentes nuevas: 1 · horario normal · toca IA: false",
+    "[3.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[10.5s] IA OK con gemini-3.5-flash-lite",
+    "[10.5s] Blog: Lesión de DeVonta Smith: ¿juega en la semana 15? / DeVonta Smith injury update: Week 15 status",
+    "[17.2s] IA OK con gemini-3.5-flash-lite",
+    "[17.2s] Blog descartado por verificación: Brandon McManus → matchup contradice la calificación (FÁCIL)",
+    "[17.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 27/40"
   ]
 }
