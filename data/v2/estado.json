@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-20T02:30:12.491Z",
+  "fecha": "2026-12-20T02:37:17.039Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[4.9s] ESPN: lesiones 799 · noticias 50",
-    "[5.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[5.2s] Fuentes nuevas: 2 · horario pico · toca IA: false",
-    "[5.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 793 · semana de juego 15 · IA usada hoy 11/40"
+    "[0.6s] YouTube: 15 nuevos, 48 en total",
+    "[1.4s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[6.2s] ESPN: lesiones 799 · noticias 50",
+    "[6.2s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[6.5s] Fuentes nuevas: 2 · horario pico · toca IA: false",
+    "[7.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[9.3s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[65.3s] IA OK con gemini-3.7-flash",
+    "[65.3s] Blog: ¿Vender o aguantar a Josh Williams? Trade semana 15 / Should You Sell or Hold Josh Williams? Week 15 Trade",
+    "[130.3s] IA OK con gemini-3.7-flash",
+    "[130.3s] Blog: ¿Arrancar o sentar a Chuba Hubbard en la semana 15? / Should you start Chuba Hubbard in Week 15?",
+    "[130.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 793 · semana de juego 15 · IA usada hoy 13/40"
   ]
 }
