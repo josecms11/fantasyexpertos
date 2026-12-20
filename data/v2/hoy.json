@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T01:29:59.333Z",
-  "ultimaIA": "2026-12-20T01:14:58.981Z",
+  "actualizado": "2026-12-20T01:34:59.936Z",
+  "ultimaIA": "2026-12-20T01:34:59.936Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,54 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261220011400",
-      "fecha": "2026-12-20T01:14:58.981Z",
+      "id": "n20261220013400",
+      "fecha": "2026-12-20T01:34:59.936Z",
       "semana": 15,
-      "titulo": "Sam Darnold guía remontada de Seahawks sobre Eagles",
+      "titulo": "Zach Ertz empata histórico récord en Philadelphia",
       "claves": [
-        "Lanzó pases de anotación a Smith-Njigba y Kupp.",
-        "Seattle venció 25-17 a Philadelphia como visitante.",
-        "Consolida su estatus como pasador confiable para playoffs."
+        "Zach Ertz iguala marca de recepciones de Harold Carmichael",
+        "Hito histórico alcanzado con los Eagles",
+        "Impacto sólido en la ofensiva de Philadelphia"
       ],
-      "contexto": "Sam Darnold comandó la reacción de Seattle para imponerse 25-17 a Philadelphia en la jornada de sábado de la semana 15. El mariscal de campo conectó envíos de anotación con Jaxon Smith-Njigba y Cooper Kupp, levantando a su equipo tras permitir jugadas explosivas al arranque. La victoria a domicilio mantiene vivas las esperanzas de postemporada del equipo y consolida el ritmo del ataque aéreo en momentos decisivos del calendario.",
-      "fantasy": "Darnold cumple con creces en la fase más crucial de la temporada. Conectar anotaciones con Jaxon Smith-Njigba y Cooper Kupp valida su perfil como un QB2 sumamente regular o titular confiable en formatos Superflex y ligas de 12 o 14 equipos. En ligas tradicionales de 1 mariscal de campo sigue como suplente de lujo, pero ofrece un piso sólido de puntos si enfrentas lesiones en la posición durante tus playoffs.",
-      "equipo_impacto": "La distribución de envíos en zona roja reafirma a Smith-Njigba y Kupp como los objetivos primarios indiscutibles de Seattle. Darnold demuestra serenidad en gira y sostiene el valor semanal de todas sus armas ofensivas sin caer en errores graves.",
-      "accion": "Mantén a Darnold firme en alineaciones de Superflex y como opción de emergencia confiable.",
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873125",
-          "t": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes"
-        },
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/seahawks-eagles-score-live-updates-inactives-highlights-stats-where-to-watch-203000510.html",
-          "t": "Sam Darnold leads Seahawks to an important comeback win, turning away Eagles&#39; upset bid"
-        }
-      ],
+      "contexto": "Durante el enfrentamiento más reciente, el veterano ala cerrada Zach Ertz logró una marca histórica para la franquicia de Philadelphia al empatar el récord de recepciones de todos los tiempos que le pertenecía a Harold Carmichael, consolidando su legado en el equipo.",
+      "fantasy": "Para efectos de fantasy football, este hito confirma la confianza constante que recibe Zach Ertz en el esquema ofensivo, manteniéndolo como una opción viable y segura para ligas profundas en la posición de ala cerrada de cara al cierre de temporada.",
+      "equipo_impacto": "Esta marca histórica demuestra la capacidad de resiliencia y liderazgo dentro del grupo de receptores y alas cerradas de los Eagles, aportando veteranía en momentos clave de los partidos.",
+      "accion": "Monitorea su participación en los entrenamientos semanales para asegurar su lugar en tu alineación titular.",
       "en": {
-        "titulo": "Sam Darnold Leads Seahawks Comeback Win Against Eagles",
+        "titulo": "Zach Ertz ties historic record in Philadelphia",
         "claves": [
-          "Threw touchdown passes to Smith-Njigba and Kupp.",
-          "Seattle rallied to beat Philadelphia 25-17 on road.",
-          "Solidifies fantasy QB2 value during the playoff run."
+          "Zach Ertz equals Harold Carmichael reception mark",
+          "Historic milestone achieved with the Eagles",
+          "Solid impact in Philadelphia offense"
         ],
-        "contexto": "Sam Darnold orchestrated Seattle's comeback in a 25-17 road victory over Philadelphia in week 15. Darnold delivered touchdown strikes to Jaxon Smith-Njigba and Cooper Kupp, enabling the Seahawks to bounce back after surrendering explosive plays early. The road victory aids Seattle's playoff aspirations while proving that Darnold can execute efficiently in high-leverage conference matchups down the stretch.",
-        "fantasy": "Darnold delivers steady production right when fantasy managers need it most. Finding both Jaxon Smith-Njigba and Cooper Kupp for touchdowns preserves his baseline as a reliable QB2 and stable starter in 12-team Superflex leagues. While not a must-start in 1-QB leagues, his red-zone command offers a dependable floor to survive postseason rounds if your starting passer is sidelined.",
-        "equipo_impacto": "Funneling scoring passes to Smith-Njigba and Kupp keeps Seattle's target tree concentrated and productive. Darnold's composure on the road maintains weekly fantasy scoring viability for all primary receiving options.",
-        "accion": "Start Darnold with confidence as your Superflex QB2 in the fantasy playoffs."
+        "contexto": "During the most recent matchup, veteran tight end Zach Ertz achieved a historic franchise milestone by tying Harold Carmichael's all-time reception record, cementing his legacy with the team.",
+        "fantasy": "For fantasy football purposes, this milestone confirms the consistent trust Zach Ertz receives in the offensive scheme, keeping him as a viable and safe option for deep leagues at the tight end position down the stretch.",
+        "equipo_impacto": "This historic mark demonstrates resilience and leadership within the Eagles' receiving and tight end corps, providing veteran presence in key moments.",
+        "accion": "Monitor his participation in weekly practices to secure his spot in your starting lineup."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "SEA",
+      "impacto": "NEUTRO",
+      "equipo": "PHI",
       "equipos": [
-        "SEA",
         "PHI"
       ],
       "jugadores": [
-        "4943",
-        "9488",
-        "4039"
+        "1339"
+      ],
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/zach-ertz-ties-harold-carmichael-012309812.html",
+          "t": "Zach Ertz ties Harold Carmichael for Eagles franchise reception record"
+        }
       ],
       "menciona": []
     }
@@ -264,8 +256,8 @@
     "6130",
     "JAX",
     "CLE",
-    "9484",
     "12787",
+    "9484",
     "13337",
     "11435",
     "4147",
@@ -278,8 +270,8 @@
     "3271",
     "11603",
     "13269",
-    "6650",
     "8161",
+    "6650",
     "2020"
   ],
   "duelo": {
