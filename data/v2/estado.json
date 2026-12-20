@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-20T12:30:49.549Z",
+  "fecha": "2026-12-20T12:36:01.918Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 48 en total",
-    "[0.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[1.4s] ESPN: lesiones 799 · noticias 50",
-    "[1.5s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[1.8s] Fuentes nuevas: 8 · horario normal · toca IA: false",
-    "[2.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 32/40"
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[1.9s] ESPN: lesiones 799 · noticias 50",
+    "[2.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.2s] Fuentes nuevas: 8 · horario normal · toca IA: false",
+    "[3.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[7.7s] IA OK con gemini-3.5-flash-lite",
+    "[7.7s] Blog: ¿Vale la pena agregar a Brandon McManus en la semana 15? / Should you pick up Brandon McManus in Week 15?",
+    "[13.9s] IA OK con gemini-3.5-flash-lite",
+    "[13.9s] Blog: ¿Arrancar o sentar a Ja'Marr Chase en la semana 15? / Should you start Ja'Marr Chase in Week 15?",
+    "[13.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 34/40"
   ]
 }
