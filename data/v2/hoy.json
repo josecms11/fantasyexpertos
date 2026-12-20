@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T00:00:00.991Z",
-  "ultimaIA": "2026-12-19T12:44:19.327Z",
+  "actualizado": "2026-12-20T00:04:59.657Z",
+  "ultimaIA": "2026-12-20T00:04:59.657Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,162 +14,141 @@
   ],
   "noticias": [
     {
-      "id": "n20261219124400",
-      "fecha": "2026-12-19T12:44:19.327Z",
+      "id": "n20261220000400",
+      "fecha": "2026-12-20T00:04:59.657Z",
       "semana": 15,
-      "titulo": "Derrick Henry asume culpa por bache en Baltimore",
+      "titulo": "Brian Robinson regresa de IR para semana 15",
       "claves": [
-        "Derrick Henry promedia 3.9 yardas por acarreo",
-        "El corredor reconoce que la mala racha recae en él",
-        "El equipo señala que es un esfuerzo colectivo"
+        "Brian Robinson Jr. sale de la lista de lesionados",
+        "Estará disponible para el duelo ante Commanders",
+        "Impacto directo en el backfield de Atlanta"
       ],
-      "contexto": "El corredor estrella de los Ravens, Derrick Henry, atraviesa una etapa complicada al registrar un promedio de 3.9 yardas por corrida, el peor de su trayectoria profesional. Aunque las opiniones internas apuntan a un problema de ejecución grupal, el propio jugador da la cara y asume la responsabilidad total de este bache ofensivo en Baltimore.",
-      "fantasy": "Para tus alineaciones de fantasy en la semana 15, este bache en la eficiencia de Derrick Henry genera ciertas dudas en ligas PPR, aunque su volumen de trabajo suele mantenerlo como opción viable. Vigila de cerca su participación, ya que su baja productividad por jugada limita un poco su techo proyectado.",
-      "equipo_impacto": "La ofensiva terrestre de los Ravens sufre cuando su pieza principal no encuentra espacios claros, obligando al cuerpo técnico a reevaluar sus esquemas de bloqueo y la repartición de jugadas en momentos clave.",
-      "accion": "Mantén a Derrick Henry en tu alineación titular por volumen, pero ajusta tus expectativas de puntos.",
+      "contexto": "El corredor Brian Robinson Jr. está listo para dejar la lista de reservas lesionados y se espera que tenga acción este domingo contra los Commanders. Esta incorporación aporta profundidad inmediata al ataque terrestre de los Falcons en un momento crucial de la temporada.",
+      "fantasy": "Su regreso agita las ligas de fantasy en formatos profundos. Aunque venía de la lista de lesionados, su rol operativo lo convierte en una opción interesante como flex de último minuto si necesitas volumen, bajando las expectativas de otros suplentes en el backfield.",
+      "equipo_impacto": "La ofensiva terrestre de los Falcons gana un elemento físico importante para desgastar a la defensiva rival, alterando la repartición de acarreos que se venía manejando.",
+      "accion": "Monitorea su carga de trabajo en el calentamiento y ponlo en tu flex solo si tienes dudas con tus titulares.",
       "en": {
-        "titulo": "Derrick Henry takes blame for Baltimore slump",
+        "titulo": "Brian Robinson returns from IR for week 15",
         "claves": [
-          "Derrick Henry averages 3.9 yards per carry",
-          "The running back takes personal blame for struggles",
-          "Teammates call the slump a collective effort"
+          "Brian Robinson Jr. comes off injured reserve",
+          "Set to play against the Commanders",
+          "Direct impact on Atlanta's backfield"
         ],
-        "contexto": "Baltimore Ravens running back Derrick Henry is facing a tough stretch while averaging a career-low 3.9 yards per carry. While others within the organization view the issue as a collective offensive struggle, Henry has publicly shouldered the blame for his recent lack of explosive production.",
-        "fantasy": "This dip in efficiency impacts fantasy managers relying on Derrick Henry for elite numbers in week 15 formats, though his sheer workload keeps him in consideration. Lower your ceiling expectations slightly until efficiency improves.",
-        "equipo_impacto": "The Ravens ground game feels the pressure when their primary weapon is slowed down, forcing the coaching staff to look for immediate solutions in blocking.",
-        "accion": "Keep Derrick Henry in your starting lineup based on volume while monitoring efficiency.",
-        "etiqueta": "TENDENCIA",
-        "impacto": "BAJA",
-        "equipo": "BAL",
-        "equipos": [
-          "BAL"
-        ],
-        "jugadores": [
-          "Derrick Henry"
-        ]
+        "contexto": "Running back Brian Robinson Jr. will be activated off IR and is expected to play against the Commanders on Sunday. This addition brings immediate depth to the Falcons' ground attack at a crucial point in the season.",
+        "fantasy": "His return shakes up deep fantasy formats. Although returning from injury, his operational role makes him an interesting last-minute flex option if you need volume, lowering expectations for other backfield backups.",
+        "equipo_impacto": "The Falcons' rushing offense gains a physical element to wear down the opposing defense, altering the carry distribution.",
+        "accion": "Monitor his workload during warmups and plug him into your flex only if you have doubts about your starters."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "BAL",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "ATL",
       "equipos": [
-        "BAL"
+        "ATL",
+        "WAS"
       ],
       "jugadores": [
-        "3198"
+        "8154"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective",
-          "t": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'"
+          "u": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
+          "t": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261219124401",
-      "fecha": "2026-12-19T12:44:19.327Z",
+      "id": "n20261220000401",
+      "fecha": "2026-12-20T00:04:59.657Z",
       "semana": 15,
-      "titulo": "Bills potencian ataque con llegada de DJ Moore",
+      "titulo": "Malik Willis regresa a la acción contra Packers",
       "claves": [
-        "Buffalo adquiere a DJ Moore vía intercambio",
-        "Los Bills cubren su necesidad de un WR1",
-        "El receptor llega tras tres años con Chicago"
+        "Malik Willis sale de la lista de lesionados",
+        "Superó su molestia en la ingle",
+        "Enfrentará a su exequipo este fin de semana"
       ],
-      "contexto": "En un movimiento estratégico importante, los Bills concretaron el traspaso para sumar al receptor DJ Moore, cubriendo de inmediato su urgencia por contar con un referente estelar en la posición de WR1 tras su paso de tres temporadas con la organización de Chicago.",
-      "fantasy": "La llegada de DJ Moore sacude el panorama de fantasy football para la semana 15, elevando el valor ofensivo de Buffalo y dándole un arma de jerarquía a tu quarterback. Analiza cómo encaja en el esquema de inmediato para decidir si puedes arriesgarte a usarlo en duelos cruciales.",
-      "equipo_impacto": "Este cambio reestructura por completo el cuerpo de receptores de los Bills y le otorga una nueva dimensión explosiva al juego aéreo del equipo.",
-      "accion": "Monitorea su aclimatación al libro de jugadas antes de arriesgarte a alinearlo.",
+      "contexto": "El mariscal de campo Malik Willis fue activado desde la lista de lesionados tras perderse los últimos 5 partidos por una lesión en la ingle. Su regreso se da justamente para enfrentar a los Packers, equipo donde militó anteriormente.",
+      "fantasy": "En ligas de Superflex o formatos profundos de 2 quarterbacks, su titularidad ofrece movilidad terrestre que siempre aporta un piso decente de puntos, aunque con un riesgo elevado por su inactividad reciente.",
+      "equipo_impacto": "La ofensiva aérea y terrestre de Miami cambia de dinámica con su presencia, obligando a la defensiva rival a vigilar sus corridas diseñadas.",
+      "accion": "Déjalo en la banca en ligas estándar de 1 quarterback y úsalo solo en caso de emergencia extrema en Superflex.",
       "en": {
-        "titulo": "Bills boost offense with trade for DJ Moore",
+        "titulo": "Malik Willis returns to action against Packers",
         "claves": [
-          "Buffalo acquires wide receiver DJ Moore",
-          "The trade fills the team's need for a WR1",
-          "Moore arrives after three years in Chicago"
+          "Malik Willis activated from injured reserve",
+          "Overcame his groin injury",
+          "Will face his former team this weekend"
         ],
-        "contexto": "In a major roster shift, the Buffalo Bills successfully traded for wide receiver DJ Moore, finally fulfilling their glaring need for a true number-one receiving option following his three-year tenure with Chicago.",
-        "fantasy": "DJ Moore's arrival drastically alters fantasy landscapes for week 15, injecting immediate upside into the Buffalo passing attack. Evaluate his integration speed before trusting him in starting lineups.",
-        "equipo_impacto": "This acquisition reshuffles the Bills wide receiver hierarchy and gives their aerial attack a major playmaker.",
-        "accion": "Monitor his practice involvement and playbook assimilation before locking him into fantasy lineups.",
-        "etiqueta": "TENDENCIA",
-        "impacto": "SUBE",
-        "equipo": "BUF",
-        "equipos": [
-          "BUF",
-          "CHI"
-        ],
-        "jugadores": [
-          "DJ Moore"
-        ]
+        "contexto": "Quarterback Malik Willis has been activated from injured reserve after missing the last 5 games due to a groin injury. His return comes just in time to face his former team, the Packers.",
+        "fantasy": "In Superflex or deep 2-QB formats, his starting presence offers rushing upside that provides a decent floor, though with high risk due to recent inactivity.",
+        "equipo_impacto": "Miami's offensive dynamic shifts with his presence, forcing the opposing defense to account for his rushing ability.",
+        "accion": "Keep him on your bench in standard 1-QB leagues and only use him as a desperation play in Superflex."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "BUF",
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "MIA",
       "equipos": [
-        "BUF",
-        "CHI"
+        "MIA",
+        "GB"
       ],
       "jugadores": [
-        "4983"
+        "8161",
+        "6804"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
-          "t": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears"
+          "u": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+          "t": "Dolphins QB Malik Willis returning to face Packers after IR activation"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
+          "t": "\n                        Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft\n                  "
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261219124402",
-      "fecha": "2026-12-19T12:44:19.327Z",
+      "id": "n20261220000402",
+      "fecha": "2026-12-20T00:04:59.657Z",
       "semana": 15,
-      "titulo": "Jordyn Tyson impresiona en entrenamientos de los Saints",
+      "titulo": "Spencer Shrader firma extensión multianual con Colts",
       "claves": [
-        "El receptor novato Jordyn Tyson muestra gran nivel",
-        "Keith Williams destaca su potencial de superestrella",
-        "El jugador mantiene una trayectoria muy prometedora"
+        "Spencer Shrader asegura contrato hasta 2029",
+        "Confianza total de Indianapolos en su pierna",
+        "Excelente proyección para el cierre de temporada"
       ],
-      "contexto": "El cuerpo técnico de los New Orleans Saints, encabezado por el coach de receptores Keith Williams, ha notado el crecimiento sobresaliente del novato Jordyn Tyson, señalando que el joven elemento posee todas las condiciones necesarias para convertirse en un jugador estelar si mantiene esta línea de trabajo.",
-      "fantasy": "Para las ligas de dynasty y formatos profundos de fantasy, Jordyn Tyson se convierte en un nombre obligado de seguir de cerca rumbo al cierre de temporada y el futuro. Su impacto inmediato en los partidos de esta semana 15 aún requiere cautela, pero su proyección a largo plazo va en ascenso.",
-      "equipo_impacto": "La ofensiva de los Saints gana profundidad y opciones interesantes a futuro en el juego por aire gracias al desarrollo positivo de sus piezas jóvenes.",
-      "accion": "Añade a Jordyn Tyson en ligas de dinastía como una apuesta a futuro.",
+      "contexto": "Los Colts demostraron su absoluta confianza en el pateador Spencer Shrader al otorgarle una extensión de contrato multianual que lo mantendrá vinculado con la franquicia hasta la temporada 2029.",
+      "fantasy": "Con una proyección sólida de 10.1 puntos para la semana 15, se consolida como una de las mejores opciones en la posición de pateador para buscar el campeonato en tus ligas de fantasy.",
+      "equipo_impacto": "Asegura estabilidad en equipos especiales, dándole tranquilidad al cuerpo técnico para capitalizar series ofensivas en zona roja con goles de campo.",
+      "accion": "Asegúrate de tenerlo alineado como tu pateador titular indiscutible en esta jornada.",
       "en": {
-        "titulo": "Jordyn Tyson turns heads in Saints practices",
+        "titulo": "Spencer Shrader signs multiyear extension with Colts",
         "claves": [
-          "Saints rookie wide receiver Jordyn Tyson shines",
-          "Coach Keith Williams praises his high ceiling",
-          "The young wideout maintains a strong trajectory"
+          "Spencer Shrader locked in through 2029",
+          "Full confidence from Indianapolis in his leg",
+          "Great projection for the end of the season"
         ],
-        "contexto": "New Orleans Saints wide receivers coach Keith Williams highlighted the impressive development of rookie Jordyn Tyson, noting that the young pass-catcher has the tools and trajectory to blossom into a truly elite player in the league.",
-        "fantasy": "Jordyn Tyson is an intriguing watchlist candidate for dynasty formats and deep fantasy leagues heading into week 15. While redraft managers should exercise patience, his upward trend points to future fantasy relevance.",
-        "equipo_impacto": "The Saints passing offense benefits from the rapid development of promising young talent within the wide receiver room.",
-        "accion": "Stash Jordyn Tyson in dynasty formats as a high-upside investment.",
-        "etiqueta": "WAIVER",
-        "impacto": "SUBE",
-        "equipo": "NO",
-        "equipos": [
-          "NO"
-        ],
-        "jugadores": [
-          "Jordyn Tyson"
-        ]
+        "contexto": "The Colts showed absolute confidence in kicker Spencer Shrader by signing him to a multiyear contract extension that runs through the 2029 season.",
+        "fantasy": "With a solid projection of 10.1 points for Week 15, he solidifies his status as a top kicker option to help you chase a championship in your fantasy leagues.",
+        "equipo_impacto": "Secures stability on special teams, giving the coaching staff peace of mind to convert red zone drives into field goals.",
+        "accion": "Make sure you have him locked in as your undisputed starting kicker this week."
       },
-      "etiqueta": "WAIVER",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "NO",
+      "equipo": "IND",
       "equipos": [
-        "NO"
+        "IND"
       ],
       "jugadores": [
-        "13281"
+        "12185"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy",
-          "t": "Healthy and primed, watch out for Saints WR Jordyn Tyson"
+          "u": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
+          "t": "Colts commit to kicker Spencer Shrader with multiyear extension"
         }
       ],
       "menciona": []
@@ -353,8 +332,8 @@
     "12718",
     "1433",
     "12492",
-    "HOU",
     "3271",
+    "HOU",
     "TB",
     "13296",
     "11562",
@@ -380,8 +359,8 @@
     "13337",
     "DET",
     "11539",
-    "11603",
     "9482",
+    "11603",
     "13322",
     "3271",
     "LV",
@@ -393,10 +372,10 @@
   ],
   "duelo": {
     "a": "Kenneth Walker III",
-    "b": "Jahmyr Gibbs",
-    "veredicto": "Arranca a Kenneth Walker III. Con una proyección de 22 pts frente a los 21.1 pts de Gibbs, Walker tiene un techo más alto en el ataque de Seattle para esta semana."
+    "b": "Jonathan Taylor",
+    "veredicto": "Arranca a Kenneth Walker III por su alta proyección de 22 pts frente al enfrentamiento favorable, superando ligeramente los 19.2 pts estimados para Jonathan Taylor."
   },
-  "dueloFecha": "2026-12-19T00:02:53.498Z",
+  "dueloFecha": "2026-12-20T00:04:59.657Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
