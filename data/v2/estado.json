@@ -1,23 +1,12 @@
 {
-  "fecha": "2026-12-20T00:09:07.719Z",
+  "fecha": "2026-12-20T00:10:02.022Z",
   "log": [
     "[0.0s] Inicio",
     "[0.5s] YouTube: 15 nuevos, 48 en total",
     "[1.3s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.7s] ESPN: lesiones 799 · noticias 50",
-    "[2.8s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.3s] Fuentes nuevas: 22 · horario pico · toca IA: true",
-    "[3.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[78.5s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
-    "[153.5s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[228.5s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
-    "[234.0s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[238.9s] IA OK con gemini-3.5-flash-lite",
-    "[239.0s] Noticias nuevas verificadas: 3",
-    "[244.8s] IA OK con gemini-3.5-flash-lite",
-    "[244.8s] Blog: ¿Vale la pena agregar a Seth McGowan en la semana 15? / Should you pick up Seth McGowan in Week 15?",
-    "[250.8s] IA OK con gemini-3.5-flash-lite",
-    "[250.8s] Blog: Lesión de Malik Willis en Semana 15: ¿Juega y qué hacer? / Malik Willis injury update: Week 15 status & fantasy advice",
-    "[250.9s] Listo: 3 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 787 · semana de juego 15 · IA usada hoy 3/40"
+    "[5.0s] ESPN: lesiones 799 · noticias 50",
+    "[5.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[5.3s] Fuentes nuevas: 3 · horario pico · toca IA: false",
+    "[5.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 787 · semana de juego 15 · IA usada hoy 3/40"
   ]
 }
