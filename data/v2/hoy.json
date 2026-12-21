@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T06:52:05.478Z",
-  "ultimaIA": "2026-12-21T05:12:05.813Z",
+  "actualizado": "2026-12-21T06:57:05.024Z",
+  "ultimaIA": "2026-12-21T06:57:05.024Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,62 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261221051200",
-      "fecha": "2026-12-21T05:12:05.813Z",
+      "id": "n20261221065700",
+      "fecha": "2026-12-21T06:57:05.024Z",
       "semana": 15,
-      "titulo": "Amon-Ra St. Brown sufre lesión de costillas",
+      "titulo": "Kirk Cousins asume la culpa por intercepción clave",
       "claves": [
-        "Salió lesionado en la 2da mitad contra Vikings",
-        "No regresó al emparrillado tras el descanso",
-        "Jahmyr Gibbs anotó 2 TD en el triunfo"
+        "Kirk Cousins cargó con la culpa de la derrota",
+        "Vikings cayeron 27 a 24 ante los Lions",
+        "Andre Cisco selló el juego con una intercepción"
       ],
-      "contexto": "El receptor estrella de Detroit abandonó el juego ante Minnesota por una molestia en las costillas y fue descartado para la 2da mitad. No volvió del vestidor tras el descanso. Sin su figura en el campo, los Lions apretaron el paso y consiguieron el triunfo 27-24 apoyados en 2 TD de Jahmyr Gibbs para empatar el 1er lugar de la división.",
-      "fantasy": "Su estatus oficial es Out por la lesión en las costillas, por lo que no debes alinearlo en la semana 15. Esta baja merma fuerte a tu alineación en formatos PPR y ligas profundas. Mientras se recupera, la carga ofensiva migra hacia Jahmyr Gibbs, proyectado con 21.9 pts este fin de semana, incrementando su volumen como la opción 1 del ataque terrestre y aéreo.",
-      "equipo_impacto": "La baja del receptor altera el esquema aéreo de Detroit. Gibbs asume un rol más protagónico tras registrar 2 TD en el triunfo 27-24, manteniendo a los Lions peleando la cima divisional.",
-      "accion": "Envía a la banca a St. Brown inmediatamente y busca opciones en waivers para suplir su volumen receptor.",
+      "contexto": "Durante la semana 15, los Minnesota Vikings cayeron 27 a 24 frente a los Detroit Lions en un duelo sumamente apretado. El mariscal de campo Kirk Cousins fue presionado durante todo el encuentro y terminó cargando con la responsabilidad absoluta de la derrota tras lanzar una intercepción en la última jugada ofensiva que terminó sellando el triunfo para el profundo Andre Cisco y los Lions.",
+      "fantasy": "En términos de fantasy football, este tropiezo enciende alertas rojas para las ofensivas secundarias de los Vikings en la recta final de la temporada. Para ligas estándar y formatos PPR, tener que confiar en Kirk Cousins bajo presión representa un riesgo alto; es mejor buscar alternativas más estables en la posición de mariscal de campo si estás peleando los playoffs en la semana 15.",
+      "equipo_impacto": "Esta derrota complica el panorama general de los Minnesota Vikings en su división, obligando al cuerpo técnico a ajustar la protección de la línea ofensiva para evitar que Cousins siga sufriendo tanta presión en los momentos cruciales de los partidos.",
+      "accion": "Sienta a Kirk Cousins en tu alineación titular si tienes una opción más segura disponible para esta semana 15.",
       "en": {
-        "titulo": "Amon-Ra St. Brown suffers rib injury against Vikings",
+        "titulo": "Kirk Cousins shoulders blame for crucial interception",
         "claves": [
-          "Ruled out in 2nd half due to ribs",
-          "Did not return from locker room after halftime",
-          "Jahmyr Gibbs scored 2 TD in 27-24 win"
+          "Kirk Cousins took the blame for the loss",
+          "Vikings fell 27 to 24 against the Lions",
+          "Andre Cisco sealed the game with an interception"
         ],
-        "contexto": "Detroit's star wideout exited Sunday's divisional game against Minnesota with a rib injury and was ruled out during the 2nd half. He did not return from the locker room after halftime. Despite his absence, the Lions secured a 27-24 victory powered by 2 TD from Jahmyr Gibbs to forge a tie for 1st place in the NFC North division.",
-        "fantasy": "His official status is Out with a rib injury, meaning you must sit him for week 15. This absence hits hard in PPR formats and deep leagues. With the receiver sidelined, Detroit's offensive workload shifts heavily toward Jahmyr Gibbs, who is projected for 21.9 pts this week as the primary focal point both on the ground and in the passing game.",
-        "equipo_impacto": "Detroit's passing tree loses its main weapon. Gibbs expands his role after scoring 2 TD in the 27-24 victory, keeping the Lions tied atop the NFC North standings.",
-        "accion": "Bench St. Brown immediately and check waivers for target replacements before week 15 lineups lock."
+        "contexto": "During week 15, the Minnesota Vikings suffered a tight 27 to 24 loss against the Detroit Lions. Quarterback Kirk Cousins was pressured all night and took full blame for the defeat after throwing a game-sealing interception on the final offensive play to Lions safety Andre Cisco.",
+        "fantasy": "In fantasy football terms, this stumble raises red flags for the Minnesota passing attack down the stretch. For standard and PPR leagues, trusting Kirk Cousins under heavy pressure is a risky gamble; look for safer quarterback alternatives if you are fighting in the week 15 playoffs.",
+        "equipo_impacto": "This loss complicates the division outlook for the Minnesota Vikings, forcing the coaching staff to shore up pass protection to prevent Cousins from facing constant pressure in clutch moments.",
+        "accion": "Sit Kirk Cousins in your starting lineup if you have a safer option available for week 15."
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "SIT",
       "impacto": "BAJA",
-      "equipo": "DET",
+      "equipo": "MIN",
       "equipos": [
-        "DET",
-        "MIN"
+        "MIN",
+        "DET"
       ],
       "jugadores": [
-        "7547",
-        "9221"
+        "1166"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
-          "t": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
-          "t": "Lions' Amon-Ra St. Brown ruled out in second half with ribs injury"
-        },
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-          "t": "\n                        Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings\n                    "
-        },
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/6-takeaways-lions-massive-win-045718518.html",
-          "t": "6 takeaways from Lions’ massive win against Vikings"
+          "u": "https://www.espn.com/nfl/story/_/id/50846041/cousins-shoulders-blame-vikings-final-offensive-play",
+          "t": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play"
         }
       ],
       "menciona": []
