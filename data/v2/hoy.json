@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T02:47:04.382Z",
-  "ultimaIA": "2026-12-21T02:27:03.540Z",
+  "actualizado": "2026-12-21T02:52:03.890Z",
+  "ultimaIA": "2026-12-21T02:52:03.890Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,44 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261221022700",
-      "fecha": "2026-12-21T02:27:03.540Z",
+      "id": "n20261221025200",
+      "fecha": "2026-12-21T02:52:03.890Z",
       "semana": 15,
-      "titulo": "Cowboys vs Rams define ganadores y perdedores fantasy",
+      "titulo": "Raiders mantienen viva su esperanza de comodín AFC",
       "claves": [
-        "El choque entre Cowboys y Rams dejó 2 ganadores clave.",
-        "También se identificaron 4 perdedores tras el duelo directo.",
-        "El rendimiento en la semana 15 reajusta las alineaciones fantasy."
+        "Las Vegas sigue en la pelea por el comodín AFC tras semana 15.",
+        "La urgencia por clasificar garantiza el uso de sus titulares habituales.",
+        "Evita descansos de veteranos durante las rondas decisivas de fantasy football."
       ],
-      "contexto": "El enfrentamiento de la semana 15 entre Dallas Cowboys y Los Angeles Rams entregó lecturas críticas para la recta final. El análisis del partido confirmó a 2 ganadores principales que superaron expectativas y señaló a 4 perdedores que no cumplieron con lo proyectado en el emparrillado. Esta evaluación del desempeño colectivo e individual permite ajustar el panorama ofensivo de ambas escuadras de cara a las instancias decisivas de la temporada.",
-      "fantasy": "Tras el choque de la semana 15, las acciones de los 2 ganadores suben de forma importante para las semifinales de fantasy football. Por otro lado, los 4 perdedores representan un riesgo considerable en ligas redraft y formatos PPR. Es momento de revisar la profundidad de la banca y evaluar si estos activos castigaron tu alineación titular o si mantienen volumen suficiente para ser considerados en la semana 16 de playoffs.",
-      "equipo_impacto": "El resultado entre Cowboys y Rams redefine la distribución de toques en ambas ofensivas. Con 2 elementos al alza y 4 a la baja, los coordinadores ofensivos deberán ajustar sus esquemas para mantener la competitividad en el cierre de la campaña.",
-      "accion": "Monitorea el uso de los involucrados en la semana 15 antes de definir tu alineación titular.",
+      "contexto": "Según reportó Yahoo Sports, Las Vegas cayó en la semana 15 pero técnicamente se mantiene en la pelea por un boleto de comodín en la AFC. A pesar del descalabro reciente, el panorama de la conferencia le permite al equipo de Las Vegas conservar esperanzas matemáticas de avanzar a la postemporada. Este escenario obliga a la franquicia a competir con máxima intensidad en los partidos restantes del calendario regular.",
+      "fantasy": "El hecho de que Las Vegas siga con vida en la contienda de la AFC beneficia directamente a los dueños de sus piezas ofensivas en playoffs fantasy. Al no estar eliminados, no habrá descansos prematuros ni rotaciones de novatos para evaluar el futuro. Debes mantener confianza en sus titulares habituales durante las semanas 15 y 16, ya que el equipo jugará con todos sus titulares buscando amarrar la victoria a como dé lugar.",
+      "equipo_impacto": "Las Vegas necesitará ajustar su esquema tras la derrota para sostener sus posibilidades en la AFC. Mantenerse en la lucha por el comodín exige un volumen constante de jugadas en ataque y máximo esfuerzo defensivo en el tramo final del torneo.",
+      "accion": "Alinea a las figuras clave de Las Vegas en la semana 15 mientras continúen peleando por la postemporada.",
       "en": {
-        "titulo": "Cowboys vs Rams defines fantasy winners and losers",
+        "titulo": "Raiders keep Wild Card hopes alive after loss",
         "claves": [
-          "The Cowboys vs Rams matchup produced 2 key winners.",
-          "4 losers were also identified after the head to head game.",
-          "Week 15 performance reshapes fantasy rosters for playoffs."
+          "Las Vegas remains in AFC Wild Card contention despite recent loss.",
+          "Postseason motivation prevents early benching of key starters in week 15.",
+          "Fantasy managers can rely on full starter volume during fantasy playoffs."
         ],
-        "contexto": "The week 15 matchup between the Dallas Cowboys and the Los Angeles Rams provided critical insights for the fantasy stretch run. Game analysis confirmed 2 main winners who exceeded expectations and highlighted 4 losers who fell short of their projected output on the field. This evaluation of individual and team performance helps managers adjust their offensive outlook for both franchises heading into the most crucial phase of the 2024 season.",
-        "fantasy": "Following this week 15 contest, stock for the 2 winners rises significantly ahead of the fantasy semifinals. Conversely, the 4 losers represent notable risk in redraft leagues and PPR formats. Managers must audit their bench depth immediately and determine whether these assets hurt their starting lineup or retain enough target volume to be trusted when setting lineups for week 16 playoff matchups.",
-        "equipo_impacto": "The outcome between the Cowboys and Rams reshapes workload distribution across both offenses. With 2 players trending up and 4 trending down, offensive coordinators must refine their schemes to stay competitive down the stretch.",
-        "accion": "Monitor the usage of players involved in week 15 before setting your lineup."
+        "contexto": "According to Yahoo Sports, Las Vegas suffered a setback in week 15 but technically remains alive in the AFC playoff race. Despite the recent loss, the conference standings allow Las Vegas to cling to postseason hopes entering the final stretch. This competitive scenario ensures that the organization will continue to push with full urgency and field its best talent in search of a Wild Card spot.",
+        "fantasy": "The fact that Las Vegas remains in postseason contention is great news for fantasy managers in week 15. Because the team is not mathematically eliminated, coaches will not rest veterans or experiment with unproven backups. You can expect maximum workload for key offensive assets in fantasy playoff matchups, making their primary options reliable starters across standard and PPR scoring formats for the remainder of the season.",
+        "equipo_impacto": "Las Vegas must refine its game plan following the loss to stay afloat in the AFC standings. Remaining in the Wild Card mix guarantees aggressive play-calling and high snap counts for their core players.",
+        "accion": "Start main Las Vegas options with confidence in week 15 given their active playoff motivation."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "DAL",
+      "impacto": "SUBE",
+      "equipo": "LV",
       "equipos": [
-        "DAL",
-        "LAR"
+        "LV"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/cowboys-vs-rams-2-winners-021500762.html",
-          "t": "Cowboys vs. Rams: 2 winners and 4 losers"
+          "u": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-raiders-still-024100550.html",
+          "t": "AFC playoff picture: Raiders still clinging to Wild Card hopes"
         }
       ],
       "menciona": []
@@ -267,8 +266,8 @@
     "11834",
     "11539",
     "LV",
-    "4035",
     "13276",
+    "4035",
     "4147",
     "8154"
   ],
