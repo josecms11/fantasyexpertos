@@ -1,17 +1,19 @@
 {
-  "fecha": "2026-12-21T06:48:35.452Z",
+  "fecha": "2026-12-21T06:52:10.895Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 0 nuevos, 48 en total",
+    "[0.3s] YouTube: 0 nuevos, 48 en total",
     "[1.1s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.6s] ESPN: lesiones 799 · noticias 50",
-    "[2.7s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.0s] Fuentes nuevas: 5 · horario normal · toca IA: true",
-    "[3.1s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[16.3s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[91.3s] Gemini sin respuesta gemini-3.5-flash The operation was aborted due to timeout",
-    "[92.1s] Gemini respuesta inválida gemini-3.5-flash-lite STOP []",
-    "[92.1s] Noticias nuevas verificadas: 0",
-    "[93.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 19/40"
+    "[2.4s] ESPN: lesiones 799 · noticias 50",
+    "[2.5s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[2.7s] Fuentes nuevas: 1 · horario normal · toca IA: true",
+    "[2.9s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[3.0s] Modelo sin cuota hoy gemini-3.6-flash 429",
+    "[3.0s] Modelo sin cuota hoy gemini-3.5-flash 429",
+    "[4.7s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
+    "[7.4s] IA OK con gemini-3.1-flash-lite",
+    "[7.4s] Descartada: Packers dominan estadísticas clave tras vencer a Dolphins → duplicada",
+    "[7.4s] Noticias nuevas verificadas: 0",
+    "[7.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 20/40"
   ]
 }
