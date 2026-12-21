@@ -1,12 +1,13 @@
 {
-  "fecha": "2026-12-21T23:38:14.652Z",
+  "fecha": "2026-12-21T23:43:14.526Z",
   "log": [
     "[0.0s] Inicio",
-    "[1.0s] YouTube: 15 nuevos, 48 en total",
-    "[2.1s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[3.6s] ESPN: lesiones 799 · noticias 50",
-    "[3.7s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[4.4s] Fuentes nuevas: 55 · horario pico · toca IA: false",
-    "[5.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 36/40"
+    "[0.2s] YouTube: 15 nuevos, 48 en total",
+    "[1.1s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.6s] ESPN: lesiones 799 · noticias 50",
+    "[4.3s] Auto-ajuste FX: {\"hl\":11,\"mEf\":30,\"mTd\":120,\"aPrev\":0.2} error 4.851 → 4.831 · mezcla {\"QB\":0,\"RB\":0,\"WR\":0.25,\"TE\":0.65,\"K\":0,\"DEF\":0} {\"n\":1619,\"fx\":4.741,\"ref\":4.463,\"mix\":4.443}",
+    "[4.4s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[4.7s] Fuentes nuevas: 55 · horario pico · toca IA: false",
+    "[5.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 36/40"
   ]
 }
