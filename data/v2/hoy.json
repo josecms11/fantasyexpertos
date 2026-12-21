@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-20T23:56:47.489Z",
-  "ultimaIA": "2026-12-20T07:15:29.718Z",
+  "actualizado": "2026-12-21T00:01:41.946Z",
+  "ultimaIA": "2026-12-21T00:01:41.946Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261220071500",
-      "fecha": "2026-12-20T07:15:29.718Z",
+      "id": "n20261221000100",
+      "fecha": "2026-12-21T00:01:41.946Z",
       "semana": 15,
-      "titulo": "Rome Odunze brilla con gran partido ante Bills",
+      "titulo": "Bryce Young brilla con 4 TD en triunfo",
       "claves": [
-        "Rome Odunze supera las 100 yardas contra Buffalo",
-        "Es su segundo juego rebasando esa cifra en tres semanas",
-        "Muestra un fuerte cierre de temporada en semana 15"
+        "Bryce Young comandó la ofensiva con 4 TD",
+        "Panthers aplastaron 45-20 a los Bengals",
+        "Carolina aseguró el título de la NFC South"
       ],
-      "contexto": "Rome Odunze sigue encendido en el tramo final de la campaña al registrar más de 100 yardas en su enfrentamiento de la semana 15 frente a los Bills. Este rendimiento confirma su crecimiento y consolidación como una pieza peligrosa en el ataque, logrando rebasar la barrera centenaria por segunda ocasión en un lapso de tres partidos.",
-      "fantasy": "El impacto en fantasy es directo para ligas profundas y formatos PPR, donde Odunze se eleva como un flexible sumamente atractivo con un techo alto de puntos. Su inercia positiva obliga a considerarlo seriamente en los alineaciones semanales mientras mantenga este ritmo de producción.",
-      "equipo_impacto": "Su gran nivel aporta una opción explosiva adicional por aire, complicando la cobertura de las defensivas rivales y abriendo espacios para el resto de los receptores.",
-      "accion": "Pon a Rome Odunze en tu alineación como flexible para esta jornada.",
+      "contexto": "Los Carolina Panthers consiguieron una contundente victoria por marcador de 45-20 frente a los Cincinnati Bengals en la semana 15. De la mano de una actuación estelar de su mariscal de campo, el equipo logró asegurar de manera oficial el campeonato de la división NFC South por segundo año consecutivo.",
+      "fantasy": "El desempeño de Bryce Young impacta de forma directa en las ligas de fantasy, subiendo su valor como una opción viable para alinear en la recta final de la temporada. Los managers que confiaron en su proyección de 19.1 pts obtuvieron un rendimiento sobresaliente que superó las expectativas en formatos estándar y PPR.",
+      "equipo_impacto": "Esta victoria consolida el buen momento ofensivo de los Panthers, dándole mayor estabilidad al esquema de juego y generando confianza en las armas terrestres y aéreas que acompañan al quarterback semana a semana.",
+      "accion": "Asegúrate de mantener a Bryce Young en tus alineaciones titulares para los próximos encuentros decisivos de playoffs.",
       "en": {
-        "titulo": "Rome Odunze shines with massive game versus Bills",
+        "titulo": "Bryce Young shines with 4 TDs in win",
         "claves": [
-          "Rome Odunze tops 100 yards against Buffalo",
-          "Second time surpassing this mark in three weeks",
-          "Shows a strong late-season surge in week 15"
+          "Bryce Young led the offense with 4 TDs",
+          "Panthers crushed the Bengals 45-20",
+          "Carolina clinched the NFC South title"
         ],
-        "contexto": "Rome Odunze keeps rolling down the stretch by posting over 100 yards in his week 15 matchup against the Bills. This performance confirms his growth and emergence as a dangerous weapon in the passing game, clearing the century mark for the second time in a three-game span.",
-        "fantasy": "The fantasy impact is real for deeper leagues and PPR formats, raising Odunze into a very appealing flex option with a high ceiling. His positive momentum makes him a strong consideration for starting lineups while this production continues.",
-        "equipo_impacto": "His high level adds an explosive passing option, forcing opposing defenses to spread out and opening up room for other pass catchers.",
-        "accion": "Start Rome Odunze in your lineup as a flex option this week."
+        "contexto": "The Carolina Panthers secured a dominant 45-20 victory against the Cincinnati Bengals in Week 15. Led by a stellar performance from their quarterback, the team officially clinched the NFC South division championship for the second consecutive year.",
+        "fantasy": "Bryce Young's performance directly impacts fantasy leagues, boosting his value as a viable option to start down the stretch. Managers who trusted his 19.1 pts projection reaped an outstanding output that exceeded expectations in standard and PPR formats.",
+        "equipo_impacto": "This win solidifies the Panthers' offensive momentum, bringing greater stability to the game plan and building confidence in the supporting cast.",
+        "accion": "Make sure to keep Bryce Young in your starting lineups for the upcoming crucial playoff matchups."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "CHI",
+      "equipo": "CAR",
       "equipos": [
-        "CHI",
-        "BUF"
+        "CAR",
+        "CIN"
       ],
       "jugadores": [
-        "11620"
+        "9228"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/rome-odunze-continues-season-surge-070343490.html",
-          "t": "Rome Odunze continues late-season surge with 102 yards vs. BUF"
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873129",
+          "t": "Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title"
         }
       ],
       "menciona": []
@@ -244,9 +244,9 @@
     "HOU",
     "13296",
     "6083",
+    "13269",
     "12502",
-    "8132",
-    "13269"
+    "8132"
   ],
   "soltados": [
     "1945",
@@ -259,11 +259,11 @@
     "9484",
     "8111",
     "CLE",
-    "JAX",
     "13337",
+    "JAX",
     "DET",
-    "9482",
     "13317",
+    "9482",
     "12524",
     "11539",
     "8154",
@@ -275,11 +275,11 @@
     "11834"
   ],
   "duelo": {
-    "a": "Kenneth Walker III",
-    "b": "Jonathan Taylor",
-    "veredicto": "Arranca a Kenneth Walker III por su alta proyección de 22 pts frente al enfrentamiento favorable, superando ligeramente los 19.2 pts estimados para Jonathan Taylor."
+    "a": "Jordan Love",
+    "b": "Brock Purdy",
+    "veredicto": "Arranca a Jordan Love por su mayor aporte reciente de anotaciones y el buen momento ofensivo de los Packers en esta recta final de temporada."
   },
-  "dueloFecha": "2026-12-20T00:04:59.657Z",
+  "dueloFecha": "2026-12-21T00:01:41.946Z",
   "fuentes": [
     "Sleeper",
     "ESPN",

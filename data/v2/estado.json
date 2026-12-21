@@ -1,12 +1,24 @@
 {
-  "fecha": "2026-12-20T23:56:48.723Z",
+  "fecha": "2026-12-21T00:05:43.495Z",
   "log": [
     "[0.0s] Inicio",
-    "[1.1s] YouTube: 15 nuevos, 48 en total",
-    "[1.9s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[8.7s] ESPN: lesiones 799 · noticias 50",
-    "[8.8s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[9.1s] Fuentes nuevas: 63 · horario pico · toca IA: false",
-    "[10.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 797 · semana de juego 15 · IA usada hoy 37/40"
+    "[0.9s] YouTube: 15 nuevos, 48 en total",
+    "[1.6s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[3.0s] ESPN: lesiones 799 · noticias 50",
+    "[3.1s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.6s] Fuentes nuevas: 64 · horario pico · toca IA: true",
+    "[3.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[78.8s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[153.8s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
+    "[154.0s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[229.0s] Gemini sin respuesta gemini-3.5-flash The operation was aborted due to timeout",
+    "[232.6s] IA OK con gemini-3.5-flash-lite",
+    "[232.6s] Descartada: Jordan Love comanda a los Packers → duplicada",
+    "[232.6s] Noticias nuevas verificadas: 1",
+    "[239.0s] IA OK con gemini-3.5-flash-lite",
+    "[239.0s] Blog descartado por verificación: Jayden Daniels → matchup contradice la calificación (FÁCIL)",
+    "[244.6s] IA OK con gemini-3.5-flash-lite",
+    "[244.6s] Blog: ¿Vender o aguantar a Cade Otton? Valor de trade semana 15 / Should you sell or hold Cade Otton? Week 15 trade value",
+    "[244.6s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 798 · semana de juego 15 · IA usada hoy 3/40"
   ]
 }
