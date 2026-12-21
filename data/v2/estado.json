@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-21T07:27:06.158Z",
+  "fecha": "2026-12-21T07:32:22.973Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 0 nuevos, 48 en total",
-    "[1.1s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.2s] ESPN: lesiones 799 · noticias 50",
-    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[2.9s] Fuentes nuevas: 1 · horario normal · toca IA: false",
-    "[3.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 21/40"
+    "[0.4s] YouTube: 0 nuevos, 48 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.4s] ESPN: lesiones 799 · noticias 50",
+    "[2.5s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.1s] Fuentes nuevas: 1 · horario normal · toca IA: false",
+    "[3.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[10.6s] IA OK con gemini-3.5-flash-lite",
+    "[10.6s] Blog: ¿Arrancar o sentar a Fernando Mendoza en la semana 15? / Should you start Fernando Mendoza in Week 15?",
+    "[20.3s] IA OK con gemini-3.5-flash-lite",
+    "[20.3s] Blog: Lesión de Jayden Daniels: ¿juega semana 15 y qué hacer en fantasy? / Jayden Daniels injury update: will he play Week 15 and fantasy impact",
+    "[20.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 23/40"
   ]
 }
