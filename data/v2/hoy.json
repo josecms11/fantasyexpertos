@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T03:37:03.528Z",
-  "ultimaIA": "2026-12-21T03:17:03.961Z",
+  "actualizado": "2026-12-21T03:42:04.412Z",
+  "ultimaIA": "2026-12-21T03:42:04.412Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,50 +14,101 @@
   ],
   "noticias": [
     {
-      "id": "n20261221031700",
-      "fecha": "2026-12-21T03:17:03.961Z",
+      "id": "n20261221034200",
+      "fecha": "2026-12-21T03:42:04.412Z",
       "semana": 15,
-      "titulo": "Myles Garrett provoca castigo clave para la defensiva Rams",
+      "titulo": "Dak Prescott frustrado tras amarrar campaña perdedora con Cowboys",
       "claves": [
-        "Myles Garrett provocó un cabezazo de Terence Steele en 4ta oportunidad.",
-        "La jugada de veterano amarró una parada defensiva clave en el juego.",
-        "La defensiva de Rams suma puntos valiosos en la semana 15."
+        "Cowboys confirman récord perdedor tras caer en la semana 15.",
+        "Prescott califica de muy frustrante la campaña 2024 de Dallas.",
+        "El pasador arrancó con metas de Super Bowl este año."
       ],
-      "contexto": "En el duelo de la semana 15, Myles Garrett utilizó su experiencia de veterano para provocar un cabezazo del liniero Terence Steele en una 4ta oportunidad crítica. La jugada descolocó a los Cowboys y selló un freno defensivo vital para Los Angeles Rams. Garrett admitió haber engañado al rival para conseguir el castigo a favor de su equipo en un momento determinante del encuentro.",
-      "fantasy": "Para ligas de formato IDP, la presencia de Myles Garrett sigue generando jugadas de alto impacto en momentos clave de la semana 15. La defensiva D/ST de Rams proyecta 8.6 pts este fin de semana y este tipo de castigos provocados frenan series rivales, evitando puntos en contra. Garrett se consolida como una opción sólida en alineaciones titulares para los playoffs de fantasy football.",
-      "equipo_impacto": "La jugada de Myles Garrett consolidó el dominio defensivo de Los Angeles Rams en momentos decisivos. Mantener a la ofensiva rival fuera del campo ayuda a controlar el reloj y da mayor frescura a los linieros en la recta final de la semana 15.",
-      "accion": "Alinea a Myles Garrett en formatos IDP para asegurar jugadas de impacto en la semana 15.",
+      "contexto": "Dak Prescott mostró su frustración luego de que los Cowboys amarraran otra temporada con marca perdedora tras la semana 15. El mariscal de campo de Dallas admitió que el año ha sido muy difícil, especialmente porque la plantilla comenzó el calendario fijando altas expectativas de llegar al Super Bowl. Sin embargo, la inconstancia del equipo terminó por liquidar sus aspiraciones temprano en el torneo regular.",
+      "fantasy": "El declive ofensivo de Dallas desplaza a Dak Prescott al terreno de un QB2 poco confiable para los playoffs fantasy. Con la eliminación sellada y problemas para sostener series ofensivas largas, su techo de puntos se desploma notablemente. Si dependías del pasador texano en formatos de 1 mariscal, es momento de buscar alternativas en la agencia libre o colocarlo en la banca para evitar sorpresas negativas.",
+      "equipo_impacto": "El mal momento de Prescott arrastra la producción de receptores como CeeDee Lamb, quienes pierden efectividad sin un ataque aéreo constante. La ofensiva de Dallas luce desarticulada y complica la productividad de sus piezas clave en el tramo decisivo de la temporada regular.",
+      "accion": "Manda a Dak Prescott a la banca en ligas de 1 QB para las semifinales fantasy.",
       "en": {
-        "titulo": "Myles Garrett Baits Key Penalty for Rams Defense",
+        "titulo": "Dak Prescott Frustrated After Cowboys Clinch Losing Record",
         "claves": [
-          "Myles Garrett baited Terence Steele into a 4th down headbutt.",
-          "The veteran move secured a critical defensive stop for Los Angeles.",
-          "Rams D/ST continues to gain value in week 15 fantasy matchups."
+          "Cowboys lock in a losing record after Week 15 loss.",
+          "Prescott called the 2024 campaign very frustrating for Dallas.",
+          "Quarterback entered the season with high Super Bowl expectations."
         ],
-        "contexto": "In week 15 action, Myles Garrett used his veteran experience to bait offensive lineman Terence Steele into a headbutt on a critical 4th down. The play disrupted the Cowboys and sealed a vital defensive stop for the Los Angeles Rams. Garrett admitted after the game that he deliberately tricked the opponent into committing the penalty at a crucial moment of the contest.",
-        "fantasy": "For IDP fantasy formats, the presence of Myles Garrett delivers high-impact plays during crucial week 15 matchups. The Rams D/ST is projected for 8.6 pts this week, and forcing opponent penalties halts drives to preserve fantasy points. Garrett remains a reliable starting option across all IDP leagues heading into the fantasy playoffs.",
-        "equipo_impacto": "Garrett's veteran play reinforced the defensive execution of the Los Angeles Rams in high-leverage situations. Stopping opponent drives gives the entire unit momentum and preserves fresh legs for the defensive line in week 15.",
-        "accion": "Start Myles Garrett in IDP formats for high-upside defensive play in week 15."
+        "contexto": "Dak Prescott expressed intense frustration after the Cowboys clinched another losing record following Week 15 action. The Dallas quarterback admitted the year has been extremely tough, especially considering the squad entered the campaign setting lofty Super Bowl expectations. However, offensive inconsistency ultimately killed their postseason hopes early in the regular season.",
+        "fantasy": "The offensive decline in Dallas drops Dak Prescott into QB2 territory for the fantasy playoffs. With the team eliminated and struggling to sustain drives, his scoring ceiling takes a major hit. If you were relying on the Texas passer in 1-QB formats, it is time to look for waiver wire options or bench him to avoid costly fantasy duds.",
+        "equipo_impacto": "Prescott's struggles drag down receiver productivity, making targets like CeeDee Lamb less reliable without a consistent passing game. The Cowboys offense looks disjointed, capping the fantasy upside of its main weapons down the stretch.",
+        "accion": "Bench Dak Prescott in 1-QB leagues for your fantasy playoff matchups."
+      },
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "DAL",
+      "equipos": [
+        "DAL"
+      ],
+      "jugadores": [
+        "3294"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record",
+          "t": "Prescott 'frustrated' after Cowboys clinch another losing record"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261221034201",
+      "fecha": "2026-12-21T03:42:04.412Z",
+      "semana": 15,
+      "titulo": "Defensiva de Broncos lidera la NFL en tacleos fallados",
+      "claves": [
+        "Broncos acumularon 10 tacleos fallados ante Raiders en semana 15.",
+        "Denver suma 95 tacleos errados en la presente temporada regular.",
+        "Superan por 17 tacleos al segundo peor equipo, Miami Dolphins."
+      ],
+      "contexto": "La defensiva de los Broncos busca respuestas urgentes tras mostrar graves problemas de derribos en la semana 15 contra los Raiders. El conjunto de Denver erró 10 tacleos durante el compromiso, elevando su total de la temporada a 95 tacleos fallados. Esta cifra coloca a la unidad como la peor de toda la NFL en dicho rubro, superando por 17 al segundo puesto que ocupan los Miami Dolphins.",
+      "fantasy": "Aunque Broncos D/ST se proyecta con 8.4 puntos en la semana 15, sus constantes fallas al taclear abren oportunidades de oro para corredores rivales. Los corredores que enfrenten a Denver incrementan su valor fantasy por la alta cantidad de yardas extra tras el contacto que conceden. Si tienes a la defensiva de Broncos en tu nómina, evalúa emparejamientos en la agencia libre antes de colocarla en tu alineación titular.",
+      "equipo_impacto": "La fragilidad defensiva de Denver compromete a todo el esquema, obligando a su ataque a jugar con más presión. Los rivales extienden posesiones de balón fácilmente, afectando el ritmo del equipo y desgastando a los profundos en partidos apretados.",
+      "accion": "Evita alinear a Broncos D/ST si tienes opciones defensivas más sólidas.",
+      "en": {
+        "titulo": "Broncos Defense Leads NFL in Total Missed Tackles",
+        "claves": [
+          "Broncos registered 10 missed tackles against Raiders in Week 15.",
+          "Denver reaches 95 total missed tackles on the season.",
+          "Unit holds 17 more missed tackles than second-place Dolphins."
+        ],
+        "contexto": "The Broncos defense is searching for answers after displaying major tackling issues in Week 15 against the Raiders. Denver missed 10 tackles during the contest, pushing their season total to a league-worst 95 missed tackles. This staggering figure keeps the unit at the bottom of the NFL in tackling efficiency, trailing the second-worst Miami Dolphins by 17 missed tackles.",
+        "fantasy": "While Broncos D/ST projects for 8.4 points in Week 15, their repeated tackling errors create high-upside matchups for opposing running backs. Ball carriers facing Denver gain elevated fantasy value due to extra yards after contact. If you own Broncos D/ST, consider streaming better defensive matchups on the waiver wire before committing them to your starting lineup.",
+        "equipo_impacto": "Denver's tackling vulnerability puts extra pressure on their overall scheme and offense. Opponents easily sustain long drives, disrupting game flow and tiring out the secondary in tight contests.",
+        "accion": "Stream alternative fantasy defenses over Broncos D/ST in the playoffs."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "LAR",
+      "impacto": "BAJA",
+      "equipo": "DEN",
       "equipos": [
-        "LAR",
-        "DAL"
+        "DEN",
+        "LV",
+        "MIA"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
-          "t": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into headbutt on fourth down"
+          "u": "https://www.espn.com/nfl/story/_/id/50844783/broncos-grasp-answers-tackling-woes",
+          "t": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders"
         }
       ],
-      "menciona": []
+      "menciona": [
+        "DEN"
+      ]
     }
   ],
   "lesionados": [
+    {
+      "id": "7547",
+      "estatus": "Fuera"
+    },
     {
       "id": "11584",
       "estatus": "Fuera"
@@ -113,10 +164,6 @@
     {
       "id": "10232",
       "estatus": "Fuera"
-    },
-    {
-      "id": "7547",
-      "estatus": "Duda"
     },
     {
       "id": "11566",
@@ -262,11 +309,11 @@
     "3271",
     "13337",
     "9482",
-    "DET",
     "11834",
+    "DET",
     "JAX",
-    "11539",
     "13276",
+    "11539",
     "LV",
     "4147",
     "4035",
