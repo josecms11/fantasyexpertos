@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T01:06:41.184Z",
-  "ultimaIA": "2026-12-21T00:46:42.282Z",
+  "actualizado": "2026-12-21T01:11:42.210Z",
+  "ultimaIA": "2026-12-21T01:11:42.210Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,97 +14,95 @@
   ],
   "noticias": [
     {
-      "id": "n20261221004600",
-      "fecha": "2026-12-21T00:46:42.282Z",
+      "id": "n20261221011100",
+      "fecha": "2026-12-21T01:11:42.210Z",
       "semana": 15,
-      "titulo": "C.J. Stroud califica de vergonzosa la temporada de Texans",
+      "titulo": "Blake Corum explota con 150 yardas y TD",
       "claves": [
-        "Houston cayó ante Jaguars en la semana 15 del torneo.",
-        "C.J. Stroud calificó la derrota y temporada como vergonzosa.",
-        "Jacksonville aseguró el título de la división AFC Sur."
+        "Sumó 150 yardas terrestres y 1 anotación ante Dallas.",
+        "El modelo FX lo proyecta con 19.8 puntos PPR.",
+        "Los Rams vencieron 30-23 y eliminaron a Dallas."
       ],
-      "contexto": "El mariscal de campo C.J. Stroud fue contundente tras caer ante Jacksonville en la semana 15. Stroud calificó la campaña de Houston como vergonzosa luego de que sus rivales de división aseguraron el título de la AFC Sur por 2 años consecutivos. El ataque tejano no encuentra ritmo ofensivo y la frustración del pasador refleja la crisis que atraviesa la franquicia en el tramo final del calendario 2024.",
-      "fantasy": "El rendimiento de C.J. Stroud cae estrepitosamente en formatos 1QB, colocándolo fuera del top 12 de mariscales para los playoffs fantasy. En ligas Superflex o 2QB pasa a ser un QB2 de rango bajo. Su falta de volumen de anotación castiga el techo semanal de sus receptores. Si compites en la semana 16, es momento de buscar alternativas con mejor enfrentamiento en la agencia libre.",
-      "equipo_impacto": "La caída de Houston afecta la producción de todo el esquema aéreo. Sin juego terrestre dominante, Stroud enfrenta constante presión defensiva, lo que reduce las oportunidades de series largas e impactos de 6 puntos para la ofensiva tejana.",
-      "accion": "Banca a C.J. Stroud en ligas de 1QB para la semana 16.",
+      "contexto": "Blake Corum firmó una actuación descomunal por tierra al registrar 150 yardas y 1 TD en la victoria de Los Angeles Rams 30-23 frente a Dallas Cowboys. El ataque terrestre castigó sin piedad a la defensiva rival durante la semana 15, mientras Matthew Stafford complementó la ofensiva con pases de TD para Kyren Williams y Konata Mumpfield, sellando así la eliminación definitiva de Dallas de la contienda por los playoffs.",
+      "fantasy": "El modelo FX lo coloca con 19.8 puntos PPR para esta semana 15, confirmando que su volumen de acarreos y eficiencia lo vuelven una opción estelar. En ligas estándar y formatos PPR de 10 o 12 equipos, Corum demostró que puede ganar semanas completas si capitaliza las oportunidades en zona roja. Su valor sube drásticamente para los playoffs de fantasy, consolidándose como un RB2 de altísimo techo o un flex sumamente confiable.",
+      "equipo_impacto": "El éxito terrestre de Corum balancea a los Rams, quitándole presión a Matthew Stafford y abriendo espacios por aire. Además, el equipo demostró que puede involucrar a Kyren Williams como receptor sin frenar el dominio por tierra de Corum en series ofensivas cruciales.",
+      "accion": "Alinea a Blake Corum como un titular obligado en playoffs de fantasy tras su brillante volumen terrestre.",
       "en": {
-        "titulo": "C.J. Stroud calls Texans season embarrassing after loss",
+        "titulo": "Blake Corum explodes for 150 yards and TD",
         "claves": [
-          "Houston fell to Jaguars in Week 15 action.",
-          "C.J. Stroud labeled the team season as embarrassing.",
-          "Jacksonville clinched back-to-back AFC South divisional titles."
+          "Rushed for 150 yards and 1 touchdown against Dallas.",
+          "FX model projects him for 19.8 PPR points.",
+          "Rams secured a 30-23 win, eliminating Dallas."
         ],
-        "contexto": "Houston QB C.J. Stroud did not hold back after losing to Jacksonville in Week 15. Stroud described the Texans season as embarrassing following the defeat that allowed their division rivals to secure consecutive AFC South crowns. Houston's offensive unit has struggled to find consistency, and the quarterback's frustration highlights the recent slump for the franchise late in the campaign.",
-        "fantasy": "C.J. Stroud's fantasy value takes a hit in 1QB formats, dropping him outside the top 12 fantasy QBs for the playoffs. In Superflex and 2QB setups, he becomes a risky QB2 option. The lack of scoring upside lowers the ceiling for all Houston pass catchers. If you are advancing in Week 16 playoffs, consider streaming alternative quarterbacks with better matchups.",
-        "equipo_impacto": "Houston's struggles limit the upside of the entire passing attack. Without a strong running game, Stroud faces constant pressure, reducing sustained drives and overall touchdown opportunities for the offense.",
-        "accion": "Bench C.J. Stroud in 1QB leagues for Week 16."
+        "contexto": "Blake Corum delivered a massive ground performance by piling up 150 rushing yards and 1 TD in the Los Angeles Rams' 30-23 win over the Dallas Cowboys. Sean McVay's running game relentlessly punished the opposing defense in week 15, while Matthew Stafford complemented the offensive explosion with touchdown passes to Kyren Williams and Konata Mumpfield, officially ending Dallas' postseason aspirations with this decisive victory.",
+        "fantasy": "The FX model projects him with 19.8 PPR points for week 15, proving that his rushing volume and efficiency turn him into a top-tier option. Across standard and PPR leagues of 10 or 12 teams, Corum proved he can carry fantasy squads when capitalizing on red zone opportunities. His stock rises significantly for the fantasy playoffs, cementing himself as a high-ceiling RB2 or an undeniable premium flex starter.",
+        "equipo_impacto": "Corum's rushing success completely balances the Rams, alleviating pressure on Matthew Stafford and opening passing lanes. Los Angeles showed they can actively involve Kyren Williams as a receiver without sacrificing Corum's physical dominance on the ground during high-stakes offensive drives.",
+        "accion": "Start Blake Corum with full confidence in your fantasy playoffs following his massive rushing workload."
       },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "HOU",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "LAR",
       "equipos": [
-        "HOU",
-        "JAX"
+        "LAR",
+        "DAL"
       ],
       "jugadores": [
-        "9758"
+        "11586",
+        "421",
+        "8150",
+        "12718"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title",
-          "t": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since '98-99"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50842919/cj-stroud-calls-texans-season-embarrassing",
-          "t": "C.J. Stroud calls Texans' season 'embarrassing' after loss to Jaguars"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873136",
+          "t": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261221004601",
-      "fecha": "2026-12-21T00:46:42.282Z",
+      "id": "n20261221011101",
+      "fecha": "2026-12-21T01:11:42.210Z",
       "semana": 15,
-      "titulo": "Carson Beck lanza 2 TD tras suplir a Slovis",
+      "titulo": "Bo Nix comanda remontada épica sobre los Raiders",
       "claves": [
-        "Carson Beck relevó al lesionado Kedon Slovis en semana 15.",
-        "Conectó 2 pases de TD frente a la defensiva de Jets.",
-        "Logró un envío anotador de 42 yardas con Harrison Wallace II."
+        "Lideró serie de 86 yardas para ganar 31-30.",
+        "Conectó pase de 14 yardas con Troy Franklin.",
+        "Anotó con solo 40 segundos en el reloj."
       ],
-      "contexto": "El pasador novato Carson Beck tomó el control de la ofensiva de Arizona en la semana 15 tras la lesión de Kedon Slovis ante los Jets. Aunque inició errático al completar 2 de 6 pases, Beck despertó conectando un pase de 42 yardas con Harrison Wallace II para lanzar el 1er pase de TD de su carrera profesional, cerrando el encuentro con 2 envíos de anotación.",
-      "fantasy": "Beck surge únicamente como opción de reclamo profundo en formatos Superflex y ligas de 2QB rumbo a las semanas decisivas. Su impacto en ligas tradicionales de 1QB y 12 equipos es nulo por ahora. No obstante, le da un ligero impulso al receptor Harrison Wallace II en ligas dinámicas de waiver. Si Kedon Slovis pierde tiempo adicional, Beck será titular en ligas profundas.",
-      "equipo_impacto": "El ingreso de Beck le da mayor verticalidad al ataque aéreo de Arizona. Su agresividad para buscar pases profundos beneficia a receptores secundarios como Wallace II, cambiando el ritmo de un ataque previamente estancado.",
-      "accion": "Agrega a Carson Beck en waivers solo si juegas en Superflex.",
+      "contexto": "Bo Nix volvió a demostrar sangre fría en el último cuarto al comandar una serie ganadora de 86 yardas para vencer 31-30 a Las Vegas Raiders en la semana 15. Con apenas 40 segundos restantes en el reloj, el quarterback novato de Denver conectó un pase de touchdown de 14 yardas con Troy Franklin, consolidando otra remontada agónica y sellando un triunfo crucial que mantiene con vida las aspiraciones de su equipo.",
+      "fantasy": "El joven pasador sigue escalando posiciones en ligas de Superflex y formatos profundos de 12 o 14 equipos gracias a su capacidad de generar puntos bajo presión. Nix demuestra química inmediata con Troy Franklin en situaciones clave de anotación. Si necesitas cubrir bajas en las rondas de campeonato de fantasy, su agresividad en el cierre de partidos lo convierte en un sólido QB2 de reemplazo o streaming de emergencia de alto riesgo y beneficio.",
+      "equipo_impacto": "La audacia de Nix en series decisivas revitaliza la confianza ofensiva de Denver, convirtiendo al receptor Troy Franklin en un objetivo prioritario dentro de la zona roja cuando los partidos se definen en los minutos finales.",
+      "accion": "Considera a Bo Nix como una alternativa rentable de QB2 o streaming en ligas Superflex.",
       "en": {
-        "titulo": "Carson Beck throws 2 TDs replacing injured Kedon Slovis",
+        "titulo": "Bo Nix leads epic comeback against the Raiders",
         "claves": [
-          "Carson Beck replaced injured Kedon Slovis in Week 15.",
-          "The rookie threw 2 TD passes against the Jets.",
-          "Completed a 42-yard touchdown pass to Harrison Wallace II."
+          "Led an 86-yard game-winning drive for a 31-30 win.",
+          "Threw a 14-yard touchdown pass to Troy Franklin.",
+          "Scored with just 40 seconds left on clock."
         ],
-        "contexto": "Rookie quarterback Carson Beck took over Arizona's offense in Week 15 after Kedon Slovis suffered an injury against the Jets. Despite starting slow with just 2 completions on 6 attempts, Beck found his rhythm by connecting on a 42-yard touchdown bomb to Harrison Wallace II for his 1st NFL score, finishing the game with 2 touchdown passes.",
-        "fantasy": "Beck becomes a waiver target strictly in Superflex and 2QB formats heading into key fantasy playoff weeks. His value in standard 1QB 12-team leagues remains non-existent for now. However, his willingness to throw deep offers a slight boost to receiver Harrison Wallace II in deep leagues. Monitor Slovis' status, as Beck could remain starter.",
-        "equipo_impacto": "Beck's entry provides a more aggressive downfield passing element for Arizona. His willingness to take deep shots improves big-play opportunities for secondary receivers like Wallace II.",
-        "accion": "Add Carson Beck off waivers only in Superflex leagues."
+        "contexto": "Bo Nix once again displayed ice-cold composure in the fourth quarter, engineering an 86-yard game-winning drive to beat the Las Vegas Raiders 31-30 in week 15. With only 40 seconds left on the game clock, Denver's quarterback found Troy Franklin on a 14-yard touchdown strike, executing another thrilling comeback and securing a crucial divisional victory that keeps the Broncos' postseason hopes alive down the stretch.",
+        "fantasy": "The young signal caller continues climbing fantasy rankings in Superflex leagues and deep 12 or 14-team formats due to his clutch fourth-quarter production. Nix showcased immediate chemistry with Troy Franklin in high-leverage scoring territory. If you need coverage in the fantasy playoffs, his downfield aggressiveness in tight games establishes him as a high-ceiling QB2 streamer capable of keeping matchups competitive.",
+        "equipo_impacto": "Nix's boldness on critical drives revitalizes Denver's offensive confidence, turning Troy Franklin into a trusted high-priority red-zone target when games come down to the wire in late-game situations.",
+        "accion": "Consider Bo Nix as a viable QB2 streamer in Superflex fantasy leagues following his clutch performance."
       },
-      "etiqueta": "WAIVER",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "ARI",
+      "equipo": "DEN",
       "equipos": [
-        "ARI",
-        "NYJ"
+        "DEN",
+        "LV"
       ],
       "jugadores": [
-        "13272",
-        "13670"
+        "11563",
+        "11627"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/cardinals-rookie-qb-carson-beck-throws-first-2-nfl-td-passes-taking-over-for-injured-kedon-slovis-in-week-15-loss-to-jets-002516225.html",
-          "t": "Cardinals rookie QB Carson Beck throws first 2 NFL TD passes, taking over for injured Kedon Slovis in Week 15 loss to Jets"
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873137",
+          "t": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30"
         }
       ],
       "menciona": []
@@ -310,8 +308,8 @@
     "6130",
     "9484",
     "CLE",
-    "13337",
     "13317",
+    "13337",
     "12524",
     "JAX",
     "9482",
