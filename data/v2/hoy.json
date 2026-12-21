@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T00:16:41.527Z",
-  "ultimaIA": "2026-12-21T00:01:41.946Z",
+  "actualizado": "2026-12-21T00:21:41.910Z",
+  "ultimaIA": "2026-12-21T00:21:41.910Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,53 @@
   ],
   "noticias": [
     {
-      "id": "n20261221000100",
-      "fecha": "2026-12-21T00:01:41.946Z",
+      "id": "n20261221002100",
+      "fecha": "2026-12-21T00:21:41.910Z",
       "semana": 15,
-      "titulo": "Bryce Young brilla con 4 TD en triunfo",
+      "titulo": "Tetairoa McMillan brilla en la semana 15 fantasy",
       "claves": [
-        "Bryce Young comandó la ofensiva con 4 TD",
-        "Panthers aplastaron 45-20 a los Bengals",
-        "Carolina aseguró el título de la NFC South"
+        "Tetairoa McMillan impulsó a sus dueños en la semana 15",
+        "Josh Allen y Caleb Williams también destacaron con grandes actuaciones",
+        "Jonathan Taylor y Jaylen Warren decepcionaron en sus respectivos partidos"
       ],
-      "contexto": "Los Carolina Panthers consiguieron una contundente victoria por marcador de 45-20 frente a los Cincinnati Bengals en la semana 15. De la mano de una actuación estelar de su mariscal de campo, el equipo logró asegurar de manera oficial el campeonato de la división NFC South por segundo año consecutivo.",
-      "fantasy": "El desempeño de Bryce Young impacta de forma directa en las ligas de fantasy, subiendo su valor como una opción viable para alinear en la recta final de la temporada. Los managers que confiaron en su proyección de 19.1 pts obtuvieron un rendimiento sobresaliente que superó las expectativas en formatos estándar y PPR.",
-      "equipo_impacto": "Esta victoria consolida el buen momento ofensivo de los Panthers, dándole mayor estabilidad al esquema de juego y generando confianza en las armas terrestres y aéreas que acompañan al quarterback semana a semana.",
-      "accion": "Asegúrate de mantener a Bryce Young en tus alineaciones titulares para los próximos encuentros decisivos de playoffs.",
+      "contexto": "La semana 15 dejó actuaciones antagónicas en los playoffs de fantasy. Mientras receptores novatos como Tetairoa McMillan explotaron en el campo, mariscales de campo como Caleb Williams y Josh Allen entregaron números de élite para avanzar de ronda. Por otro lado, corredores estelares como Jonathan Taylor y Jaylen Warren tuvieron una jornada muy discreta, quedando a deber en los momentos más críticos para sus equipos en este cierre de campaña 2024.",
+      "fantasy": "Si tienes a Tetairoa McMillan en tu alineación, mantén la confianza para la semana 16 porque se ha consolidado como la opción principal de su ataque. Los mariscales Josh Allen y Caleb Williams se afianzan como titularidades obligatorias en cualquier formato PPR o estándar. En cambio, si sufriste con Jonathan Taylor o Jaylen Warren, evalúa sus enfrentamientos directos antes de ponerlos de inicio en tu siguiente duelo de eliminación.",
+      "equipo_impacto": "El volumen aéreo favorece de forma directa a Tetairoa McMillan dentro del esquema ofensivo. Por su parte, la falta de producción de Jonathan Taylor abre dudas sobre el ritmo terrestre de su equipo para los próximos partidos del calendario.",
+      "accion": "Mantén a Tetairoa McMillan en tu alineación titular para la semana 16.",
       "en": {
-        "titulo": "Bryce Young shines with 4 TDs in win",
+        "titulo": "Tetairoa McMillan shines in fantasy Week 15 action",
         "claves": [
-          "Bryce Young led the offense with 4 TDs",
-          "Panthers crushed the Bengals 45-20",
-          "Carolina clinched the NFC South title"
+          "Tetairoa McMillan delivered a huge performance in Week 15",
+          "Josh Allen and Caleb Williams excelled for fantasy managers",
+          "Jonathan Taylor and Jaylen Warren disappointed in key matchups"
         ],
-        "contexto": "The Carolina Panthers secured a dominant 45-20 victory against the Cincinnati Bengals in Week 15. Led by a stellar performance from their quarterback, the team officially clinched the NFC South division championship for the second consecutive year.",
-        "fantasy": "Bryce Young's performance directly impacts fantasy leagues, boosting his value as a viable option to start down the stretch. Managers who trusted his 19.1 pts projection reaped an outstanding output that exceeded expectations in standard and PPR formats.",
-        "equipo_impacto": "This win solidifies the Panthers' offensive momentum, bringing greater stability to the game plan and building confidence in the supporting cast.",
-        "accion": "Make sure to keep Bryce Young in your starting lineups for the upcoming crucial playoff matchups."
+        "contexto": "Week 15 produced contrasting fantasy outcomes across leagues. Wide receiver Tetairoa McMillan delivered an explosive game, while quarterbacks Caleb Williams and Josh Allen came through with elite numbers to push teams forward. Conversely, top running backs Jonathan Taylor and Jaylen Warren fell flat, failing to match expectations during a vital week for fantasy managers navigating the fantasy football postseason gridiron.",
+        "fantasy": "Tetairoa McMillan demands WR2 status with WR1 ceiling for Week 16 due to his massive target share. Josh Allen and Caleb Williams remain locked-in QB1 options in all fantasy formats. Meanwhile, Jonathan Taylor owners must proceed carefully, as his recent low production creates risk in upcoming elimination games. Re-evaluate your lineup depth if you relied heavily on Warren or Taylor.",
+        "equipo_impacto": "McMillan's surge solidifies him as the focal point of his passing attack. Meanwhile, Taylor's quiet day highlights efficiency issues that could limit his team's offensive rhythm moving into Week 16.",
+        "accion": "Keep Tetairoa McMillan locked in your starting lineup for Week 16."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
       "equipo": "CAR",
       "equipos": [
         "CAR",
-        "CIN"
+        "IND",
+        "CHI",
+        "BUF",
+        "PIT"
       ],
       "jugadores": [
-        "9228"
+        "12526",
+        "6813",
+        "11560",
+        "4984",
+        "8228"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873129",
-          "t": "Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title"
+          "u": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
+          "t": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet"
         }
       ],
       "menciona": []
@@ -265,14 +272,14 @@
     "DET",
     "9482",
     "12524",
+    "3271",
     "11539",
     "8154",
     "LV",
-    "3271",
     "4035",
     "4147",
-    "13269",
-    "11834"
+    "11834",
+    "13269"
   ],
   "duelo": {
     "a": "Jordan Love",
