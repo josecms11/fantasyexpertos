@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T05:07:04.166Z",
-  "ultimaIA": "2026-12-21T03:42:04.412Z",
+  "actualizado": "2026-12-21T05:12:05.813Z",
+  "ultimaIA": "2026-12-21T05:12:05.813Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,94 +14,65 @@
   ],
   "noticias": [
     {
-      "id": "n20261221034200",
-      "fecha": "2026-12-21T03:42:04.412Z",
+      "id": "n20261221051200",
+      "fecha": "2026-12-21T05:12:05.813Z",
       "semana": 15,
-      "titulo": "Dak Prescott frustrado tras amarrar campaña perdedora con Cowboys",
+      "titulo": "Amon-Ra St. Brown sufre lesión de costillas",
       "claves": [
-        "Cowboys confirman récord perdedor tras caer en la semana 15.",
-        "Prescott califica de muy frustrante la campaña 2024 de Dallas.",
-        "El pasador arrancó con metas de Super Bowl este año."
+        "Salió lesionado en la 2da mitad contra Vikings",
+        "No regresó al emparrillado tras el descanso",
+        "Jahmyr Gibbs anotó 2 TD en el triunfo"
       ],
-      "contexto": "Dak Prescott mostró su frustración luego de que los Cowboys amarraran otra temporada con marca perdedora tras la semana 15. El mariscal de campo de Dallas admitió que el año ha sido muy difícil, especialmente porque la plantilla comenzó el calendario fijando altas expectativas de llegar al Super Bowl. Sin embargo, la inconstancia del equipo terminó por liquidar sus aspiraciones temprano en el torneo regular.",
-      "fantasy": "El declive ofensivo de Dallas desplaza a Dak Prescott al terreno de un QB2 poco confiable para los playoffs fantasy. Con la eliminación sellada y problemas para sostener series ofensivas largas, su techo de puntos se desploma notablemente. Si dependías del pasador texano en formatos de 1 mariscal, es momento de buscar alternativas en la agencia libre o colocarlo en la banca para evitar sorpresas negativas.",
-      "equipo_impacto": "El mal momento de Prescott arrastra la producción de receptores como CeeDee Lamb, quienes pierden efectividad sin un ataque aéreo constante. La ofensiva de Dallas luce desarticulada y complica la productividad de sus piezas clave en el tramo decisivo de la temporada regular.",
-      "accion": "Manda a Dak Prescott a la banca en ligas de 1 QB para las semifinales fantasy.",
+      "contexto": "El receptor estrella de Detroit abandonó el juego ante Minnesota por una molestia en las costillas y fue descartado para la 2da mitad. No volvió del vestidor tras el descanso. Sin su figura en el campo, los Lions apretaron el paso y consiguieron el triunfo 27-24 apoyados en 2 TD de Jahmyr Gibbs para empatar el 1er lugar de la división.",
+      "fantasy": "Su estatus oficial es Out por la lesión en las costillas, por lo que no debes alinearlo en la semana 15. Esta baja merma fuerte a tu alineación en formatos PPR y ligas profundas. Mientras se recupera, la carga ofensiva migra hacia Jahmyr Gibbs, proyectado con 21.9 pts este fin de semana, incrementando su volumen como la opción 1 del ataque terrestre y aéreo.",
+      "equipo_impacto": "La baja del receptor altera el esquema aéreo de Detroit. Gibbs asume un rol más protagónico tras registrar 2 TD en el triunfo 27-24, manteniendo a los Lions peleando la cima divisional.",
+      "accion": "Envía a la banca a St. Brown inmediatamente y busca opciones en waivers para suplir su volumen receptor.",
       "en": {
-        "titulo": "Dak Prescott Frustrated After Cowboys Clinch Losing Record",
+        "titulo": "Amon-Ra St. Brown suffers rib injury against Vikings",
         "claves": [
-          "Cowboys lock in a losing record after Week 15 loss.",
-          "Prescott called the 2024 campaign very frustrating for Dallas.",
-          "Quarterback entered the season with high Super Bowl expectations."
+          "Ruled out in 2nd half due to ribs",
+          "Did not return from locker room after halftime",
+          "Jahmyr Gibbs scored 2 TD in 27-24 win"
         ],
-        "contexto": "Dak Prescott expressed intense frustration after the Cowboys clinched another losing record following Week 15 action. The Dallas quarterback admitted the year has been extremely tough, especially considering the squad entered the campaign setting lofty Super Bowl expectations. However, offensive inconsistency ultimately killed their postseason hopes early in the regular season.",
-        "fantasy": "The offensive decline in Dallas drops Dak Prescott into QB2 territory for the fantasy playoffs. With the team eliminated and struggling to sustain drives, his scoring ceiling takes a major hit. If you were relying on the Texas passer in 1-QB formats, it is time to look for waiver wire options or bench him to avoid costly fantasy duds.",
-        "equipo_impacto": "Prescott's struggles drag down receiver productivity, making targets like CeeDee Lamb less reliable without a consistent passing game. The Cowboys offense looks disjointed, capping the fantasy upside of its main weapons down the stretch.",
-        "accion": "Bench Dak Prescott in 1-QB leagues for your fantasy playoff matchups."
+        "contexto": "Detroit's star wideout exited Sunday's divisional game against Minnesota with a rib injury and was ruled out during the 2nd half. He did not return from the locker room after halftime. Despite his absence, the Lions secured a 27-24 victory powered by 2 TD from Jahmyr Gibbs to forge a tie for 1st place in the NFC North division.",
+        "fantasy": "His official status is Out with a rib injury, meaning you must sit him for week 15. This absence hits hard in PPR formats and deep leagues. With the receiver sidelined, Detroit's offensive workload shifts heavily toward Jahmyr Gibbs, who is projected for 21.9 pts this week as the primary focal point both on the ground and in the passing game.",
+        "equipo_impacto": "Detroit's passing tree loses its main weapon. Gibbs expands his role after scoring 2 TD in the 27-24 victory, keeping the Lions tied atop the NFC North standings.",
+        "accion": "Bench St. Brown immediately and check waivers for target replacements before week 15 lineups lock."
       },
-      "etiqueta": "SIT",
+      "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "DAL",
+      "equipo": "DET",
       "equipos": [
-        "DAL"
+        "DET",
+        "MIN"
       ],
       "jugadores": [
-        "3294"
+        "7547",
+        "9221"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record",
-          "t": "Prescott 'frustrated' after Cowboys clinch another losing record"
+          "u": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
+          "t": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
+          "t": "Lions' Amon-Ra St. Brown ruled out in second half with ribs injury"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+          "t": "\n                        Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings\n                    "
+        },
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/6-takeaways-lions-massive-win-045718518.html",
+          "t": "6 takeaways from Lions’ massive win against Vikings"
         }
       ],
       "menciona": []
-    },
-    {
-      "id": "n20261221034201",
-      "fecha": "2026-12-21T03:42:04.412Z",
-      "semana": 15,
-      "titulo": "Defensiva de Broncos lidera la NFL en tacleos fallados",
-      "claves": [
-        "Broncos acumularon 10 tacleos fallados ante Raiders en semana 15.",
-        "Denver suma 95 tacleos errados en la presente temporada regular.",
-        "Superan por 17 tacleos al segundo peor equipo, Miami Dolphins."
-      ],
-      "contexto": "La defensiva de los Broncos busca respuestas urgentes tras mostrar graves problemas de derribos en la semana 15 contra los Raiders. El conjunto de Denver erró 10 tacleos durante el compromiso, elevando su total de la temporada a 95 tacleos fallados. Esta cifra coloca a la unidad como la peor de toda la NFL en dicho rubro, superando por 17 al segundo puesto que ocupan los Miami Dolphins.",
-      "fantasy": "Aunque Broncos D/ST se proyecta con 8.4 puntos en la semana 15, sus constantes fallas al taclear abren oportunidades de oro para corredores rivales. Los corredores que enfrenten a Denver incrementan su valor fantasy por la alta cantidad de yardas extra tras el contacto que conceden. Si tienes a la defensiva de Broncos en tu nómina, evalúa emparejamientos en la agencia libre antes de colocarla en tu alineación titular.",
-      "equipo_impacto": "La fragilidad defensiva de Denver compromete a todo el esquema, obligando a su ataque a jugar con más presión. Los rivales extienden posesiones de balón fácilmente, afectando el ritmo del equipo y desgastando a los profundos en partidos apretados.",
-      "accion": "Evita alinear a Broncos D/ST si tienes opciones defensivas más sólidas.",
-      "en": {
-        "titulo": "Broncos Defense Leads NFL in Total Missed Tackles",
-        "claves": [
-          "Broncos registered 10 missed tackles against Raiders in Week 15.",
-          "Denver reaches 95 total missed tackles on the season.",
-          "Unit holds 17 more missed tackles than second-place Dolphins."
-        ],
-        "contexto": "The Broncos defense is searching for answers after displaying major tackling issues in Week 15 against the Raiders. Denver missed 10 tackles during the contest, pushing their season total to a league-worst 95 missed tackles. This staggering figure keeps the unit at the bottom of the NFL in tackling efficiency, trailing the second-worst Miami Dolphins by 17 missed tackles.",
-        "fantasy": "While Broncos D/ST projects for 8.4 points in Week 15, their repeated tackling errors create high-upside matchups for opposing running backs. Ball carriers facing Denver gain elevated fantasy value due to extra yards after contact. If you own Broncos D/ST, consider streaming better defensive matchups on the waiver wire before committing them to your starting lineup.",
-        "equipo_impacto": "Denver's tackling vulnerability puts extra pressure on their overall scheme and offense. Opponents easily sustain long drives, disrupting game flow and tiring out the secondary in tight contests.",
-        "accion": "Stream alternative fantasy defenses over Broncos D/ST in the playoffs."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "DEN",
-      "equipos": [
-        "DEN",
-        "LV",
-        "MIA"
-      ],
-      "jugadores": [],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50844783/broncos-grasp-answers-tackling-woes",
-          "t": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders"
-        }
-      ],
-      "menciona": [
-        "DEN"
-      ]
     }
   ],
   "lesionados": [
@@ -306,8 +277,8 @@
     "6130",
     "3271",
     "CLE",
-    "9484",
     "13337",
+    "9484",
     "9482",
     "11834",
     "13276",
