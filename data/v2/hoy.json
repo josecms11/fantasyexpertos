@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T01:31:41.848Z",
-  "ultimaIA": "2026-12-21T01:11:42.210Z",
+  "actualizado": "2026-12-21T01:36:41.033Z",
+  "ultimaIA": "2026-12-21T01:36:41.033Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,96 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261221011100",
-      "fecha": "2026-12-21T01:11:42.210Z",
+      "id": "n20261221013600",
+      "fecha": "2026-12-21T01:36:41.033Z",
       "semana": 15,
-      "titulo": "Blake Corum explota con 150 yardas y TD",
+      "titulo": "Jaylen Warren critica plan de juego en Pittsburgh",
       "claves": [
-        "Sumó 150 yardas terrestres y 1 anotación ante Dallas.",
-        "El modelo FX lo proyecta con 19.8 puntos PPR.",
-        "Los Rams vencieron 30-23 y eliminaron a Dallas."
+        "Warren cuestiona la identidad ofensiva tras empatar ante Ravens",
+        "La inconsistencia táctica castiga el techo de los corredores",
+        "Pittsburgh exhibe problemas estructurales en su plan de juego"
       ],
-      "contexto": "Blake Corum firmó una actuación descomunal por tierra al registrar 150 yardas y 1 TD en la victoria de Los Angeles Rams 30-23 frente a Dallas Cowboys. El ataque terrestre castigó sin piedad a la defensiva rival durante la semana 15, mientras Matthew Stafford complementó la ofensiva con pases de TD para Kyren Williams y Konata Mumpfield, sellando así la eliminación definitiva de Dallas de la contienda por los playoffs.",
-      "fantasy": "El modelo FX lo coloca con 19.8 puntos PPR para esta semana 15, confirmando que su volumen de acarreos y eficiencia lo vuelven una opción estelar. En ligas estándar y formatos PPR de 10 o 12 equipos, Corum demostró que puede ganar semanas completas si capitaliza las oportunidades en zona roja. Su valor sube drásticamente para los playoffs de fantasy, consolidándose como un RB2 de altísimo techo o un flex sumamente confiable.",
-      "equipo_impacto": "El éxito terrestre de Corum balancea a los Rams, quitándole presión a Matthew Stafford y abriendo espacios por aire. Además, el equipo demostró que puede involucrar a Kyren Williams como receptor sin frenar el dominio por tierra de Corum en series ofensivas cruciales.",
-      "accion": "Alinea a Blake Corum como un titular obligado en playoffs de fantasy tras su brillante volumen terrestre.",
-      "en": {
-        "titulo": "Blake Corum explodes for 150 yards and TD",
-        "claves": [
-          "Rushed for 150 yards and 1 touchdown against Dallas.",
-          "FX model projects him for 19.8 PPR points.",
-          "Rams secured a 30-23 win, eliminating Dallas."
-        ],
-        "contexto": "Blake Corum delivered a massive ground performance by piling up 150 rushing yards and 1 TD in the Los Angeles Rams' 30-23 win over the Dallas Cowboys. Sean McVay's running game relentlessly punished the opposing defense in week 15, while Matthew Stafford complemented the offensive explosion with touchdown passes to Kyren Williams and Konata Mumpfield, officially ending Dallas' postseason aspirations with this decisive victory.",
-        "fantasy": "The FX model projects him with 19.8 PPR points for week 15, proving that his rushing volume and efficiency turn him into a top-tier option. Across standard and PPR leagues of 10 or 12 teams, Corum proved he can carry fantasy squads when capitalizing on red zone opportunities. His stock rises significantly for the fantasy playoffs, cementing himself as a high-ceiling RB2 or an undeniable premium flex starter.",
-        "equipo_impacto": "Corum's rushing success completely balances the Rams, alleviating pressure on Matthew Stafford and opening passing lanes. Los Angeles showed they can actively involve Kyren Williams as a receiver without sacrificing Corum's physical dominance on the ground during high-stakes offensive drives.",
-        "accion": "Start Blake Corum with full confidence in your fantasy playoffs following his massive rushing workload."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "LAR",
-      "equipos": [
-        "LAR",
-        "DAL"
-      ],
-      "jugadores": [
-        "11586",
-        "421",
-        "8150",
-        "12718"
-      ],
+      "contexto": "Tras empatar contra Baltimore en la semana 15, Jaylen Warren declaró abiertamente que a los Steelers les faltó plan de juego y cultura competitiva. El corredor no escondió su frustración por la falta de claridad en el planteamiento táctico del equipo. Esta desconexión operativa dentro del vestidor explica por qué Pittsburgh sufre enormes baches durante los partidos, afectando directamente la producción de sus principales piezas en momentos cruciales de la temporada.",
+      "fantasy": "Las quejas de Warren confirman que la ofensiva carece de volumen confiable y rumbo estratégico. En ligas estándar y formatos PPR, Jaylen Warren pierde valor y cae al rango de RB3 o Flex volátil. No puedes confiar en un backfield cuyo diseño de jugadas es señalado por sus propios protagonistas. Salvo que estés obligado por lesiones, es preferible sentarlo o buscar alternativas más predecibles en los waivers para las rondas decisivas.",
+      "equipo_impacto": "El señalamiento expone tensiones en el vestidor acerero y refleja problemas graves de ejecución ofensiva. Afecta negativamente el techo de puntos de todo el ataque terrestre y frena el ritmo general de la plantilla de Pittsburgh de cara al cierre de campaña.",
+      "accion": "Manda a Warren a la banca si buscas un piso seguro en tus playoffs.",
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873136",
-          "t": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford"
+          "u": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+          "t": "Warren says Steelers lacking game plan, culture after tie against Ravens"
         }
       ],
-      "menciona": []
-    },
-    {
-      "id": "n20261221011101",
-      "fecha": "2026-12-21T01:11:42.210Z",
-      "semana": 15,
-      "titulo": "Bo Nix comanda remontada épica sobre los Raiders",
-      "claves": [
-        "Lideró serie de 86 yardas para ganar 31-30.",
-        "Conectó pase de 14 yardas con Troy Franklin.",
-        "Anotó con solo 40 segundos en el reloj."
-      ],
-      "contexto": "Bo Nix volvió a demostrar sangre fría en el último cuarto al comandar una serie ganadora de 86 yardas para vencer 31-30 a Las Vegas Raiders en la semana 15. Con apenas 40 segundos restantes en el reloj, el quarterback novato de Denver conectó un pase de touchdown de 14 yardas con Troy Franklin, consolidando otra remontada agónica y sellando un triunfo crucial que mantiene con vida las aspiraciones de su equipo.",
-      "fantasy": "El joven pasador sigue escalando posiciones en ligas de Superflex y formatos profundos de 12 o 14 equipos gracias a su capacidad de generar puntos bajo presión. Nix demuestra química inmediata con Troy Franklin en situaciones clave de anotación. Si necesitas cubrir bajas en las rondas de campeonato de fantasy, su agresividad en el cierre de partidos lo convierte en un sólido QB2 de reemplazo o streaming de emergencia de alto riesgo y beneficio.",
-      "equipo_impacto": "La audacia de Nix en series decisivas revitaliza la confianza ofensiva de Denver, convirtiendo al receptor Troy Franklin en un objetivo prioritario dentro de la zona roja cuando los partidos se definen en los minutos finales.",
-      "accion": "Considera a Bo Nix como una alternativa rentable de QB2 o streaming en ligas Superflex.",
       "en": {
-        "titulo": "Bo Nix leads epic comeback against the Raiders",
+        "titulo": "Jaylen Warren calls out Steelers game plan, culture",
         "claves": [
-          "Led an 86-yard game-winning drive for a 31-30 win.",
-          "Threw a 14-yard touchdown pass to Troy Franklin.",
-          "Scored with just 40 seconds left on clock."
+          "Warren frustrated after unsettling Week 15 tie vs Ravens",
+          "Running back questions offensive identity and team game plan",
+          "Touch uncertainty lowers upside in all fantasy scoring formats"
         ],
-        "contexto": "Bo Nix once again displayed ice-cold composure in the fourth quarter, engineering an 86-yard game-winning drive to beat the Las Vegas Raiders 31-30 in week 15. With only 40 seconds left on the game clock, Denver's quarterback found Troy Franklin on a 14-yard touchdown strike, executing another thrilling comeback and securing a crucial divisional victory that keeps the Broncos' postseason hopes alive down the stretch.",
-        "fantasy": "The young signal caller continues climbing fantasy rankings in Superflex leagues and deep 12 or 14-team formats due to his clutch fourth-quarter production. Nix showcased immediate chemistry with Troy Franklin in high-leverage scoring territory. If you need coverage in the fantasy playoffs, his downfield aggressiveness in tight games establishes him as a high-ceiling QB2 streamer capable of keeping matchups competitive.",
-        "equipo_impacto": "Nix's boldness on critical drives revitalizes Denver's offensive confidence, turning Troy Franklin into a trusted high-priority red-zone target when games come down to the wire in late-game situations.",
-        "accion": "Consider Bo Nix as a viable QB2 streamer in Superflex fantasy leagues following his clutch performance."
+        "contexto": "Following an unsettling Week 15 tie against the Baltimore Ravens, Jaylen Warren bluntly stated that Pittsburgh lacked both a clear game plan and culture. The running back voiced deep frustration over schematic identity issues that have stalled drives throughout recent games. His candid comments reflect internal turmoil within the offense, explaining why Pittsburgh repeatedly struggles to establish rhythm and sustain drives late into the regular season.",
+        "fantasy": "Warren's sharp remarks validate the headaches fantasy managers face with this backfield. In both standard and PPR leagues, Warren profiles strictly as a volatile, low-floor RB3 or Flex gamble. When a featured runner openly questions the offensive play-calling and structure, ceiling games become difficult to project. Unless desperate due to running back injuries, you should consider benching Warren in favor of higher-upside waiver options during crucial playoff matchups.",
+        "equipo_impacto": "The critique highlights growing frustration inside the locker room, limiting Pittsburgh's overall offensive upside. Without a dependable scheme, sustained drives dry up, directly dampening scoring opportunities for everyone in this attack.",
+        "accion": "Bench Warren in playoff matchups until Pittsburgh fixes its offensive approach."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "DEN",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "PIT",
       "equipos": [
-        "DEN",
-        "LV"
+        "PIT",
+        "BAL"
       ],
       "jugadores": [
-        "11563",
-        "11627"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873137",
-          "t": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30"
-        }
+        "8228"
       ],
       "menciona": []
     }
@@ -281,21 +232,21 @@
     "WAS",
     "13317",
     "12524",
-    "12500",
     "3271",
-    "8111",
+    "12500",
     "8154",
     "13269",
+    "8111",
     "13545",
     "12718",
-    "13424",
-    "12492",
     "8134",
+    "12492",
+    "13424",
     "12502",
-    "HOU",
     "6083",
     "12499",
-    "NO"
+    "NO",
+    "HOU"
   ],
   "soltados": [
     "1945",
