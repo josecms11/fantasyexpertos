@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T01:51:42.707Z",
-  "ultimaIA": "2026-12-21T01:36:41.033Z",
+  "actualizado": "2026-12-21T01:56:42.206Z",
+  "ultimaIA": "2026-12-21T01:56:42.206Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261221013600",
-      "fecha": "2026-12-21T01:36:41.033Z",
+      "id": "n20261221015600",
+      "fecha": "2026-12-21T01:56:42.206Z",
       "semana": 15,
-      "titulo": "Jaylen Warren critica plan de juego en Pittsburgh",
+      "titulo": "George Pickens castigado 1ra serie y lidera receptoría",
       "claves": [
-        "Warren cuestiona la identidad ofensiva tras empatar ante Ravens",
-        "La inconsistencia táctica castiga el techo de los corredores",
-        "Pittsburgh exhibe problemas estructurales en su plan de juego"
+        "Pickens inició en la banca durante la 1ra serie ofensiva",
+        "La ofensiva de Cowboys tuvo 3 jugadas y fuera sin él",
+        "A pesar del castigo encabezó al equipo en yardas recibidas"
       ],
-      "contexto": "Tras empatar contra Baltimore en la semana 15, Jaylen Warren declaró abiertamente que a los Steelers les faltó plan de juego y cultura competitiva. El corredor no escondió su frustración por la falta de claridad en el planteamiento táctico del equipo. Esta desconexión operativa dentro del vestidor explica por qué Pittsburgh sufre enormes baches durante los partidos, afectando directamente la producción de sus principales piezas en momentos cruciales de la temporada.",
-      "fantasy": "Las quejas de Warren confirman que la ofensiva carece de volumen confiable y rumbo estratégico. En ligas estándar y formatos PPR, Jaylen Warren pierde valor y cae al rango de RB3 o Flex volátil. No puedes confiar en un backfield cuyo diseño de jugadas es señalado por sus propios protagonistas. Salvo que estés obligado por lesiones, es preferible sentarlo o buscar alternativas más predecibles en los waivers para las rondas decisivas.",
-      "equipo_impacto": "El señalamiento expone tensiones en el vestidor acerero y refleja problemas graves de ejecución ofensiva. Afecta negativamente el techo de puntos de todo el ataque terrestre y frena el ritmo general de la plantilla de Pittsburgh de cara al cierre de campaña.",
-      "accion": "Manda a Warren a la banca si buscas un piso seguro en tus playoffs.",
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
-          "t": "Warren says Steelers lacking game plan, culture after tie against Ravens"
-        }
-      ],
+      "contexto": "Dallas decidió enviar al receptor George Pickens a la banca durante la 1ra serie del juego como medida disciplinaria. La ausencia de Pickens se sintió de inmediato en el campo, ya que la ofensiva de Cowboys fue frenada en 3 jugadas y fuera sin conseguir ningún 1er oportunidad. Al ingresar al terreno en la 2da serie, el receptor tomó el control del ataque aéreo para terminar como el líder receptor del equipo.",
+      "fantasy": "Este llamado de atención no afectó el volumen de pases ni la producción de George Pickens en la semana 15 fantasy. Su estatus de WR1 en formatos PPR y estándar se mantiene intacto hacia los playoffs. Los receptores secundarios pierden el leve impulso que esperaban con su disciplina temporal. Mantén a Pickens afianzado en tu alineación titular mientras Dallas dependa de él en el esquema aéreo principal.",
+      "equipo_impacto": "La ofensiva de Dallas demostró que no camina sin George Pickens en el emparrillado. La serie inicial de 3 jugadas fallidas dejó claro que es la pieza principal del ataque por aire, elevando la efectividad general del equipo cuando está en el campo.",
+      "accion": "Mantén a George Pickens como titular indiscutible en la semana 15.",
       "en": {
-        "titulo": "Jaylen Warren calls out Steelers game plan, culture",
+        "titulo": "George Pickens benched 1st series but leads Cowboys",
         "claves": [
-          "Warren frustrated after unsettling Week 15 tie vs Ravens",
-          "Running back questions offensive identity and team game plan",
-          "Touch uncertainty lowers upside in all fantasy scoring formats"
+          "Pickens was benched for the opening drive by Dallas",
+          "Cowboys went 3 and out without their main receiver",
+          "Pickens returned in 2nd drive to lead receiving yards"
         ],
-        "contexto": "Following an unsettling Week 15 tie against the Baltimore Ravens, Jaylen Warren bluntly stated that Pittsburgh lacked both a clear game plan and culture. The running back voiced deep frustration over schematic identity issues that have stalled drives throughout recent games. His candid comments reflect internal turmoil within the offense, explaining why Pittsburgh repeatedly struggles to establish rhythm and sustain drives late into the regular season.",
-        "fantasy": "Warren's sharp remarks validate the headaches fantasy managers face with this backfield. In both standard and PPR leagues, Warren profiles strictly as a volatile, low-floor RB3 or Flex gamble. When a featured runner openly questions the offensive play-calling and structure, ceiling games become difficult to project. Unless desperate due to running back injuries, you should consider benching Warren in favor of higher-upside waiver options during crucial playoff matchups.",
-        "equipo_impacto": "The critique highlights growing frustration inside the locker room, limiting Pittsburgh's overall offensive upside. Without a dependable scheme, sustained drives dry up, directly dampening scoring opportunities for everyone in this attack.",
-        "accion": "Bench Warren in playoff matchups until Pittsburgh fixes its offensive approach."
+        "contexto": "Dallas made the decision to bench wide receiver George Pickens for the 1st offensive series of the game. His absence was felt immediately as the Cowboys offense stalled on a quick 3 and out. Once Pickens returned to the field on the 2nd series, he dominated the passing attack to finish as the team leader in receiving yards.",
+        "fantasy": "This minor benching did not affect George Pickens target share or overall fantasy outcome in Week 15. He remains a high-end WR1 in PPR and standard formats for fantasy playoffs. Backup wideouts saw zero sustainable benefit from his 1 drive absence. Pickens remains an elite starting option in all redraft formats.",
+        "equipo_impacto": "The Cowboys offense struggled without George Pickens on the field, highlighting his crucial role in the passing game after an initial 3 and out.",
+        "accion": "Keep starting George Pickens with total confidence in Week 15."
       },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "PIT",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "DAL",
       "equipos": [
-        "PIT",
-        "BAL"
+        "DAL"
       ],
       "jugadores": [
-        "8228"
+        "8137"
+      ],
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/cowboys-bench-george-pickens-first-014213552.html",
+          "t": "Cowboys bench George Pickens for first series, but he still leads team in receiving"
+        }
       ],
       "menciona": []
     }
@@ -233,8 +232,8 @@
     "13317",
     "12524",
     "3271",
-    "12500",
     "8154",
+    "12500",
     "13269",
     "8111",
     "13545",
