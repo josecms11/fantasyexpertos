@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T03:12:02.846Z",
-  "ultimaIA": "2026-12-21T02:52:03.890Z",
+  "actualizado": "2026-12-21T03:17:03.961Z",
+  "ultimaIA": "2026-12-21T03:17:03.961Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,43 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261221025200",
-      "fecha": "2026-12-21T02:52:03.890Z",
+      "id": "n20261221031700",
+      "fecha": "2026-12-21T03:17:03.961Z",
       "semana": 15,
-      "titulo": "Raiders mantienen viva su esperanza de comodín AFC",
+      "titulo": "Myles Garrett provoca castigo clave para la defensiva Rams",
       "claves": [
-        "Las Vegas sigue en la pelea por el comodín AFC tras semana 15.",
-        "La urgencia por clasificar garantiza el uso de sus titulares habituales.",
-        "Evita descansos de veteranos durante las rondas decisivas de fantasy football."
+        "Myles Garrett provocó un cabezazo de Terence Steele en 4ta oportunidad.",
+        "La jugada de veterano amarró una parada defensiva clave en el juego.",
+        "La defensiva de Rams suma puntos valiosos en la semana 15."
       ],
-      "contexto": "Según reportó Yahoo Sports, Las Vegas cayó en la semana 15 pero técnicamente se mantiene en la pelea por un boleto de comodín en la AFC. A pesar del descalabro reciente, el panorama de la conferencia le permite al equipo de Las Vegas conservar esperanzas matemáticas de avanzar a la postemporada. Este escenario obliga a la franquicia a competir con máxima intensidad en los partidos restantes del calendario regular.",
-      "fantasy": "El hecho de que Las Vegas siga con vida en la contienda de la AFC beneficia directamente a los dueños de sus piezas ofensivas en playoffs fantasy. Al no estar eliminados, no habrá descansos prematuros ni rotaciones de novatos para evaluar el futuro. Debes mantener confianza en sus titulares habituales durante las semanas 15 y 16, ya que el equipo jugará con todos sus titulares buscando amarrar la victoria a como dé lugar.",
-      "equipo_impacto": "Las Vegas necesitará ajustar su esquema tras la derrota para sostener sus posibilidades en la AFC. Mantenerse en la lucha por el comodín exige un volumen constante de jugadas en ataque y máximo esfuerzo defensivo en el tramo final del torneo.",
-      "accion": "Alinea a las figuras clave de Las Vegas en la semana 15 mientras continúen peleando por la postemporada.",
+      "contexto": "En el duelo de la semana 15, Myles Garrett utilizó su experiencia de veterano para provocar un cabezazo del liniero Terence Steele en una 4ta oportunidad crítica. La jugada descolocó a los Cowboys y selló un freno defensivo vital para Los Angeles Rams. Garrett admitió haber engañado al rival para conseguir el castigo a favor de su equipo en un momento determinante del encuentro.",
+      "fantasy": "Para ligas de formato IDP, la presencia de Myles Garrett sigue generando jugadas de alto impacto en momentos clave de la semana 15. La defensiva D/ST de Rams proyecta 8.6 pts este fin de semana y este tipo de castigos provocados frenan series rivales, evitando puntos en contra. Garrett se consolida como una opción sólida en alineaciones titulares para los playoffs de fantasy football.",
+      "equipo_impacto": "La jugada de Myles Garrett consolidó el dominio defensivo de Los Angeles Rams en momentos decisivos. Mantener a la ofensiva rival fuera del campo ayuda a controlar el reloj y da mayor frescura a los linieros en la recta final de la semana 15.",
+      "accion": "Alinea a Myles Garrett en formatos IDP para asegurar jugadas de impacto en la semana 15.",
       "en": {
-        "titulo": "Raiders keep Wild Card hopes alive after loss",
+        "titulo": "Myles Garrett Baits Key Penalty for Rams Defense",
         "claves": [
-          "Las Vegas remains in AFC Wild Card contention despite recent loss.",
-          "Postseason motivation prevents early benching of key starters in week 15.",
-          "Fantasy managers can rely on full starter volume during fantasy playoffs."
+          "Myles Garrett baited Terence Steele into a 4th down headbutt.",
+          "The veteran move secured a critical defensive stop for Los Angeles.",
+          "Rams D/ST continues to gain value in week 15 fantasy matchups."
         ],
-        "contexto": "According to Yahoo Sports, Las Vegas suffered a setback in week 15 but technically remains alive in the AFC playoff race. Despite the recent loss, the conference standings allow Las Vegas to cling to postseason hopes entering the final stretch. This competitive scenario ensures that the organization will continue to push with full urgency and field its best talent in search of a Wild Card spot.",
-        "fantasy": "The fact that Las Vegas remains in postseason contention is great news for fantasy managers in week 15. Because the team is not mathematically eliminated, coaches will not rest veterans or experiment with unproven backups. You can expect maximum workload for key offensive assets in fantasy playoff matchups, making their primary options reliable starters across standard and PPR scoring formats for the remainder of the season.",
-        "equipo_impacto": "Las Vegas must refine its game plan following the loss to stay afloat in the AFC standings. Remaining in the Wild Card mix guarantees aggressive play-calling and high snap counts for their core players.",
-        "accion": "Start main Las Vegas options with confidence in week 15 given their active playoff motivation."
+        "contexto": "In week 15 action, Myles Garrett used his veteran experience to bait offensive lineman Terence Steele into a headbutt on a critical 4th down. The play disrupted the Cowboys and sealed a vital defensive stop for the Los Angeles Rams. Garrett admitted after the game that he deliberately tricked the opponent into committing the penalty at a crucial moment of the contest.",
+        "fantasy": "For IDP fantasy formats, the presence of Myles Garrett delivers high-impact plays during crucial week 15 matchups. The Rams D/ST is projected for 8.6 pts this week, and forcing opponent penalties halts drives to preserve fantasy points. Garrett remains a reliable starting option across all IDP leagues heading into the fantasy playoffs.",
+        "equipo_impacto": "Garrett's veteran play reinforced the defensive execution of the Los Angeles Rams in high-leverage situations. Stopping opponent drives gives the entire unit momentum and preserves fresh legs for the defensive line in week 15.",
+        "accion": "Start Myles Garrett in IDP formats for high-upside defensive play in week 15."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "LV",
+      "equipo": "LAR",
       "equipos": [
-        "LV"
+        "LAR",
+        "DAL"
       ],
       "jugadores": [],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-raiders-still-024100550.html",
-          "t": "AFC playoff picture: Raiders still clinging to Wild Card hopes"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
+          "t": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into headbutt on fourth down"
         }
       ],
       "menciona": []
@@ -232,13 +233,13 @@
     "13317",
     "3271",
     "12524",
-    "12500",
     "12502",
-    "13545",
-    "8134",
-    "8111",
-    "12718",
+    "12500",
     "12499",
+    "8134",
+    "13545",
+    "12718",
+    "8111",
     "12492",
     "NO",
     "13424",
