@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T00:41:41.388Z",
-  "ultimaIA": "2026-12-21T00:21:41.910Z",
+  "actualizado": "2026-12-21T00:46:42.282Z",
+  "ultimaIA": "2026-12-21T00:46:42.282Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,53 +14,97 @@
   ],
   "noticias": [
     {
-      "id": "n20261221002100",
-      "fecha": "2026-12-21T00:21:41.910Z",
+      "id": "n20261221004600",
+      "fecha": "2026-12-21T00:46:42.282Z",
       "semana": 15,
-      "titulo": "Tetairoa McMillan brilla en la semana 15 fantasy",
+      "titulo": "C.J. Stroud califica de vergonzosa la temporada de Texans",
       "claves": [
-        "Tetairoa McMillan impulsó a sus dueños en la semana 15",
-        "Josh Allen y Caleb Williams también destacaron con grandes actuaciones",
-        "Jonathan Taylor y Jaylen Warren decepcionaron en sus respectivos partidos"
+        "Houston cayó ante Jaguars en la semana 15 del torneo.",
+        "C.J. Stroud calificó la derrota y temporada como vergonzosa.",
+        "Jacksonville aseguró el título de la división AFC Sur."
       ],
-      "contexto": "La semana 15 dejó actuaciones antagónicas en los playoffs de fantasy. Mientras receptores novatos como Tetairoa McMillan explotaron en el campo, mariscales de campo como Caleb Williams y Josh Allen entregaron números de élite para avanzar de ronda. Por otro lado, corredores estelares como Jonathan Taylor y Jaylen Warren tuvieron una jornada muy discreta, quedando a deber en los momentos más críticos para sus equipos en este cierre de campaña 2024.",
-      "fantasy": "Si tienes a Tetairoa McMillan en tu alineación, mantén la confianza para la semana 16 porque se ha consolidado como la opción principal de su ataque. Los mariscales Josh Allen y Caleb Williams se afianzan como titularidades obligatorias en cualquier formato PPR o estándar. En cambio, si sufriste con Jonathan Taylor o Jaylen Warren, evalúa sus enfrentamientos directos antes de ponerlos de inicio en tu siguiente duelo de eliminación.",
-      "equipo_impacto": "El volumen aéreo favorece de forma directa a Tetairoa McMillan dentro del esquema ofensivo. Por su parte, la falta de producción de Jonathan Taylor abre dudas sobre el ritmo terrestre de su equipo para los próximos partidos del calendario.",
-      "accion": "Mantén a Tetairoa McMillan en tu alineación titular para la semana 16.",
+      "contexto": "El mariscal de campo C.J. Stroud fue contundente tras caer ante Jacksonville en la semana 15. Stroud calificó la campaña de Houston como vergonzosa luego de que sus rivales de división aseguraron el título de la AFC Sur por 2 años consecutivos. El ataque tejano no encuentra ritmo ofensivo y la frustración del pasador refleja la crisis que atraviesa la franquicia en el tramo final del calendario 2024.",
+      "fantasy": "El rendimiento de C.J. Stroud cae estrepitosamente en formatos 1QB, colocándolo fuera del top 12 de mariscales para los playoffs fantasy. En ligas Superflex o 2QB pasa a ser un QB2 de rango bajo. Su falta de volumen de anotación castiga el techo semanal de sus receptores. Si compites en la semana 16, es momento de buscar alternativas con mejor enfrentamiento en la agencia libre.",
+      "equipo_impacto": "La caída de Houston afecta la producción de todo el esquema aéreo. Sin juego terrestre dominante, Stroud enfrenta constante presión defensiva, lo que reduce las oportunidades de series largas e impactos de 6 puntos para la ofensiva tejana.",
+      "accion": "Banca a C.J. Stroud en ligas de 1QB para la semana 16.",
       "en": {
-        "titulo": "Tetairoa McMillan shines in fantasy Week 15 action",
+        "titulo": "C.J. Stroud calls Texans season embarrassing after loss",
         "claves": [
-          "Tetairoa McMillan delivered a huge performance in Week 15",
-          "Josh Allen and Caleb Williams excelled for fantasy managers",
-          "Jonathan Taylor and Jaylen Warren disappointed in key matchups"
+          "Houston fell to Jaguars in Week 15 action.",
+          "C.J. Stroud labeled the team season as embarrassing.",
+          "Jacksonville clinched back-to-back AFC South divisional titles."
         ],
-        "contexto": "Week 15 produced contrasting fantasy outcomes across leagues. Wide receiver Tetairoa McMillan delivered an explosive game, while quarterbacks Caleb Williams and Josh Allen came through with elite numbers to push teams forward. Conversely, top running backs Jonathan Taylor and Jaylen Warren fell flat, failing to match expectations during a vital week for fantasy managers navigating the fantasy football postseason gridiron.",
-        "fantasy": "Tetairoa McMillan demands WR2 status with WR1 ceiling for Week 16 due to his massive target share. Josh Allen and Caleb Williams remain locked-in QB1 options in all fantasy formats. Meanwhile, Jonathan Taylor owners must proceed carefully, as his recent low production creates risk in upcoming elimination games. Re-evaluate your lineup depth if you relied heavily on Warren or Taylor.",
-        "equipo_impacto": "McMillan's surge solidifies him as the focal point of his passing attack. Meanwhile, Taylor's quiet day highlights efficiency issues that could limit his team's offensive rhythm moving into Week 16.",
-        "accion": "Keep Tetairoa McMillan locked in your starting lineup for Week 16."
+        "contexto": "Houston QB C.J. Stroud did not hold back after losing to Jacksonville in Week 15. Stroud described the Texans season as embarrassing following the defeat that allowed their division rivals to secure consecutive AFC South crowns. Houston's offensive unit has struggled to find consistency, and the quarterback's frustration highlights the recent slump for the franchise late in the campaign.",
+        "fantasy": "C.J. Stroud's fantasy value takes a hit in 1QB formats, dropping him outside the top 12 fantasy QBs for the playoffs. In Superflex and 2QB setups, he becomes a risky QB2 option. The lack of scoring upside lowers the ceiling for all Houston pass catchers. If you are advancing in Week 16 playoffs, consider streaming alternative quarterbacks with better matchups.",
+        "equipo_impacto": "Houston's struggles limit the upside of the entire passing attack. Without a strong running game, Stroud faces constant pressure, reducing sustained drives and overall touchdown opportunities for the offense.",
+        "accion": "Bench C.J. Stroud in 1QB leagues for Week 16."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CAR",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "HOU",
       "equipos": [
-        "CAR",
-        "IND",
-        "CHI",
-        "BUF",
-        "PIT"
+        "HOU",
+        "JAX"
       ],
       "jugadores": [
-        "12526",
-        "6813",
-        "11560",
-        "4984",
-        "8228"
+        "9758"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
-          "t": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet"
+          "u": "https://www.espn.com/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title",
+          "t": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since '98-99"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50842919/cj-stroud-calls-texans-season-embarrassing",
+          "t": "C.J. Stroud calls Texans' season 'embarrassing' after loss to Jaguars"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261221004601",
+      "fecha": "2026-12-21T00:46:42.282Z",
+      "semana": 15,
+      "titulo": "Carson Beck lanza 2 TD tras suplir a Slovis",
+      "claves": [
+        "Carson Beck relevó al lesionado Kedon Slovis en semana 15.",
+        "Conectó 2 pases de TD frente a la defensiva de Jets.",
+        "Logró un envío anotador de 42 yardas con Harrison Wallace II."
+      ],
+      "contexto": "El pasador novato Carson Beck tomó el control de la ofensiva de Arizona en la semana 15 tras la lesión de Kedon Slovis ante los Jets. Aunque inició errático al completar 2 de 6 pases, Beck despertó conectando un pase de 42 yardas con Harrison Wallace II para lanzar el 1er pase de TD de su carrera profesional, cerrando el encuentro con 2 envíos de anotación.",
+      "fantasy": "Beck surge únicamente como opción de reclamo profundo en formatos Superflex y ligas de 2QB rumbo a las semanas decisivas. Su impacto en ligas tradicionales de 1QB y 12 equipos es nulo por ahora. No obstante, le da un ligero impulso al receptor Harrison Wallace II en ligas dinámicas de waiver. Si Kedon Slovis pierde tiempo adicional, Beck será titular en ligas profundas.",
+      "equipo_impacto": "El ingreso de Beck le da mayor verticalidad al ataque aéreo de Arizona. Su agresividad para buscar pases profundos beneficia a receptores secundarios como Wallace II, cambiando el ritmo de un ataque previamente estancado.",
+      "accion": "Agrega a Carson Beck en waivers solo si juegas en Superflex.",
+      "en": {
+        "titulo": "Carson Beck throws 2 TDs replacing injured Kedon Slovis",
+        "claves": [
+          "Carson Beck replaced injured Kedon Slovis in Week 15.",
+          "The rookie threw 2 TD passes against the Jets.",
+          "Completed a 42-yard touchdown pass to Harrison Wallace II."
+        ],
+        "contexto": "Rookie quarterback Carson Beck took over Arizona's offense in Week 15 after Kedon Slovis suffered an injury against the Jets. Despite starting slow with just 2 completions on 6 attempts, Beck found his rhythm by connecting on a 42-yard touchdown bomb to Harrison Wallace II for his 1st NFL score, finishing the game with 2 touchdown passes.",
+        "fantasy": "Beck becomes a waiver target strictly in Superflex and 2QB formats heading into key fantasy playoff weeks. His value in standard 1QB 12-team leagues remains non-existent for now. However, his willingness to throw deep offers a slight boost to receiver Harrison Wallace II in deep leagues. Monitor Slovis' status, as Beck could remain starter.",
+        "equipo_impacto": "Beck's entry provides a more aggressive downfield passing element for Arizona. His willingness to take deep shots improves big-play opportunities for secondary receivers like Wallace II.",
+        "accion": "Add Carson Beck off waivers only in Superflex leagues."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "ARI",
+      "equipos": [
+        "ARI",
+        "NYJ"
+      ],
+      "jugadores": [
+        "13272",
+        "13670"
+      ],
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/article/cardinals-rookie-qb-carson-beck-throws-first-2-nfl-td-passes-taking-over-for-injured-kedon-slovis-in-week-15-loss-to-jets-002516225.html",
+          "t": "Cardinals rookie QB Carson Beck throws first 2 NFL TD passes, taking over for injured Kedon Slovis in Week 15 loss to Jets"
         }
       ],
       "menciona": []
@@ -242,11 +286,11 @@
     "12500",
     "3271",
     "8111",
-    "13545",
     "8154",
+    "13545",
     "12718",
-    "13424",
     "13269",
+    "13424",
     "12492",
     "8134",
     "HOU",
