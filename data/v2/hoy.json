@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T00:53:33.824Z",
-  "ultimaIA": "2026-12-22T00:38:34.040Z",
+  "actualizado": "2026-12-22T00:58:34.408Z",
+  "ultimaIA": "2026-12-22T00:58:34.408Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261222003800",
-      "fecha": "2026-12-22T00:38:34.040Z",
+      "id": "n20261222005800",
+      "fecha": "2026-12-22T00:58:34.408Z",
       "semana": 15,
-      "titulo": "Travis Kelce e historia de Chiefs inspiran afición",
+      "titulo": "Drake Maye baja para Patriots ante Chiefs semana 15",
       "claves": [
-        "El fútbol de Chiefs representa un importante apoyo emocional.",
-        "Kansas City afronta la semana 15 con alta motivación.",
-        "Chiefs D/ST proyecta 11.8 pts PPR para esta semana."
+        "Drake Maye queda fuera por lesión de tobillo.",
+        "Patriots y Chiefs cierran la semana 15 en lunes.",
+        "Chiefs D/ST proyecta 11.8 pts como opción estelar."
       ],
-      "contexto": "El fútbol americano representó un refugio emocional importante para aficionados de Kansas City durante momentos de dificultad personal. Este vínculo refleja la conexión entre la franquicia y su comunidad mientras disputan la semana 15 de la temporada. Para la afición de Chiefs, cada partido dominical se convierte en una fuente constante de motivación e identidad en medio de situaciones adversas fuera del emparrillado.",
-      "fantasy": "El impacto cultural de Kansas City mantiene la atención sobre el equipo de cara a los playoffs de fantasy football en la semana 15. Con Chiefs D/ST proyectada con 11.8 pts y Travis Kelce proyectado con 12.2 pts en formato PPR, el valor competitivo del plantel permanece como pilar confiable. Es importante monitorear la ausencia del pateador Harrison Butker, quien figura descartado por decisión del entrenador.",
-      "equipo_impacto": "El entorno de Kansas City fortalece la moral del vestidor rumbo al cierre de temporada regular. Sin Harrison Butker disponible en la semana 15, la unidad de equipos especiales sufrirá ajustes, mientras la defensiva Chiefs D/ST buscará respaldar el momento anímico de la franquicia.",
-      "accion": "Mantén a Chiefs D/ST activa en tu alineación titular para las finales fantasy de la semana 15.",
+      "contexto": "CBS Sports pone el foco en el choque de lunes por la noche de la semana 15 entre New England Patriots y Kansas City Chiefs. El panorama ofensivo de New England luce sumamente mermado para este compromiso estelar. Drake Maye no verá acción tras confirmarse su estatus como fuera por una lesión de tobillo. La baja del mariscal novato condiciona totalmente la estrategia del equipo en horario estelar.",
+      "fantasy": "Drake Maye debe ir directo a la banca o permanecer fuera de alineaciones en cualquier formato fantasy al estar oficialmente descartado. Por el contrario, la unidad de Chiefs D/ST sube como la mejor defensiva de la semana 15 con una proyección estelar de 11.8 pts en nuestro modelo FX. Enfrentar a un ataque sin su pasador titular convierte a Kansas City en una alineación obligatoria para playoffs.",
+      "equipo_impacto": "New England pierde capacidad aérea para medirse ante Kansas City en lunes por la noche. Con Drake Maye fuera, los Patriots enfrentarán serias dificultades para sostener series ofensivas largas, lo que dejará a la defensiva de Kansas City con múltiples oportunidades de generar pérdidas y capturas.",
+      "accion": "Sienta de inmediato a Drake Maye y arranca con total confianza a Chiefs D/ST en tus semifinales fantasy.",
+      "en": {
+        "titulo": "Drake Maye out for Patriots against Chiefs Week 15",
+        "claves": [
+          "Drake Maye ruled out with an ankle injury.",
+          "Patriots and Chiefs clash on Monday Night Football.",
+          "Chiefs D/ST projects for 11.8 fantasy points."
+        ],
+        "contexto": "CBS Sports highlights the Week 15 Monday Night Football matchup between the New England Patriots and Kansas City Chiefs. New England enters this primetime clash severely depleted on offense. Drake Maye will not play after being officially designated as out due to an ankle injury. The rookie quarterback absence drastically alters the game plan for New England as they prepare to visit Kansas City.",
+        "fantasy": "Drake Maye must be benched across all fantasy formats with his out status confirmed for Week 15. Conversely, Chiefs D/ST receives a massive boost, ranking as the top defense this week with an FX projection of 11.8 pts. Facing a backup quarterback on Monday night makes Kansas City an elite, set-and-forget starting option for fantasy playoff matchups.",
+        "equipo_impacto": "New England loses passing upside ahead of Monday night against Kansas City. Without Drake Maye under center, the Patriots will struggle to sustain drives, creating ideal game script opportunities for the Chiefs defense to force turnovers and sacks.",
+        "accion": "Bench Drake Maye immediately and start Chiefs D/ST with total confidence in your fantasy playoffs."
+      },
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50849204/football-brought-chiefs-fans-happiness-hardships",
-          "t": "Football brought these Chiefs fans happiness during hardships"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-vs-chiefs-monday-night-football/",
+          "t": "\n                        Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots vs. Chiefs, Monday Night Football\n          "
         }
       ],
-      "en": {
-        "titulo": "Travis Kelce and Chiefs story inspires fan base",
-        "claves": [
-          "Chiefs football serves as emotional support for fans.",
-          "Kansas City prepares for Week 15 fantasy matchups.",
-          "Chiefs D/ST is projected for 11.8 PPR points."
-        ],
-        "contexto": "Football provided a vital emotional refuge for Kansas City fans navigating personal hardships. This strong bond highlights the connection between the franchise and its community as Week 15 arrives. For Chiefs supporters, every Sunday game serves as a reliable source of motivation and unity during difficult times off the field.",
-        "fantasy": "The cultural resonance of Kansas City keeps fantasy managers focused on key starters during Week 15 playoffs. With Chiefs D/ST projected at 11.8 PPR points and Travis Kelce at 12.2 PPR points, Kansas City assets remain relevant. Note that kicker Harrison Butker is listed as Out due to a coach decision for Week 15.",
-        "equipo_impacto": "The atmosphere surrounding Kansas City boosts overall team morale heading into the stretch run. Without Harrison Butker available, special teams will adjust, while Chiefs D/ST aims to maintain strong defensive play.",
-        "accion": "Start Chiefs D/ST with confidence in your Week 15 fantasy matchups."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "KC",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "NE",
       "equipos": [
+        "NE",
         "KC"
       ],
       "jugadores": [
-        "1466"
+        "11564"
       ],
       "menciona": []
     }
