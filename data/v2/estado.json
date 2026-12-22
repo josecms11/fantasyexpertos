@@ -1,18 +1,19 @@
 {
-  "fecha": "2026-12-22T00:26:27.500Z",
+  "fecha": "2026-12-22T00:31:07.503Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.3s] YouTube: 15 nuevos, 48 en total",
-    "[1.3s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[2.5s] ESPN: lesiones 799 · noticias 50",
-    "[2.5s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
-    "[3.1s] Fuentes nuevas: 1 · horario pico · toca IA: true",
-    "[3.3s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[78.3s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
-    "[153.3s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[175.0s] IA OK con gemini-3.6-flash",
-    "[175.0s] Descartada: Jaxon Smith-Njigba brilla en jugadas destacadas semana 15 → duplicada",
-    "[175.0s] Noticias nuevas verificadas: 0",
-    "[175.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 4/40"
+    "[0.1s] YouTube: 15 nuevos, 48 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
+    "[2.9s] ESPN: lesiones 799 · noticias 50",
+    "[3.0s] Modelo FX v4 : 450 proyecciones propias para la semana 15",
+    "[3.8s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[4.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[79.0s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[154.1s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
+    "[154.4s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[154.6s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[155.1s] Gemini respuesta inválida gemini-3.5-flash-lite STOP []",
+    "[155.1s] Noticias nuevas verificadas: 0",
+    "[155.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 15 · IA usada hoy 5/40"
   ]
 }
