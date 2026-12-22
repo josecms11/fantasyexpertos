@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T08:23:58.026Z",
-  "ultimaIA": "2026-12-22T03:28:34.990Z",
+  "actualizado": "2026-12-22T08:28:57.191Z",
+  "ultimaIA": "2026-12-22T08:28:57.191Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,43 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261222032800",
-      "fecha": "2026-12-22T03:28:34.990Z",
-      "semana": 15,
-      "titulo": "Mike Vrabel y Patriots sufren arbitraje controversial en semana 15",
+      "id": "n20261222082800",
+      "fecha": "2026-12-22T08:28:57.191Z",
+      "semana": 16,
+      "titulo": "Josh Downs sufre decepción total en semana 15",
       "claves": [
-        "1 silbatazo inexplicable detuvo 1 avance de Patriots en zona red.",
-        "1 castigo de OPI anuló 1 pase de TD para New England.",
-        "Mike Vrabel no dio la entrevista al medio tiempo del juego."
+        "Atrapó solo un pase",
+        "Conquistó seis yardas totales",
+        "Registró su cifra más baja"
       ],
-      "contexto": "La ofensiva de NE sufrió decisiones arbitrales controversiales durante el juego de lunes por la noche en la semana 15. Primero, 1 silbatazo inexplicable frenó 1 acarreo prometedor en la zona red, lo que obligó al equipo a conformarse con 1 gol de campo. Posteriormente, 1 castigo dudoso por interferencia ofensiva anuló 1 pase de TD. El entrenador Mike Vrabel no ofreció la habitual entrevista al medio tiempo tras estos fallos arbitrales.",
-      "fantasy": "Estas decisiones de los colegiados limitaron de forma directa la producción fantasy de los atacantes de Patriots en la semana 15. El gol de campo tras el silbatazo le quitó la oportunidad de anotar 6 pts por TD terrestre a la ofensiva. Además, el TD anulado privó a los receptores involucrados de sumar pts cruciales en formatos PPR y estandar. La falta de efectividad en zona red castiga la producción de todo el ataque.",
-      "equipo_impacto": "El esquema de Mike Vrabel sufrió un golpe anímico tras perder 2 anotaciones en la misma serie ofensiva. La incapacidad de convertir en zona red afecta el volumen general de puntos de New England, reduciendo el valor fantasy de los titulares de la ofensiva en la semana 15.",
-      "accion": "Evita confiar en opciones secundarias de Patriots en los playoffs fantasy debido a la baja efectividad ofensiva.",
+      "contexto": "Durante la semana 15 contra los Patriots, Josh Downs tuvo una actuación sumamente discreta al registrar únicamente una recepción para seis yardas, convirtiéndose en el total más bajo de toda su temporada actual y encendiendo las alarmas de inconsistencia.",
+      "fantasy": "Este desplome en producción baja drásticamente las expectativas para los managers que confían en él como flex o WR3 en ligas PPR de cara a los momentos definitorios de la postemporada de fantasy.",
+      "equipo_impacto": "La ofensiva limita sus opciones aéreas de confianza, obligando al cuerpo técnico a buscar alternativas para mover las cadenas ante coberturas cerradas.",
+      "accion": "Mantenlo en la banca y busca mejores opciones disponibles en tu waiver wire.",
       "en": {
-        "titulo": "Mike Vrabel and Patriots frustrated by officiating in Week 15",
+        "titulo": "Josh Downs struggles heavily in week 15",
         "claves": [
-          "An inexplicable whistle stopped 1 red-zone run for the Patriots.",
-          "A borderline OPI penalty negated 1 TD pass for New England.",
-          "Mike Vrabel skipped the halftime interview on Monday Night Football."
+          "Caught only one pass",
+          "Gained six total yards",
+          "Recorded a season low"
         ],
-        "contexto": "The New England offense suffered from controversial officiating during Monday Night Football in Week 15. First, an inexplicable whistle stopped a promising red-zone rushing play, forcing the team to settle for 1 field goal. Later, a borderline offensive pass interference call negated 1 TD pass. Head coach Mike Vrabel skipped the standard halftime broadcast interview following these costly refereeing decisions against his team.",
-        "fantasy": "These officiating calls directly impacted the fantasy upside of New England players in Week 15. Stopping the red-zone drive cost the offense a potential 6 pts TD run, settling for fewer points. Furthermore, nullifying the TD pass stripped away major points in PPR and standard leagues for the skill players involved. Inefficient red-zone execution driven by penalties damages the fantasy ceiling of all key assets in this offense.",
-        "equipo_impacto": "Mike Vrabel’s offense took a severe momentum hit after losing 2 potential scoring opportunities on the same drive. Failing to score TDs in the red zone hurts overall point potential for New England, lowering the fantasy ceiling for all offensive starters in Week 15.",
-        "accion": "Avoid trusting fringe Patriots skill players in your fantasy playoffs due to low offensive output."
+        "contexto": "During week 15 against the Patriots, Josh Downs put up a very quiet performance with just one reception for six yards, marking his lowest total of the season and raising consistency concerns.",
+        "fantasy": "This major production drop severely lowers expectations for managers relying on him as a flex or WR3 in PPR leagues for fantasy playoffs.",
+        "equipo_impacto": "The offense limits reliable aerial options, forcing the coaching staff to look for alternatives to move the chains.",
+        "accion": "Keep him on your bench and look for better options on the waiver wire."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "BAJA",
       "impacto": "BAJA",
-      "equipo": "NE",
+      "equipo": "IND",
       "equipos": [
-        "NE"
+        "IND",
+        "NE",
+        "KC"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "9500"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/breaking-news/article/patriots-settle-for-fg-after-inexplicable-whistle-stops-red-zone-run-borderline-opi-call-negates-td-pass-032404095.html",
-          "t": "Patriots settle for FG after inexplicable whistle stops red-zone run, borderline OPI call negates TD pass"
+          "u": "https://sports.yahoo.com/nfl/articles/nothing-josh-downs-week-15-081326984.html",
+          "t": "Nothing from Josh Downs in Week 15"
         }
       ],
       "menciona": []
