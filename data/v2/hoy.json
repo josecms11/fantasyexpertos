@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T02:08:35.562Z",
-  "ultimaIA": "2026-12-22T01:48:33.904Z",
+  "actualizado": "2026-12-22T02:13:34.209Z",
+  "ultimaIA": "2026-12-22T02:13:34.209Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261222014800",
-      "fecha": "2026-12-22T01:48:33.904Z",
+      "id": "n20261222021300",
+      "fecha": "2026-12-22T02:13:34.209Z",
       "semana": 15,
-      "titulo": "Tommy DeVito conecta pase de 49 yardas para TD",
+      "titulo": "Kenneth Walker III supera 1,000 yardas en Kansas City",
       "claves": [
-        "DeVito lanza pase de 49 yardas",
-        "Eli Raridon anota en apertura",
-        "Patriots enfrentan a Chiefs lunes"
+        "Walker III supera 1,000 yardas terrestres en la temporada.",
+        "Es el primer corredor de Chiefs en lograrlo con Mahomes.",
+        "Mahomes mantiene a la ofensiva en el máximo nivel."
       ],
-      "contexto": "En el cierre de la semana 15 durante el Monday Night Football, Tommy DeVito sorprendió con un pase profundo de 49 yardas hacia el ala cerrada novato Eli Raridon, quien logró llegar a las diagonales en la serie ofensiva inicial de los Patriots contra Kansas City.",
-      "fantasy": "Este impacto es marginal en ligas estándar, pero Raridon se convierte en un nombre a monitorear en formatos profundos o de dinastía, dado que la posición de TE ha sido inconsistente. DeVito muestra destellos, pero no es una opción confiable para playoffs de fantasy esta semana.",
-      "equipo_impacto": "La conexión DeVito-Raridon inyecta energía a una ofensiva de Patriots que ha sufrido por la falta de producción explosiva. Raridon podría ver más targets si mantiene este nivel de eficiencia.",
-      "accion": "Mantén a Raridon en tu lista de seguimiento para ligas profundas.",
+      "contexto": "El corredor Kenneth Walker III superó las 1,000 yardas terrestres en la temporada, convirtiéndose en el primer acarreador de Kansas City en alcanzar esta cifra desde que Patrick Mahomes asumió la titularidad como quarterback. Esta marca histórica destaca la producción constante de la ofensiva de Chiefs durante el torneo actual, reafirmando el dominio del equipo y el impacto que tiene mantener un ataque terrestre totalmente equilibrado en el esquema de juego de la franquicia.",
+      "fantasy": "Para el fantasy football, Kenneth Walker III se consolida como un RB1 imprescindible en todas las ligas, ya sea en formato PPR o estándar. Mantener un corredor que sobrepasa 1,000 yardas en un ataque liderado por Patrick Mahomes garantiza un volumen de toques constante dentro de la zona roja. Su valor fantasy sube de cara a las semanas decisivas del torneo, proyectando números muy sólidos en cualquier alineación titular semanal.",
+      "equipo_impacto": "El rendimiento de Kenneth Walker III le resta presión aérea a Patrick Mahomes, abriendo espacios para el juego de pases cortos. Su consistencia fortalece toda la unidad ofensiva de Kansas City, generando sostenimiento de series ofensivas y más oportunidades de anotar touchdowns en cada encuentro.",
+      "accion": "Alinea a Kenneth Walker III como RB1 titular sin dudarlo en la semana 15.",
       "en": {
-        "titulo": "Tommy DeVito connects for 49-yard TD pass",
+        "titulo": "Kenneth Walker III surpasses 1,000 rushing yards",
         "claves": [
-          "DeVito throws 49-yard pass",
-          "Eli Raridon scores on opening drive",
-          "Patriots face Chiefs on Monday"
+          "Walker III reaches 1,000 rushing yards this season.",
+          "First Chiefs running back to do so under Mahomes.",
+          "Mahomes and Chiefs maintain elite offensive balance."
         ],
-        "contexto": "In the conclusion of Week 15 on Monday Night Football, Tommy DeVito connected on a 49-yard deep pass to rookie tight end Eli Raridon, who found the end zone on New England's opening drive against Kansas City.",
-        "fantasy": "The fantasy impact is marginal in standard leagues, but Raridon becomes a name to monitor in deep or dynasty formats, given the inconsistency at the tight end position. DeVito shows flashes, but he is not a reliable option for fantasy playoffs this week.",
-        "equipo_impacto": "The DeVito-Raridon connection injects energy into a Patriots offense that has struggled with a lack of explosive production. Raridon could see more targets if he maintains this efficiency.",
-        "accion": "Keep Raridon on your watchlist for deep leagues."
+        "contexto": "Running back Kenneth Walker III crossed the 1,000 rushing yards mark for the season, becoming the first Chiefs running back to achieve this milestone since Patrick Mahomes became the starting quarterback. This milestone highlights the steady productivity of the Chiefs offense throughout the year, reinforcing the team's dominance and showing the value of a balanced ground attack in their system.",
+        "fantasy": "For fantasy football managers, Kenneth Walker III establishes himself as a clear RB1 in all formats, including PPR and standard leagues. Having a 1,000-yard rusher in an offense led by Patrick Mahomes guarantees high-value touches in the red zone. His fantasy stock rises heading into key matchups, making him an automatic start every week.",
+        "equipo_impacto": "Kenneth Walker III's rushing success takes pressure off Patrick Mahomes, opening up short passing lanes. His consistency elevates the entire Chiefs offense, sustaining drives and creating more scoring opportunities for everyone on the roster.",
+        "accion": "Start Kenneth Walker III as your RB1 with total confidence in Week 15."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "NE",
+      "equipo": "KC",
       "equipos": [
-        "NE",
         "KC"
       ],
       "jugadores": [
-        "11292",
-        "13421"
+        "8151",
+        "4046"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html",
-          "t": "Patriots vs. Chiefs score, live updates: Tommy DeVito connects with rookie TE Eli Raridon for 49-yard TD on New England&#39;s opening drive"
+          "u": "https://sports.yahoo.com/nfl/breaking-news/article/kenneth-walker-iii-becomes-chiefs-first-1000-yard-rusher-since-patrick-mahomes-took-over-as-starting-quarterback-020828505.html",
+          "t": "Kenneth Walker III becomes Chiefs&#39; first 1,000-yard rusher since Patrick Mahomes took over as starting quarterback"
         }
       ],
       "menciona": []
@@ -261,9 +260,9 @@
     "11834",
     "WAS",
     "13968",
+    "13337",
     "9480",
     "CLE",
-    "13337",
     "10219",
     "9482",
     "12472",
