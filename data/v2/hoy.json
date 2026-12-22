@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T01:43:35.151Z",
-  "ultimaIA": "2026-12-22T01:28:34.249Z",
+  "actualizado": "2026-12-22T01:48:33.904Z",
+  "ultimaIA": "2026-12-22T01:48:33.904Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261222012800",
-      "fecha": "2026-12-22T01:28:34.249Z",
+      "id": "n20261222014800",
+      "fecha": "2026-12-22T01:48:33.904Z",
       "semana": 15,
-      "titulo": "Tommy DeVito activo para enfrentar a Chiefs en semana 15",
+      "titulo": "Tommy DeVito conecta pase de 49 yardas para TD",
       "claves": [
-        "Tommy DeVito confirmado como activo para el juego de semana 15.",
-        "Drake Maye quedó descartado previamente por lesión en el tobillo.",
-        "Chiefs D/ST proyecta 11.8 pts como una opción estelar."
+        "DeVito lanza pase de 49 yardas",
+        "Eli Raridon anota en apertura",
+        "Patriots enfrentan a Chiefs lunes"
       ],
-      "contexto": "Con Drake Maye descartado formalmente por lesión de tobillo para el choque de lunes por la noche en la semana 15, Tommy DeVito fue confirmado como activo con New England para enfrentar a Patrick Mahomes y Kansas City. El equipo visitante busca resolver el mando de su ofensiva en un duelo sumamente complejo para cerrar la jornada.",
-      "fantasy": "DeVito no debe ser considerado para arrancar en ligas tradicionales ni en formatos Superflex, salvo casos extremos en ligas de 2 QB. Enfrenta a una defensiva temible; Chiefs D/ST está proyectada con 11.8 pts en nuestro modelo y se consolida como una de las mejores opciones defensivas. Mantén a DeVito sentado en la banca sin dudarlo.",
-      "equipo_impacto": "El ataque aéreo de New England pierde dinamismo y consistencia en la bolsa de protección, obligando a plantear series cortas y proteger el ovoide ante la presión de Kansas City.",
-      "accion": "Deja a Tommy DeVito en la banca y alinea con confianza a Chiefs D/ST.",
-      "fuentes": [
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html",
-          "t": "Patriots vs. Chiefs score, live updates: Tommy DeVito active for Week 15 &#39;Monday Night Football&#39; showdown with Patrick Mahomes"
-        }
-      ],
+      "contexto": "En el cierre de la semana 15 durante el Monday Night Football, Tommy DeVito sorprendió con un pase profundo de 49 yardas hacia el ala cerrada novato Eli Raridon, quien logró llegar a las diagonales en la serie ofensiva inicial de los Patriots contra Kansas City.",
+      "fantasy": "Este impacto es marginal en ligas estándar, pero Raridon se convierte en un nombre a monitorear en formatos profundos o de dinastía, dado que la posición de TE ha sido inconsistente. DeVito muestra destellos, pero no es una opción confiable para playoffs de fantasy esta semana.",
+      "equipo_impacto": "La conexión DeVito-Raridon inyecta energía a una ofensiva de Patriots que ha sufrido por la falta de producción explosiva. Raridon podría ver más targets si mantiene este nivel de eficiencia.",
+      "accion": "Mantén a Raridon en tu lista de seguimiento para ligas profundas.",
       "en": {
-        "titulo": "Tommy DeVito Active for Week 15 Monday Matchup",
+        "titulo": "Tommy DeVito connects for 49-yard TD pass",
         "claves": [
-          "Tommy DeVito is officially active for Monday Night Football.",
-          "Drake Maye was previously ruled out with an ankle injury.",
-          "Chiefs D/ST projects for 11.8 pts as an elite play."
+          "DeVito throws 49-yard pass",
+          "Eli Raridon scores on opening drive",
+          "Patriots face Chiefs on Monday"
         ],
-        "contexto": "With Drake Maye officially ruled out due to an ankle injury for the Week 15 Monday Night Football contest, Tommy DeVito was confirmed active for New England against Patrick Mahomes and Kansas City. The road team aims to manage its quarterback situation in a tough primetime spot to close out the week.",
-        "fantasy": "DeVito is not a viable starting option in standard fantasy leagues or Superflex formats, outside of desperate 2-QB setups. He faces a daunting matchup; Chiefs D/ST is projected for 11.8 pts in our model FX and remains an elite start. Keep DeVito safely parked on your fantasy bench.",
-        "equipo_impacto": "New England's passing offense loses upside and pocket stability, forcing a conservative, ball-control game plan against a relentless Kansas City pass rush.",
-        "accion": "Keep Tommy DeVito firmly on benches and start Chiefs D/ST with supreme confidence."
+        "contexto": "In the conclusion of Week 15 on Monday Night Football, Tommy DeVito connected on a 49-yard deep pass to rookie tight end Eli Raridon, who found the end zone on New England's opening drive against Kansas City.",
+        "fantasy": "The fantasy impact is marginal in standard leagues, but Raridon becomes a name to monitor in deep or dynasty formats, given the inconsistency at the tight end position. DeVito shows flashes, but he is not a reliable option for fantasy playoffs this week.",
+        "equipo_impacto": "The DeVito-Raridon connection injects energy into a Patriots offense that has struggled with a lack of explosive production. Raridon could see more targets if he maintains this efficiency.",
+        "accion": "Keep Raridon on your watchlist for deep leagues."
       },
-      "etiqueta": "SIT",
-      "impacto": "NEUTRO",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
       "equipo": "NE",
       "equipos": [
         "NE",
         "KC"
       ],
       "jugadores": [
-        "11292"
+        "11292",
+        "13421"
+      ],
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html",
+          "t": "Patriots vs. Chiefs score, live updates: Tommy DeVito connects with rookie TE Eli Raridon for 49-yard TD on New England&#39;s opening drive"
+        }
       ],
       "menciona": []
     }
