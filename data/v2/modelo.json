@@ -356,6 +356,46 @@
       },
       "cerrada": true,
       "fecha": "2026-12-15T04:12:16.851Z"
+    },
+    "15": {
+      "version": "FX v4",
+      "n": 367,
+      "maeFX": 4.28,
+      "maeRef": 4.25,
+      "porPos": {
+        "QB": {
+          "n": 30,
+          "spearmanFX": 0.436,
+          "spearmanRef": 0.437
+        },
+        "RB": {
+          "n": 76,
+          "spearmanFX": 0.775,
+          "spearmanRef": 0.776
+        },
+        "WR": {
+          "n": 129,
+          "spearmanFX": 0.567,
+          "spearmanRef": 0.579
+        },
+        "TE": {
+          "n": 70,
+          "spearmanFX": 0.641,
+          "spearmanRef": 0.638
+        },
+        "K": {
+          "n": 30,
+          "spearmanFX": 0.098,
+          "spearmanRef": 0.111
+        },
+        "DEF": {
+          "n": 32,
+          "spearmanFX": 0.275,
+          "spearmanRef": 0.274
+        }
+      },
+      "cerrada": true,
+      "fecha": "2026-12-22T04:28:35.364Z"
     }
   },
   "params": {
