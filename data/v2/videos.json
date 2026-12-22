@@ -1,7 +1,28 @@
 {
-  "actualizado": "2026-12-22T22:19:41.471Z",
+  "actualizado": "2026-12-22T22:25:19.611Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "88ZAV2zq2b4",
+      "titulo": "Yo era el fan número uno de CJ Stroud… hasta hoy. ¿Todavía confías en él?",
+      "fecha": "2026-12-22T22:10:17+00:00",
+      "vistas": 0,
+      "corto": true
+    },
+    {
+      "id": "RqvixRyMKRo",
+      "titulo": "Desde la semana 2 dijimos que Carolina ganaba la división. El que no nos escuchó… 🐾",
+      "fecha": "2026-12-22T22:10:17+00:00",
+      "vistas": 0,
+      "corto": true
+    },
+    {
+      "id": "YsKFEW7FKDU",
+      "titulo": "Dallas, otra vez cerca y otra vez fuera. Etiqueta a un vaquero 🤠",
+      "fecha": "2026-12-22T22:10:17+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "ZcnghFfUfzs",
       "titulo": "Solo dos equipos pueden tumbar a los 49ers. ¿Falta alguno?",
@@ -55,35 +76,35 @@
       "id": "5kYRDEXW1R8",
       "titulo": "Chicago ganaba 14-0 y Josh Allen apareció",
       "fecha": "2026-12-22T21:49:40+00:00",
-      "vistas": 12,
+      "vistas": 18,
       "corto": true
     },
     {
       "id": "61lH1mHxnPU",
       "titulo": "Allen vs Caleb: el partidazo de la semana. ¿Con cuál te quedas?",
       "fecha": "2026-12-22T21:49:40+00:00",
-      "vistas": 4,
+      "vistas": 7,
       "corto": true
     },
     {
       "id": "9wK-bJFbKHE",
       "titulo": "56 yardas corriendo. Las Vegas ya tiene quarterback. ¿Sí o no?",
       "fecha": "2026-12-22T21:49:40+00:00",
-      "vistas": 36,
+      "vistas": 88,
       "corto": true
     },
     {
       "id": "Bjpamp9CVy0",
       "titulo": "¿Sean Payton es de los mejores coaches de la historia?",
       "fecha": "2026-12-22T21:49:40+00:00",
-      "vistas": 69,
+      "vistas": 87,
       "corto": true
     },
     {
       "id": "C-eUSmyUqwc",
       "titulo": "171 yardas y 2 TD. McMillan jugó en modo Randy Moss",
       "fecha": "2026-12-22T21:49:40+00:00",
-      "vistas": 24,
+      "vistas": 32,
       "corto": true
     },
     {
@@ -399,27 +420,6 @@
       "titulo": "¿A QUIÉN METEMOS EN SEMANA 4? | JUGADORES, MATCHUPS Y DECISIONES CLAVE EN FANTASY FOOTBALL",
       "fecha": "2026-10-02T03:27:30+00:00",
       "vistas": 88,
-      "corto": false
-    },
-    {
-      "id": "JmsWlf7rBBg",
-      "titulo": "SEMANA 4 | MATCHUPS Y JUGADORES A SEGUIR EN FANTASY FOOTBALL",
-      "fecha": "2026-10-01T02:32:27+00:00",
-      "vistas": 86,
-      "corto": false
-    },
-    {
-      "id": "klNKVqd04dE",
-      "titulo": "SEMANA 3 RECAP | Los jugadores que explotaron y decepcionaron en Fantasy Football",
-      "fecha": "2026-09-29T04:34:37+00:00",
-      "vistas": 47,
-      "corto": false
-    },
-    {
-      "id": "3DEGNnsR784",
-      "titulo": "PICKS DE LA SEMANA + RECOMENDACIONES FANTASY | Fantasy Expertos",
-      "fecha": "2026-09-24T02:25:12+00:00",
-      "vistas": 54,
       "corto": false
     }
   ]
