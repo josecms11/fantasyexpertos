@@ -1,19 +1,12 @@
 {
-  "fecha": "2026-12-22T04:58:44.233Z",
+  "fecha": "2026-12-22T05:03:36.590Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 0 nuevos, 48 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 15 · proyecciones S15: 9420",
-    "[3.0s] ESPN: lesiones 799 · noticias 50",
-    "[3.1s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[3.5s] Fuentes nuevas: 6 · horario normal · toca IA: true",
-    "[3.6s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[4.9s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[5.3s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[8.4s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[11.6s] IA OK con gemini-3.1-flash-lite",
-    "[11.6s] Descartada: Tommy DeVito guía remontada épica ante Chiefs → duplicada",
-    "[11.6s] Noticias nuevas verificadas: 0",
-    "[12.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 19/40"
+    "[1.1s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[3.6s] ESPN: lesiones 799 · noticias 50",
+    "[3.7s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[4.1s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[4.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 19/40"
   ]
 }

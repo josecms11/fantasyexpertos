@@ -1,16 +1,16 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T04:58:35.277Z",
+  "actualizado": "2026-12-22T05:03:35.910Z",
   "ultimaIA": "2026-12-22T03:28:34.990Z",
   "semana": 16,
-  "semanaStats": 15,
+  "semanaStats": 16,
   "temporada": "2026",
   "semanas": [
-    11,
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "noticias": [
     {
