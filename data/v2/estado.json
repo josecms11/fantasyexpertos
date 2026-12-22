@@ -1,17 +1,12 @@
 {
-  "fecha": "2026-12-22T05:10:23.356Z",
+  "fecha": "2026-12-22T05:13:35.494Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 0 nuevos, 48 en total",
-    "[1.1s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
     "[3.1s] ESPN: lesiones 799 · noticias 50",
     "[3.2s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[3.7s] Fuentes nuevas: 2 · horario normal · toca IA: true",
-    "[3.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[78.8s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
-    "[108.8s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[110.9s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"noticias\": [\n    {\n      \"titulo\": \"Felix Anudike-Uzomah sufre dura lesión de codo\",\n      \"claves\": [\n        \"Felix Anudike-Uzomah se dislocó el codo\",\n ",
-    "[110.9s] Noticias nuevas verificadas: 0",
-    "[111.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 20/40"
+    "[3.6s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[4.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 20/40"
   ]
 }
