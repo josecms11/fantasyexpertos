@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T00:33:33.908Z",
-  "ultimaIA": "2026-12-22T00:03:12.194Z",
+  "actualizado": "2026-12-22T00:38:34.040Z",
+  "ultimaIA": "2026-12-22T00:38:34.040Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,143 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261222000300",
-      "fecha": "2026-12-22T00:03:12.194Z",
+      "id": "n20261222003800",
+      "fecha": "2026-12-22T00:38:34.040Z",
       "semana": 15,
-      "titulo": "Carson Beck titular con Saints",
+      "titulo": "Travis Kelce e historia de Chiefs inspiran afición",
       "claves": [
-        "Beck toma el rol de mariscal novato",
-        "Sustituye al lesionado Kedon Slovis",
-        "Debut como titular este fin de semana"
+        "El fútbol de Chiefs representa un importante apoyo emocional.",
+        "Kansas City afronta la semana 15 con alta motivación.",
+        "Chiefs D/ST proyecta 11.8 pts PPR para esta semana."
       ],
-      "contexto": "Los Cardinals anunciaron que el mariscal novato Carson Beck será el titular este domingo frente a los Saints. La decisión llega debido a que Kedon Slovis se encuentra recuperándose de una lesión en el abdomen sufrida recientemente, lo que abre la puerta para que Beck comande la ofensiva del equipo.",
-      "fantasy": "Para el fantasy football, este movimiento es una incógnita total en ligas estándar y de Superflex. Si estás buscando un parche desesperado en la posición de mariscal, es mejor ser sumamente cauteloso con un novato en su primer inicio, por lo que se recomienda mantenerlo en la banca hasta ver su desempeño real en el campo.",
-      "equipo_impacto": "Este cambio modifica drásticamente las expectativas ofensivas de los Cardinals, reduciendo la confianza en sus receptores principales al depender de un mariscal sin experiencia previa como titular en la NFL.",
-      "accion": "Evita alinear a Carson Beck en tus finales de fantasy y busca opciones más consolidadas.",
-      "en": {
-        "titulo": "Carson Beck to start vs Saints",
-        "claves": [
-          "Beck takes over as rookie QB",
-          "Replaces injured Kedon Slovis",
-          "First career start this weekend"
-        ],
-        "contexto": "The Cardinals announced that rookie quarterback Carson Beck will start Sunday against the Saints. The move comes as Kedon Slovis recovers from an abdomen injury, opening the door for Beck to lead the team's offense.",
-        "fantasy": "For fantasy football, this move is a total unknown in standard and Superflex leagues. If you are desperately searching for a replacement at quarterback, exercise extreme caution with a rookie making his first start and keep him on your bench.",
-        "equipo_impacto": "This change drastically alters the offensive expectations for the Cardinals, lowering confidence in their pass-catchers due to relying on an inexperienced starting quarterback.",
-        "accion": "Avoid starting Carson Beck in your fantasy championships and look for safer options."
-      },
-      "etiqueta": "START",
-      "impacto": "NEUTRO",
-      "equipo": "ARI",
-      "equipos": [
-        "ARI",
-        "NO"
-      ],
-      "jugadores": [
-        "13272",
-        "11648"
-      ],
+      "contexto": "El fútbol americano representó un refugio emocional importante para aficionados de Kansas City durante momentos de dificultad personal. Este vínculo refleja la conexión entre la franquicia y su comunidad mientras disputan la semana 15 de la temporada. Para la afición de Chiefs, cada partido dominical se convierte en una fuente constante de motivación e identidad en medio de situaciones adversas fuera del emparrillado.",
+      "fantasy": "El impacto cultural de Kansas City mantiene la atención sobre el equipo de cara a los playoffs de fantasy football en la semana 15. Con Chiefs D/ST proyectada con 11.8 pts y Travis Kelce proyectado con 12.2 pts en formato PPR, el valor competitivo del plantel permanece como pilar confiable. Es importante monitorear la ausencia del pateador Harrison Butker, quien figura descartado por decisión del entrenador.",
+      "equipo_impacto": "El entorno de Kansas City fortalece la moral del vestidor rumbo al cierre de temporada regular. Sin Harrison Butker disponible en la semana 15, la unidad de equipos especiales sufrirá ajustes, mientras la defensiva Chiefs D/ST buscará respaldar el momento anímico de la franquicia.",
+      "accion": "Mantén a Chiefs D/ST activa en tu alineación titular para las finales fantasy de la semana 15.",
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
-          "t": "Cardinals to start Carson Beck at QB for Saints game"
+          "u": "https://www.espn.com/video/clip/_/id/50849204/football-brought-chiefs-fans-happiness-hardships",
+          "t": "Football brought these Chiefs fans happiness during hardships"
         }
+      ],
+      "en": {
+        "titulo": "Travis Kelce and Chiefs story inspires fan base",
+        "claves": [
+          "Chiefs football serves as emotional support for fans.",
+          "Kansas City prepares for Week 15 fantasy matchups.",
+          "Chiefs D/ST is projected for 11.8 PPR points."
+        ],
+        "contexto": "Football provided a vital emotional refuge for Kansas City fans navigating personal hardships. This strong bond highlights the connection between the franchise and its community as Week 15 arrives. For Chiefs supporters, every Sunday game serves as a reliable source of motivation and unity during difficult times off the field.",
+        "fantasy": "The cultural resonance of Kansas City keeps fantasy managers focused on key starters during Week 15 playoffs. With Chiefs D/ST projected at 11.8 PPR points and Travis Kelce at 12.2 PPR points, Kansas City assets remain relevant. Note that kicker Harrison Butker is listed as Out due to a coach decision for Week 15.",
+        "equipo_impacto": "The atmosphere surrounding Kansas City boosts overall team morale heading into the stretch run. Without Harrison Butker available, special teams will adjust, while Chiefs D/ST aims to maintain strong defensive play.",
+        "accion": "Start Chiefs D/ST with confidence in your Week 15 fantasy matchups."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "KC",
+      "equipos": [
+        "KC"
+      ],
+      "jugadores": [
+        "1466"
       ],
       "menciona": []
-    },
-    {
-      "id": "n20261222000301",
-      "fecha": "2026-12-22T00:03:12.194Z",
-      "semana": 15,
-      "titulo": "Will Howard asume titularidad en Pittsburgh",
-      "claves": [
-        "Howard debuta en la temporada regular",
-        "Reemplaza al lesionado Mason Rudolph",
-        "Apunta al duelo ante Panthers"
-      ],
-      "contexto": "Los Steelers confirmaron que Will Howard será el mariscal titular para el enfrentamiento del domingo ante los Panthers. La decisión del cuerpo técnico se da ante la lesión en el isquiotibial que padece Mason Rudolph, dándole a Howard su primera gran oportunidad bajo los controles del equipo.",
-      "fantasy": "En ligas profundas de Superflex o formatos de 2 mariscales, el impacto de Will Howard debe evaluarse con lupa, aunque el modelo FX proyecta alternativas más atractivas en la semana 16. No representa una opción segura para alinear en momentos tan cruciales como las semifinales o finales de fantasy.",
-      "equipo_impacto": "La ofensiva de los Steelers cambia su dinámica con un mariscal novato debutando, lo que podría limitar el potencial ofensivo general del equipo y afectar la consistencia de sus armas aéreas.",
-      "accion": "No arriesgues tu campeonato alineando a Will Howard en este momento.",
-      "en": {
-        "titulo": "Will Howard assumes Pittsburgh starting job",
-        "claves": [
-          "Howard makes regular season debut",
-          "Replaces injured Mason Rudolph",
-          "Aims for matchup against Panthers"
-        ],
-        "contexto": "The Steelers confirmed that Will Howard will start at quarterback for Sunday's matchup against the Panthers. The coaching staff's decision comes as Mason Rudolph nurses a hamstring injury, giving Howard his first major opportunity under center.",
-        "fantasy": "In deep Superflex leagues or 2-quarterback formats, Will Howard's impact requires careful evaluation, though the FX model projects much safer alternatives for Week 16. He is not a recommended starter during fantasy playoffs.",
-        "equipo_impacto": "The Steelers' offense shifts its dynamic with a debuting rookie quarterback, which could limit the team's overall scoring upside and impact the consistency of pass-catchers.",
-        "accion": "Do not risk your fantasy championship by starting Will Howard right now."
-      },
-      "etiqueta": "START",
-      "impacto": "NEUTRO",
-      "equipo": "PIT",
-      "equipos": [
-        "PIT",
-        "CAR"
-      ],
-      "jugadores": [
-        "12511",
-        "4972"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50851230/can-howard-carry-steelers-panthers",
-          "t": "Can Will Howard carry the Steelers past the Panthers?"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261222000302",
-      "fecha": "2026-12-22T00:03:12.194Z",
-      "semana": 15,
-      "titulo": "Davante Adams regresa a prácticas con Rams",
-      "claves": [
-        "Inicia ventana de práctica de Adams",
-        "Supera lesión de isquiotibial",
-        "Esperan su regreso ante Seahawks"
-      ],
-      "contexto": "Los Rams abrieron la ventana de práctica para el receptor Davante Adams, quien ha estado fuera de acción desde la semana 6 debido a una lesión en el isquiotibial. El cuerpo técnico mantiene la esperanza de que pueda ver acción este mismo viernes en el duelo divisional frente a los Seahawks.",
-      "fantasy": "Si cuentas con Davante Adams en tu plantilla y lograra activarse a tiempo, su regreso elevaría el techo ofensivo en ligas PPR, aunque debes monitorear su estatus oficial de entrenamiento antes de arriesgarte a colocarlo en tu alineación titular.",
-      "equipo_impacto": "El retorno potencial de Adams revitaliza el juego aéreo de los Rams y le quita presión a los demás receptores, mejorando la eficiencia general del ataque del equipo.",
-      "accion": "Monitoreate los reportes de práctica de los Rams para decidir si activas a Adams.",
-      "en": {
-        "titulo": "Davante Adams returns to Rams practice",
-        "claves": [
-          "Adams practice window opens",
-          "Recovers from hamstring injury",
-          "Hoping for return against Seahawks"
-        ],
-        "contexto": "The Rams opened the practice window for wide receiver Davante Adams, who has been sidelined since Week 6 with a hamstring injury. The coaching staff is hopeful that he might be able to play Friday in the divisional matchup against the Seahawks.",
-        "fantasy": "If you roster Davante Adams and he manages to get activated in time, his return raises your ceiling in PPR leagues, though you must monitor his official practice status before trusting him in your starting lineup.",
-        "equipo_impacto": "Adams' potential return revitalizes the Rams' aerial attack and relieves pressure on other pass-catchers, improving the overall efficiency of the team's offense.",
-        "accion": "Monitor the Rams practice reports to decide whether to activate Adams."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "SUBE",
-      "equipo": "LAR",
-      "equipos": [
-        "LAR",
-        "SEA"
-      ],
-      "jugadores": [
-        "2133"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
-          "t": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks"
-        }
-      ],
-      "menciona": [],
-      "aviso": "Actualización: Davante Adams ahora está IR (Hamstring) (Hamstring). Esta recomendación ya no aplica.",
-      "vencida": true
     }
   ],
   "lesionados": [
@@ -320,8 +225,8 @@
     "7694",
     "8154",
     "13269",
-    "NO",
     "12499",
+    "NO",
     "12502",
     "9756",
     "12472",
@@ -332,13 +237,13 @@
     "8134",
     "HOU",
     "9754",
-    "11576",
     "7553",
     "5119",
     "11562",
+    "11576",
+    "12535",
     "6865",
-    "12718",
-    "12535"
+    "4147"
   ],
   "soltados": [
     "12787",
@@ -348,22 +253,22 @@
     "12524",
     "13276",
     "3271",
-    "11834",
-    "12533",
     "13296",
+    "12533",
+    "11834",
     "WAS",
-    "13337",
     "9480",
+    "CLE",
+    "13337",
     "9482",
     "10219",
-    "CLE",
-    "2505",
-    "12472",
     "13968",
+    "12472",
+    "2505",
     "5947",
     "10218",
-    "4993",
     "11625",
+    "4993",
     "13285"
   ],
   "duelo": {
