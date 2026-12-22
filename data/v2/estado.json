@@ -1,18 +1,12 @@
 {
-  "fecha": "2026-12-22T12:34:37.012Z",
+  "fecha": "2026-12-22T12:39:19.676Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 48 en total",
-    "[1.1s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.2s] ESPN: lesiones 799 · noticias 50",
-    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[2.6s] Fuentes nuevas: 9 · horario normal · toca IA: false",
-    "[3.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[8.3s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[14.9s] IA OK con gemini-3.1-flash-lite",
-    "[14.9s] Blog: ¿Vender o aguantar a Shedeur Sanders? Valor de trade semana 16 / Should you sell or hold Shedeur Sanders? Week 16 trade value",
-    "[20.3s] IA OK con gemini-3.1-flash-lite",
-    "[20.3s] Blog: ¿Arrancar o sentar a Pat Bryant en la semana 16? / Should you start Pat Bryant in Week 16?",
-    "[20.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 34/40"
+    "[0.3s] YouTube: 15 nuevos, 48 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.4s] ESPN: lesiones 799 · noticias 50",
+    "[2.5s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[2.8s] Fuentes nuevas: 9 · horario normal · toca IA: false",
+    "[3.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 34/40"
   ]
 }
