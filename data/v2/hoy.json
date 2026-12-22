@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-21T23:58:11.408Z",
-  "ultimaIA": "2026-12-21T11:22:25.722Z",
+  "actualizado": "2026-12-22T00:03:12.194Z",
+  "ultimaIA": "2026-12-22T00:03:12.194Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,46 +14,138 @@
   ],
   "noticias": [
     {
-      "id": "n20261221112200",
-      "fecha": "2026-12-21T11:22:25.722Z",
+      "id": "n20261222000300",
+      "fecha": "2026-12-22T00:03:12.194Z",
       "semana": 15,
-      "titulo": "Malik Nabers brilla con 94 yardas y TD",
+      "titulo": "Carson Beck titular con Saints",
       "claves": [
-        "Malik Nabers atrapa 6 pases",
-        "Suma 94 yardas por aire",
-        "Anota 1 TD importante"
+        "Beck toma el rol de mariscal novato",
+        "Sustituye al lesionado Kedon Slovis",
+        "Debut como titular este fin de semana"
       ],
-      "contexto": "Malik Nabers tuvo una actuación estelar en la victoria de Giants por 21-13 sobre los Browns de Cleveland. El receptor demostró jerarquía total en el emparrillado al registrar 6 recepciones para 94 yardas y 1 anotación, cargando con el peso ofensivo de su equipo y respondiendo en los momentos más apretados del encuentro.",
-      "fantasy": "Impacto masivo en fantasy para la semana 15. Malik Nabers se consolida como una opción de alineación obligatoria en cualquier formato de ligas PPR y estándar. Su volumen de targets lo eleva al rango de receptor estrella absoluto, dando una ventaja diferencial a los mánagers que confiaron en su talento en esta recta final.",
-      "equipo_impacto": "La ofensiva de Giants depende totalmente de su juego aéreo y esta producción afianza la confianza del quarterback hacia su receptor principal, abriendo espacios para el resto de los compañeros en el esquema táctico.",
-      "accion": "Asegúrate de colocar a Malik Nabers en tu alineación titular sin pensarlo para el resto de los playoffs.",
+      "contexto": "Los Cardinals anunciaron que el mariscal novato Carson Beck será el titular este domingo frente a los Saints. La decisión llega debido a que Kedon Slovis se encuentra recuperándose de una lesión en el abdomen sufrida recientemente, lo que abre la puerta para que Beck comande la ofensiva del equipo.",
+      "fantasy": "Para el fantasy football, este movimiento es una incógnita total en ligas estándar y de Superflex. Si estás buscando un parche desesperado en la posición de mariscal, es mejor ser sumamente cauteloso con un novato en su primer inicio, por lo que se recomienda mantenerlo en la banca hasta ver su desempeño real en el campo.",
+      "equipo_impacto": "Este cambio modifica drásticamente las expectativas ofensivas de los Cardinals, reduciendo la confianza en sus receptores principales al depender de un mariscal sin experiencia previa como titular en la NFL.",
+      "accion": "Evita alinear a Carson Beck en tus finales de fantasy y busca opciones más consolidadas.",
       "en": {
-        "titulo": "Malik Nabers shines with 94 yards and TD",
+        "titulo": "Carson Beck to start vs Saints",
         "claves": [
-          "Malik Nabers catches 6 passes",
-          "Puts up 94 receiving yards",
-          "Scores 1 important TD"
+          "Beck takes over as rookie QB",
+          "Replaces injured Kedon Slovis",
+          "First career start this weekend"
         ],
-        "contexto": "Malik Nabers delivered a stellar performance in the Giants' 21-13 win over the Cleveland Browns. The wide receiver showed total authority on the gridiron by recording 6 receptions for 94 yards and 1 touchdown, carrying the offensive load for his team and stepping up in clutch moments.",
-        "fantasy": "Massive fantasy impact for week 15. Malik Nabers solidifies himself as a must-start option across all PPR and standard league formats. His target volume elevates him to elite receiver status, providing a differential edge for managers relying on his talent down the stretch.",
-        "equipo_impacto": "The Giants' offense relies heavily on its aerial attack and this production solidifies quarterback trust in his primary receiver, opening up spaces for teammates in the scheme.",
-        "accion": "Make sure to lock Malik Nabers into your starting lineup without hesitation for the rest of the playoffs."
+        "contexto": "The Cardinals announced that rookie quarterback Carson Beck will start Sunday against the Saints. The move comes as Kedon Slovis recovers from an abdomen injury, opening the door for Beck to lead the team's offense.",
+        "fantasy": "For fantasy football, this move is a total unknown in standard and Superflex leagues. If you are desperately searching for a replacement at quarterback, exercise extreme caution with a rookie making his first start and keep him on your bench.",
+        "equipo_impacto": "This change drastically alters the offensive expectations for the Cardinals, lowering confidence in their pass-catchers due to relying on an inexperienced starting quarterback.",
+        "accion": "Avoid starting Carson Beck in your fantasy championships and look for safer options."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "NYG",
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "ARI",
       "equipos": [
-        "NYG",
-        "CLE"
+        "ARI",
+        "NO"
       ],
       "jugadores": [
-        "11632"
+        "13272",
+        "11648"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-played-wants-110708628.html",
-          "t": "Giants&#39; Malik Nabers played how he wants to be treated – like true star wide receiver"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
+          "t": "Cardinals to start Carson Beck at QB for Saints game"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261222000301",
+      "fecha": "2026-12-22T00:03:12.194Z",
+      "semana": 15,
+      "titulo": "Will Howard asume titularidad en Pittsburgh",
+      "claves": [
+        "Howard debuta en la temporada regular",
+        "Reemplaza al lesionado Mason Rudolph",
+        "Apunta al duelo ante Panthers"
+      ],
+      "contexto": "Los Steelers confirmaron que Will Howard será el mariscal titular para el enfrentamiento del domingo ante los Panthers. La decisión del cuerpo técnico se da ante la lesión en el isquiotibial que padece Mason Rudolph, dándole a Howard su primera gran oportunidad bajo los controles del equipo.",
+      "fantasy": "En ligas profundas de Superflex o formatos de 2 mariscales, el impacto de Will Howard debe evaluarse con lupa, aunque el modelo FX proyecta alternativas más atractivas en la semana 16. No representa una opción segura para alinear en momentos tan cruciales como las semifinales o finales de fantasy.",
+      "equipo_impacto": "La ofensiva de los Steelers cambia su dinámica con un mariscal novato debutando, lo que podría limitar el potencial ofensivo general del equipo y afectar la consistencia de sus armas aéreas.",
+      "accion": "No arriesgues tu campeonato alineando a Will Howard en este momento.",
+      "en": {
+        "titulo": "Will Howard assumes Pittsburgh starting job",
+        "claves": [
+          "Howard makes regular season debut",
+          "Replaces injured Mason Rudolph",
+          "Aims for matchup against Panthers"
+        ],
+        "contexto": "The Steelers confirmed that Will Howard will start at quarterback for Sunday's matchup against the Panthers. The coaching staff's decision comes as Mason Rudolph nurses a hamstring injury, giving Howard his first major opportunity under center.",
+        "fantasy": "In deep Superflex leagues or 2-quarterback formats, Will Howard's impact requires careful evaluation, though the FX model projects much safer alternatives for Week 16. He is not a recommended starter during fantasy playoffs.",
+        "equipo_impacto": "The Steelers' offense shifts its dynamic with a debuting rookie quarterback, which could limit the team's overall scoring upside and impact the consistency of pass-catchers.",
+        "accion": "Do not risk your fantasy championship by starting Will Howard right now."
+      },
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "PIT",
+      "equipos": [
+        "PIT",
+        "CAR"
+      ],
+      "jugadores": [
+        "12511",
+        "4972"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50851230/can-howard-carry-steelers-panthers",
+          "t": "Can Will Howard carry the Steelers past the Panthers?"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261222000302",
+      "fecha": "2026-12-22T00:03:12.194Z",
+      "semana": 15,
+      "titulo": "Davante Adams regresa a prácticas con Rams",
+      "claves": [
+        "Inicia ventana de práctica de Adams",
+        "Supera lesión de isquiotibial",
+        "Esperan su regreso ante Seahawks"
+      ],
+      "contexto": "Los Rams abrieron la ventana de práctica para el receptor Davante Adams, quien ha estado fuera de acción desde la semana 6 debido a una lesión en el isquiotibial. El cuerpo técnico mantiene la esperanza de que pueda ver acción este mismo viernes en el duelo divisional frente a los Seahawks.",
+      "fantasy": "Si cuentas con Davante Adams en tu plantilla y lograra activarse a tiempo, su regreso elevaría el techo ofensivo en ligas PPR, aunque debes monitorear su estatus oficial de entrenamiento antes de arriesgarte a colocarlo en tu alineación titular.",
+      "equipo_impacto": "El retorno potencial de Adams revitaliza el juego aéreo de los Rams y le quita presión a los demás receptores, mejorando la eficiencia general del ataque del equipo.",
+      "accion": "Monitoreate los reportes de práctica de los Rams para decidir si activas a Adams.",
+      "en": {
+        "titulo": "Davante Adams returns to Rams practice",
+        "claves": [
+          "Adams practice window opens",
+          "Recovers from hamstring injury",
+          "Hoping for return against Seahawks"
+        ],
+        "contexto": "The Rams opened the practice window for wide receiver Davante Adams, who has been sidelined since Week 6 with a hamstring injury. The coaching staff is hopeful that he might be able to play Friday in the divisional matchup against the Seahawks.",
+        "fantasy": "If you roster Davante Adams and he manages to get activated in time, his return raises your ceiling in PPR leagues, though you must monitor his official practice status before trusting him in your starting lineup.",
+        "equipo_impacto": "Adams' potential return revitalizes the Rams' aerial attack and relieves pressure on other pass-catchers, improving the overall efficiency of the team's offense.",
+        "accion": "Monitor the Rams practice reports to decide whether to activate Adams."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "SUBE",
+      "equipo": "LAR",
+      "equipos": [
+        "LAR",
+        "SEA"
+      ],
+      "jugadores": [
+        "2133"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+          "t": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks"
         }
       ],
       "menciona": []
@@ -274,10 +366,10 @@
   ],
   "duelo": {
     "a": "Jordan Love",
-    "b": "Brock Purdy",
-    "veredicto": "Arranca a Jordan Love por su mayor aporte reciente de anotaciones y el buen momento ofensivo de los Packers en esta recta final de temporada."
+    "b": "Joe Burrow",
+    "veredicto": "Arranca a Joe Burrow por su alto piso proyectado de 23.5 puntos fantasy y su probada consistencia frente a defensivas complicadas en esta recta final."
   },
-  "dueloFecha": "2026-12-21T00:01:41.946Z",
+  "dueloFecha": "2026-12-22T00:03:12.194Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
