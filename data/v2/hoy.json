@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T17:29:42.860Z",
+  "actualizado": "2026-12-22T17:34:42.548Z",
   "ultimaIA": "2026-12-22T08:28:57.191Z",
   "semana": 16,
   "semanaStats": 16,
@@ -146,12 +146,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11566",
-      "estatus": "Duda"
-    },
-    {
       "id": "11610",
       "estatus": "Fuera"
+    },
+    {
+      "id": "11566",
+      "estatus": "Duda"
     },
     {
       "id": "9509",
@@ -178,12 +178,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13150",
-      "estatus": "Fuera"
-    },
-    {
       "id": "7525",
       "estatus": "Duda"
+    },
+    {
+      "id": "13150",
+      "estatus": "Fuera"
     },
     {
       "id": "8126",
