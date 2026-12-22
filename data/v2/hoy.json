@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T01:23:34.719Z",
-  "ultimaIA": "2026-12-22T00:58:34.408Z",
+  "actualizado": "2026-12-22T01:28:34.249Z",
+  "ultimaIA": "2026-12-22T01:28:34.249Z",
   "semana": 15,
   "semanaStats": 15,
   "temporada": "2026",
@@ -14,47 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261222005800",
-      "fecha": "2026-12-22T00:58:34.408Z",
+      "id": "n20261222012800",
+      "fecha": "2026-12-22T01:28:34.249Z",
       "semana": 15,
-      "titulo": "Drake Maye baja para Patriots ante Chiefs semana 15",
+      "titulo": "Tommy DeVito activo para enfrentar a Chiefs en semana 15",
       "claves": [
-        "Drake Maye queda fuera por lesión de tobillo.",
-        "Patriots y Chiefs cierran la semana 15 en lunes.",
-        "Chiefs D/ST proyecta 11.8 pts como opción estelar."
+        "Tommy DeVito confirmado como activo para el juego de semana 15.",
+        "Drake Maye quedó descartado previamente por lesión en el tobillo.",
+        "Chiefs D/ST proyecta 11.8 pts como una opción estelar."
       ],
-      "contexto": "CBS Sports pone el foco en el choque de lunes por la noche de la semana 15 entre New England Patriots y Kansas City Chiefs. El panorama ofensivo de New England luce sumamente mermado para este compromiso estelar. Drake Maye no verá acción tras confirmarse su estatus como fuera por una lesión de tobillo. La baja del mariscal novato condiciona totalmente la estrategia del equipo en horario estelar.",
-      "fantasy": "Drake Maye debe ir directo a la banca o permanecer fuera de alineaciones en cualquier formato fantasy al estar oficialmente descartado. Por el contrario, la unidad de Chiefs D/ST sube como la mejor defensiva de la semana 15 con una proyección estelar de 11.8 pts en nuestro modelo FX. Enfrentar a un ataque sin su pasador titular convierte a Kansas City en una alineación obligatoria para playoffs.",
-      "equipo_impacto": "New England pierde capacidad aérea para medirse ante Kansas City en lunes por la noche. Con Drake Maye fuera, los Patriots enfrentarán serias dificultades para sostener series ofensivas largas, lo que dejará a la defensiva de Kansas City con múltiples oportunidades de generar pérdidas y capturas.",
-      "accion": "Sienta de inmediato a Drake Maye y arranca con total confianza a Chiefs D/ST en tus semifinales fantasy.",
-      "en": {
-        "titulo": "Drake Maye out for Patriots against Chiefs Week 15",
-        "claves": [
-          "Drake Maye ruled out with an ankle injury.",
-          "Patriots and Chiefs clash on Monday Night Football.",
-          "Chiefs D/ST projects for 11.8 fantasy points."
-        ],
-        "contexto": "CBS Sports highlights the Week 15 Monday Night Football matchup between the New England Patriots and Kansas City Chiefs. New England enters this primetime clash severely depleted on offense. Drake Maye will not play after being officially designated as out due to an ankle injury. The rookie quarterback absence drastically alters the game plan for New England as they prepare to visit Kansas City.",
-        "fantasy": "Drake Maye must be benched across all fantasy formats with his out status confirmed for Week 15. Conversely, Chiefs D/ST receives a massive boost, ranking as the top defense this week with an FX projection of 11.8 pts. Facing a backup quarterback on Monday night makes Kansas City an elite, set-and-forget starting option for fantasy playoff matchups.",
-        "equipo_impacto": "New England loses passing upside ahead of Monday night against Kansas City. Without Drake Maye under center, the Patriots will struggle to sustain drives, creating ideal game script opportunities for the Chiefs defense to force turnovers and sacks.",
-        "accion": "Bench Drake Maye immediately and start Chiefs D/ST with total confidence in your fantasy playoffs."
-      },
+      "contexto": "Con Drake Maye descartado formalmente por lesión de tobillo para el choque de lunes por la noche en la semana 15, Tommy DeVito fue confirmado como activo con New England para enfrentar a Patrick Mahomes y Kansas City. El equipo visitante busca resolver el mando de su ofensiva en un duelo sumamente complejo para cerrar la jornada.",
+      "fantasy": "DeVito no debe ser considerado para arrancar en ligas tradicionales ni en formatos Superflex, salvo casos extremos en ligas de 2 QB. Enfrenta a una defensiva temible; Chiefs D/ST está proyectada con 11.8 pts en nuestro modelo y se consolida como una de las mejores opciones defensivas. Mantén a DeVito sentado en la banca sin dudarlo.",
+      "equipo_impacto": "El ataque aéreo de New England pierde dinamismo y consistencia en la bolsa de protección, obligando a plantear series cortas y proteger el ovoide ante la presión de Kansas City.",
+      "accion": "Deja a Tommy DeVito en la banca y alinea con confianza a Chiefs D/ST.",
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-vs-chiefs-monday-night-football/",
-          "t": "\n                        Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots vs. Chiefs, Monday Night Football\n          "
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html",
+          "t": "Patriots vs. Chiefs score, live updates: Tommy DeVito active for Week 15 &#39;Monday Night Football&#39; showdown with Patrick Mahomes"
         }
       ],
+      "en": {
+        "titulo": "Tommy DeVito Active for Week 15 Monday Matchup",
+        "claves": [
+          "Tommy DeVito is officially active for Monday Night Football.",
+          "Drake Maye was previously ruled out with an ankle injury.",
+          "Chiefs D/ST projects for 11.8 pts as an elite play."
+        ],
+        "contexto": "With Drake Maye officially ruled out due to an ankle injury for the Week 15 Monday Night Football contest, Tommy DeVito was confirmed active for New England against Patrick Mahomes and Kansas City. The road team aims to manage its quarterback situation in a tough primetime spot to close out the week.",
+        "fantasy": "DeVito is not a viable starting option in standard fantasy leagues or Superflex formats, outside of desperate 2-QB setups. He faces a daunting matchup; Chiefs D/ST is projected for 11.8 pts in our model FX and remains an elite start. Keep DeVito safely parked on your fantasy bench.",
+        "equipo_impacto": "New England's passing offense loses upside and pocket stability, forcing a conservative, ball-control game plan against a relentless Kansas City pass rush.",
+        "accion": "Keep Tommy DeVito firmly on benches and start Chiefs D/ST with supreme confidence."
+      },
       "etiqueta": "SIT",
-      "impacto": "BAJA",
+      "impacto": "NEUTRO",
       "equipo": "NE",
       "equipos": [
         "NE",
         "KC"
       ],
       "jugadores": [
-        "11564"
+        "11292"
       ],
       "menciona": []
     }
