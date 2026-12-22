@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T00:03:12.194Z",
+  "actualizado": "2026-12-22T00:08:11.218Z",
   "ultimaIA": "2026-12-22T00:03:12.194Z",
   "semana": 15,
   "semanaStats": 15,
@@ -148,7 +148,9 @@
           "t": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks"
         }
       ],
-      "menciona": []
+      "menciona": [],
+      "aviso": "Actualización: Davante Adams ahora está IR (Hamstring) (Hamstring). Esta recomendación ya no aplica.",
+      "vencida": true
     }
   ],
   "lesionados": [
