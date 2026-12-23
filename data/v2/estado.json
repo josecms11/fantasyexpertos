@@ -1,18 +1,12 @@
 {
-  "fecha": "2026-12-23T06:10:49.620Z",
+  "fecha": "2026-12-23T06:15:45.709Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 0 nuevos, 60 en total",
-    "[1.4s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[3.6s] ESPN: lesiones 799 · noticias 50",
-    "[3.7s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[4.4s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[4.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[4.7s] Modelo sin cuota hoy gemini-3.6-flash 429",
-    "[4.8s] Modelo sin cuota hoy gemini-3.5-flash 429",
-    "[9.2s] IA OK con gemini-3.5-flash-lite",
-    "[9.2s] Descartada: Spencer Shrader firma extensión de contrato con Colts → duplicada",
-    "[9.2s] Noticias nuevas verificadas: 0",
-    "[9.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 17/40"
+    "[0.3s] YouTube: 0 nuevos, 60 en total",
+    "[1.5s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[4.1s] ESPN: lesiones 799 · noticias 50",
+    "[4.2s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[4.7s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[5.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 17/40"
   ]
 }
