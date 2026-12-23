@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T02:45:24.162Z",
-  "ultimaIA": "2026-12-23T01:40:22.767Z",
+  "actualizado": "2026-12-23T02:50:22.728Z",
+  "ultimaIA": "2026-12-23T02:50:22.728Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,48 +14,50 @@
   ],
   "noticias": [
     {
-      "id": "n20261223014000",
-      "fecha": "2026-12-23T01:40:22.767Z",
+      "id": "n20261223025000",
+      "fecha": "2026-12-23T02:50:22.728Z",
       "semana": 16,
-      "titulo": "Cowboys se quedan atrás en la temporada",
+      "titulo": "Entrenador de Will Howard lo compara con Brock Purdy",
       "claves": [
-        "Dallas se aleja de las tendencias actuales",
-        "El equipo no se da oportunidades de ganar",
-        "Problemas profundos de ejecución en el cierre"
+        "Entrenador personal resalta su procesamiento y trabajo de pies.",
+        "Comparación con Brock Purdy genera expectativas en Pittsburgh.",
+        "Elogios son proyecciones mientras Steelers buscan mantener esperanzas de playoffs."
       ],
-      "contexto": "La temporada de los Cowboys ha estado marcada por quedarse muy atrás en las tendencias competitivas de la liga, lo que refleja una falta de competitividad alarmante en las semanas recientes. Yahoo Sports reporta que la organización simplemente no se está dando ninguna oportunidad de competir en esta etapa del año.",
-      "fantasy": "Para tus alineaciones de fantasy en la semana 16, evita confiar en piezas ofensivas secundarias de Dallas ante este panorama desalentador. El impacto es negativo en ligas de cualquier formato, ya que la ofensiva carece de la consistencia necesaria para asegurar puntos seguros.",
-      "equipo_impacto": "Esta situación generalizada afecta el potencial de todos los jugadores involucrados, reduciendo drásticamente su techo de puntos semanales y complicando cualquier alineación.",
-      "accion": "Manda a la banca a cualquier jugador secundario de Dallas para la semana 16.",
+      "contexto": "El entrenador de quarterbacks de Will Howard comparó el perfil del novato con el de Brock Purdy previo a su debut en la semana 16. El especialista destacó los ajustes mecánicos en su trabajo de pies y su rápida toma de decisiones. Aunque la comparación entusiasma, el análisis reconoce que estos elogios son más una proyección que una realidad probada. Pittsburgh necesita efectividad para mantener sus aspiraciones de playoffs.",
+      "fantasy": "Para efectos de fantasy football en la semana 16, Will Howard se perfila únicamente como una opción de nivel QB2 o de emergencia en ligas Superflex. La comparación con Brock Purdy sugiere un potencial administrador de juego eficiente, pero confiar en un mariscal de campo en su debut durante las semifinales de fantasy representa un riesgo elevado. Mantén tus expectativas moderadas hasta ver su desempeño real en el terreno de juego.",
+      "equipo_impacto": "El ingreso de Will Howard busca estabilizar la ofensiva aérea de Pittsburgh. Si el novato logra procesar rápido las lecturas como sugiere su entrenador, receptores como George Pickens mantendrán un volumen utilizable en semanas decisivas.",
+      "accion": "Agrega a Will Howard solo en ligas Superflex o de 2 QB como opción de reserva para la semana 16.",
       "en": {
-        "titulo": "Cowboys fall way behind this season",
+        "titulo": "Will Howard's QB Coach Compares Him to Brock Purdy",
         "claves": [
-          "Dallas falls behind current league trends",
-          "The team is not giving itself a chance",
-          "Deep execution problems late in the year"
+          "QB coach highlights footwork shift and processing speed.",
+          "Purdy comparison creates intrigue ahead of Howard's debut.",
+          "Steelers need immediate QB stability for playoff push."
         ],
-        "contexto": "The Cowboys' season has been defined by falling way behind competitive league trends, reflecting an alarming lack of competitiveness in recent weeks. Yahoo Sports reports that the organization simply isn't giving itself any chance to compete at this point in the year.",
-        "fantasy": "For your fantasy lineups in week 16, avoid trusting secondary offensive pieces from Dallas given this discouraging outlook. The impact is negative in leagues of any format, as the offense lacks the consistency needed to secure safe points.",
-        "equipo_impacto": "This overall situation limits the potential of all players involved, drastically reducing their weekly scoring ceiling and complicating any starting decision.",
-        "accion": "Bench any secondary Dallas players for week 16."
+        "contexto": "Will Howard's quarterback coach compared the rookie's profile to Brock Purdy ahead of his week 16 debut. The coach highlighted mechanical adjustments in his footwork and fast processing skills. While the comparison sparks excitement, the report notes that high praise remains more of a projection than reality right now. Pittsburgh urgently needs competent quarterback play to keep its postseason ambitions alive down the stretch.",
+        "fantasy": "For fantasy football purposes in week 16, Will Howard remains strictly a QB2 or emergency option in Superflex formats. While the Brock Purdy comparison hints at efficient game-manager potential, trusting a rookie making his first career start during fantasy playoffs carries immense risk. Keep expectations tempered until Howard proves his processing speed under real NFL pressure.",
+        "equipo_impacto": "Howard taking over aims to stabilize Pittsburgh's passing attack. If the rookie executes quick reads as advertised, receivers like George Pickens should maintain viable targets in crucial matchups.",
+        "accion": "Add Will Howard only in Superflex or 2 QB leagues as depth for week 16."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "DAL",
+      "etiqueta": "WAIVER",
+      "impacto": "NEUTRO",
+      "equipo": "PIT",
       "equipos": [
-        "DAL"
+        "PIT",
+        "SF"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "12511",
+        "8183"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/identifying-another-trend-cowboys-fell-013000299.html",
-          "t": "Identifying another trend the Cowboys fell way behind this season"
+          "u": "https://sports.yahoo.com/nfl/article/what-can-steelers-expect-from-will-howards-debut-from-footwork-shift-to-processing-howards-qb-coach-compares-him-to-brock-purdy-024630033.html",
+          "t": "What can Steelers expect from Will Howard’s debut? From footwork shift to processing, Howard’s QB coach compares him to Brock Purdy"
         }
       ],
-      "menciona": [
-        "3294"
-      ]
+      "menciona": []
     }
   ],
   "lesionados": [
