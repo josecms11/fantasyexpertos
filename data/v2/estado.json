@@ -1,16 +1,15 @@
 {
-  "fecha": "2026-12-23T09:41:09.914Z",
+  "fecha": "2026-12-23T09:46:10.325Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[1.4s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[4.0s] ESPN: lesiones 799 · noticias 50",
-    "[4.1s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[3.7s] ESPN: lesiones 799 · noticias 50",
+    "[3.8s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
     "[4.6s] Fuentes nuevas: 1 · horario normal · toca IA: true",
     "[4.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[7.0s] IA OK con gemini-3.5-flash-lite",
-    "[7.0s] Descartada (sin fuente citada): Texans suman derrota decepcionante en la temporada 16",
-    "[7.0s] Noticias nuevas verificadas: 0",
-    "[7.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 22/40"
+    "[6.9s] IA OK con gemini-3.5-flash-lite",
+    "[6.9s] Noticias nuevas verificadas: 1",
+    "[7.6s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 23/40"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T09:41:06.579Z",
-  "ultimaIA": "2026-12-23T08:10:43.240Z",
+  "actualizado": "2026-12-23T09:46:06.555Z",
+  "ultimaIA": "2026-12-23T09:46:06.555Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261223081000",
-      "fecha": "2026-12-23T08:10:43.240Z",
+      "id": "n20261223094600",
+      "fecha": "2026-12-23T09:46:06.555Z",
       "semana": 16,
-      "titulo": "Chuba Hubbard domina el campo con múltiples anotaciones",
+      "titulo": "Saints descartan a Tyler Shough para semana 16",
       "claves": [
-        "Quinto juego con 2 o más TD en 6 semanas",
-        "Jugador africano de la semana por segunda ocasión consecutiva",
-        "Consolidado como pieza clave en el ataque terrestre"
+        "Tyler Shough descartado para el duelo",
+        "Saints realizan práctica ligera el martes",
+        "Lesión en hombro deja fuera al pasador"
       ],
-      "contexto": "Chuba Hubbard se ha convertido en una fuerza imparable para su ofensiva, logrando su quinto partido con al menos 2 anotaciones en sus últimas 6 apariciones. Su consistencia le ha valido el reconocimiento como el Jugador Africano de la Semana por segunda vez al hilo, destacando su impacto físico y su capacidad para capitalizar oportunidades en la zona roja de manera constante.",
-      "fantasy": "Hubbard es un RB de élite en este momento. Con una proyección de 19 pts para la semana 16, es una opción obligatoria en todas las ligas. Su capacidad para anotar múltiples veces lo eleva por encima de corredores de volumen, convirtiéndolo en un jugador que puede ganar semanas por sí solo en playoffs.",
-      "equipo_impacto": "Su rendimiento reduce la necesidad de rotación en el backfield, permitiendo que el equipo mantenga un ritmo terrestre dominante. Es la pieza central que permite a la ofensiva controlar el reloj y mantener a las defensivas rivales bajo presión constante.",
-      "accion": "Asegúrate de alinearlo como tu RB1 sin dudarlo para tus duelos de semifinales.",
+      "contexto": "Los New Orleans Saints realizaron una práctica ligera y decidieron descartar oficialmente al mariscal de campo Tyler Shough para el enfrentamiento de la semana 16 ante los Arizona Cardinals debido a una lesión en el hombro articulación acromioclavicular. Esta baja obliga al equipo a ajustar su estrategia ofensiva de cara al cierre de temporada.",
+      "fantasy": "Esta baja elimina cualquier opción de alinear a Tyler Shough en ligas de fantasy football, especialmente en formatos superflex o de dos quarterbacks donde su presencia ya era marginal. Los managers deben buscar alternativas de emergencia en la agencia libre para la semana 16.",
+      "equipo_impacto": "La ausencia de Tyler Shough altera la rotación ofensiva de los Saints, obligando al cuerpo técnico a confiar en otras opciones bajo el centro para sostener el ataque aéreo y terrestre del equipo.",
+      "accion": "Manda a la banca o descarta cualquier plan de alinear a Tyler Shough en tu alineación fantasy.",
       "en": {
-        "titulo": "Chuba Hubbard dominates with multiple touchdowns",
+        "titulo": "Saints rule out Tyler Shough for week 16",
         "claves": [
-          "Fifth 2+ TD game in last 6 weeks",
-          "Africa Player of the Week for second straight time",
-          "Consolidated as the focal point of the run game"
+          "Tyler Shough ruled out for matchup",
+          "Saints hold walkthrough on Tuesday",
+          "Shoulder injury sidelines the quarterback"
         ],
-        "contexto": "Chuba Hubbard has been unstoppable, recording his fifth game with 2 or more touchdowns over his last 6 appearances. His consistent performance earned him the Africa Player of the Week honor for the second consecutive time, highlighting his physical dominance and efficiency in the red zone.",
-        "fantasy": "Hubbard is an elite RB1. With a 19 pts projection for week 16, he is a must-start in all formats. His multi-touchdown upside makes him a league-winning asset during the fantasy playoffs.",
-        "equipo_impacto": "His performance minimizes the need for backfield rotation, allowing the offense to control the clock and keep opposing defenses on their heels.",
-        "accion": "Lock him into your RB1 spot without hesitation for your semifinal matchups."
+        "contexto": "The New Orleans Saints held a walkthrough and officially ruled out quarterback Tyler Shough for their week 16 matchup against the Arizona Cardinals due to a shoulder AC joint injury. This absence forces the team to adjust their offensive strategy down the stretch.",
+        "fantasy": "This absence eliminates any starting option for Tyler Shough in fantasy football leagues, especially in superflex or two-quarterback formats where his presence was already minimal. Managers must look for emergency alternatives on the waiver wire for week 16.",
+        "equipo_impacto": "Tyler Shough's absence alters the Saints offensive rotation, forcing the coaching staff to rely on alternative options under center to sustain the team's passing and rushing attack.",
+        "accion": "Bench or drop Tyler Shough from your fantasy starting lineup immediately."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CAR",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NO",
       "equipos": [
-        "CAR"
+        "NO",
+        "ARI"
       ],
       "jugadores": [
-        "7594"
+        "12545",
+        "13533"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/espn/story/_/id/50865356/chuba-hubbard-stars-week-15-fifth-2+-touchdown-game-six",
-          "t": "Chuba Hubbard stars in week 15 with fifth 2+ touchdown game in six"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/tuesday-walkthrough-saints-vs-cardinals-092724322.html",
+          "t": "Tuesday’s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out"
         }
       ],
       "menciona": []
