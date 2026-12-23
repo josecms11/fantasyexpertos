@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T21:21:48.040Z",
+  "actualizado": "2026-12-23T21:26:48.437Z",
   "ultimaIA": "2026-12-23T11:31:07.915Z",
   "semana": 16,
   "semanaStats": 16,
@@ -129,12 +129,28 @@
       "estatus": "Fuera"
     },
     {
+      "id": "12490",
+      "estatus": "Duda"
+    },
+    {
       "id": "9509",
       "estatus": "Duda"
     },
     {
       "id": "5850",
       "estatus": "Duda"
+    },
+    {
+      "id": "11292",
+      "estatus": "Duda"
+    },
+    {
+      "id": "7611",
+      "estatus": "Duda"
+    },
+    {
+      "id": "11557",
+      "estatus": "Fuera"
     },
     {
       "id": "8112",
@@ -157,12 +173,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "8126",
+      "id": "13150",
       "estatus": "Fuera"
     },
     {
-      "id": "11557",
-      "estatus": "Duda"
+      "id": "8126",
+      "estatus": "Fuera"
     },
     {
       "id": "4881",
@@ -206,22 +222,6 @@
     },
     {
       "id": "5854",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "7553",
-      "estatus": "Duda"
-    },
-    {
-      "id": "13301",
-      "estatus": "Duda"
-    },
-    {
-      "id": "7083",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8110",
       "estatus": "Fuera"
     }
   ],
