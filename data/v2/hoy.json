@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T01:35:21.929Z",
-  "ultimaIA": "2026-12-23T01:15:22.438Z",
+  "actualizado": "2026-12-23T01:40:22.767Z",
+  "ultimaIA": "2026-12-23T01:40:22.767Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261223011500",
-      "fecha": "2026-12-23T01:15:22.438Z",
+      "id": "n20261223014000",
+      "fecha": "2026-12-23T01:40:22.767Z",
       "semana": 16,
-      "titulo": "Dolphins visitan a Chargers en duelo clave semana 16",
+      "titulo": "Cowboys se quedan atrás en la temporada",
       "claves": [
-        "Dolphins enfrentan a Chargers de visita en la semana 16.",
-        "Afición de Miami analiza proyecciones y expectativas para el encuentro.",
-        "Duelo entre conferencias con implicaciones para los cierres fantasy."
+        "Dallas se aleja de las tendencias actuales",
+        "El equipo no se da oportunidades de ganar",
+        "Problemas profundos de ejecución en el cierre"
       ],
-      "contexto": "Los Miami Dolphins se preparan para viajar y medirse ante los Los Angeles Chargers en la semana 16. La afición de los Dolphins abrió la discusión para proyectar el resultado de este enfrentamiento crucial en la recta final de la temporada regular. El choque fuera de casa genera expectación entre los seguidores del equipo, quienes evalúan el rendimiento esperado de la escuadra en este compromiso dominical.",
-      "fantasy": "En la semana 16 de los playoffs de fantasy football, los enfrentamientos directos entre Miami y Los Angeles exigen analizar con cuidado el potencial ofensivo de ambos equipos. Al ser un duelo de visitantes para Miami, debes ajustar las expectativas en formatos PPR y estándar. Monitoréalos de cerca para ajustar tus alineaciones titulares en rondas definitivas antes de arrancar los partidos del domingo.",
-      "equipo_impacto": "El esquema ofensivo de Miami enfrenta un reto importante jugando fuera de casa ante Los Angeles en la semana 16. La ejecución colectiva determinará el volumen disponible para sus piezas clave en este cierre de torneo.",
-      "accion": "Revisa tus opciones de la semana 16 y ajusta tus alineaciones considerando este choque entre Miami y Los Angeles.",
+      "contexto": "La temporada de los Cowboys ha estado marcada por quedarse muy atrás en las tendencias competitivas de la liga, lo que refleja una falta de competitividad alarmante en las semanas recientes. Yahoo Sports reporta que la organización simplemente no se está dando ninguna oportunidad de competir en esta etapa del año.",
+      "fantasy": "Para tus alineaciones de fantasy en la semana 16, evita confiar en piezas ofensivas secundarias de Dallas ante este panorama desalentador. El impacto es negativo en ligas de cualquier formato, ya que la ofensiva carece de la consistencia necesaria para asegurar puntos seguros.",
+      "equipo_impacto": "Esta situación generalizada afecta el potencial de todos los jugadores involucrados, reduciendo drásticamente su techo de puntos semanales y complicando cualquier alineación.",
+      "accion": "Manda a la banca a cualquier jugador secundario de Dallas para la semana 16.",
       "en": {
-        "titulo": "Dolphins Visit Chargers in Key Week 16 Matchup",
+        "titulo": "Cowboys fall way behind this season",
         "claves": [
-          "Dolphins face Chargers on the road in Week 16.",
-          "Miami fans discuss predictions and expectations for the matchup.",
-          "Inter-conference game carries fantasy implications for playoff lineups."
+          "Dallas falls behind current league trends",
+          "The team is not giving itself a chance",
+          "Deep execution problems late in the year"
         ],
-        "contexto": "The Miami Dolphins are preparing to travel and face the Los Angeles Chargers in Week 16. Dolphins fans opened discussions to project the outcome of this crucial matchup down the stretch of the regular season. The road game generates anticipation among team followers, who are evaluating the team's expected performance in this Sunday contest.",
-        "fantasy": "In Week 16 of the fantasy football playoffs, direct matchups between Miami and Los Angeles require careful analysis of both offensive potentials. Being a road game for Miami, you must adjust expectations in PPR and standard formats. Monitor them closely to fine-tune your starting lineups in championship rounds before Sunday kickoff.",
-        "equipo_impacto": "Miami's offensive scheme faces a major challenge playing on the road against Los Angeles in Week 16. Team execution will determine the overall volume available for key assets late in the season.",
-        "accion": "Review your Week 16 options and adjust your lineups considering this Miami versus Los Angeles matchup."
+        "contexto": "The Cowboys' season has been defined by falling way behind competitive league trends, reflecting an alarming lack of competitiveness in recent weeks. Yahoo Sports reports that the organization simply isn't giving itself any chance to compete at this point in the year.",
+        "fantasy": "For your fantasy lineups in week 16, avoid trusting secondary offensive pieces from Dallas given this discouraging outlook. The impact is negative in leagues of any format, as the offense lacks the consistency needed to secure safe points.",
+        "equipo_impacto": "This overall situation limits the potential of all players involved, drastically reducing their weekly scoring ceiling and complicating any starting decision.",
+        "accion": "Bench any secondary Dallas players for week 16."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "MIA",
+      "impacto": "BAJA",
+      "equipo": "DAL",
       "equipos": [
-        "MIA",
-        "LAC"
+        "DAL"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-week-16-010000735.html",
-          "t": "Miami Dolphins Discussion: Week 16 Game Vs Los Angeles Chargers Predictions Edition"
+          "u": "https://sports.yahoo.com/nfl/articles/identifying-another-trend-cowboys-fell-013000299.html",
+          "t": "Identifying another trend the Cowboys fell way behind this season"
         }
       ],
-      "menciona": []
+      "menciona": [
+        "3294"
+      ]
     }
   ],
   "lesionados": [
@@ -229,8 +230,8 @@
     "7694",
     "HOU",
     "4147",
-    "12511",
     "6083",
+    "12511",
     "DET",
     "9225",
     "12492",
