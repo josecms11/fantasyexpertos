@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T04:35:44.194Z",
-  "ultimaIA": "2026-12-23T02:50:22.728Z",
+  "actualizado": "2026-12-23T04:40:42.394Z",
+  "ultimaIA": "2026-12-23T04:40:42.394Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261223025000",
-      "fecha": "2026-12-23T02:50:22.728Z",
+      "id": "n20261223044000",
+      "fecha": "2026-12-23T04:40:42.394Z",
       "semana": 16,
-      "titulo": "Entrenador de Will Howard lo compara con Brock Purdy",
+      "titulo": "Mike McCarthy enfrenta presión en Pittsburgh rumbo a semana 16",
       "claves": [
-        "Entrenador personal resalta su procesamiento y trabajo de pies.",
-        "Comparación con Brock Purdy genera expectativas en Pittsburgh.",
-        "Elogios son proyecciones mientras Steelers buscan mantener esperanzas de playoffs."
+        "Un joven jugador de hockey pidió despedir a Mike McCarthy.",
+        "La frustración de los aficionados en Pittsburgh aumenta en semana 16.",
+        "El ambiente hostil genera incertidumbre en el entorno del equipo."
       ],
-      "contexto": "El entrenador de quarterbacks de Will Howard comparó el perfil del novato con el de Brock Purdy previo a su debut en la semana 16. El especialista destacó los ajustes mecánicos en su trabajo de pies y su rápida toma de decisiones. Aunque la comparación entusiasma, el análisis reconoce que estos elogios son más una proyección que una realidad probada. Pittsburgh necesita efectividad para mantener sus aspiraciones de playoffs.",
-      "fantasy": "Para efectos de fantasy football en la semana 16, Will Howard se perfila únicamente como una opción de nivel QB2 o de emergencia en ligas Superflex. La comparación con Brock Purdy sugiere un potencial administrador de juego eficiente, pero confiar en un mariscal de campo en su debut durante las semifinales de fantasy representa un riesgo elevado. Mantén tus expectativas moderadas hasta ver su desempeño real en el terreno de juego.",
-      "equipo_impacto": "El ingreso de Will Howard busca estabilizar la ofensiva aérea de Pittsburgh. Si el novato logra procesar rápido las lecturas como sugiere su entrenador, receptores como George Pickens mantendrán un volumen utilizable en semanas decisivas.",
-      "accion": "Agrega a Will Howard solo en ligas Superflex o de 2 QB como opción de reserva para la semana 16.",
+      "contexto": "La tensión rodea a Pittsburgh previo a la semana 16. Durante un partido de los Penguins, un joven jugador de hockey sorprendió a la multitud al pedir abiertamente el despido del entrenador Mike McCarthy. El descontento de la afición en la ciudad refleja el momento complicado del equipo en esta recta final de la temporada regular, donde la presión mediática sigue creciendo sin pausa.",
+      "fantasy": "Aunque las peticiones de despido hacia Mike McCarthy vienen desde las tribunas, la inestabilidad en el cuerpo técnico suele traducirse en decisiones impredecibles para los esquemas ofensivos. De cara a la semana 16, este clima de presión puede afectar el volumen de jugadas y la consistencia en ligas redraft y dynasty. Es un panorama neutral que exige cautela total si dependes de piezas clave de Pittsburgh en playoffs fantasy.",
+      "equipo_impacto": "El ambiente tenso en la ciudad pone reflectores sobre la preparación táctica de Pittsburgh. Mike McCarthy necesita ajustar su plan de juego rápidamente para evitar una caída mayor que comprometa el rendimiento colectivo en la semana 16.",
+      "accion": "Monitorea las tendencias del plan ofensivo de Pittsburgh antes de alinear sus opciones en semana 16.",
       "en": {
-        "titulo": "Will Howard's QB Coach Compares Him to Brock Purdy",
+        "titulo": "Mike McCarthy Faces Intense Pressure in Pittsburgh Week 16",
         "claves": [
-          "QB coach highlights footwork shift and processing speed.",
-          "Purdy comparison creates intrigue ahead of Howard's debut.",
-          "Steelers need immediate QB stability for playoff push."
+          "Youth hockey player publicly called to fire Mike McCarthy.",
+          "Fan frustration rises in Pittsburgh entering Week 16.",
+          "Coaching environment creates uncertainty around team operations."
         ],
-        "contexto": "Will Howard's quarterback coach compared the rookie's profile to Brock Purdy ahead of his week 16 debut. The coach highlighted mechanical adjustments in his footwork and fast processing skills. While the comparison sparks excitement, the report notes that high praise remains more of a projection than reality right now. Pittsburgh urgently needs competent quarterback play to keep its postseason ambitions alive down the stretch.",
-        "fantasy": "For fantasy football purposes in week 16, Will Howard remains strictly a QB2 or emergency option in Superflex formats. While the Brock Purdy comparison hints at efficient game-manager potential, trusting a rookie making his first career start during fantasy playoffs carries immense risk. Keep expectations tempered until Howard proves his processing speed under real NFL pressure.",
-        "equipo_impacto": "Howard taking over aims to stabilize Pittsburgh's passing attack. If the rookie executes quick reads as advertised, receivers like George Pickens should maintain viable targets in crucial matchups.",
-        "accion": "Add Will Howard only in Superflex or 2 QB leagues as depth for week 16."
+        "contexto": "Tension surrounds Pittsburgh heading into Week 16. During a Penguins game, a youth hockey player surprised attendees by calling for the firing of head coach Mike McCarthy. The fan discontent across the city highlights a difficult stretch for the team, as media scrutiny and public backlash continue to grow during this critical late-season period.",
+        "fantasy": "While calls for Mike McCarthy to be fired stem from local fans, coaching instability can often lead to unpredictable game planning. Heading into Week 16, this stressful environment could impact play-calling volume and consistency across redraft and dynasty formats. Expect a neutral outlook that warrants careful monitoring if relying on Pittsburgh players during fantasy playoffs.",
+        "equipo_impacto": "The surrounding noise puts additional pressure on Pittsburgh's coaching staff. Head coach Mike McCarthy must refine his tactical approach swiftly to ensure overall team execution remains steady for Week 16 competition.",
+        "accion": "Monitor Pittsburgh's offensive game plan trends before setting your Week 16 fantasy lineups."
       },
-      "etiqueta": "WAIVER",
+      "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
       "equipo": "PIT",
       "equipos": [
-        "PIT",
-        "SF"
+        "PIT"
       ],
-      "jugadores": [
-        "12511",
-        "8183"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/what-can-steelers-expect-from-will-howards-debut-from-footwork-shift-to-processing-howards-qb-coach-compares-him-to-brock-purdy-024630033.html",
-          "t": "What can Steelers expect from Will Howard’s debut? From footwork shift to processing, Howard’s QB coach compares him to Brock Purdy"
+          "u": "https://sports.yahoo.com/nfl/articles/youth-hockey-player-stuns-everyone-042854064.html",
+          "t": "Youth hockey player stuns everyone at Penguins game by calling for Steelers to fire Mike McCarthy"
         }
       ],
       "menciona": []
@@ -229,24 +225,24 @@
     "12499",
     "13269",
     "12502",
-    "7694",
     "HOU",
+    "7694",
     "4147",
     "6083",
-    "12511",
     "DET",
     "9225",
+    "12511",
     "9230",
     "12492",
     "11562",
-    "9756",
     "9754",
+    "9756",
     "12520",
     "7553",
     "12535",
-    "13421",
     "5995",
     "11539",
+    "13421",
     "BAL"
   ],
   "soltados": [
