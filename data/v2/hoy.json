@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-22T23:55:21.414Z",
-  "ultimaIA": "2026-12-22T08:28:57.191Z",
+  "actualizado": "2026-12-23T00:00:22.706Z",
+  "ultimaIA": "2026-12-23T00:00:22.706Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,151 @@
   ],
   "noticias": [
     {
-      "id": "n20261222082800",
-      "fecha": "2026-12-22T08:28:57.191Z",
+      "id": "n20261223000000",
+      "fecha": "2026-12-23T00:00:22.706Z",
       "semana": 16,
-      "titulo": "Josh Downs sufre decepción total en semana 15",
+      "titulo": "Daniel Jones toma la titularidad en Atlanta semana 16",
       "claves": [
-        "Atrapó solo un pase",
-        "Conquistó seis yardas totales",
-        "Registró su cifra más baja"
+        "Mariscal titular 4 de Falcons en la temporada 2026.",
+        "Reemplaza a Andy Dalton para enfrentar a Tampa Bay en semana 16.",
+        "Atlanta busca respuestas tras ausencias por lesión en ofensiva."
       ],
-      "contexto": "Durante la semana 15 contra los Patriots, Josh Downs tuvo una actuación sumamente discreta al registrar únicamente una recepción para seis yardas, convirtiéndose en el total más bajo de toda su temporada actual y encendiendo las alarmas de inconsistencia.",
-      "fantasy": "Este desplome en producción baja drásticamente las expectativas para los managers que confían en él como flex o WR3 en ligas PPR de cara a los momentos definitorios de la postemporada de fantasy.",
-      "equipo_impacto": "La ofensiva limita sus opciones aéreas de confianza, obligando al cuerpo técnico a buscar alternativas para mover las cadenas ante coberturas cerradas.",
-      "accion": "Mantenlo en la banca y busca mejores opciones disponibles en tu waiver wire.",
+      "contexto": "Los Falcons nombraron a Daniel Jones como su mariscal de campo titular para la semana 16 contra los Buccaneers. Jones se convierte en el mariscal 4 en iniciar para Atlanta en esta campaña 2026, tomando el puesto tras el movimiento con Andy Dalton. El mariscal enfrenta un panorama complejo en la semana 16 debido a las bajas confirmadas en el ataque aéreo del equipo.",
+      "fantasy": "Evita arrancar a Daniel Jones en ligas de 1 QB en la semana 16. Su valor se limita exclusivamente a formatos Superflex o ligas de 2 QB como opción de urgencia. Con Drake London fuera por conmoción y Bijan Robinson en duda por rodilla, el techo fantasy de Jones ronda apenas 11.0 pts en la semana 16.",
+      "equipo_impacto": "La llegada de Daniel Jones le quita estabilidad al ataque aéreo de Atlanta. Afecta el volumen de pases para sus receptores y consolida un panorama de bajo rendimiento frente a Buccaneers.",
+      "accion": "Déjalo libre en ligas de 1 QB y solo considéralo en formatos Superflex.",
       "en": {
-        "titulo": "Josh Downs struggles heavily in week 15",
+        "titulo": "Daniel Jones named Falcons starting QB for Week 16",
         "claves": [
-          "Caught only one pass",
-          "Gained six total yards",
-          "Recorded a season low"
+          "4th starting QB for Falcons in the 2026 season.",
+          "Replaces Andy Dalton to face Buccaneers in Week 16.",
+          "Low fantasy ceiling given missing weapons in the offense."
         ],
-        "contexto": "During week 15 against the Patriots, Josh Downs put up a very quiet performance with just one reception for six yards, marking his lowest total of the season and raising consistency concerns.",
-        "fantasy": "This major production drop severely lowers expectations for managers relying on him as a flex or WR3 in PPR leagues for fantasy playoffs.",
-        "equipo_impacto": "The offense limits reliable aerial options, forcing the coaching staff to look for alternatives to move the chains.",
-        "accion": "Keep him on your bench and look for better options on the waiver wire."
+        "contexto": "The Falcons have named Daniel Jones as their starting quarterback for Week 16 against the Buccaneers. Jones becomes Atlanta's 4th different starting quarterback this season, replacing Andy Dalton under center. He faces a tough assignment in Week 16 with several key offensive weapons battling injuries.",
+        "fantasy": "Avoid starting Daniel Jones in 1-QB leagues for Week 16. His value is strictly confined to Superflex or 2-QB formats as a waiver wire desperation option. With Drake London out with a concussion and Bijan Robinson questionable with a knee injury, Jones has a low ceiling around 11.0 pts.",
+        "equipo_impacto": "Jones taking over lowers the stability of Atlanta's passing attack. It hurts the target quality for secondary receivers and limits the overall scoring output against Tampa Bay.",
+        "accion": "Leave him on waivers in standard leagues; consider only in Superflex."
       },
-      "etiqueta": "BAJA",
-      "impacto": "BAJA",
-      "equipo": "IND",
+      "etiqueta": "WAIVER",
+      "impacto": "NEUTRO",
+      "equipo": "ATL",
       "equipos": [
-        "IND",
-        "NE",
-        "KC"
+        "ATL",
+        "TB"
       ],
       "jugadores": [
-        "9500"
+        "5870"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/nothing-josh-downs-week-15-081326984.html",
-          "t": "Nothing from Josh Downs in Week 15"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+          "t": "Falcons to start Daniel Jones at QB against Buccaneers"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
+          "t": "\n                        Daniel Jones gets another NFL chance as Falcons make surprising QB switch\n                    "
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261223000001",
+      "fecha": "2026-12-23T00:00:22.706Z",
+      "semana": 16,
+      "titulo": "Chase Brown sufre esguince y arriesga la semana 16",
+      "claves": [
+        "Esguince de tobillo pone en duda su juego ante Colts.",
+        "Zac Taylor justificó mantener titulares en paliza de semana 15.",
+        "Samaje Perine también arrastra molestia en la cadera."
+      ],
+      "contexto": "Chase Brown sufrió un esguince de tobillo durante la derrota ante los Panthers en la semana 15, lo que pone en duda su presencia para el duelo de la semana 16 contra los Colts. El entrenador Zac Taylor defendió su decisión de mantener a los titulares en el terreno pese al abultado marcador en el partido donde Brown se lesionó.",
+      "fantasy": "Si tienes a Chase Brown en tu equipo, debes preparar un plan B de inmediato para la semana 16. Con el corredor calificado como cuestionable y reportes indicando dudas reales sobre su disponibilidad, su riesgo es alto. Monitorea a Samaje Perine en waivers, aunque Perine también aparece cuestionable por lesión en la cadera.",
+      "equipo_impacto": "Si Brown no juega, el ataque terrestre de Cincinnati pierde su arma principal. Obligará a Joe Burrow a lanzar más pases si logra jugar en la semana 16.",
+      "accion": "Busca de inmediato un suplente en la agencia libre por si no juega.",
+      "en": {
+        "titulo": "Chase Brown suffers ankle sprain ahead of Week 16",
+        "claves": [
+          "Ankle sprain puts his status in doubt versus Colts.",
+          "Zac Taylor defended keeping starters in during blowouts.",
+          "Samaje Perine also listed as questionable with hip injury."
+        ],
+        "contexto": "Chase Brown suffered an ankle sprain during the team's lopsided loss to the Panthers, putting his availability for Week 16 against the Colts in serious doubt. Head coach Zac Taylor defended leaving his starters in the game during the blowout win by Carolina where Brown ultimately got injured.",
+        "fantasy": "If you own Chase Brown, prepare a backup option immediately for Week 16. With the running back listed as questionable and reports suggesting real doubt for his availability, his start status is high risk. Look at Samaje Perine on waivers as insurance, though Perine is also questionable with a hip injury.",
+        "equipo_impacto": "Missing Brown deprives Cincinnati of its primary backfield threat. It forces the offense to rely even more heavily on Joe Burrow's arm against Indianapolis.",
+        "accion": "Pick up a replacement RB on waivers immediately as insurance."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "CIN",
+      "equipos": [
+        "CIN",
+        "IND"
+      ],
+      "jugadores": [
+        "9224"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
+          "t": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
+          "t": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261223000002",
+      "fecha": "2026-12-23T00:00:22.706Z",
+      "semana": 16,
+      "titulo": "Tanner McKee será titular con Eagles en semana 16",
+      "claves": [
+        "Joe Milton III fuera por lesión en el tobillo.",
+        "McKee iniciará el juego del jueves ante Texans.",
+        "Ofensiva de Philadelphia mermada por múltiples bajas."
+      ],
+      "contexto": "Los Eagles confirmaron que Tanner McKee tomará la titularidad como mariscal de campo para el partido del jueves por la noche en la semana 16 contra los Texans. La decisión llega tras la lesión de tobillo que sufrió Joe Milton III, la cual podría marginarlo por el resto de la temporada 2026.",
+      "fantasy": "Tanner McKee no debe ser alineado en ligas estándar de fantasy en la semana 16. La ofensiva de Philadelphia llega mermada con Saquon Barkley descartado por hombro y Dallas Goedert descartado por hombro, además de DeVonta Smith cuestionable por la espalda. McKee tiene un valor cercano a 0 pts fuera de ligas profundas de 2 QB.",
+      "equipo_impacto": "El ataque de Eagles pierde potencial ofensivo. Los receptores mermados por lesiones verán pases de menor calidad, desplomando las proyecciones de Philadelphia frente a Houston.",
+      "accion": "Déjalo en la agencia libre en ligas tradicionales de 1 QB.",
+      "en": {
+        "titulo": "Tanner McKee named Eagles starting QB for Week 16",
+        "claves": [
+          "Joe Milton III sidelined with an ankle injury.",
+          "McKee gets start Thursday night against the Texans.",
+          "Eagles offense severely depleted by key player injuries."
+        ],
+        "contexto": "The Eagles will start Tanner McKee at quarterback for Thursday night's Week 16 matchup against the Texans. The change comes after Joe Milton III suffered an ankle injury that could potentially keep him out for the rest of the season, putting McKee back under center.",
+        "fantasy": "Tanner McKee should not be started in standard fantasy football leagues for Week 16. Philadelphia's offense is heavily battered with Saquon Barkley out with a shoulder injury and Dallas Goedert out with a shoulder injury as well. McKee holds virtually zero value outside deep 2-QB leagues.",
+        "equipo_impacto": "McKee's insertion limits Philadelphia's offensive potential. Deprived of key playmakers, the passing game faces a tough ceiling against a solid Texans defense on short rest.",
+        "accion": "Leave McKee on waivers in all single-QB fantasy leagues."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "PHI",
+      "equipos": [
+        "PHI",
+        "HOU"
+      ],
+      "jugadores": [
+        "9230"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+          "t": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+          "t": "\n                        Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury\n                    "
         }
       ],
       "menciona": []
@@ -271,17 +375,17 @@
     "421",
     "11834",
     "10218",
-    "13968",
     "2505",
+    "13968",
     "13296",
     "11625"
   ],
   "duelo": {
-    "a": "Jordan Love",
-    "b": "Joe Burrow",
-    "veredicto": "Arranca a Joe Burrow por su alto piso proyectado de 23.5 puntos fantasy y su probada consistencia frente a defensivas complicadas en esta recta final."
+    "a": "Chuba Hubbard",
+    "b": "Tony Pollard",
+    "veredicto": "Arranca a Chuba Hubbard (19.0 pts proyección) sobre Tony Pollard (18.3 pts) en semana 16. Hubbard mantiene mayor volumen de toques garantizados en el juego terrestre y mejor oportunidad de anotación en zona de gol."
   },
-  "dueloFecha": "2026-12-22T00:03:12.194Z",
+  "dueloFecha": "2026-12-23T00:00:22.706Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
