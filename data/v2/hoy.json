@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T11:26:07.033Z",
-  "ultimaIA": "2026-12-23T09:46:06.555Z",
+  "actualizado": "2026-12-23T11:31:07.915Z",
+  "ultimaIA": "2026-12-23T11:31:07.915Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,50 @@
   ],
   "noticias": [
     {
-      "id": "n20261223094600",
-      "fecha": "2026-12-23T09:46:06.555Z",
+      "id": "n20261223113100",
+      "fecha": "2026-12-23T11:31:07.915Z",
       "semana": 16,
-      "titulo": "Saints descartan a Tyler Shough para semana 16",
+      "titulo": "Cousins, Cisco y Downs listos para 18 partidos",
       "claves": [
-        "Tyler Shough descartado para el duelo",
-        "Saints realizan práctica ligera el martes",
-        "Lesión en hombro deja fuera al pasador"
+        "Jugadores alcanzarán 18 partidos esta temporada",
+        "Hito histórico en la NFL moderna",
+        "Disponibilidad constante para fantasy football"
       ],
-      "contexto": "Los New Orleans Saints realizaron una práctica ligera y decidieron descartar oficialmente al mariscal de campo Tyler Shough para el enfrentamiento de la semana 16 ante los Arizona Cardinals debido a una lesión en el hombro articulación acromioclavicular. Esta baja obliga al equipo a ajustar su estrategia ofensiva de cara al cierre de temporada.",
-      "fantasy": "Esta baja elimina cualquier opción de alinear a Tyler Shough en ligas de fantasy football, especialmente en formatos superflex o de dos quarterbacks donde su presencia ya era marginal. Los managers deben buscar alternativas de emergencia en la agencia libre para la semana 16.",
-      "equipo_impacto": "La ausencia de Tyler Shough altera la rotación ofensiva de los Saints, obligando al cuerpo técnico a confiar en otras opciones bajo el centro para sostener el ataque aéreo y terrestre del equipo.",
-      "accion": "Manda a la banca o descarta cualquier plan de alinear a Tyler Shough en tu alineación fantasy.",
+      "contexto": "Kirk Cousins, Andre Cisco y Josh Downs están en camino de completar 18 juegos de temporada regular este año. Este fenómeno, reportado por Yahoo Sports, destaca la durabilidad excepcional de estos jugadores en una liga que eventualmente podría adoptar este formato para todos sus integrantes, marcando un precedente importante en la resistencia física dentro de la NFL actual.",
+      "fantasy": "Para los managers de fantasy, la disponibilidad es la mejor habilidad. Tener jugadores como Cousins o Downs que mantienen su ritmo durante una temporada extendida brinda una ventaja competitiva enorme. Su consistencia permite proyectar puntos semana a semana sin el temor constante a lesiones por desgaste, lo cual es vital en las etapas finales de los playoffs de fantasy.",
+      "equipo_impacto": "La presencia constante de estos jugadores estabiliza las rotaciones de sus respectivos equipos, permitiendo que los esquemas ofensivos y defensivos se mantengan fluidos y predecibles, algo fundamental para el éxito colectivo en el cierre del calendario.",
+      "accion": "Asegúrate de mantener a estos jugadores en tu alineación inicial si tus proyecciones lo confirman.",
       "en": {
-        "titulo": "Saints rule out Tyler Shough for week 16",
+        "titulo": "Cousins, Cisco and Downs set for 18 games",
         "claves": [
-          "Tyler Shough ruled out for matchup",
-          "Saints hold walkthrough on Tuesday",
-          "Shoulder injury sidelines the quarterback"
+          "Players on track for 18-game season",
+          "Historic milestone in modern NFL",
+          "High availability for fantasy football"
         ],
-        "contexto": "The New Orleans Saints held a walkthrough and officially ruled out quarterback Tyler Shough for their week 16 matchup against the Arizona Cardinals due to a shoulder AC joint injury. This absence forces the team to adjust their offensive strategy down the stretch.",
-        "fantasy": "This absence eliminates any starting option for Tyler Shough in fantasy football leagues, especially in superflex or two-quarterback formats where his presence was already minimal. Managers must look for emergency alternatives on the waiver wire for week 16.",
-        "equipo_impacto": "Tyler Shough's absence alters the Saints offensive rotation, forcing the coaching staff to rely on alternative options under center to sustain the team's passing and rushing attack.",
-        "accion": "Bench or drop Tyler Shough from your fantasy starting lineup immediately."
+        "contexto": "Kirk Cousins, Andre Cisco, and Josh Downs are on track to complete 18 regular-season games this year. Reported by Yahoo Sports, this highlights exceptional durability in a league that may eventually adopt this format for all, setting a precedent for physical endurance in the current NFL.",
+        "fantasy": "For fantasy managers, availability is the best ability. Having players like Cousins or Downs who maintain their pace during an extended season provides a huge competitive edge. Their consistency allows for reliable weekly projections, which is vital during the final stages of fantasy playoffs.",
+        "equipo_impacto": "The constant presence of these players stabilizes team rotations, allowing offensive and defensive schemes to remain fluid and predictable, which is essential for collective success as the schedule concludes.",
+        "accion": "Keep these players in your starting lineup if your projections confirm their value."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "NO",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "ATL",
       "equipos": [
-        "NO",
-        "ARI"
+        "ATL",
+        "JAX",
+        "IND",
+        "MIN",
+        "KC"
       ],
       "jugadores": [
-        "12545",
-        "13533"
+        "1166",
+        "9500"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/tuesday-walkthrough-saints-vs-cardinals-092724322.html",
-          "t": "Tuesday’s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out"
+          "u": "https://sports.yahoo.com/nfl/articles/kirk-cousins-andre-cisco-josh-111017463.html",
+          "t": "Kirk Cousins, Andre Cisco and Josh Downs on pace to play 18 games this season"
         }
       ],
       "menciona": []
