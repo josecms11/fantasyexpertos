@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T00:45:22.290Z",
-  "ultimaIA": "2026-12-23T00:25:21.464Z",
+  "actualizado": "2026-12-23T00:50:23.526Z",
+  "ultimaIA": "2026-12-23T00:50:23.526Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261223002501",
-      "fecha": "2026-12-23T00:25:21.464Z",
+      "id": "n20261223005000",
+      "fecha": "2026-12-23T00:50:23.526Z",
       "semana": 16,
-      "titulo": "Colston Loveland regresa a entrenar con Bears",
+      "titulo": "Mike McGlinchey entrena limitado tras esguince de tobillo",
       "claves": [
-        "Primer entrenamiento desde su lesión de rodilla en Acción de Gracias",
-        "Lesión en rodilla izquierda sufrida a inicios del partido",
-        "Reportado como fuera en el estatus oficial de semana 16"
+        "Mike McGlinchey reportó entrenamiento limitado el martes con Denver.",
+        "Sufre un esguince alto de tobillo pero podría jugar.",
+        "Su presencia ayuda a la protección aérea de Denver."
       ],
-      "contexto": "El ala cerrada de los Bears, Colston Loveland, regresó a los entrenamientos este martes por 1ra vez desde que sufrió una lesión en la rodilla izquierda a inicios del juego en Acción de Gracias. A pesar de reencontrarse con el emparrillado en las prácticas de Chicago, su estatus oficial lo confirma fuera para la semana 16.",
-      "fantasy": "Al estar listado como fuera en el reporte oficial, no debes alinear a Colston Loveland en la semana 16 bajo ninguna circunstancia. Sin embargo, su regreso a la práctica indica que podría estar listo para reaparecer en la semana 17 o 18. Mantenlo en tu banca como un guardado estratégico si tu liga se extiende hasta el cierre de temporada regular.",
-      "equipo_impacto": "Chicago recupera a 1 de sus objetivos favoritos en zona de anotación durante las prácticas. Su evolución médica da un respiro a la ofensiva aérea de los Bears para encarar el cierre del año 2026.",
-      "accion": "Mantén a Colston Loveland en tu banca sin alinearlo en semana 16.",
+      "contexto": "El tackle ofensivo de los Denver Broncos, Mike McGlinchey, fue registrado como participante limitado en la práctica del martes. A pesar de sufrir un esguince alto de tobillo, el reporte indica que la lesión podría no dejarlo fuera del próximo encuentro. Que un liniero titular entrene iniciando la semana 16 da esperanzas al ataque aéreo de Denver, que necesita estabilidad en la protección del pasador para los juegos cruciales de la temporada.",
+      "fantasy": "La disponibilidad de Mike McGlinchey representa una excelente noticia fantasy para el mariscal Bo Nix en la semana 16. Contar con su tackle derecho titular asegura mejor tiempo en la bolsa de protección y beneficia el juego terrestre. Si termina jugando, impulsa levemente el valor de las piezas ofensivas de Denver en ligas profundas o formatos de 2 QB, manteniendo la línea de bloqueo sólida para las decisiones decisivas.",
+      "equipo_impacto": "La presencia del veterano da estabilidad a la línea ofensiva de Denver. Evitar que un suplente tome el puesto protege el bolsillo y le da continuidad a la ejecución del ataque terrestre y aéreo en la semana 16.",
+      "accion": "Monitorea el reporte de prácticas de los Broncos antes de definir la alineación titular en la semana 16.",
       "en": {
-        "titulo": "Colston Loveland returns to practice for Bears",
+        "titulo": "Mike McGlinchey limited in practice with ankle injury",
         "claves": [
-          "First practice session since Thanksgiving left knee injury",
-          "Left knee injury suffered early in Thanksgiving game",
-          "Official injury status confirms him out for Week 16"
+          "Mike McGlinchey was a limited participant in Tuesday's practice.",
+          "He is dealing with a high-ankle sprain but might play.",
+          "His status is key for Denver's pass protection unit."
         ],
-        "contexto": "Chicago Bears tight end Colston Loveland returned to practice on Tuesday for the 1st time since injuring his left knee early on Thanksgiving Day. Despite returning to the practice field with his teammates, his official injury status confirms he remains ruled out for Week 16 action. The team will continue monitoring his recovery progress.",
-        "fantasy": "Since Loveland is ruled out on the official status report, you cannot start him in Week 16 fantasy lineups. However, his return to practice is an encouraging sign for Week 17 or 18. Keep him stashed on your bench if your fantasy league plays through the final weeks of the regular season.",
-        "equipo_impacto": "The Bears get 1 of their red zone targets back on the practice field. His gradual return brings positive momentum to Chicago passing attack heading into the final stretch of 2026.",
-        "accion": "Keep Colston Loveland stashed on your bench for Week 16."
+        "contexto": "Denver Broncos offensive tackle Mike McGlinchey was listed as a limited participant during Tuesday's practice session. Despite dealing with a reported high-ankle sprain, early indications suggest the injury might not keep him off the field for the upcoming game. Having a starting tackle return to practice early in week 16 provides positive news for an offense seeking stability upfront for the final stretch of the season.",
+        "fantasy": "The potential availability of Mike McGlinchey is a boost for quarterback Bo Nix in week 16 fantasy matchups. Having his starting right tackle on the field offers better protection in the pocket and aids running lanes. If McGlinchey active, Denver offensive assets get a slight upgrade in deeper leagues and 2 QB formats due to improved offensive line play.",
+        "equipo_impacto": "McGlinchey's potential presence stabilizes the Denver offensive line. Preventing a backup from stepping in helps maintain pocket integrity and supports the continuity of both the passing and rushing schemes in week 16.",
+        "accion": "Monitor Denver's injury report before locking in your week 16 fantasy starters."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "NEUTRO",
-      "equipo": "CHI",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "DEN",
       "equipos": [
-        "CHI"
+        "DEN"
       ],
-      "jugadores": [
-        "12517"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
-          "t": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/broncos-list-ot-mike-mcglinchey-004623545.html",
+          "t": "Broncos list OT Mike McGlinchey as limited participant Tuesday"
         }
       ],
       "menciona": []
