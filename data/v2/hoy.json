@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T01:06:48.151Z",
-  "ultimaIA": "2026-12-24T00:46:48.165Z",
+  "actualizado": "2026-12-24T01:11:47.979Z",
+  "ultimaIA": "2026-12-24T01:11:47.979Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261224004600",
-      "fecha": "2026-12-24T00:46:48.165Z",
+      "id": "n20261224011100",
+      "fecha": "2026-12-24T01:11:47.979Z",
       "semana": 16,
-      "titulo": "Bijan Robinson ausente en práctica con los Falcons",
+      "titulo": "Brock Purdy lidera ataque de 49ers ante Kansas City",
       "claves": [
-        "El corredor estrella de Atlanta no entrenó previo a semana 16.",
-        "Reportan molestia en la rodilla tras el reporte oficial defensivo.",
-        "Su estatus rumbo al juego navideño genera dudas en fantasy."
+        "Yahoo Sports sitúa a 49ers en nivel superior ante Chiefs.",
+        "Brock Purdy llega con proyección de 19.8 pts fantasy.",
+        "San Francisco busca imponer condiciones en la semana 16."
       ],
-      "contexto": "Rumbo a la semana 16 de la NFL, las alarmas se encendieron en Atlanta tras confirmarse que Bijan Robinson no participó en el entrenamiento de los Falcons. El corredor estrella aparece oficialmente como cuestionable por una molestia en la rodilla. De cara a los duelos de playoffs de fantasy football en estas fechas navideñas, el cuerpo técnico monitorea de cerca su evolución física antes del crucial enfrentamiento del equipo.",
-      "fantasy": "La ausencia de Bijan Robinson en la práctica impacta directamente a los managers en semifinales de fantasy football. Si el corredor no logra vestirse para la semana 16, su valor fantasy sufriría un golpe severo, beneficiando el volumen del resto del backfield de Atlanta en ligas PPR y formato estándar. Debes monitorear los reportes de entrenamientos diarios antes de tomar una decisión definitiva sobre tu alineación titular.",
-      "equipo_impacto": "Sin Bijan Robinson al 100 %, la ofensiva de Atlanta pierde a su principal arma multifacética en el juego terrestre y aéreo. El plan de juego tendría que recargarse en el ataque por aire y en los corredores suplentes del plantel para mantener el ritmo ofensivo en la semana 16.",
-      "accion": "Asegura una opción de respaldo de inmediato en tu banca mientras se define el reporte de salud de Bijan Robinson.",
-      "en": {
-        "titulo": "Bijan Robinson Misses Practice for Falcons",
-        "claves": [
-          "Star running back missed Atlanta practice ahead of Week 16.",
-          "Officially listed with a knee issue on the injury report.",
-          "Status remains uncertain for upcoming holiday fantasy matchup."
-        ],
-        "contexto": "Ahead of Week 16 in the NFL, concern grew in Atlanta as star running back Bijan Robinson missed practice for the Falcons. Robinson is currently listed as questionable due to a knee injury on the team's official report. With fantasy football playoffs underway during the holiday slate, the coaching staff is closely monitoring his physical status ahead of their pivotal matchup.",
-        "fantasy": "Bijan Robinson's missed practice directly impacts managers competing in fantasy football playoffs. If the star back is limited or unable to play in Week 16, his projection takes a hit across PPR and standard formats, shifting opportunities to secondary rushers. Fantasy owners must track final practice reports carefully before locking in starting lineups for this critical week.",
-        "equipo_impacto": "Without Bijan Robinson fully healthy, Atlanta's offense loses its most versatile threat in both the running and passing game. The offensive scheme will need to rely more heavily on alternate options to sustain drive efficiency in Week 16.",
-        "accion": "Stash a high-upside backup option immediately while monitoring Bijan Robinson's injury report."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "ATL",
-      "equipos": [
-        "ATL"
-      ],
-      "jugadores": [
-        "9509"
-      ],
+      "contexto": "Yahoo Sports analizó los pronósticos contra la línea para la semana 16 y destacó el enfrentamiento entre Kansas City y San Francisco. Aunque Kansas City no es un mal conjunto, el reporte señala con claridad que los 49ers compiten en un nivel completamente superior en este momento. Este panorama coloca al mariscal de campo Brock Purdy en una posición inmejorable para comandar el esquema aéreo y sostener la producción ofensiva de su equipo.",
+      "fantasy": "En formatos PPR y ligas tradicionales, el mariscal de campo Brock Purdy se mantiene como una opción sólida de arranque. El modelo FX le otorga 19.8 pts para la semana 16, colocándolo dentro de la élite de la posición. Si compites en postemporada o en ligas con formato Superflex, Purdy ofrece un piso sumamente confiable y techo elevado ante una escuadra de Chiefs obligada a perseguir el marcador durante todo el encuentro.",
+      "equipo_impacto": "El dominio colectivo de San Francisco beneficia el flujo anotador general. Con los 49ers catalogados en otro escalón competitivo, Brock Purdy podrá alimentar con consistencia a armas estelares como Christian McCaffrey y George Kittle, incrementando el volumen de jugadas en zona roja.",
+      "accion": "Alinea con total confianza a Brock Purdy en tus semifinales de fantasy.",
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
-          "t": "\n                        NFL Week 16 injuries: Rams&#039; Davante Adams ruled out, Bijan Robinson misses practice for Falcons\n              "
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/betting/article/week-16-nfl-picks-against-the-spread-predictions-for-every-game-can-chiefs-keep-up-with-the-49ers-212644075.html",
+          "t": "Week 16 NFL picks against the spread, predictions for every game: Can Chiefs keep up with the 49ers?"
         }
       ],
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "SF",
+      "equipos": [
+        "SF",
+        "KC"
+      ],
+      "jugadores": [
+        "8183"
+      ],
+      "en": {
+        "titulo": "Brock Purdy leads 49ers attack against Kansas City",
+        "claves": [
+          "Yahoo Sports puts 49ers on another level over Chiefs.",
+          "Brock Purdy projected for 19.8 fantasy points this week.",
+          "San Francisco offense expects favorable game script against Kansas City."
+        ],
+        "contexto": "Yahoo Sports examined Week 16 matchups against the spread and highlighted the clash between Kansas City and San Francisco. While Kansas City is not considered a poor squad, the report explicitly noted that the 49ers operate on a completely different level right now. This positive outlook gives quarterback Brock Purdy prime conditions to guide the passing attack and maintain heavy offensive production throughout this crucial Week 16 regular season showdown.",
+        "fantasy": "In PPR formats and standard leagues, quarterback Brock Purdy remains a high-end starting option. The FX model projects him at 19.8 pts for Week 16, securing his spot among upper-tier signal callers. Fantasy managers competing in playoff rounds or Superflex formats should count on Purdy for both a dependable scoring floor and considerable upside as the 49ers look to control tempo against Kansas City.",
+        "equipo_impacto": "San Francisco's perceived superiority lifts the entire offensive ecosystem. With the 49ers viewed as a tier above, Brock Purdy should consistently feed Christian McCaffrey and George Kittle, ensuring reliable red-zone trips and efficient scoring sequences.",
+        "accion": "Lock Brock Purdy into your starting lineup for Week 16 matchups."
+      },
       "menciona": []
     }
   ],
