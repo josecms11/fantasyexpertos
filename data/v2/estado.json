@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-24T08:17:34.233Z",
+  "fecha": "2026-12-24T08:22:34.514Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[1.3s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[4.0s] ESPN: lesiones 799 · noticias 50",
-    "[4.1s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[5.0s] Fuentes nuevas: 0 · horario normal · toca IA: false",
-    "[5.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 20/40"
+    "[1.4s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[4.1s] ESPN: lesiones 799 · noticias 50",
+    "[4.2s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[5.2s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[5.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 20/40"
   ]
 }
