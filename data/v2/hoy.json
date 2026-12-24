@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T00:41:48.083Z",
-  "ultimaIA": "2026-12-24T00:21:51.645Z",
+  "actualizado": "2026-12-24T00:46:48.165Z",
+  "ultimaIA": "2026-12-24T00:46:48.165Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,44 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261224002101",
-      "fecha": "2026-12-24T00:21:51.645Z",
+      "id": "n20261224004600",
+      "fecha": "2026-12-24T00:46:48.165Z",
       "semana": 16,
-      "titulo": "Brote de enfermedad afecta a 5 Broncos previo al duelo",
+      "titulo": "Bijan Robinson ausente en práctica con los Falcons",
       "claves": [
-        "5 jugadores de Denver se pierden prácticas por enfermedad",
-        "Broncos enfrentan a Buffalo Bills en juego de Navidad",
-        "Complicaciones de preparación rumbo a la semana 16"
+        "El corredor estrella de Atlanta no entrenó previo a semana 16.",
+        "Reportan molestia en la rodilla tras el reporte oficial defensivo.",
+        "Su estatus rumbo al juego navideño genera dudas en fantasy."
       ],
-      "contexto": "Los Denver Broncos reportaron que 5 jugadores no pudieron entrenar durante los últimos 2 días debido a una enfermedad. La situación genera alarma en el equipo justo antes de su partido del día de Navidad contra los Buffalo Bills. El cuerpo técnico monitorea el estado físico del plantel a pocas horas del kickoff.",
-      "fantasy": "Esta contingencia médica puede mermar el rendimiento colectivo de los Broncos en la semana 16. Si afectó a titulares de la defensiva o del ataque, las proyecciones individuales podrían caer significativamente. Conviene vigilar los reportes del día del juego ante Buffalo Bills para evitar sorpresas de última hora en tus alineaciones fantasy.",
-      "equipo_impacto": "Perder 5 elementos en la preparación altera el plan de juego contra Buffalo Bills. La química y condición física del equipo de Denver podrían verse comprometidas durante este crucial encuentro navideño de la semana 16.",
-      "accion": "Revisa el reporte de inactivos de Denver antes del partido navideño para ajustar tu alineación.",
+      "contexto": "Rumbo a la semana 16 de la NFL, las alarmas se encendieron en Atlanta tras confirmarse que Bijan Robinson no participó en el entrenamiento de los Falcons. El corredor estrella aparece oficialmente como cuestionable por una molestia en la rodilla. De cara a los duelos de playoffs de fantasy football en estas fechas navideñas, el cuerpo técnico monitorea de cerca su evolución física antes del crucial enfrentamiento del equipo.",
+      "fantasy": "La ausencia de Bijan Robinson en la práctica impacta directamente a los managers en semifinales de fantasy football. Si el corredor no logra vestirse para la semana 16, su valor fantasy sufriría un golpe severo, beneficiando el volumen del resto del backfield de Atlanta en ligas PPR y formato estándar. Debes monitorear los reportes de entrenamientos diarios antes de tomar una decisión definitiva sobre tu alineación titular.",
+      "equipo_impacto": "Sin Bijan Robinson al 100 %, la ofensiva de Atlanta pierde a su principal arma multifacética en el juego terrestre y aéreo. El plan de juego tendría que recargarse en el ataque por aire y en los corredores suplentes del plantel para mantener el ritmo ofensivo en la semana 16.",
+      "accion": "Asegura una opción de respaldo de inmediato en tu banca mientras se define el reporte de salud de Bijan Robinson.",
       "en": {
-        "titulo": "Illness Hits 5 Broncos Players Before Christmas Game",
+        "titulo": "Bijan Robinson Misses Practice for Falcons",
         "claves": [
-          "5 Denver players missed practice with illness",
-          "Broncos face Buffalo Bills on Christmas Day",
-          "Preparation challenges ahead of Week 16 matchup"
+          "Star running back missed Atlanta practice ahead of Week 16.",
+          "Officially listed with a knee issue on the injury report.",
+          "Status remains uncertain for upcoming holiday fantasy matchup."
         ],
-        "contexto": "The Denver Broncos reported that 5 players missed practice over the past 2 days due to an illness. The situation creates concern for the team ahead of their Christmas Day showdown against the Buffalo Bills. The coaching staff is closely monitoring player health just hours before kickoff in Week 16.",
-        "fantasy": "This medical issue could impact Denver's overall performance in Week 16. If key starters on offense or defense are affected, individual fantasy projections could drop significantly. Fantasy managers should monitor inactive reports before the game against the Buffalo Bills to prevent unexpected bench duds in playoff lineups.",
-        "equipo_impacto": "Missing 5 players during practice disrupts game preparation for the matchup with the Buffalo Bills. Denver's team chemistry and physical conditioning could be compromised during this crucial Christmas Day Week 16 contest.",
-        "accion": "Check Denver's inactive report before the Christmas game to adjust your fantasy roster."
+        "contexto": "Ahead of Week 16 in the NFL, concern grew in Atlanta as star running back Bijan Robinson missed practice for the Falcons. Robinson is currently listed as questionable due to a knee injury on the team's official report. With fantasy football playoffs underway during the holiday slate, the coaching staff is closely monitoring his physical status ahead of their pivotal matchup.",
+        "fantasy": "Bijan Robinson's missed practice directly impacts managers competing in fantasy football playoffs. If the star back is limited or unable to play in Week 16, his projection takes a hit across PPR and standard formats, shifting opportunities to secondary rushers. Fantasy owners must track final practice reports carefully before locking in starting lineups for this critical week.",
+        "equipo_impacto": "Without Bijan Robinson fully healthy, Atlanta's offense loses its most versatile threat in both the running and passing game. The offensive scheme will need to rely more heavily on alternate options to sustain drive efficiency in Week 16.",
+        "accion": "Stash a high-upside backup option immediately while monitoring Bijan Robinson's injury report."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "DEN",
+      "equipo": "ATL",
       "equipos": [
-        "DEN",
-        "BUF"
+        "ATL"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "9509"
+      ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
-          "t": "Five Broncos hit with illness ahead of Christmas Day game against Bills"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
+          "t": "\n                        NFL Week 16 injuries: Rams&#039; Davante Adams ruled out, Bijan Robinson misses practice for Falcons\n              "
         }
       ],
       "menciona": []
