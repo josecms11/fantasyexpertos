@@ -1,22 +1,19 @@
 {
-  "fecha": "2026-12-24T02:34:52.780Z",
+  "fecha": "2026-12-24T02:37:58.634Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 0 nuevos, 60 en total",
-    "[1.2s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[3.0s] ESPN: lesiones 799 · noticias 50",
-    "[3.1s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[3.4s] Fuentes nuevas: 0 · horario pico · toca IA: false",
-    "[3.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[78.8s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
-    "[153.8s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[154.0s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[154.2s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[155.2s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[161.0s] IA OK con gemini-3.1-flash-lite",
-    "[161.0s] Blog: ¿Arrancar o sentar a Brenton Strange en la semana 16? / Should you start Brenton Strange in Week 16?",
-    "[166.9s] IA OK con gemini-3.1-flash-lite",
-    "[166.9s] Blog: ¿Vale la pena agregar a Matt Gay en la semana 16? / Should you pick up Matt Gay in Week 16?",
-    "[166.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 13/40"
+    "[0.1s] YouTube: 0 nuevos, 60 en total",
+    "[1.1s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.4s] ESPN: lesiones 799 · noticias 50",
+    "[2.5s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[3.2s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[3.3s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[6.8s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[36.0s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[40.0s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[50.6s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[52.7s] IA OK con gemini-3.5-flash-lite",
+    "[52.7s] Noticias nuevas verificadas: 1",
+    "[53.3s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 14/40"
   ]
 }

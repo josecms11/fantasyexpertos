@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T02:32:08.968Z",
-  "ultimaIA": "2026-12-24T01:46:48.327Z",
+  "actualizado": "2026-12-24T02:37:07.907Z",
+  "ultimaIA": "2026-12-24T02:37:07.907Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,43 +14,54 @@
   ],
   "noticias": [
     {
-      "id": "n20261224014600",
-      "fecha": "2026-12-24T01:46:48.327Z",
+      "id": "n20261224023700",
+      "fecha": "2026-12-24T02:37:07.907Z",
       "semana": 16,
-      "titulo": "Bill Belichick consideraría entrenar a Cowboys en 2025",
+      "titulo": "Matthew Stafford entrena completo el miércoles",
       "claves": [
-        "Bill Belichick estaría dispuesto a dirigir a Dallas Cowboys",
-        "El entrenador no dirigió en la NFL durante la temporada 2024",
-        "Rumor de alto impacto para ligas de formato dinastía"
+        "Matthew Stafford completa práctica el miércoles",
+        "Rams cuentan con su mariscal sano",
+        "Preparación rumbo a la semana 16"
       ],
-      "contexto": "Reportes recientes indican que Bill Belichick estaría dispuesto a considerar la posición de entrenador en jefe de Dallas Cowboys si la directiva decide buscar sus servicios. Tras su salida de New England Patriots, Belichick no dirigió en 2024, pero su interés por una franquicia histórica como Dallas mantiene en alerta a la liga. Con el futuro del cuerpo técnico en duda rumbo a la semana 16, este rumor cobra fuerza de cara al próximo ciclo.",
-      "fantasy": "Aunque esta noticia representa un movimiento de temporada baja sin impacto directo en la semana 16, un eventual arribo de Belichick modificaría el valor de todas las piezas ofensivas de Dallas para 2025. Históricamente, Belichick prioriza esquemas defensivos sólidos y un juego terrestre disciplinado, lo que podría estabilizar el valor de los corredores principales en dinastía. Por ahora, mantén a tus titulares de Dallas alineados según las proyecciones de esta semana.",
-      "equipo_impacto": "La posible llegada de Belichick traería una reestructuración disciplinaria completa al vestidor de Dallas. Su enfoque táctico cambiaría la filosofía del equipo, impactando la estabilidad de la ofensiva y la jerarquía de los jugadores estelares a largo plazo.",
-      "accion": "No realices cambios inmediatos en tu alineación de semana 16, pero monitorea este rumor para tus ligas de dinastía.",
+      "contexto": "El mariscal de los Rams, Matthew Stafford, participó de manera completa en la sesión de entrenamiento del miércoles, lo que indica una excelente noticia para la ofensiva de Los Ángeles de cara a sus próximos compromisos en la semana 16 de la temporada.",
+      "fantasy": "Para efectos de fantasy football, la disponibilidad total de Stafford asegura estabilidad en las ligas donde lo tengas como titular. Es una opción confiable para alinear en formatos superflex o como QB de respaldo con buen piso de puntos.",
+      "equipo_impacto": "La presencia de Stafford estabiliza por completo el ataque aéreo de los Rams, beneficiando directamente a los receptores disponibles y manteniendo el ritmo ofensivo del equipo.",
+      "accion": "Alinea con confianza a Matthew Stafford en tu alineación titular si lo tienes disponible.",
       "en": {
-        "titulo": "Bill Belichick Would Consider Cowboys Head Coach Job",
+        "titulo": "Matthew Stafford logs full practice Wednesday",
         "claves": [
-          "Reports indicate Bill Belichick is interested in coaching Dallas Cowboys",
-          "The historic coach did not manage any NFL team in 2024",
-          "Potential move would reshape Dallas fantasy assets in dynasty leagues"
+          "Matthew Stafford practices fully on Wednesday",
+          "Rams have their quarterback healthy",
+          "Preparation ahead of week 16"
         ],
-        "contexto": "Recent reports suggest that legendary head coach Bill Belichick would open the door to joining the Dallas Cowboys if contacted by ownership. After ending his long tenure with the New England Patriots and sitting out the 2024 season, Belichick remains one of the most intriguing coaching candidates. As Dallas faces uncertainty surrounding its current coaching staff heading into Week 16, rumors about Belichick considering the position are gaining strong traction.",
-        "fantasy": "While this coaching rumor carries no immediate impact for your Week 16 lineup, Belichick potentially taking over in Dallas would significantly alter the team's long-term fantasy outlook. His historical emphasis on defensive control and disciplined ground attacks could boost running back usage in 2025 dynasty formats. For now, fantasy managers should maintain standard starter decisions based solely on projected Week 16 matchups without reacting to offseason coaching chatter.",
-        "equipo_impacto": "A potential Belichick hire would completely transform the organizational culture and play-calling philosophy in Dallas. His strict approach would impact offensive volume and systemic structure for key stars across future seasons.",
-        "accion": "Keep your Week 16 starters intact and monitor dynasty implications during the upcoming offseason."
+        "contexto": "Los Angeles Rams quarterback Matthew Stafford participated fully in Wednesday's practice session, signaling great news for the team's offense heading into their upcoming week 16 matchups.",
+        "fantasy": "For fantasy football purposes, Stafford's full availability secures stability in leagues where you rely on him as a starter. He is a reliable option to deploy in superflex formats or as a high-floor backup.",
+        "equipo_impacto": "Stafford's presence completely stabilizes the Rams' aerial attack, directly benefiting available receivers and maintaining the team's offensive rhythm.",
+        "accion": "Start Matthewish Stafford with confidence in your starting lineup if you have him available.",
+        "etiqueta": "TENDENCIA",
+        "impacto": "SUBE",
+        "equipo": "LAR",
+        "equipos": [
+          "LAR"
+        ],
+        "jugadores": [
+          "Matthew Stafford"
+        ]
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "DAL",
+      "impacto": "SUBE",
+      "equipo": "LAR",
       "equipos": [
-        "DAL"
+        "LAR"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "421"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/report-bill-belichick-consider-cowboys-013000857.html",
-          "t": "Report: Bill Belichick ‘would consider’ Cowboys head coach position"
+          "u": "https://sports.yahoo.com/nfl/articles/matthew-stafford-logs-full-practice-022309747.html",
+          "t": "Matthew Stafford logs full practice on Wednesday"
         }
       ],
       "menciona": []
@@ -263,9 +274,9 @@
     "10219",
     "12469",
     "421",
+    "2505",
     "13281",
     "11566",
-    "2505",
     "13968",
     "11557",
     "11834",
