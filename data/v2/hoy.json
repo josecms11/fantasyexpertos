@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T02:57:08.405Z",
-  "ultimaIA": "2026-12-24T02:37:07.907Z",
+  "actualizado": "2026-12-24T03:02:08.594Z",
+  "ultimaIA": "2026-12-24T03:02:08.594Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,55 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261224023700",
-      "fecha": "2026-12-24T02:37:07.907Z",
+      "id": "n20261224030200",
+      "fecha": "2026-12-24T03:02:08.594Z",
       "semana": 16,
-      "titulo": "Matthew Stafford entrena completo el miércoles",
+      "titulo": "Jalen Hurts y Eagles analizan escenario en semana 16",
       "claves": [
-        "Matthew Stafford completa práctica el miércoles",
-        "Rams cuentan con su mariscal sano",
-        "Preparación rumbo a la semana 16"
+        "Yahoo Sports detalla la guía de resultados de Eagles para semana 16.",
+        "Filadelfia afronta la semana 16 sin Jalen Hurts en su alineación.",
+        "El equipo busca asegurar postemporada y mantener ritmo competitivo en semana 16."
       ],
-      "contexto": "El mariscal de los Rams, Matthew Stafford, participó de manera completa en la sesión de entrenamiento del miércoles, lo que indica una excelente noticia para la ofensiva de Los Ángeles de cara a sus próximos compromisos en la semana 16 de la temporada.",
-      "fantasy": "Para efectos de fantasy football, la disponibilidad total de Stafford asegura estabilidad en las ligas donde lo tengas como titular. Es una opción confiable para alinear en formatos superflex o como QB de respaldo con buen piso de puntos.",
-      "equipo_impacto": "La presencia de Stafford estabiliza por completo el ataque aéreo de los Rams, beneficiando directamente a los receptores disponibles y manteniendo el ritmo ofensivo del equipo.",
-      "accion": "Alinea con confianza a Matthew Stafford en tu alineación titular si lo tienes disponible.",
+      "contexto": "Yahoo Sports publicó la guía oficial de escenarios para Philadelphia Eagles en la semana 16. Sin Jalen Hurts disponible tras ingresar a lista de lesionados, el equipo llega a este compromiso buscando asegurar su pase a la postemporada dentro de la Conferencia Nacional. Filadelfia requiere de 1 combinación de resultados favorables en los juegos de la semana 16 para definir su sembrado rumbo a los playoffs de la NFL.",
+      "fantasy": "Las aspiraciones de playoffs de Philadelphia tienen impacto directo en la semana 16 de fantasy football. Al pelear posiciones clave en la Conferencia Nacional, la ofensiva no se guardará nada y buscará sumar puntos durante los 4 cuartos. Monitorea los marcadores de la semana 16 para proyectar la carga de trabajo de los jugadores activos de Filadelfia en tus finales de ligas PPR y estándar.",
+      "equipo_impacto": "Filadelfia ajusta su plan de juego para encarar la semana 16 con máxima urgencia. El ataque dependerá de mantener series sostenidas desde la 1 mitad para controlar el reloj de juego frente a sus rivales de conferencia.",
+      "accion": "Alinea a las opciones ofensivas disponibles de Eagles en la semana 16.",
       "en": {
-        "titulo": "Matthew Stafford logs full practice Wednesday",
+        "titulo": "Jalen Hurts and Eagles evaluate Week 16 scenarios",
         "claves": [
-          "Matthew Stafford practices fully on Wednesday",
-          "Rams have their quarterback healthy",
-          "Preparation ahead of week 16"
+          "Yahoo Sports details Week 16 rooting guide for the Eagles.",
+          "Philadelphia faces Week 16 without Jalen Hurts available.",
+          "The team aims to secure playoff positioning in Week 16."
         ],
-        "contexto": "Los Angeles Rams quarterback Matthew Stafford participated fully in Wednesday's practice session, signaling great news for the team's offense heading into their upcoming week 16 matchups.",
-        "fantasy": "For fantasy football purposes, Stafford's full availability secures stability in leagues where you rely on him as a starter. He is a reliable option to deploy in superflex formats or as a high-floor backup.",
-        "equipo_impacto": "Stafford's presence completely stabilizes the Rams' aerial attack, directly benefiting available receivers and maintaining the team's offensive rhythm.",
-        "accion": "Start Matthewish Stafford with confidence in your starting lineup if you have him available.",
-        "etiqueta": "TENDENCIA",
-        "impacto": "SUBE",
-        "equipo": "LAR",
-        "equipos": [
-          "LAR"
-        ],
-        "jugadores": [
-          "Matthew Stafford"
-        ]
+        "contexto": "Yahoo Sports published the official rooting guide for the Philadelphia Eagles in Week 16. Without Jalen Hurts available after moving to injured reserve, the team enters this matchup aiming to secure a playoff berth in the NFC. Philadelphia needs 1 combination of favorable outcomes in Week 16 games to lock in its postseason seeding ahead of the NFL playoffs.",
+        "fantasy": "Philadelphia's playoff push carries direct fantasy football implications for Week 16. Fighting for crucial postseason seeding in the NFC means the offense will play with full urgency across all 4 quarters. Monitor Week 16 game flows to project workload for active Philadelphia players in your PPR and standard league championship matchups.",
+        "equipo_impacto": "Philadelphia adjusts its game plan to tackle Week 16 with high urgency. The offensive unit will rely on sustained drives starting from the 1st half to control the game clock against conference opponents.",
+        "accion": "Start available Eagles offensive options in Week 16."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "LAR",
-      "equipos": [
-        "LAR"
-      ],
-      "jugadores": [
-        "421"
-      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/matthew-stafford-logs-full-practice-022309747.html",
-          "t": "Matthew Stafford logs full practice on Wednesday"
+          "u": "https://sports.yahoo.com/nfl/articles/philadelphia-eagles-week-16-rooting-024900547.html",
+          "t": "Philadelphia Eagles Week 16 rooting guide"
         }
+      ],
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "PHI",
+      "equipos": [
+        "PHI"
+      ],
+      "jugadores": [
+        "6904"
       ],
       "menciona": []
     }
