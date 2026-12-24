@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-24T07:07:09.647Z",
+  "fecha": "2026-12-24T07:12:10.156Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 0 nuevos, 60 en total",
@@ -7,6 +7,6 @@
     "[2.2s] ESPN: lesiones 799 · noticias 50",
     "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
     "[2.6s] Fuentes nuevas: 0 · horario normal · toca IA: false",
-    "[3.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 18/40"
+    "[3.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 18/40"
   ]
 }
