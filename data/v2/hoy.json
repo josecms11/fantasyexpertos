@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T14:52:51.335Z",
-  "ultimaIA": "2026-12-24T14:32:51.915Z",
+  "actualizado": "2026-12-24T14:57:50.488Z",
+  "ultimaIA": "2026-12-24T14:57:50.488Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,48 +14,98 @@
   ],
   "noticias": [
     {
-      "id": "n20261224143200",
-      "fecha": "2026-12-24T14:32:51.915Z",
+      "id": "n20261224145701",
+      "fecha": "2026-12-24T14:57:50.488Z",
       "semana": 16,
-      "titulo": "Shedeur Sanders busca afianzar la titularidad en Cleveland",
-      "claves": [
-        "Oportunidad de oro en la semana 16",
-        "Evaluación para la temporada 2025",
-        "Valor en ligas Superflex y Dynasty"
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/fantasy/article/fantasy-football-week-16-flex-advice-to-help-punch-your-title-game-ticket-145112109.html",
+          "t": "Fantasy Football: Week 16 flex advice to help punch your title-game ticket"
+        }
       ],
-      "contexto": "Shedeur Sanders tiene la oportunidad de consolidarse como el mariscal de campo titular de Cleveland hacia el futuro. Con la recta final de la temporada regular en la semana 16, el pasador novato debe mostrar constancia, cuidar el balón y ejecutar la ofensiva con precisión. El cuerpo técnico de Cleveland evaluará cada serie ofensiva para definir si él es la solución definitiva en la posición para la siguiente campaña.",
-      "fantasy": "En formatos Superflex o ligas de 2 QBs, la continuidad de Shedeur Sanders le otorga valor de uso en la semana 16. No esperes números explosivos de inmediato, pero su volumen de pases lo sostiene como una opción de emergencia en el radar de waivers. Si logra consolidarse, se convertirá en una pieza interesante para formatos Dynasty. Su presencia mantiene vivo el valor fantasy del cuerpo de receptores del equipo.",
-      "equipo_impacto": "Establecer a Sanders como titular le da estabilidad a todo el ataque aéreo de Cleveland. Beneficia el ritmo del juego de pase corto e intermedio, beneficiando la distribución del balón entre sus armas principales en el campo.",
-      "accion": "Considéralo únicamente como opción de riesgo en ligas Superflex para la semana 16.",
+      "titulo": "Joel Smyth revela consejos de Flex para semana 16",
+      "claves": [
+        "Análisis de 8 jugadores en el radar de Flex",
+        "Decisiones clave para semifinales de fantasy football",
+        "Evaluación de confianza para la alineación titular"
+      ],
+      "contexto": "El analista Joel Smyth de Yahoo Sports desglosó a 8 jugadores que se encuentran en el radar del Flex para la semana 16. Su reporte evalúa si se debe confiar en ellos para estructurar la alineación en la semana semifinal, buscando asegurar el pase al partido por el campeonato de la liga.",
+      "fantasy": "Tomar la decisión correcta en el Flex puede marcar la diferencia entre avanzar al campeonato o ser eliminado. Proyecciones como la de Jahmyr Gibbs con 27.3 pts o Jaxon Smith-Njigba con 22.7 pts muestran el techo necesario en esta fase. Analiza los enfrentamientos antes de dar el voto de confianza.",
+      "equipo_impacto": "El rendimiento de la posición de Flex complementa la producción del roster principal. Contar con una guía sobre 8 jugadores ayuda a proyectar mejor los puntos semanales de tu alineación.",
+      "accion": "Revisa a fondo las 8 opciones de Flex analizadas antes de fijar tu alineación.",
       "en": {
-        "titulo": "Shedeur Sanders aims to secure Browns starting QB job",
+        "titulo": "Joel Smyth reveals Week 16 Flex advice",
         "claves": [
-          "Prime Opportunity in Week 16",
-          "Auditioning for the 2025 season",
-          "Superflex and Dynasty fantasy value"
+          "Analysis of 8 players on the Flex radar",
+          "Key lineup decisions for fantasy semifinals",
+          "Trust evaluation to secure a championship spot"
         ],
-        "contexto": "Shedeur Sanders has a prime opportunity to cement himself as Cleveland's long-term starting quarterback. Heading into Week 16, the rookie passer needs to showcase consistency, limit turnovers, and execute the offense efficiently. Cleveland's coaching staff plans to evaluate every drive during the final stretch of the regular season to determine if he represents the permanent franchise solution under center for 2025 and beyond.",
-        "fantasy": "In Superflex or 2-QB formats, Sanders securing the starting job keeps him firmly on the fantasy radar for Week 16. While high-end QB1 upside is limited right now, his guaranteed dropbacks provide a safe baseline for managers facing quarterback injuries. If he locks down the role, his long-term dynasty stock gets a significant boost, while offering standard league upside if the passing volume remains steady down the stretch.",
-        "equipo_impacto": "Naming Sanders the long-term starter brings much-needed stability to Cleveland's offensive unit. It creates better rhythm in the short passing game and keeps the offense moving consistently down the field.",
-        "accion": "Consider him strictly as a deep Superflex target for Week 16 matchups."
+        "contexto": "Yahoo Sports analyst Joel Smyth broke down 8 players currently on the Flex radar for Week 16. His report evaluates whether fantasy managers should trust them in their lineups during this crucial semifinal week, aiming to help managers punch their ticket to the league title game.",
+        "fantasy": "Making the right Flex decision can be the difference between advancing to the finals or being eliminated. Projections like Jahmyr Gibbs at 27.3 pts or Jaxon Smith-Njigba at 22.7 pts highlight the high ceiling needed at this stage. Evaluate matchups thoroughly before locking in your starters.",
+        "equipo_impacto": "Flex position performance provides critical depth to overall roster output. Having a clear analysis on 8 key players allows managers to better project weekly scoring in elimination games.",
+        "accion": "Thoroughly evaluate your Flex options before setting your Week 16 lineup."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CLE",
+      "impacto": "NEUTRO",
+      "equipo": "DET",
       "equipos": [
-        "CLE"
+        "DET",
+        "SEA"
       ],
-      "jugadores": [
-        "12524"
-      ],
+      "jugadores": [],
+      "menciona": [
+        "9221",
+        "9488"
+      ]
+    },
+    {
+      "id": "n20261224145702",
+      "fecha": "2026-12-24T14:57:50.488Z",
+      "semana": 16,
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50872930/how-shedeur-sanders-secure-browns-qb-job-moving-forward",
-          "t": "How Shedeur Sanders can secure Browns' QB job moving forward"
+          "u": "https://www.espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings",
+          "t": "Who will win the NFC North? Best bets to take the division"
         }
       ],
-      "menciona": []
+      "titulo": "La división Norte de la NFC entra en definición",
+      "claves": [
+        "Quedan 3 semanas en la temporada regular",
+        "Cierre apretado en la división Norte NFC",
+        "Implicaciones de rendimiento para playoffs de fantasy"
+      ],
+      "contexto": "La división Norte de la NFC llega a sus últimas 3 semanas de temporada regular con una competencia al rojo vivo. Los analistas evalúan las mejores apuestas para definir al campeón divisional, en una recta final que impactará de forma directa las estrategias de los equipos en la NFL.",
+      "fantasy": "Las últimas 3 semanas definen campeonatos. Figuras como Amon-Ra St. Brown con proyecciones de 18.4 pts o Justin Jefferson con 17.8 pts serán clave en este cierre divisional. Revisa constantemente el reporte médico, ya que St. Brown figura como cuestionable por una lesión de costillas.",
+      "equipo_impacto": "La intensidad de la lucha por la división obliga a los equipos a usar a sus titulares al máximo nivel. Esto asegura un volumen alto de jugadas para las estrellas ofensivas involucradas.",
+      "accion": "Monitorea el estatus de las estrellas de la NFC Norte antes de tus partidos.",
+      "en": {
+        "titulo": "NFC North division race enters final three weeks",
+        "claves": [
+          "Three weeks remaining in regular season",
+          "Tight race to win the NFC North",
+          "High fantasy playoff impact for key stars"
+        ],
+        "contexto": "The NFC North division enters the final 3 weeks of the regular season in a fiercely contested battle. Analysts are weighing the best bets to take the division title as teams fight for position in a finish that will directly influence player usage and fantasy strategies.",
+        "fantasy": "The final 3 weeks will determine fantasy champions. Stars like Amon-Ra St. Brown projecting 18.4 pts or Justin Jefferson at 17.8 pts are critical for playoff rosters. Monitor injury reports closely, as St. Brown is listed as questionable with a rib injury.",
+        "equipo_impacto": "The intense divisional race forces teams to lean heavily on their key starters. Expect high volume and maximum effort from top offensive weapons down the stretch.",
+        "accion": "Track the injury reports for NFC North stars leading into game day."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "DET",
+      "equipos": [
+        "DET",
+        "MIN",
+        "GB",
+        "CHI"
+      ],
+      "jugadores": [],
+      "menciona": [
+        "7547",
+        "6794"
+      ]
     }
   ],
   "lesionados": [
