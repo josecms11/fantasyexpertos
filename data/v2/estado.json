@@ -1,12 +1,19 @@
 {
-  "fecha": "2026-12-24T02:12:09.004Z",
+  "fecha": "2026-12-24T02:19:53.146Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 0 nuevos, 60 en total",
     "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.3s] ESPN: lesiones 799 · noticias 50",
-    "[2.4s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[2.8s] Fuentes nuevas: 0 · horario pico · toca IA: false",
-    "[3.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 10/40"
+    "[3.0s] ESPN: lesiones 799 · noticias 50",
+    "[3.1s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[3.6s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[3.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[78.7s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[141.8s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[142.5s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[164.0s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[166.6s] Gemini respuesta inválida gemini-3.5-flash-lite STOP [\n  {\n    \"noticias\": [\n      {\n        \"titulo\": \"Shane Day exige corregir entregas en Chargers\",\n        \"claves\": [\n          \"Shane Day lanza dura crítica a",
+    "[166.6s] Noticias nuevas verificadas: 0",
+    "[167.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 11/40"
   ]
 }
