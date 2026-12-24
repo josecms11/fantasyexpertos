@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T11:02:32.325Z",
-  "ultimaIA": "2026-12-24T09:22:32.940Z",
+  "actualizado": "2026-12-24T11:07:32.374Z",
+  "ultimaIA": "2026-12-24T11:07:32.374Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,46 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261224092200",
-      "fecha": "2026-12-24T09:22:32.940Z",
+      "id": "n20261224110700",
+      "fecha": "2026-12-24T11:07:32.374Z",
       "semana": 16,
-      "titulo": "Josh Allen roza las 6,000 yardas por tierra",
+      "titulo": "Jaxson Dart fuera mientras Giants enfrentan a Lions",
       "claves": [
-        "Josh Allen necesita 13 yardas por tierra para sumar 6,000 acumuladas.",
-        "La marca incluye sus registros de temporada regular y postemporada.",
-        "El mariscal de Bills enfrenta a Broncos el juego de Navidad."
+        "Jaxson Dart permanece en reserva de lesionados por menisco.",
+        "New York alista duelos clave en semana 16 contra Lions.",
+        "El ataque aéreo de Giants pierde valor en fantasy."
       ],
-      "contexto": "El mariscal de campo de Buffalo Bills, Josh Allen, está a solo 13 yardas de alcanzar las 6,000 yardas por tierra en toda su carrera en la NFL. Este hito contabiliza tanto sus números acumulados en temporada regular como en la postemporada. El logro histórico podría darse en el compromiso del día de Navidad contra Broncos en Denver durante la semana 16 de la temporada.",
-      "fantasy": "Josh Allen cuenta con una proyección de 23.4 pts PPR para la semana 16, lo que lo coloca como el segundo mejor QB del modelo FX. Su tremenda capacidad para generar puntos con las piernas consolida su valor como QB1 elite indiscutible en cualquier formato de fantasy football. Debes alinearlo como titular obligatorio en tus alineaciones sin dudar un solo instante en tus playoffs.",
-      "equipo_impacto": "La movilidad de Josh Allen transforma por completo el ataque de Buffalo. Su amenaza constante por la vía terrestre abre huecos para el resto de la ofensiva y obliga a las defensas rivales a mantener espías constantemente sobre el terreno de juego.",
-      "accion": "Arranca a Josh Allen como tu QB1 titular sin pensarlo en la semana 16.",
+      "contexto": "Los Giants afinan detalles rumbo al choque de la semana 16 frente a los Lions, reportando las claves del enfrentamiento. La ofensiva de New York sigue golpeada sin Jaxson Dart, quien se mantiene en la lista de lesionados por un problema de menisco en la rodilla. El equipo de New York analiza sus opciones en el ataque tras perder a su pasador estelar de cara a este partido.",
+      "fantasy": "Sin Jaxson Dart disponible por su baja en IR, la producción de todo el ataque de los Giants cae considerablemente para la semana 16. En ligas Superflex o de 2 QB, la ausencia de Dart obliga a buscar alternativas de inmediato en el waiver wire. En formatos PPR y estándar, las armas aéreas de New York pierden techo de puntos fantasy frente a una defensiva de Detroit.",
+      "equipo_impacto": "La ofensiva de New York se vuelve inestable sin su QB titular disponible en el campo. Ante la defensiva de Lions, el plan de juego dependerá más del juego terrestre, reduciendo el volumen de pases e impactando negativamente las proyecciones de los receptores neoyorquinos en la semana 16.",
+      "accion": "Deja a Jaxson Dart en la banca o corta su lugar en rosters de 1 solo QB para la semana 16.",
       "en": {
-        "titulo": "Josh Allen near 6,000 career rushing yards",
+        "titulo": "Jaxson Dart out as Giants prepare for Lions",
         "claves": [
-          "Josh Allen needs 13 rushing yards to reach 6,000 career yards.",
-          "The milestone combines both regular season and playoff rushing statistics.",
-          "Bills face Denver Broncos in their upcoming Christmas game."
+          "Jaxson Dart remains on injured reserve with knee injury.",
+          "Giants face tough Week 16 matchup against Lions.",
+          "New York passing game loses fantasy appeal."
         ],
-        "contexto": "Buffalo Bills quarterback Josh Allen is just 13 yards away from reaching 6,000 career rushing yards in the NFL. This cumulative milestone includes his rushing production across both regular season games and playoff appearances. Allen has the opportunity to clear this impressive career benchmark during the upcoming Christmas Day matchup against Denver Broncos in week 16.",
-        "fantasy": "Josh Allen holds a projection of 23.4 PPR pts for week 16, ranking as the QB2 in the FX model. His elite rushing floor makes him an unquestioned top-tier starting option in all fantasy football formats. You must start him confidently as your primary fantasy quarterback during this critical round of the playoffs.",
-        "equipo_impacto": "Josh Allen's elite dual-threat rushing ability fundamentally elevates the entire Buffalo offensive scheme. Opposing defenses are forced to deploy dedicated spies, creating open passing lanes for his receivers downfield.",
-        "accion": "Start Josh Allen as an elite QB1 in all week 16 lineups."
+        "contexto": "The Giants are gearing up for a crucial Week 16 matchup against the Lions, evaluating key team storylines. New York continues to navigate its offensive setup without starting quarterback Jaxson Dart, who is currently sidelined on injured reserve due to a torn meniscus. The team is forced to adjust its game plan ahead of this challenging matchup.",
+        "fantasy": "With Jaxson Dart sidelined on IR, the overall fantasy upside of the Giants offense drops significantly for Week 16. In 2-QB and Superflex formats, fantasy managers must pivot to alternative options immediately. Across PPR and standard leagues, New York pass catchers see lower fantasy ceilings against a Lions defense aiming to bring pressure.",
+        "equipo_impacto": "New York's offense faces instability without their primary quarterback taking snaps. Against Detroit's defense, the game plan likely leans heavier on the ground attack, reducing overall passing attempt volume and limiting the fantasy output of wide receivers heading into Week 16.",
+        "accion": "Bench Jaxson Dart in all formats as he remains sidelined for Week 16."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "BUF",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NYG",
       "equipos": [
-        "BUF",
-        "DEN"
+        "NYG",
+        "DET"
       ],
       "jugadores": [
-        "4984"
+        "12508"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/josh-allen-closing-6-000-091157688.html",
-          "t": "Josh Allen closing in on 6,000 career rushing yards"
+          "u": "https://sports.yahoo.com/nfl/articles/giants-news-key-matchups-giants-110000403.html",
+          "t": "Giants news: Key matchups for Giants-Lions, Arvell Reese, Jaxson Dart, more"
         }
       ],
       "menciona": []
