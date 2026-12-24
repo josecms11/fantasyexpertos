@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T14:07:50.686Z",
-  "ultimaIA": "2026-12-24T12:37:32.150Z",
+  "actualizado": "2026-12-24T14:12:51.095Z",
+  "ultimaIA": "2026-12-24T14:12:51.095Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,49 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261224123700",
-      "fecha": "2026-12-24T12:37:32.150Z",
+      "id": "n20261224141200",
+      "fecha": "2026-12-24T14:12:51.095Z",
       "semana": 16,
-      "titulo": "El ataque terrestre de Bears pierde fuerza en semana 16",
+      "titulo": "Película de John Tuggle llega a cines en Navidad",
       "claves": [
-        "El juego terrestre de Chicago cayó en la mediocridad recientemente.",
-        "D'Andre Swift y Kyle Monangai lideraban el mejor ataque por tierra.",
-        "El volumen terrestre disminuye en plena fase crítica de playoffs fantasy."
+        "Estreno nacional en cines este 25 de diciembre.",
+        "Documenta la vida del ex fullback de Giants.",
+        "0 impacto directo en alineaciones de fantasy."
       ],
-      "contexto": "Lo que en algún punto del año fue el ataque terrestre 1 de la NFL se ha venido abajo por completo. La ofensiva liderada por D'Andre Swift y el novato Kyle Monangai pasó de dominar en las trincheras a caer en la mediocridad absoluta previo a la semana 16. Los Bears no han podido establecer el ritmo por tierra que sostenía todo su esquema ofensivo en semanas recientes.",
-      "fantasy": "Esta baja de juego castiga directo el techo de D'Andre Swift en formatos PPR y estándar en las semifinales fantasy. Swift pasa de ser un RB1 sólido a un RB2 o FLEX con riesgo elevado en la semana 16. Por su parte, Kyle Monangai pierde casi todo su valor utilizable y solo debe guardarse como respaldo defensivo. Si tienes opciones con mejor proyección por volumen, considera sentarlos.",
-      "equipo_impacto": "La falta de empuje por tierra le mete toda la presión al juego aéreo de Chicago en la semana 16. El ataque se vuelve unidimensional, lo que obliga a Caleb Williams a lanzar más pases bajo mayor presión defensiva.",
-      "accion": "Banca a Kyle Monangai y evalúa alternativas antes de poner a D me D'Andre Swift como tu RB2 en la semana 16.",
+      "contexto": "Un nuevo reporte confirma el lanzamiento en cines a nivel nacional de una película sobre John Tuggle para este 25 de diciembre. El largometraje revive la historia del ex fullback y especialista de equipos especiales de New York Giants. Tuggle fue seleccionado en el Draft de 1983 como Mr. Irrelevant, dejando una marca emotiva dentro de la franquicia neoyorquina antes de su fallecimiento.",
+      "fantasy": "En términos estrictos de fantasy football para la semana 16, este filme no altera proyecciones ni objetivos de pase en la NFL actual. No existen puntos fantasy acumulables ni valor en waivers derivado de esta producción cinematográfica. Su valor permanece puramente fuera del emparrillado como una pieza histórica. Mantén tu atención centrada en los titulares activos de tus alineaciones de playoffs.",
+      "equipo_impacto": "New York Giants no experimenta cambios tácticos ni de volumen ofensivo con este anuncio. La rotación terrestre y los objetivos aéreos del equipo se mantienen idénticos para la semana 16, por lo que el esquema del ataque no sufre modificaciones.",
+      "accion": "Ignora este estreno para fines de alineación en la semana 16 y enfócate en tus jugadores activos.",
       "en": {
-        "titulo": "Bears rushing attack slows down in week 16",
+        "titulo": "John Tuggle Movie Hits Theaters on Christmas Day",
         "claves": [
-          "Chicago's rushing attack recently collapsed into mediocrity.",
-          "D'Andre Swift and Kyle Monangai previously led top rushing unit.",
-          "Rushing volume drops during crucial fantasy playoff period."
+          "Nationwide theatrical release set for December 25.",
+          "Chronicles the life of former Giants fullback.",
+          "0 fantasy football impact for Week 16 rosters."
         ],
-        "contexto": "What was once the 1 rushing attack in the NFL has collapsed completely. The offense led by D'Andre Swift and rookie Kyle Monangai went from dominating in the trenches to falling into absolute mediocrity heading into week 16. Chicago has been unable to establish the ground rhythm that sustained their entire offensive system in recent weeks.",
-        "fantasy": "This decline directly lowers D'Andre Swift's ceiling in PPR and standard formats during the fantasy semifinals. Swift transitions from a solid RB1 to a risky RB2 or FLEX option in week 16. Meanwhile, Kyle Monangai loses almost all playable value and should only be kept as insurance on your bench. If you have options with better volume projections, consider benching them.",
-        "equipo_impacto": "The lack of ground efficiency puts maximum pressure on Chicago's passing game in week 16. The offense becomes one-dimensional, forcing Caleb Williams to attempt more passes under increased defensive pressure.",
-        "accion": "Bench Kyle Monangai and explore alternative options before locking in D'Andre Swift as your RB2 in week 16."
+        "contexto": "A new report details the nationwide theatrical release of a movie celebrating John Tuggle on December 25. The film showcases the journey of the former New York Giants fullback and special teams contributor. Tuggle was selected in the 1983 NFL Draft as Mr. Irrelevant and left a lasting emotional legacy within the Giants organization prior to his passing.",
+        "fantasy": "Strictly from a fantasy football perspective for Week 16, this theatrical announcement carries no fantasy points or waiver wire relevance. The movie does not alter current player projections, target shares, or snap counts across active NFL rosters. Leave this story for holiday entertainment and keep your focus locked on your active Week 16 playoff lineups.",
+        "equipo_impacto": "The New York Giants experience no changes to their active depth chart or game plan ahead of Week 16. Offensive usage and target distributions remain completely unaffected by this off-field release.",
+        "accion": "Ignore this cinematic release for fantasy lineup purposes in Week 16."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "CHI",
+      "impacto": "NEUTRO",
+      "equipo": "NYG",
       "equipos": [
-        "CHI"
+        "NYG"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50869438/bears-dandre-swift-kyle-monangai",
-          "t": "What's happened to the Bears' running game?"
+          "u": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
+          "t": "'Mr. Irrelevant': John Tuggle's story delivers as a Giant tear-jerker"
         }
       ],
-      "menciona": [
-        "6790",
-        "12534"
-      ]
+      "menciona": []
     }
   ],
   "lesionados": [
