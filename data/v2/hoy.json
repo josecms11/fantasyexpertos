@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T01:41:47.602Z",
-  "ultimaIA": "2026-12-24T01:11:47.979Z",
+  "actualizado": "2026-12-24T01:46:48.327Z",
+  "ultimaIA": "2026-12-24T01:46:48.327Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,48 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261224011100",
-      "fecha": "2026-12-24T01:11:47.979Z",
+      "id": "n20261224014600",
+      "fecha": "2026-12-24T01:46:48.327Z",
       "semana": 16,
-      "titulo": "Brock Purdy lidera ataque de 49ers ante Kansas City",
+      "titulo": "Bill Belichick consideraría entrenar a Cowboys en 2025",
       "claves": [
-        "Yahoo Sports sitúa a 49ers en nivel superior ante Chiefs.",
-        "Brock Purdy llega con proyección de 19.8 pts fantasy.",
-        "San Francisco busca imponer condiciones en la semana 16."
+        "Bill Belichick estaría dispuesto a dirigir a Dallas Cowboys",
+        "El entrenador no dirigió en la NFL durante la temporada 2024",
+        "Rumor de alto impacto para ligas de formato dinastía"
       ],
-      "contexto": "Yahoo Sports analizó los pronósticos contra la línea para la semana 16 y destacó el enfrentamiento entre Kansas City y San Francisco. Aunque Kansas City no es un mal conjunto, el reporte señala con claridad que los 49ers compiten en un nivel completamente superior en este momento. Este panorama coloca al mariscal de campo Brock Purdy en una posición inmejorable para comandar el esquema aéreo y sostener la producción ofensiva de su equipo.",
-      "fantasy": "En formatos PPR y ligas tradicionales, el mariscal de campo Brock Purdy se mantiene como una opción sólida de arranque. El modelo FX le otorga 19.8 pts para la semana 16, colocándolo dentro de la élite de la posición. Si compites en postemporada o en ligas con formato Superflex, Purdy ofrece un piso sumamente confiable y techo elevado ante una escuadra de Chiefs obligada a perseguir el marcador durante todo el encuentro.",
-      "equipo_impacto": "El dominio colectivo de San Francisco beneficia el flujo anotador general. Con los 49ers catalogados en otro escalón competitivo, Brock Purdy podrá alimentar con consistencia a armas estelares como Christian McCaffrey y George Kittle, incrementando el volumen de jugadas en zona roja.",
-      "accion": "Alinea con total confianza a Brock Purdy en tus semifinales de fantasy.",
+      "contexto": "Reportes recientes indican que Bill Belichick estaría dispuesto a considerar la posición de entrenador en jefe de Dallas Cowboys si la directiva decide buscar sus servicios. Tras su salida de New England Patriots, Belichick no dirigió en 2024, pero su interés por una franquicia histórica como Dallas mantiene en alerta a la liga. Con el futuro del cuerpo técnico en duda rumbo a la semana 16, este rumor cobra fuerza de cara al próximo ciclo.",
+      "fantasy": "Aunque esta noticia representa un movimiento de temporada baja sin impacto directo en la semana 16, un eventual arribo de Belichick modificaría el valor de todas las piezas ofensivas de Dallas para 2025. Históricamente, Belichick prioriza esquemas defensivos sólidos y un juego terrestre disciplinado, lo que podría estabilizar el valor de los corredores principales en dinastía. Por ahora, mantén a tus titulares de Dallas alineados según las proyecciones de esta semana.",
+      "equipo_impacto": "La posible llegada de Belichick traería una reestructuración disciplinaria completa al vestidor de Dallas. Su enfoque táctico cambiaría la filosofía del equipo, impactando la estabilidad de la ofensiva y la jerarquía de los jugadores estelares a largo plazo.",
+      "accion": "No realices cambios inmediatos en tu alineación de semana 16, pero monitorea este rumor para tus ligas de dinastía.",
+      "en": {
+        "titulo": "Bill Belichick Would Consider Cowboys Head Coach Job",
+        "claves": [
+          "Reports indicate Bill Belichick is interested in coaching Dallas Cowboys",
+          "The historic coach did not manage any NFL team in 2024",
+          "Potential move would reshape Dallas fantasy assets in dynasty leagues"
+        ],
+        "contexto": "Recent reports suggest that legendary head coach Bill Belichick would open the door to joining the Dallas Cowboys if contacted by ownership. After ending his long tenure with the New England Patriots and sitting out the 2024 season, Belichick remains one of the most intriguing coaching candidates. As Dallas faces uncertainty surrounding its current coaching staff heading into Week 16, rumors about Belichick considering the position are gaining strong traction.",
+        "fantasy": "While this coaching rumor carries no immediate impact for your Week 16 lineup, Belichick potentially taking over in Dallas would significantly alter the team's long-term fantasy outlook. His historical emphasis on defensive control and disciplined ground attacks could boost running back usage in 2025 dynasty formats. For now, fantasy managers should maintain standard starter decisions based solely on projected Week 16 matchups without reacting to offseason coaching chatter.",
+        "equipo_impacto": "A potential Belichick hire would completely transform the organizational culture and play-calling philosophy in Dallas. His strict approach would impact offensive volume and systemic structure for key stars across future seasons.",
+        "accion": "Keep your Week 16 starters intact and monitor dynasty implications during the upcoming offseason."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "DAL",
+      "equipos": [
+        "DAL"
+      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/betting/article/week-16-nfl-picks-against-the-spread-predictions-for-every-game-can-chiefs-keep-up-with-the-49ers-212644075.html",
-          "t": "Week 16 NFL picks against the spread, predictions for every game: Can Chiefs keep up with the 49ers?"
+          "u": "https://sports.yahoo.com/nfl/articles/report-bill-belichick-consider-cowboys-013000857.html",
+          "t": "Report: Bill Belichick ‘would consider’ Cowboys head coach position"
         }
       ],
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "SF",
-      "equipos": [
-        "SF",
-        "KC"
-      ],
-      "jugadores": [
-        "8183"
-      ],
-      "en": {
-        "titulo": "Brock Purdy leads 49ers attack against Kansas City",
-        "claves": [
-          "Yahoo Sports puts 49ers on another level over Chiefs.",
-          "Brock Purdy projected for 19.8 fantasy points this week.",
-          "San Francisco offense expects favorable game script against Kansas City."
-        ],
-        "contexto": "Yahoo Sports examined Week 16 matchups against the spread and highlighted the clash between Kansas City and San Francisco. While Kansas City is not considered a poor squad, the report explicitly noted that the 49ers operate on a completely different level right now. This positive outlook gives quarterback Brock Purdy prime conditions to guide the passing attack and maintain heavy offensive production throughout this crucial Week 16 regular season showdown.",
-        "fantasy": "In PPR formats and standard leagues, quarterback Brock Purdy remains a high-end starting option. The FX model projects him at 19.8 pts for Week 16, securing his spot among upper-tier signal callers. Fantasy managers competing in playoff rounds or Superflex formats should count on Purdy for both a dependable scoring floor and considerable upside as the 49ers look to control tempo against Kansas City.",
-        "equipo_impacto": "San Francisco's perceived superiority lifts the entire offensive ecosystem. With the 49ers viewed as a tier above, Brock Purdy should consistently feed Christian McCaffrey and George Kittle, ensuring reliable red-zone trips and efficient scoring sequences.",
-        "accion": "Lock Brock Purdy into your starting lineup for Week 16 matchups."
-      },
       "menciona": []
     }
   ],
