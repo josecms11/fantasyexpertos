@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T00:16:48.478Z",
-  "ultimaIA": "2026-12-24T00:01:48.255Z",
+  "actualizado": "2026-12-24T00:21:51.645Z",
+  "ultimaIA": "2026-12-24T00:21:51.645Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,89 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261224000101",
-      "fecha": "2026-12-24T00:01:48.255Z",
+      "id": "n20261224002101",
+      "fecha": "2026-12-24T00:21:51.645Z",
       "semana": 16,
-      "titulo": "Aidan O'Connell renueva con Raiders por 3 años",
+      "titulo": "Brote de enfermedad afecta a 5 Broncos previo al duelo",
       "claves": [
-        "Aidan O'Connell acuerda extensión de 3 años y 20 millones",
-        "El mariscal se consolida como pieza futura en Las Vegas",
-        "Gana atractivo como opción de respaldo en ligas Superflex"
+        "5 jugadores de Denver se pierden prácticas por enfermedad",
+        "Broncos enfrentan a Buffalo Bills en juego de Navidad",
+        "Complicaciones de preparación rumbo a la semana 16"
       ],
-      "contexto": "Los Las Vegas Raiders aseguraron la permanencia de Aidan O'Connell tras acordar una extensión de contrato por 3 años y 20 millones de dólares. El pasador ha mostrado progresos dentro del sistema ofensivo del equipo, garantizando su presencia en la plantilla rumbo a las siguientes campañas de la NFL tras este reporte previo a la semana 16.",
-      "fantasy": "Este movimiento beneficia principalmente a los usuarios en formatos Dynasty y Superflex de 2 mariscales de campo. Aidan O'Connell gana estabilidad laboral como un QB2 o QB3 confiable para profundidad de plantilla. En ligas tradicionales de 1 QB su valor se mantiene bajo, pero se convierte en una adición especulativa de costo 0 para plantillas profundas en 2025.",
-      "equipo_impacto": "Las Vegas le da respaldo financiero a su pasador para mantener consistencia en la posición. Sus receptores principales ganan certidumbre en el volumen de pases para los 3 años futuros del proyecto.",
-      "accion": "Añade a Aidan O'Connell en ligas Dynasty si buscas profundidad económica en la posición de QB.",
+      "contexto": "Los Denver Broncos reportaron que 5 jugadores no pudieron entrenar durante los últimos 2 días debido a una enfermedad. La situación genera alarma en el equipo justo antes de su partido del día de Navidad contra los Buffalo Bills. El cuerpo técnico monitorea el estado físico del plantel a pocas horas del kickoff.",
+      "fantasy": "Esta contingencia médica puede mermar el rendimiento colectivo de los Broncos en la semana 16. Si afectó a titulares de la defensiva o del ataque, las proyecciones individuales podrían caer significativamente. Conviene vigilar los reportes del día del juego ante Buffalo Bills para evitar sorpresas de última hora en tus alineaciones fantasy.",
+      "equipo_impacto": "Perder 5 elementos en la preparación altera el plan de juego contra Buffalo Bills. La química y condición física del equipo de Denver podrían verse comprometidas durante este crucial encuentro navideño de la semana 16.",
+      "accion": "Revisa el reporte de inactivos de Denver antes del partido navideño para ajustar tu alineación.",
       "en": {
-        "titulo": "Aidan O'Connell Signs 3-Year Extension With Raiders",
+        "titulo": "Illness Hits 5 Broncos Players Before Christmas Game",
         "claves": [
-          "Aidan O'Connell signs a 3-year $20M contract extension",
-          "Quarterback secures his long-term future in Las Vegas",
-          "Gains fantasy appeal in Dynasty and Superflex leagues"
+          "5 Denver players missed practice with illness",
+          "Broncos face Buffalo Bills on Christmas Day",
+          "Preparation challenges ahead of Week 16 matchup"
         ],
-        "contexto": "The Las Vegas Raiders secured starting quarterback Aidan O'Connell with a new 3-year, $20 million contract extension on Wednesday. The young passer has demonstrated solid progress within the team's offensive system, securing his place on the roster for upcoming NFL campaigns according to reports ahead of Week 16 action.",
-        "fantasy": "This roster move primarily boosts his value for fantasy managers in Dynasty and 2-QB Superflex formats. Aidan O'Connell gains solid job security as a reliable QB2 or QB3 for roster depth. In traditional 1-QB leagues his overall value remains low, but he becomes a worthy stash candidate for 2025.",
-        "equipo_impacto": "Las Vegas provides financial backing to their signal-caller to maintain consistency at quarterback. Their top wide receivers gain long-term clarity regarding target volume over the next 3 seasons.",
-        "accion": "Add Aidan O'Connell in Dynasty leagues if you need affordable quarterback depth."
+        "contexto": "The Denver Broncos reported that 5 players missed practice over the past 2 days due to an illness. The situation creates concern for the team ahead of their Christmas Day showdown against the Buffalo Bills. The coaching staff is closely monitoring player health just hours before kickoff in Week 16.",
+        "fantasy": "This medical issue could impact Denver's overall performance in Week 16. If key starters on offense or defense are affected, individual fantasy projections could drop significantly. Fantasy managers should monitor inactive reports before the game against the Buffalo Bills to prevent unexpected bench duds in playoff lineups.",
+        "equipo_impacto": "Missing 5 players during practice disrupts game preparation for the matchup with the Buffalo Bills. Denver's team chemistry and physical conditioning could be compromised during this crucial Christmas Day Week 16 contest.",
+        "accion": "Check Denver's inactive report before the Christmas game to adjust your fantasy roster."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "LV",
-      "equipos": [
-        "LV"
-      ],
-      "jugadores": [
-        "10866"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension",
-          "t": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261224000102",
-      "fecha": "2026-12-24T00:01:48.255Z",
-      "semana": 16,
-      "titulo": "Jake Ferguson fuera el resto de la temporada 2024",
-      "claves": [
-        "Jake Ferguson pasa a reserva de lesionados tras cirugía de rodilla",
-        "El ala cerrada de Dallas concluye su campaña 2024 prematuramente",
-        "Los receptores de Dallas absorberán los objetivos vacantes en semana 16"
-      ],
-      "contexto": "El ala cerrada de los Dallas Cowboys, Jake Ferguson, fue colocado en la reserva de lesionados tras someterse a una cirugía en la rodilla izquierda este miércoles. La intervención quirúrgica pone fin a su participación en la temporada 2024, dejando a la ofensiva texana sin uno de sus objetivos principales en el juego aéreo para la semana 16.",
-      "fantasy": "Baja definitiva para quienes contaban con él como TE1 titular en los playoffs de la semana 16. Debes dejarlo en libertad inmediatamente en ligas de redraft. Su ausencia deja disponibles cerca de 5 a 7 objetivos por encuentro, lo que sube ligeramente las proyecciones de los receptores secundarios de Dallas en formatos PPR de 12 equipos.",
-      "equipo_impacto": "La escuadra de Dallas pierde a una válvula de escape confiable en el centro del campo. El ala cerrada suplente tomará repeticiones, mientras la carga de pases se concentrará aún más en sus receptores abiertos.",
-      "accion": "Corta a Jake Ferguson en ligas redraft y busca un ala cerrada disponible para la semana 16.",
-      "en": {
-        "titulo": "Jake Ferguson Out for Remainder of 2024",
-        "claves": [
-          "Jake Ferguson placed on IR following knee surgery",
-          "Dallas tight end ends his 2024 season early",
-          "Cowboys receivers to absorb vacant targets in Week 16"
-        ],
-        "contexto": "Dallas Cowboys tight end Jake Ferguson was placed on season-ending injured reserve after undergoing clean-up surgery on his left knee on Wednesday. The surgical procedure officially concludes his 2024 campaign, leaving the Dallas offense without one of its primary passing targets heading into a critical Week 16 matchup.",
-        "fantasy": "Major loss for fantasy managers who counted on him as a starting TE1 in Week 16 playoffs. You must drop him immediately in redraft leagues. His absence leaves around 5 to 7 targets per game available, slightly boosting projections for Dallas secondary receivers in 12-team PPR formats.",
-        "equipo_impacto": "The Dallas offense loses a dependable safety valve in the middle of the field. Backup tight ends will see more snaps, while passing volume concentrates heavily on wide receivers.",
-        "accion": "Drop Jake Ferguson in redraft leagues and stream a replacement tight end for Week 16."
-      },
-      "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "DAL",
+      "equipo": "DEN",
       "equipos": [
-        "DAL"
+        "DEN",
+        "BUF"
       ],
-      "jugadores": [
-        "8110"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery",
-          "t": "Cowboys TE Jake Ferguson has season-ending surgery"
+          "u": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
+          "t": "Five Broncos hit with illness ahead of Christmas Day game against Bills"
         }
       ],
       "menciona": []
