@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T09:17:32.137Z",
-  "ultimaIA": "2026-12-24T06:27:08.904Z",
+  "actualizado": "2026-12-24T09:22:32.940Z",
+  "ultimaIA": "2026-12-24T09:22:32.940Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261224062700",
-      "fecha": "2026-12-24T06:27:08.904Z",
+      "id": "n20261224092200",
+      "fecha": "2026-12-24T09:22:32.940Z",
       "semana": 16,
-      "titulo": "Arch Manning proyectado a Saints en mock draft 2027",
+      "titulo": "Josh Allen roza las 6,000 yardas por tierra",
       "claves": [
-        "Arch Manning es proyectado a Saints en top 5.",
-        "Drew Mestemaker, Austin Simmons y CJ Carr destacan en top 10.",
-        "Un Manning en New Orleans impulsaría las relaciones públicas franquicia."
+        "Josh Allen necesita 13 yardas por tierra para sumar 6,000 acumuladas.",
+        "La marca incluye sus registros de temporada regular y postemporada.",
+        "El mariscal de Bills enfrenta a Broncos el juego de Navidad."
       ],
-      "contexto": "Un nuevo mock draft para 2027 ubica a 3 mariscales de campo en los primeros 5 turnos de selección general. Destaca la proyección de Arch Manning hacia New Orleans Saints, lo que representaría el regreso del apellido Manning a la franquicia tras décadas. El reporte también ubica a los pasadores Drew Mestemaker, Austin Simmons y CJ Carr dentro de las primeras 10 selecciones del reclutamiento colegial, perfilando un recambio generacional profundo en la posición de pasador.",
-      "fantasy": "Aunque el draft de 2027 luce lejano para la semana 16, este tipo de proyecciones muestra la urgencia de New Orleans Saints por reconstruir la posición de quarterback. En ligas Dynasty de largo plazo, dar seguimiento al desarrollo colegial de Arch Manning, Drew Mestemaker, Austin Simmons y CJ Carr es vital para renovar plantillas. Para redraft inmediato en la semana 16, esta noticia no genera impacto directo en las alineaciones titulares ni en reclamos de waivers.",
-      "equipo_impacto": "New Orleans Saints busca una solución a largo plazo en la posición de quarterback para mejorar las relaciones públicas y el rendimiento ofensivo. Integrar un talento estelar en 2027 transformaría el valor de sus piezas ofensivas en formatos Dynasty a futuro.",
-      "accion": "Ignora este reporte para la semana 16 y mantén tu enfoque en las alineaciones inmediatas de playoffs.",
+      "contexto": "El mariscal de campo de Buffalo Bills, Josh Allen, está a solo 13 yardas de alcanzar las 6,000 yardas por tierra en toda su carrera en la NFL. Este hito contabiliza tanto sus números acumulados en temporada regular como en la postemporada. El logro histórico podría darse en el compromiso del día de Navidad contra Broncos en Denver durante la semana 16 de la temporada.",
+      "fantasy": "Josh Allen cuenta con una proyección de 23.4 pts PPR para la semana 16, lo que lo coloca como el segundo mejor QB del modelo FX. Su tremenda capacidad para generar puntos con las piernas consolida su valor como QB1 elite indiscutible en cualquier formato de fantasy football. Debes alinearlo como titular obligatorio en tus alineaciones sin dudar un solo instante en tus playoffs.",
+      "equipo_impacto": "La movilidad de Josh Allen transforma por completo el ataque de Buffalo. Su amenaza constante por la vía terrestre abre huecos para el resto de la ofensiva y obliga a las defensas rivales a mantener espías constantemente sobre el terreno de juego.",
+      "accion": "Arranca a Josh Allen como tu QB1 titular sin pensarlo en la semana 16.",
+      "en": {
+        "titulo": "Josh Allen near 6,000 career rushing yards",
+        "claves": [
+          "Josh Allen needs 13 rushing yards to reach 6,000 career yards.",
+          "The milestone combines both regular season and playoff rushing statistics.",
+          "Bills face Denver Broncos in their upcoming Christmas game."
+        ],
+        "contexto": "Buffalo Bills quarterback Josh Allen is just 13 yards away from reaching 6,000 career rushing yards in the NFL. This cumulative milestone includes his rushing production across both regular season games and playoff appearances. Allen has the opportunity to clear this impressive career benchmark during the upcoming Christmas Day matchup against Denver Broncos in week 16.",
+        "fantasy": "Josh Allen holds a projection of 23.4 PPR pts for week 16, ranking as the QB2 in the FX model. His elite rushing floor makes him an unquestioned top-tier starting option in all fantasy football formats. You must start him confidently as your primary fantasy quarterback during this critical round of the playoffs.",
+        "equipo_impacto": "Josh Allen's elite dual-threat rushing ability fundamentally elevates the entire Buffalo offensive scheme. Opposing defenses are forced to deploy dedicated spies, creating open passing lanes for his receivers downfield.",
+        "accion": "Start Josh Allen as an elite QB1 in all week 16 lineups."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "BUF",
+      "equipos": [
+        "BUF",
+        "DEN"
+      ],
+      "jugadores": [
+        "4984"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
-          "t": "2027 NFL mock draft 3.0:  3 QBs land in top 5, including Arch Manning with the Saints"
+          "u": "https://sports.yahoo.com/nfl/articles/josh-allen-closing-6-000-091157688.html",
+          "t": "Josh Allen closing in on 6,000 career rushing yards"
         }
       ],
-      "en": {
-        "titulo": "Arch Manning projected to Saints in 2027 mock draft",
-        "claves": [
-          "Arch Manning projected to Saints in top 5 of 2027 draft.",
-          "Drew Mestemaker, Austin Simmons, and CJ Carr in top 10.",
-          "A Manning in New Orleans would boost franchise PR status."
-        ],
-        "contexto": "A new 2027 NFL mock draft projects 3 quarterbacks landing in the top 5 selection picks overall. Highlighting the mock is Arch Manning heading to the New Orleans Saints, bringing the Manning name back to the franchise. Additionally, quarterbacks Drew Mestemaker, Austin Simmons, and CJ Carr are projected inside the top 10 picks, pointing toward a massive future positional reset across the entire league for upcoming seasons.",
-        "fantasy": "While the 2027 draft is far away for Week 16 outcomes, these projections highlight long-term franchise needs at quarterback for the New Orleans Saints. In deep Dynasty formats, tracking the development of Arch Manning, Drew Mestemaker, Austin Simmons, and CJ Carr provides valuable future scouting context. For immediate Week 16 redraft leagues, this report carries zero direct impact on active rosters or waiver wire strategies.",
-        "equipo_impacto": "The New Orleans Saints require a long-term identity shift at quarterback to upgrade PR and overall offensive production. Adding top talent in 2027 would elevate the long-term Dynasty trajectory for all surrounding offensive assets.",
-        "accion": "Ignore this report for Week 16 and keep your focus on immediate playoff lineups."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NO",
-      "equipos": [
-        "NO"
-      ],
-      "jugadores": [],
       "menciona": []
     }
   ],
