@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T17:42:51.914Z",
+  "actualizado": "2026-12-24T17:47:51.992Z",
   "ultimaIA": "2026-12-24T14:57:50.488Z",
   "semana": 16,
   "semanaStats": 16,
@@ -222,6 +222,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "8135",
+      "estatus": "Fuera"
+    },
+    {
       "id": "13150",
       "estatus": "Fuera"
     },
@@ -263,10 +267,6 @@
     },
     {
       "id": "4199",
-      "estatus": "Duda"
-    },
-    {
-      "id": "4147",
       "estatus": "Duda"
     }
   ],
@@ -322,7 +322,7 @@
     "6130",
     "11566",
     "9482",
-    "13322"
+    "JAX"
   ],
   "duelo": {
     "a": "Chuba Hubbard",
