@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T06:22:09.361Z",
-  "ultimaIA": "2026-12-24T04:52:10.192Z",
+  "actualizado": "2026-12-24T06:27:08.904Z",
+  "ultimaIA": "2026-12-24T06:27:08.904Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261224045200",
-      "fecha": "2026-12-24T04:52:10.192Z",
+      "id": "n20261224062700",
+      "fecha": "2026-12-24T06:27:08.904Z",
       "semana": 16,
-      "titulo": "Ty'Ron Hopper repara sus dientes para la semana 16",
+      "titulo": "Arch Manning proyectado a Saints en mock draft 2027",
       "claves": [
-        "El apoyador de Green Bay reparó sus 2 dientes frontales perdidos.",
-        "Prometió utilizar protector bucal obligatorio en los próximos partidos de la temporada.",
-        "No presenta limitaciones físicas ni reporte de lesión para la semana 16."
+        "Arch Manning es proyectado a Saints en top 5.",
+        "Drew Mestemaker, Austin Simmons y CJ Carr destacan en top 10.",
+        "Un Manning en New Orleans impulsaría las relaciones públicas franquicia."
       ],
-      "contexto": "El apoyador de Green Bay, Ty'Ron Hopper, solucionó su problema dental tras reparar sus 2 dientes incisivos frontales. El defensivo aseguró que a partir de ahora utilizará protector bucal de manera constante para evitar sufrir un percance similar en el emparrillado. Hopper se encuentra listo físicamente sin restricciones médicas de cara al compromiso de la semana 16 de la NFL.",
-      "fantasy": "Esta situación no altera el valor directo de la defensa de Green Bay ni genera un impacto considerable en formatos estándar. Sin embargo, en ligas IDP profundas donde se alinean apoyadores individuales, confirma que Ty'Ron Hopper estará disponible sin perder snaps. Si utilizas la defensiva D/ST de Green Bay en la semana 16, este reporte mantiene el panorama intacto sin bajas imprevistas en la rotación defensiva.",
-      "equipo_impacto": "La disponibilidad de Ty'Ron Hopper mantiene la profundidad de apoyadores en Green Bay intacta. El cuerpo defensivo no sufre ajustes en la rotación para la semana 16, lo que ayuda a mantener la estabilidad en el esquema secundario y en la contención terrestre del equipo.",
-      "accion": "Mantén a la defensiva D/ST de Green Bay en evaluación según tu enfrentamiento de semana 16.",
-      "en": {
-        "titulo": "Ty'Ron Hopper repairs teeth ahead of Week 16",
-        "claves": [
-          "Green Bay linebacker repaired his 2 front teeth recently.",
-          "He promised to wear a mouthguard in upcoming games.",
-          "No physical injury status for Week 16 matchup."
-        ],
-        "contexto": "Green Bay Packers linebacker Ty'Ron Hopper fixed his 2 front teeth after a previous loss. The defender vowed to wear a mouthguard moving forward to protect his dental health on the field. Hopper faces no medical restrictions or physical limitations, leaving him completely available for the team's Week 16 contest.",
-        "fantasy": "This report has minimal fantasy implications in standard seasonal leagues, leaving Green Bay D/ST untouched. In deep IDP formats, it confirms Ty'Ron Hopper will not miss snaps due to this dental procedure. If relying on Green Bay D/ST in Week 16, your projection remains stable with full defensive depth intact.",
-        "equipo_impacto": "Hopper's full availability preserves Green Bay's linebacker depth chart for Week 16. Having complete defensive health keeps the front 7 rotation organized without forcing last-minute personnel or scheme adjustments on the field.",
-        "accion": "Keep evaluating Green Bay D/ST based on your Week 16 matchup needs."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "GB",
-      "equipos": [
-        "GB"
-      ],
-      "jugadores": [],
+      "contexto": "Un nuevo mock draft para 2027 ubica a 3 mariscales de campo en los primeros 5 turnos de selección general. Destaca la proyección de Arch Manning hacia New Orleans Saints, lo que representaría el regreso del apellido Manning a la franquicia tras décadas. El reporte también ubica a los pasadores Drew Mestemaker, Austin Simmons y CJ Carr dentro de las primeras 10 selecciones del reclutamiento colegial, perfilando un recambio generacional profundo en la posición de pasador.",
+      "fantasy": "Aunque el draft de 2027 luce lejano para la semana 16, este tipo de proyecciones muestra la urgencia de New Orleans Saints por reconstruir la posición de quarterback. En ligas Dynasty de largo plazo, dar seguimiento al desarrollo colegial de Arch Manning, Drew Mestemaker, Austin Simmons y CJ Carr es vital para renovar plantillas. Para redraft inmediato en la semana 16, esta noticia no genera impacto directo en las alineaciones titulares ni en reclamos de waivers.",
+      "equipo_impacto": "New Orleans Saints busca una solución a largo plazo en la posición de quarterback para mejorar las relaciones públicas y el rendimiento ofensivo. Integrar un talento estelar en 2027 transformaría el valor de sus piezas ofensivas en formatos Dynasty a futuro.",
+      "accion": "Ignora este reporte para la semana 16 y mantén tu enfoque en las alineaciones inmediatas de playoffs.",
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/packers-lb-tyron-hopper-got-040412639.html",
-          "t": "Packers LB Ty&#39;Ron Hopper got his teeth fixed, vows to wear mouthguard"
+          "u": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
+          "t": "2027 NFL mock draft 3.0:  3 QBs land in top 5, including Arch Manning with the Saints"
         }
       ],
+      "en": {
+        "titulo": "Arch Manning projected to Saints in 2027 mock draft",
+        "claves": [
+          "Arch Manning projected to Saints in top 5 of 2027 draft.",
+          "Drew Mestemaker, Austin Simmons, and CJ Carr in top 10.",
+          "A Manning in New Orleans would boost franchise PR status."
+        ],
+        "contexto": "A new 2027 NFL mock draft projects 3 quarterbacks landing in the top 5 selection picks overall. Highlighting the mock is Arch Manning heading to the New Orleans Saints, bringing the Manning name back to the franchise. Additionally, quarterbacks Drew Mestemaker, Austin Simmons, and CJ Carr are projected inside the top 10 picks, pointing toward a massive future positional reset across the entire league for upcoming seasons.",
+        "fantasy": "While the 2027 draft is far away for Week 16 outcomes, these projections highlight long-term franchise needs at quarterback for the New Orleans Saints. In deep Dynasty formats, tracking the development of Arch Manning, Drew Mestemaker, Austin Simmons, and CJ Carr provides valuable future scouting context. For immediate Week 16 redraft leagues, this report carries zero direct impact on active rosters or waiver wire strategies.",
+        "equipo_impacto": "The New Orleans Saints require a long-term identity shift at quarterback to upgrade PR and overall offensive production. Adding top talent in 2027 would elevate the long-term Dynasty trajectory for all surrounding offensive assets.",
+        "accion": "Ignore this report for Week 16 and keep your focus on immediate playoff lineups."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "NO",
+      "equipos": [
+        "NO"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
