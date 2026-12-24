@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-23T23:56:47.899Z",
-  "ultimaIA": "2026-12-23T11:31:07.915Z",
+  "actualizado": "2026-12-24T00:01:48.255Z",
+  "ultimaIA": "2026-12-24T00:01:48.255Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,50 +14,89 @@
   ],
   "noticias": [
     {
-      "id": "n20261223113100",
-      "fecha": "2026-12-23T11:31:07.915Z",
+      "id": "n20261224000101",
+      "fecha": "2026-12-24T00:01:48.255Z",
       "semana": 16,
-      "titulo": "Cousins, Cisco y Downs listos para 18 partidos",
+      "titulo": "Aidan O'Connell renueva con Raiders por 3 años",
       "claves": [
-        "Jugadores alcanzarán 18 partidos esta temporada",
-        "Hito histórico en la NFL moderna",
-        "Disponibilidad constante para fantasy football"
+        "Aidan O'Connell acuerda extensión de 3 años y 20 millones",
+        "El mariscal se consolida como pieza futura en Las Vegas",
+        "Gana atractivo como opción de respaldo en ligas Superflex"
       ],
-      "contexto": "Kirk Cousins, Andre Cisco y Josh Downs están en camino de completar 18 juegos de temporada regular este año. Este fenómeno, reportado por Yahoo Sports, destaca la durabilidad excepcional de estos jugadores en una liga que eventualmente podría adoptar este formato para todos sus integrantes, marcando un precedente importante en la resistencia física dentro de la NFL actual.",
-      "fantasy": "Para los managers de fantasy, la disponibilidad es la mejor habilidad. Tener jugadores como Cousins o Downs que mantienen su ritmo durante una temporada extendida brinda una ventaja competitiva enorme. Su consistencia permite proyectar puntos semana a semana sin el temor constante a lesiones por desgaste, lo cual es vital en las etapas finales de los playoffs de fantasy.",
-      "equipo_impacto": "La presencia constante de estos jugadores estabiliza las rotaciones de sus respectivos equipos, permitiendo que los esquemas ofensivos y defensivos se mantengan fluidos y predecibles, algo fundamental para el éxito colectivo en el cierre del calendario.",
-      "accion": "Asegúrate de mantener a estos jugadores en tu alineación inicial si tus proyecciones lo confirman.",
+      "contexto": "Los Las Vegas Raiders aseguraron la permanencia de Aidan O'Connell tras acordar una extensión de contrato por 3 años y 20 millones de dólares. El pasador ha mostrado progresos dentro del sistema ofensivo del equipo, garantizando su presencia en la plantilla rumbo a las siguientes campañas de la NFL tras este reporte previo a la semana 16.",
+      "fantasy": "Este movimiento beneficia principalmente a los usuarios en formatos Dynasty y Superflex de 2 mariscales de campo. Aidan O'Connell gana estabilidad laboral como un QB2 o QB3 confiable para profundidad de plantilla. En ligas tradicionales de 1 QB su valor se mantiene bajo, pero se convierte en una adición especulativa de costo 0 para plantillas profundas en 2025.",
+      "equipo_impacto": "Las Vegas le da respaldo financiero a su pasador para mantener consistencia en la posición. Sus receptores principales ganan certidumbre en el volumen de pases para los 3 años futuros del proyecto.",
+      "accion": "Añade a Aidan O'Connell en ligas Dynasty si buscas profundidad económica en la posición de QB.",
       "en": {
-        "titulo": "Cousins, Cisco and Downs set for 18 games",
+        "titulo": "Aidan O'Connell Signs 3-Year Extension With Raiders",
         "claves": [
-          "Players on track for 18-game season",
-          "Historic milestone in modern NFL",
-          "High availability for fantasy football"
+          "Aidan O'Connell signs a 3-year $20M contract extension",
+          "Quarterback secures his long-term future in Las Vegas",
+          "Gains fantasy appeal in Dynasty and Superflex leagues"
         ],
-        "contexto": "Kirk Cousins, Andre Cisco, and Josh Downs are on track to complete 18 regular-season games this year. Reported by Yahoo Sports, this highlights exceptional durability in a league that may eventually adopt this format for all, setting a precedent for physical endurance in the current NFL.",
-        "fantasy": "For fantasy managers, availability is the best ability. Having players like Cousins or Downs who maintain their pace during an extended season provides a huge competitive edge. Their consistency allows for reliable weekly projections, which is vital during the final stages of fantasy playoffs.",
-        "equipo_impacto": "The constant presence of these players stabilizes team rotations, allowing offensive and defensive schemes to remain fluid and predictable, which is essential for collective success as the schedule concludes.",
-        "accion": "Keep these players in your starting lineup if your projections confirm their value."
+        "contexto": "The Las Vegas Raiders secured starting quarterback Aidan O'Connell with a new 3-year, $20 million contract extension on Wednesday. The young passer has demonstrated solid progress within the team's offensive system, securing his place on the roster for upcoming NFL campaigns according to reports ahead of Week 16 action.",
+        "fantasy": "This roster move primarily boosts his value for fantasy managers in Dynasty and 2-QB Superflex formats. Aidan O'Connell gains solid job security as a reliable QB2 or QB3 for roster depth. In traditional 1-QB leagues his overall value remains low, but he becomes a worthy stash candidate for 2025.",
+        "equipo_impacto": "Las Vegas provides financial backing to their signal-caller to maintain consistency at quarterback. Their top wide receivers gain long-term clarity regarding target volume over the next 3 seasons.",
+        "accion": "Add Aidan O'Connell in Dynasty leagues if you need affordable quarterback depth."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "ATL",
+      "impacto": "SUBE",
+      "equipo": "LV",
       "equipos": [
-        "ATL",
-        "JAX",
-        "IND",
-        "MIN",
-        "KC"
+        "LV"
       ],
       "jugadores": [
-        "1166",
-        "9500"
+        "10866"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/kirk-cousins-andre-cisco-josh-111017463.html",
-          "t": "Kirk Cousins, Andre Cisco and Josh Downs on pace to play 18 games this season"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension",
+          "t": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261224000102",
+      "fecha": "2026-12-24T00:01:48.255Z",
+      "semana": 16,
+      "titulo": "Jake Ferguson fuera el resto de la temporada 2024",
+      "claves": [
+        "Jake Ferguson pasa a reserva de lesionados tras cirugía de rodilla",
+        "El ala cerrada de Dallas concluye su campaña 2024 prematuramente",
+        "Los receptores de Dallas absorberán los objetivos vacantes en semana 16"
+      ],
+      "contexto": "El ala cerrada de los Dallas Cowboys, Jake Ferguson, fue colocado en la reserva de lesionados tras someterse a una cirugía en la rodilla izquierda este miércoles. La intervención quirúrgica pone fin a su participación en la temporada 2024, dejando a la ofensiva texana sin uno de sus objetivos principales en el juego aéreo para la semana 16.",
+      "fantasy": "Baja definitiva para quienes contaban con él como TE1 titular en los playoffs de la semana 16. Debes dejarlo en libertad inmediatamente en ligas de redraft. Su ausencia deja disponibles cerca de 5 a 7 objetivos por encuentro, lo que sube ligeramente las proyecciones de los receptores secundarios de Dallas en formatos PPR de 12 equipos.",
+      "equipo_impacto": "La escuadra de Dallas pierde a una válvula de escape confiable en el centro del campo. El ala cerrada suplente tomará repeticiones, mientras la carga de pases se concentrará aún más en sus receptores abiertos.",
+      "accion": "Corta a Jake Ferguson en ligas redraft y busca un ala cerrada disponible para la semana 16.",
+      "en": {
+        "titulo": "Jake Ferguson Out for Remainder of 2024",
+        "claves": [
+          "Jake Ferguson placed on IR following knee surgery",
+          "Dallas tight end ends his 2024 season early",
+          "Cowboys receivers to absorb vacant targets in Week 16"
+        ],
+        "contexto": "Dallas Cowboys tight end Jake Ferguson was placed on season-ending injured reserve after undergoing clean-up surgery on his left knee on Wednesday. The surgical procedure officially concludes his 2024 campaign, leaving the Dallas offense without one of its primary passing targets heading into a critical Week 16 matchup.",
+        "fantasy": "Major loss for fantasy managers who counted on him as a starting TE1 in Week 16 playoffs. You must drop him immediately in redraft leagues. His absence leaves around 5 to 7 targets per game available, slightly boosting projections for Dallas secondary receivers in 12-team PPR formats.",
+        "equipo_impacto": "The Dallas offense loses a dependable safety valve in the middle of the field. Backup tight ends will see more snaps, while passing volume concentrates heavily on wide receivers.",
+        "accion": "Drop Jake Ferguson in redraft leagues and stream a replacement tight end for Week 16."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "DAL",
+      "equipos": [
+        "DAL"
+      ],
+      "jugadores": [
+        "8110"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery",
+          "t": "Cowboys TE Jake Ferguson has season-ending surgery"
         }
       ],
       "menciona": []
@@ -281,10 +320,10 @@
   ],
   "duelo": {
     "a": "Chuba Hubbard",
-    "b": "Tony Pollard",
-    "veredicto": "Arranca a Chuba Hubbard (19.0 pts proyección) sobre Tony Pollard (18.3 pts) en semana 16. Hubbard mantiene mayor volumen de toques garantizados en el juego terrestre y mejor oportunidad de anotación en zona de gol."
+    "b": "Kenneth Walker III",
+    "veredicto": "Arranca a Chuba Hubbard sobre Kenneth Walker III en la semana 16. Hubbard mantiene un volumen superior con 20 acarreos garantizados y proyecciones de 19.7 pts PPR frente a las 19.0 pts de Walker."
   },
-  "dueloFecha": "2026-12-23T00:00:22.706Z",
+  "dueloFecha": "2026-12-24T00:01:48.255Z",
   "fuentes": [
     "Sleeper",
     "ESPN",

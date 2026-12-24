@@ -1,12 +1,22 @@
 {
-  "fecha": "2026-12-23T23:56:48.331Z",
+  "fecha": "2026-12-24T00:05:03.652Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.2s] ESPN: lesiones 799 · noticias 50",
-    "[2.3s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[2.5s] Fuentes nuevas: 48 · horario pico · toca IA: false",
-    "[2.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 36/40"
+    "[0.2s] YouTube: 15 nuevos, 60 en total",
+    "[1.1s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.4s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[3.0s] Fuentes nuevas: 48 · horario pico · toca IA: true",
+    "[3.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[76.2s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[78.8s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[126.9s] IA OK con gemini-3.6-flash",
+    "[126.9s] Descartada: Saquon Barkley fuera el resto de la temporada 2024 → duplicada",
+    "[126.9s] Noticias nuevas verificadas: 2",
+    "[154.4s] IA OK con gemini-3.6-flash",
+    "[154.4s] Blog: Lesión de Brock Bowers: ¿juega en la semana 16 y en fantasy? / Brock Bowers injury update: will he play Week 16? Fantasy impact",
+    "[197.7s] IA OK con gemini-3.6-flash",
+    "[197.7s] Blog: ¿Vale la pena agregar a Tank Bigsby en la Semana 16? / Should you pick up Tank Bigsby in Week 16?",
+    "[197.8s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 3/40"
   ]
 }
