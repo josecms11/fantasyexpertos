@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T12:32:32.203Z",
-  "ultimaIA": "2026-12-24T11:07:32.374Z",
+  "actualizado": "2026-12-24T12:37:32.150Z",
+  "ultimaIA": "2026-12-24T12:37:32.150Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,49 +14,49 @@
   ],
   "noticias": [
     {
-      "id": "n20261224110700",
-      "fecha": "2026-12-24T11:07:32.374Z",
+      "id": "n20261224123700",
+      "fecha": "2026-12-24T12:37:32.150Z",
       "semana": 16,
-      "titulo": "Jaxson Dart fuera mientras Giants enfrentan a Lions",
+      "titulo": "El ataque terrestre de Bears pierde fuerza en semana 16",
       "claves": [
-        "Jaxson Dart permanece en reserva de lesionados por menisco.",
-        "New York alista duelos clave en semana 16 contra Lions.",
-        "El ataque aéreo de Giants pierde valor en fantasy."
+        "El juego terrestre de Chicago cayó en la mediocridad recientemente.",
+        "D'Andre Swift y Kyle Monangai lideraban el mejor ataque por tierra.",
+        "El volumen terrestre disminuye en plena fase crítica de playoffs fantasy."
       ],
-      "contexto": "Los Giants afinan detalles rumbo al choque de la semana 16 frente a los Lions, reportando las claves del enfrentamiento. La ofensiva de New York sigue golpeada sin Jaxson Dart, quien se mantiene en la lista de lesionados por un problema de menisco en la rodilla. El equipo de New York analiza sus opciones en el ataque tras perder a su pasador estelar de cara a este partido.",
-      "fantasy": "Sin Jaxson Dart disponible por su baja en IR, la producción de todo el ataque de los Giants cae considerablemente para la semana 16. En ligas Superflex o de 2 QB, la ausencia de Dart obliga a buscar alternativas de inmediato en el waiver wire. En formatos PPR y estándar, las armas aéreas de New York pierden techo de puntos fantasy frente a una defensiva de Detroit.",
-      "equipo_impacto": "La ofensiva de New York se vuelve inestable sin su QB titular disponible en el campo. Ante la defensiva de Lions, el plan de juego dependerá más del juego terrestre, reduciendo el volumen de pases e impactando negativamente las proyecciones de los receptores neoyorquinos en la semana 16.",
-      "accion": "Deja a Jaxson Dart en la banca o corta su lugar en rosters de 1 solo QB para la semana 16.",
+      "contexto": "Lo que en algún punto del año fue el ataque terrestre 1 de la NFL se ha venido abajo por completo. La ofensiva liderada por D'Andre Swift y el novato Kyle Monangai pasó de dominar en las trincheras a caer en la mediocridad absoluta previo a la semana 16. Los Bears no han podido establecer el ritmo por tierra que sostenía todo su esquema ofensivo en semanas recientes.",
+      "fantasy": "Esta baja de juego castiga directo el techo de D'Andre Swift en formatos PPR y estándar en las semifinales fantasy. Swift pasa de ser un RB1 sólido a un RB2 o FLEX con riesgo elevado en la semana 16. Por su parte, Kyle Monangai pierde casi todo su valor utilizable y solo debe guardarse como respaldo defensivo. Si tienes opciones con mejor proyección por volumen, considera sentarlos.",
+      "equipo_impacto": "La falta de empuje por tierra le mete toda la presión al juego aéreo de Chicago en la semana 16. El ataque se vuelve unidimensional, lo que obliga a Caleb Williams a lanzar más pases bajo mayor presión defensiva.",
+      "accion": "Banca a Kyle Monangai y evalúa alternativas antes de poner a D me D'Andre Swift como tu RB2 en la semana 16.",
       "en": {
-        "titulo": "Jaxson Dart out as Giants prepare for Lions",
+        "titulo": "Bears rushing attack slows down in week 16",
         "claves": [
-          "Jaxson Dart remains on injured reserve with knee injury.",
-          "Giants face tough Week 16 matchup against Lions.",
-          "New York passing game loses fantasy appeal."
+          "Chicago's rushing attack recently collapsed into mediocrity.",
+          "D'Andre Swift and Kyle Monangai previously led top rushing unit.",
+          "Rushing volume drops during crucial fantasy playoff period."
         ],
-        "contexto": "The Giants are gearing up for a crucial Week 16 matchup against the Lions, evaluating key team storylines. New York continues to navigate its offensive setup without starting quarterback Jaxson Dart, who is currently sidelined on injured reserve due to a torn meniscus. The team is forced to adjust its game plan ahead of this challenging matchup.",
-        "fantasy": "With Jaxson Dart sidelined on IR, the overall fantasy upside of the Giants offense drops significantly for Week 16. In 2-QB and Superflex formats, fantasy managers must pivot to alternative options immediately. Across PPR and standard leagues, New York pass catchers see lower fantasy ceilings against a Lions defense aiming to bring pressure.",
-        "equipo_impacto": "New York's offense faces instability without their primary quarterback taking snaps. Against Detroit's defense, the game plan likely leans heavier on the ground attack, reducing overall passing attempt volume and limiting the fantasy output of wide receivers heading into Week 16.",
-        "accion": "Bench Jaxson Dart in all formats as he remains sidelined for Week 16."
+        "contexto": "What was once the 1 rushing attack in the NFL has collapsed completely. The offense led by D'Andre Swift and rookie Kyle Monangai went from dominating in the trenches to falling into absolute mediocrity heading into week 16. Chicago has been unable to establish the ground rhythm that sustained their entire offensive system in recent weeks.",
+        "fantasy": "This decline directly lowers D'Andre Swift's ceiling in PPR and standard formats during the fantasy semifinals. Swift transitions from a solid RB1 to a risky RB2 or FLEX option in week 16. Meanwhile, Kyle Monangai loses almost all playable value and should only be kept as insurance on your bench. If you have options with better volume projections, consider benching them.",
+        "equipo_impacto": "The lack of ground efficiency puts maximum pressure on Chicago's passing game in week 16. The offense becomes one-dimensional, forcing Caleb Williams to attempt more passes under increased defensive pressure.",
+        "accion": "Bench Kyle Monangai and explore alternative options before locking in D'Andre Swift as your RB2 in week 16."
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "TENDENCIA",
       "impacto": "BAJA",
-      "equipo": "NYG",
+      "equipo": "CHI",
       "equipos": [
-        "NYG",
-        "DET"
+        "CHI"
       ],
-      "jugadores": [
-        "12508"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/giants-news-key-matchups-giants-110000403.html",
-          "t": "Giants news: Key matchups for Giants-Lions, Arvell Reese, Jaxson Dart, more"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50869438/bears-dandre-swift-kyle-monangai",
+          "t": "What's happened to the Bears' running game?"
         }
       ],
-      "menciona": []
+      "menciona": [
+        "6790",
+        "12534"
+      ]
     }
   ],
   "lesionados": [
@@ -235,8 +235,8 @@
     "HOU",
     "5995",
     "11562",
-    "7694",
     "11653",
+    "7694",
     "12492",
     "BAL",
     "9480",
@@ -244,8 +244,8 @@
     "9230",
     "9754",
     "12511",
-    "4147",
     "13296",
+    "4147",
     "2747"
   ],
   "soltados": [
@@ -261,9 +261,9 @@
     "3271",
     "10219",
     "12533",
-    "13317",
-    "421",
     "11557",
+    "421",
+    "13317",
     "13276",
     "12524",
     "2505",
