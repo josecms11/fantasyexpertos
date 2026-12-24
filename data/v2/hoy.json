@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T04:47:09.436Z",
-  "ultimaIA": "2026-12-24T03:22:10.466Z",
+  "actualizado": "2026-12-24T04:52:10.192Z",
+  "ultimaIA": "2026-12-24T04:52:10.192Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,43 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261224032200",
-      "fecha": "2026-12-24T03:22:10.466Z",
+      "id": "n20261224045200",
+      "fecha": "2026-12-24T04:52:10.192Z",
       "semana": 16,
-      "titulo": "Willie Lampkin pide paso en el centro de Eagles",
+      "titulo": "Ty'Ron Hopper repara sus dientes para la semana 16",
       "claves": [
-        "Willie Lampkin destaca en la línea ofensiva de Philadelphia.",
-        "Drew Kendall podría no apresurar su regreso al puesto titular.",
-        "Estabilidad en el centro beneficia el ataque terrestre en semana 16."
+        "El apoyador de Green Bay reparó sus 2 dientes frontales perdidos.",
+        "Prometió utilizar protector bucal obligatorio en los próximos partidos de la temporada.",
+        "No presenta limitaciones físicas ni reporte de lesión para la semana 16."
       ],
-      "contexto": "El análisis de video de Philadelphia señala que Willie Lampkin merece mantenerse como centro titular. Tras su desempeño reciente, el equipo no tiene prisa por reinstalar a Drew Kendall en la línea ofensiva. La solidez de Lampkin le da fluidez al ataque antes del duelo de semana 16. La rotación en el centro será clave para mantener la protección del mariscal de campo y abrir huecos en el juego terrestre.",
-      "fantasy": "Aunque los centros no suman puntos fantasy directo, la presencia de Willie Lampkin brinda certeza al backfield en semana 16. Con Tanner McKee comandando la ofensiva tras las bajas por lesión, una línea sólida sostiene el valor fantasy de los corredores activos en formatos PPR y estándar. Si tu liga premia el rendimiento del ataque terrestre de Eagles, el empuje de Lampkin eleva el piso de las opciones ofensivas disponibles.",
-      "equipo_impacto": "La continuidad de Willie Lampkin fortalece el bloque central de Philadelphia. Drew Kendall podrá recuperarse sin prisa, asegurando que la trinchera mantenga consistencia para el esquema ofensivo de Eagles en el cierre de temporada.",
-      "accion": "Monitorea el estado de la línea ofensiva de Philadelphia antes de alinear piezas de su ataque terrestre en semana 16.",
+      "contexto": "El apoyador de Green Bay, Ty'Ron Hopper, solucionó su problema dental tras reparar sus 2 dientes incisivos frontales. El defensivo aseguró que a partir de ahora utilizará protector bucal de manera constante para evitar sufrir un percance similar en el emparrillado. Hopper se encuentra listo físicamente sin restricciones médicas de cara al compromiso de la semana 16 de la NFL.",
+      "fantasy": "Esta situación no altera el valor directo de la defensa de Green Bay ni genera un impacto considerable en formatos estándar. Sin embargo, en ligas IDP profundas donde se alinean apoyadores individuales, confirma que Ty'Ron Hopper estará disponible sin perder snaps. Si utilizas la defensiva D/ST de Green Bay en la semana 16, este reporte mantiene el panorama intacto sin bajas imprevistas en la rotación defensiva.",
+      "equipo_impacto": "La disponibilidad de Ty'Ron Hopper mantiene la profundidad de apoyadores en Green Bay intacta. El cuerpo defensivo no sufre ajustes en la rotación para la semana 16, lo que ayuda a mantener la estabilidad en el esquema secundario y en la contención terrestre del equipo.",
+      "accion": "Mantén a la defensiva D/ST de Green Bay en evaluación según tu enfrentamiento de semana 16.",
       "en": {
-        "titulo": "Willie Lampkin Deserves More Snap Share at Center",
+        "titulo": "Ty'Ron Hopper repairs teeth ahead of Week 16",
         "claves": [
-          "Willie Lampkin impressed during recent offensive line film review.",
-          "Drew Kendall should not be rushed back to starter duties.",
-          "Eagles offensive line stability helps support backfield efficiency."
+          "Green Bay linebacker repaired his 2 front teeth recently.",
+          "He promised to wear a mouthguard in upcoming games.",
+          "No physical injury status for Week 16 matchup."
         ],
-        "contexto": "Film review of Philadelphia indicates Willie Lampkin deserves an extended look at center. The team feels no rush to insert Drew Kendall back into the starting offensive line role right away. Lampkin's strong play provides stability up front heading into Week 16. Sustaining solid center play remains crucial for protecting the pocket and creating rushing lanes down the stretch of the regular season.",
-        "fantasy": "While offensive linemen do not score direct fantasy points, Willie Lampkin starting provides stability for Philadelphia skill players in Week 16. With injury adjustments across the roster, a solid offensive line preserves baseline value for active backfield options in PPR and standard formats. If your fantasy league relies on team rushing output, Lampkin staying at center offers reassurance for the Eagles offense.",
-        "equipo_impacto": "Willie Lampkin remaining at center stabilizes Philadelphia's offensive line interior. Drew Kendall gets extra time to recover fully, giving the Eagles flexibility and consistent execution upfront in Week 16.",
-        "accion": "Keep an eye on Philadelphia's offensive line chemistry before locking in Eagles running options for Week 16."
+        "contexto": "Green Bay Packers linebacker Ty'Ron Hopper fixed his 2 front teeth after a previous loss. The defender vowed to wear a mouthguard moving forward to protect his dental health on the field. Hopper faces no medical restrictions or physical limitations, leaving him completely available for the team's Week 16 contest.",
+        "fantasy": "This report has minimal fantasy implications in standard seasonal leagues, leaving Green Bay D/ST untouched. In deep IDP formats, it confirms Ty'Ron Hopper will not miss snaps due to this dental procedure. If relying on Green Bay D/ST in Week 16, your projection remains stable with full defensive depth intact.",
+        "equipo_impacto": "Hopper's full availability preserves Green Bay's linebacker depth chart for Week 16. Having complete defensive health keeps the front 7 rotation organized without forcing last-minute personnel or scheme adjustments on the field.",
+        "accion": "Keep evaluating Green Bay D/ST based on your Week 16 matchup needs."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "PHI",
+      "equipo": "GB",
       "equipos": [
-        "PHI"
+        "GB"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/eagles-film-review-willie-lampkin-031154298.html",
-          "t": "Eagles Film Review: Willie Lampkin warrants more of a look at center"
+          "u": "https://sports.yahoo.com/nfl/articles/packers-lb-tyron-hopper-got-040412639.html",
+          "t": "Packers LB Ty&#39;Ron Hopper got his teeth fixed, vows to wear mouthguard"
         }
       ],
       "menciona": []
@@ -235,8 +235,8 @@
     "11562",
     "11653",
     "12492",
-    "BAL",
     "9230",
+    "BAL",
     "12511",
     "4147",
     "9754",
@@ -264,8 +264,8 @@
     "421",
     "12469",
     "2505",
-    "13968",
     "13281",
+    "13968",
     "11557",
     "11566",
     "11834",
