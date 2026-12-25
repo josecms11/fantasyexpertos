@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-24T23:58:38.443Z",
-  "ultimaIA": "2026-12-24T14:57:50.488Z",
+  "actualizado": "2026-12-25T00:03:39.128Z",
+  "ultimaIA": "2026-12-25T00:03:39.128Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,98 +14,111 @@
   ],
   "noticias": [
     {
-      "id": "n20261224145701",
-      "fecha": "2026-12-24T14:57:50.488Z",
+      "id": "n20261225000300",
+      "fecha": "2026-12-25T00:03:39.128Z",
       "semana": 16,
-      "fuentes": [
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/fantasy/article/fantasy-football-week-16-flex-advice-to-help-punch-your-title-game-ticket-145112109.html",
-          "t": "Fantasy Football: Week 16 flex advice to help punch your title-game ticket"
-        }
-      ],
-      "titulo": "Joel Smyth revela consejos de Flex para semana 16",
+      "titulo": "Trevor Lawrence supera el protocolo y reaparecerá con Jaguars",
       "claves": [
-        "Análisis de 8 jugadores en el radar de Flex",
-        "Decisiones clave para semifinales de fantasy football",
-        "Evaluación de confianza para la alineación titular"
+        "Salió del protocolo de concusión tras perderse la semana 15.",
+        "Será titular en el duelo estelar ante Cowboys en semana 16.",
+        "Proyecta 21.1 pts PPR en el modelo FX para este juego."
       ],
-      "contexto": "El analista Joel Smyth de Yahoo Sports desglosó a 8 jugadores que se encuentran en el radar del Flex para la semana 16. Su reporte evalúa si se debe confiar en ellos para estructurar la alineación en la semana semifinal, buscando asegurar el pase al partido por el campeonato de la liga.",
-      "fantasy": "Tomar la decisión correcta en el Flex puede marcar la diferencia entre avanzar al campeonato o ser eliminado. Proyecciones como la de Jahmyr Gibbs con 27.3 pts o Jaxon Smith-Njigba con 22.7 pts muestran el techo necesario en esta fase. Analiza los enfrentamientos antes de dar el voto de confianza.",
-      "equipo_impacto": "El rendimiento de la posición de Flex complementa la producción del roster principal. Contar con una guía sobre 8 jugadores ayuda a proyectar mejor los puntos semanales de tu alineación.",
-      "accion": "Revisa a fondo las 8 opciones de Flex analizadas antes de fijar tu alineación.",
+      "contexto": "Trevor Lawrence superó el protocolo de concusión de la NFL y confirmó su regreso tras perderse la victoria de la semana 15. El pasador de Jacksonville declaró sentirse excelente y listo para comandar la ofensiva de nuevo. Los Jaguars disputarán un duelo clave de domingo por la noche contra Dallas, buscando afianzar sus aspiraciones ofensivas en este cierre de temporada regular.",
+      "fantasy": "La vuelta de Lawrence revive el valor de sus receptores principales en ligas PPR y de formato Superflex. Con una proyección de 21.1 pts en el modelo FX, Lawrence se instala de inmediato como una opción sólida QB1 en la semana 16. Su presencia eleva el piso de la ofensiva, haciéndolo una opción confiable para semifinales de fantasy football frente a una defensiva vulnerable.",
+      "equipo_impacto": "El ataque aéreo de Jacksonville recupera estabilidad y eficiencia en la bolsa de protección. Sus armas principales ganan valor inmediato en formatos PPR, dinamizando el plan de juego terrestre y aéreo en la semana 16.",
+      "accion": "Inserta a Trevor Lawrence como tu QB1 titular si buscabas una opción sólida para la semana 16.",
       "en": {
-        "titulo": "Joel Smyth reveals Week 16 Flex advice",
+        "titulo": "Trevor Lawrence clears concussion protocol to start for Jaguars",
         "claves": [
-          "Analysis of 8 players on the Flex radar",
-          "Key lineup decisions for fantasy semifinals",
-          "Trust evaluation to secure a championship spot"
+          "Cleared concussion protocol after missing Week 15 action.",
+          "Set to start against Cowboys on Sunday Night Football.",
+          "Projected for 21.1 PPR points in Week 16."
         ],
-        "contexto": "Yahoo Sports analyst Joel Smyth broke down 8 players currently on the Flex radar for Week 16. His report evaluates whether fantasy managers should trust them in their lineups during this crucial semifinal week, aiming to help managers punch their ticket to the league title game.",
-        "fantasy": "Making the right Flex decision can be the difference between advancing to the finals or being eliminated. Projections like Jahmyr Gibbs at 27.3 pts or Jaxon Smith-Njigba at 22.7 pts highlight the high ceiling needed at this stage. Evaluate matchups thoroughly before locking in your starters.",
-        "equipo_impacto": "Flex position performance provides critical depth to overall roster output. Having a clear analysis on 8 key players allows managers to better project weekly scoring in elimination games.",
-        "accion": "Thoroughly evaluate your Flex options before setting your Week 16 lineup."
+        "contexto": "Trevor Lawrence cleared the NFL concussion protocol and confirmed his return after missing the Week 15 victory. Jacksonville's quarterback stated he feels great and is ready to lead the offense once again. The Jaguars face a crucial Sunday Night Football matchup against Dallas as they look to strengthen their offensive rhythm during the final stretch of the regular season.",
+        "fantasy": "Lawrence's return immediately boosts the fantasy value of his pass-catchers in PPR and Superflex formats. Projected at 21.1 PPR points by the FX model, Lawrence slots in as a high-end QB1 candidate for Week 16. His presence raises the floor of the entire offense, making him a dependable starting option in fantasy playoff matchups.",
+        "equipo_impacto": "Jacksonville's passing attack regains stability and downfield accuracy. His main targets receive an immediate boost across all fantasy scoring formats for this Week 16 matchup.",
+        "accion": "Plug Trevor Lawrence straight into your lineup as a confident QB1 for Week 16."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "DET",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "JAX",
       "equipos": [
-        "DET",
-        "SEA"
+        "JAX",
+        "DAL"
       ],
-      "jugadores": [],
-      "menciona": [
-        "9221",
-        "9488"
-      ]
-    },
-    {
-      "id": "n20261224145702",
-      "fecha": "2026-12-24T14:57:50.488Z",
-      "semana": 16,
+      "jugadores": [
+        "7523"
+      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings",
-          "t": "Who will win the NFC North? Best bets to take the division"
+          "u": "http://www.espn.com/nfl/preview?gameId=401873154",
+          "t": "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
+          "t": "Jaguars' Trevor Lawrence clears concussion protocol, to start"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+          "t": "\n                        Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on &#039;Sunday Night Football&"
         }
       ],
-      "titulo": "La división Norte de la NFC entra en definición",
+      "menciona": []
+    },
+    {
+      "id": "n20261225000302",
+      "fecha": "2026-12-25T00:03:39.128Z",
+      "semana": 16,
+      "titulo": "Zach Charbonnet fuera en semana 16 por concusión",
       "claves": [
-        "Quedan 3 semanas en la temporada regular",
-        "Cierre apretado en la división Norte NFC",
-        "Implicaciones de rendimiento para playoffs de fantasy"
+        "Charbonnet descartado para el juego navideño ante los Rams.",
+        "Kenneth Walker III asumirá casi todo el trabajo terrestre.",
+        "Walker proyecta 19.0 pts PPR en el modelo FX."
       ],
-      "contexto": "La división Norte de la NFC llega a sus últimas 3 semanas de temporada regular con una competencia al rojo vivo. Los analistas evalúan las mejores apuestas para definir al campeón divisional, en una recta final que impactará de forma directa las estrategias de los equipos en la NFL.",
-      "fantasy": "Las últimas 3 semanas definen campeonatos. Figuras como Amon-Ra St. Brown con proyecciones de 18.4 pts o Justin Jefferson con 17.8 pts serán clave en este cierre divisional. Revisa constantemente el reporte médico, ya que St. Brown figura como cuestionable por una lesión de costillas.",
-      "equipo_impacto": "La intensidad de la lucha por la división obliga a los equipos a usar a sus titulares al máximo nivel. Esto asegura un volumen alto de jugadas para las estrellas ofensivas involucradas.",
-      "accion": "Monitorea el estatus de las estrellas de la NFC Norte antes de tus partidos.",
+      "contexto": "Seattle descartó al corredor Zach Charbonnet para el duelo estelar de Navidad contra Los Angeles Rams tras sufrir una concusión. Sin Charbonnet disponible, la ofensiva de Seahawks reconfigura su backfield para encarar un enfrentamiento divisional vital en las aspiraciones de playoffs dentro de la NFC. Joe Mixon se perfila para debutar como respaldo tras una larga ausencia desde 2024.",
+      "fantasy": "La baja de Charbonnet catapulta a Kenneth Walker III como un RB1 de volumen estelar para la semana 16. Con una proyección de 19.0 pts PPR en el modelo FX, Walker absorberá la mayor parte de los toques y oportunidades en zona roja. Es un momento ideal para darle la titularidad en ligas de todos los formatos frente a un rival directo de división.",
+      "equipo_impacto": "El ataque terrestre de los Seahawks concentrará casi todas las repeticiones en Kenneth Walker III. La integración de Joe Mixon en el sistema ofrecerá descanso en series específicas, pero la carga principal y toques en zona de gol recaerán totalmente en Walker durante la semana 16.",
+      "accion": "Sienta a Zach Charbonnet y alinea a Kenneth Walker III como un RB1 de alto volumen.",
       "en": {
-        "titulo": "NFC North division race enters final three weeks",
+        "titulo": "Zach Charbonnet ruled out for Week 16 with concussion",
         "claves": [
-          "Three weeks remaining in regular season",
-          "Tight race to win the NFC North",
-          "High fantasy playoff impact for key stars"
+          "Charbonnet ruled out for Christmas Day game against Rams.",
+          "Kenneth Walker III set to absorb heavy workload.",
+          "Walker projected for 19.0 PPR points in Week 16."
         ],
-        "contexto": "The NFC North division enters the final 3 weeks of the regular season in a fiercely contested battle. Analysts are weighing the best bets to take the division title as teams fight for position in a finish that will directly influence player usage and fantasy strategies.",
-        "fantasy": "The final 3 weeks will determine fantasy champions. Stars like Amon-Ra St. Brown projecting 18.4 pts or Justin Jefferson at 17.8 pts are critical for playoff rosters. Monitor injury reports closely, as St. Brown is listed as questionable with a rib injury.",
-        "equipo_impacto": "The intense divisional race forces teams to lean heavily on their key starters. Expect high volume and maximum effort from top offensive weapons down the stretch.",
-        "accion": "Track the injury reports for NFC North stars leading into game day."
+        "contexto": "Seattle ruled out running back Zach Charbonnet for their Christmas Day showdown against the Los Angeles Rams due to a concussion. With Charbonnet sidelined, the Seahawks backfield shifts ahead of a critical NFC West matchup with heavy playoff implications. Veteran Joe Mixon could potentially make his team debut as depth behind the starter.",
+        "fantasy": "Charbonnet's absence elevates Kenneth Walker III into high-end RB1 territory for Week 16 fantasy matchups. Projected for 19.0 PPR points by the FX model, Walker should handle dominant touch volume and red-zone opportunities. Lock Walker into your starting lineup across all formats while leaving Charbonnet safely on your bench.",
+        "equipo_impacto": "Seattle's rushing attack will lean heavily on Kenneth Walker III as the lead back. Joe Mixon's potential addition provides depth, but primary touches and goal-line work belong strictly to Walker for this key divisional clash.",
+        "accion": "Sit Zach Charbonnet and start Kenneth Walker III confidently as a top RB option."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "DET",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "SEA",
       "equipos": [
-        "DET",
-        "MIN",
-        "GB",
-        "CHI"
+        "SEA",
+        "LAR",
+        "KC"
       ],
-      "jugadores": [],
-      "menciona": [
-        "7547",
-        "6794"
-      ]
+      "jugadores": [
+        "9753",
+        "8151"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
+          "t": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams/",
+          "t": "\n                        Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams\n             "
+        }
+      ],
+      "menciona": []
     }
   ],
   "lesionados": [
@@ -281,8 +294,8 @@
     "DET",
     "11562",
     "12499",
-    "6083",
     "11653",
+    "6083",
     "HOU",
     "5995",
     "7694",
@@ -325,11 +338,11 @@
     "JAX"
   ],
   "duelo": {
-    "a": "Chuba Hubbard",
-    "b": "Kenneth Walker III",
-    "veredicto": "Arranca a Chuba Hubbard sobre Kenneth Walker III en la semana 16. Hubbard mantiene un volumen superior con 20 acarreos garantizados y proyecciones de 19.7 pts PPR frente a las 19.0 pts de Walker."
+    "a": "Joe Burrow",
+    "b": "Josh Allen",
+    "veredicto": "Arranca a Joe Burrow (23.6 pts FX) sobre Josh Allen (23.4 pts FX). Burrow tiene un enfrentamiento más favorable en semana 16, mientras Allen lidia con condiciones climáticas complejas en su visita a Denver."
   },
-  "dueloFecha": "2026-12-24T00:01:48.255Z",
+  "dueloFecha": "2026-12-25T00:03:39.128Z",
   "fuentes": [
     "Sleeper",
     "ESPN",

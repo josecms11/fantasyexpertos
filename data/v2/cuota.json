@@ -1,8 +1,5 @@
 {
-  "dia": "2026-12-24",
-  "usadas": 36,
-  "bloqueado": {
-    "gemini-3.8-flash": 429,
-    "gemini-3.7-flash": 429
-  }
+  "dia": "2026-12-25",
+  "usadas": 3,
+  "bloqueado": null
 }
