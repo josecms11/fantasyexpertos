@@ -1,18 +1,12 @@
 {
-  "fecha": "2026-12-25T15:09:39.864Z",
+  "fecha": "2026-12-25T15:14:19.212Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.0s] ESPN: lesiones 799 · noticias 50",
-    "[2.1s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[2.5s] Fuentes nuevas: 25 · horario pico · toca IA: false",
-    "[3.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[12.0s] IA OK con gemini-3.5-flash-lite",
-    "[12.0s] Blog: KC Concepcion Jr. en semana 16: lesión, estado y fantasy / KC Concepcion Jr. Week 16 injury update and fantasy outlook",
-    "[16.3s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[23.1s] IA OK con gemini-3.1-flash-lite",
-    "[23.1s] Blog descartado por verificación: Matthew Stafford → matchup contradice la calificación (DIFÍCIL)",
-    "[23.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 36/40"
+    "[1.8s] ESPN: lesiones 799 · noticias 50",
+    "[1.9s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[2.2s] Fuentes nuevas: 23 · horario pico · toca IA: false",
+    "[2.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 36/40"
   ]
 }
