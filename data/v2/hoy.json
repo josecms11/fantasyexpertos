@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T08:28:58.468Z",
+  "actualizado": "2026-12-25T08:33:58.532Z",
   "ultimaIA": "2026-12-25T06:18:58.684Z",
   "semana": 16,
   "semanaStats": 16,
@@ -185,12 +185,12 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13298",
-      "estatus": "Duda"
-    },
-    {
       "id": "9502",
       "estatus": "Fuera"
+    },
+    {
+      "id": "13298",
+      "estatus": "Duda"
     },
     {
       "id": "11646",
