@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-25T12:29:19.686Z",
+  "fecha": "2026-12-25T12:34:31.434Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 60 en total",
-    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[1.8s] ESPN: lesiones 799 · noticias 50",
-    "[1.9s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[2.3s] Fuentes nuevas: 5 · horario normal · toca IA: false",
-    "[2.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 32/40"
+    "[0.3s] YouTube: 15 nuevos, 60 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.8s] ESPN: lesiones 799 · noticias 50",
+    "[2.9s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[3.1s] Fuentes nuevas: 5 · horario normal · toca IA: false",
+    "[3.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[9.4s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"¿Vale la pena agregar a Pat Bryant en la semana 16?\",\n    \"descripcion\": \"Analizamos si Pat Bryant es un fichaje obligatorio para tu ",
+    "[9.4s] Blog: respuesta incompleta para Pat Bryant",
+    "[14.5s] IA OK con gemini-3.5-flash-lite",
+    "[14.5s] Blog: Lesión de Carnell Tate: ¿juega en la semana 16? / Carnell Tate injury update: Week 16 outlook",
+    "[14.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 34/40"
   ]
 }
