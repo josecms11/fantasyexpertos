@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T04:43:41.223Z",
-  "ultimaIA": "2026-12-25T01:53:43.209Z",
+  "actualizado": "2026-12-25T04:48:42.031Z",
+  "ultimaIA": "2026-12-25T04:48:42.031Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,46 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261225015300",
-      "fecha": "2026-12-25T01:53:43.209Z",
+      "id": "n20261225044800",
+      "fecha": "2026-12-25T04:48:42.031Z",
       "semana": 16,
-      "titulo": "Bhayshul Tuten entrena limitado rumbo a semana 16",
+      "titulo": "Marvin Harrison Jr. rescata triunfo de Texans",
       "claves": [
-        "El novato registró actividad limitada el jueves con Jaguars",
-        "Aparece con etiqueta Questionable por lesión de tobillo",
-        "Su disponibilidad definirá el comité terrestre en Jacksonville"
+        "Stroud lanza pase de 29 yardas para TD",
+        "Victoria de 17-13 sobre Philadelphia",
+        "Harrison Jr. define el juego en el final"
       ],
-      "contexto": "Bhayshul Tuten dio un paso importante hacia su participación en la semana 16 al registrar práctica limitada el jueves con Jacksonville Jaguars, reportó Yahoo Sports. El corredor novato lidia con una dolencia en el tobillo que lo mantiene catalogado oficialmente como Questionable. Tras perderse trabajo previo, regresar al emparrillado de forma controlada abre la posibilidad real de que reciba autorización médica para vestirse de corto el fin de semana.",
-      "fantasy": "Para el fantasy football en ligas profundas o dinastía de 12 a 14 equipos, monitorear a Tuten es fundamental. Si queda activo, se proyecta como opción de Flex de riesgo elevado o banca emergente, ya que compartiría toques en el backfield. Si la molestia persiste y no juega, Tank Bigsby capitalizaría la mayor parte del volumen terrestre, ganando valor inmediato como RB2 o Flex confiable en playoffs.",
-      "equipo_impacto": "El ataque terrestre de Jaguars gana versatilidad con la presencia física de Tuten entre los tackles. Su disponibilidad quitaría presión a Trevor Lawrence y mantendría descansado al resto de los corredores, equilibrando la ofensiva en situaciones de zona roja y terceras oportunidades cortas.",
-      "accion": "Monitorea los reportes del viernes antes de arriesgarte a alinearlo como titular en semifinales de playoffs.",
-      "fuentes": [
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/limited-practice-bhayshul-tuten-thursday-013229534.html",
-          "t": "Limited practice for Bhayshul Tuten Thursday"
-        }
-      ],
+      "contexto": "En un duelo marcado por la lluvia, C.J. Stroud conectó un pase de anotación de 29 yardas con Marvin Harrison Jr. cuando restaban solo 46 segundos en el reloj. Esta jugada fue decisiva para que los Texans remontaran y se impusieran 17-13 frente a los Eagles, rompiendo así una racha negativa de 3 derrotas consecutivas.",
+      "fantasy": "El impacto de Marvin Harrison Jr. en ligas de fantasy es inmediato tras este cierre de partido. Su capacidad para ser el objetivo principal en momentos críticos lo mantiene como una opción de WR2 con techo alto. Para quienes lo tienen en sus rosters, este desempeño confirma que sigue siendo la pieza central del ataque aéreo de Houston incluso en condiciones climáticas adversas.",
+      "equipo_impacto": "La ofensiva de Houston mostró resiliencia al ejecutar la serie ganadora bajo presión. C.J. Stroud recupera confianza y la conexión con Harrison Jr. se consolida como el eje del equipo, dejando atrás la mala racha reciente.",
+      "accion": "Mantén a Marvin Harrison Jr. en tu alineación titular sin dudarlo.",
       "en": {
-        "titulo": "Bhayshul Tuten limited in Thursday practice for Jaguars",
+        "titulo": "Marvin Harrison Jr. saves Texans win",
         "claves": [
-          "Jaguars running back practiced with limitations on Thursday",
-          "Currently listed as Questionable due to an ankle injury",
-          "His status impacts touches across Jacksonville backfield"
+          "Stroud 29-yard TD pass",
+          "17-13 win over Philadelphia",
+          "Harrison Jr. seals the game late"
         ],
-        "contexto": "Bhayshul Tuten took a step toward suiting up for week 16 after logging a limited practice on Thursday with the Jacksonville Jaguars, according to Yahoo Sports. The running back is officially listed as Questionable while managing an ankle issue. Returning to the field in limited fashion provides optimism that he could avoid a game-day inactive designation and contribute in late-season action.",
-        "fantasy": "From a fantasy perspective in 12-team and 14-team leagues, Tuten remains a risky Flex consideration if active. His ankle injury could cap his workload, limiting him to goal-line or rotational snaps. Should he be sidelined, Tank Bigsby would inherit primary backfield volume, boosting Bigsby into solid RB2 or top Flex territory during fantasy semifinal week.",
-        "equipo_impacto": "Jacksonville offense benefits from Tuten powerful downhill running style on early downs and goal-line packages. Having him active provides balance, taking pressure off Trevor Lawrence while keeping the running back rotation fresh across 4 quarters.",
-        "accion": "Track Friday injury report before committing to Tuten in your fantasy playoff lineups."
+        "contexto": "In a rain-soaked game, C.J. Stroud connected with Marvin Harrison Jr. for a 29-yard touchdown pass with 46 seconds remaining. This play proved decisive as the Texans completed a comeback, winning 17-13 against the Eagles and snapping a 3-game losing streak.",
+        "fantasy": "Marvin Harrison Jr.'s fantasy outlook remains strong after this clutch performance. His ability to serve as the primary target in high-leverage moments cements him as a high-upside WR2. Managers should feel confident starting him as the focal point of the Houston passing attack.",
+        "equipo_impacto": "The Houston offense showed resilience by executing the game-winning drive under pressure. C.J. Stroud regains confidence, and the chemistry with Harrison Jr. anchors the team as they move past their recent slump.",
+        "accion": "Keep Marvin Harrison Jr. in your starting lineup with confidence."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "NEUTRO",
-      "equipo": "JAX",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "HOU",
       "equipos": [
-        "JAX"
+        "HOU",
+        "PHI"
       ],
       "jugadores": [
-        "12490"
+        "11628",
+        "9758"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873140",
+          "t": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly"
+        }
       ],
       "menciona": []
     }
