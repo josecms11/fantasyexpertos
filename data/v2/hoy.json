@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T01:48:41.617Z",
-  "ultimaIA": "2026-12-25T01:23:42.206Z",
+  "actualizado": "2026-12-25T01:53:43.209Z",
+  "ultimaIA": "2026-12-25T01:53:43.209Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,48 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261225012300",
-      "fecha": "2026-12-25T01:23:42.206Z",
+      "id": "n20261225015300",
+      "fecha": "2026-12-25T01:53:43.209Z",
       "semana": 16,
-      "titulo": "Bo Nix encara reto mayúsculo ante Buffalo en Navidad",
+      "titulo": "Bhayshul Tuten entrena limitado rumbo a semana 16",
       "claves": [
-        "Denver y Buffalo disputan el liderato de la AFC en Navidad.",
-        "Bo Nix lidera a unos Broncos enrachados ante Josh Allen.",
-        "Partido de alto riesgo que limita a Nix como QB2 semanal."
+        "El novato registró actividad limitada el jueves con Jaguars",
+        "Aparece con etiqueta Questionable por lesión de tobillo",
+        "Su disponibilidad definirá el comité terrestre en Jacksonville"
       ],
-      "contexto": "Denver recibe a Buffalo en el juego navideño de la semana 16 con implicaciones directas en la siembra de la AFC. Bo Nix comanda a unos Broncos enrachados que intentan frenar a Josh Allen y arrebatar la cima de la conferencia. El mariscal afronta el examen más exigente de su campaña frente a una defensiva que busca consolidar a los Bills como el sembrado 1 antes de playoffs.",
-      "fantasy": "Para instancias definitorias de fantasy en semana 16, Nix representa una opción de QB2 con perfil de riesgo elevado ante la defensiva de Buffalo. Si compites en ligas de 1 QB, lo prudente es sentarlo en favor de opciones más seguras como Josh Allen, quien proyecta 23.4 pts. Únicamente en formatos Superflex o ligas profundas de 2 QB tiene cabida en tu alineación titular.",
-      "equipo_impacto": "El nivel de Nix definirá el ritmo de Denver; si logra mover las cadenas contra Bills, mantendrá el duelo cerrado. De lo contrario, Buffalo dominará la posesión, obligando a los Broncos a pasar constantemente bajo presión.",
-      "accion": "En ligas de 1 QB manda a Bo Nix a la banca en la semana 16 y resérvalo solo para formatos Superflex.",
-      "en": {
-        "titulo": "Bo Nix Faces Major Test Against Buffalo on Christmas",
-        "claves": [
-          "Denver battles Buffalo on Christmas Day for AFC playoff positioning.",
-          "Bo Nix leads a surging Broncos squad against Josh Allen.",
-          "Tough matchup limits Nix to high-risk QB2 status in fantasy."
-        ],
-        "contexto": "Denver hosts Buffalo on Christmas Day in week 16 with huge implications for the top seed in the AFC. Bo Nix commands a surging Broncos squad looking to slow down Josh Allen and alter the playoff picture. The quarterback faces his toughest test yet against a Buffalo squad determined to protect their grip on the conference's number 1 spot ahead of the postseason.",
-        "fantasy": "Entering fantasy playoff matchups in week 16, Nix projects as a volatile QB2 against a disciplined Buffalo defense. In standard 1 QB formats, benching him for established stars like Josh Allen, who projects for 23.4 pts, remains the smart play. Limit Nix to Superflex or 2 QB leagues where starting volume at quarterback is mandatory, though his ceiling remains capped in this high-stakes clash.",
-        "equipo_impacto": "Nix's efficiency under pressure directly dictates Denver's offensive tempo. Moving the ball consistently keeps Buffalo off the field; falling behind quickly will force Denver into obvious passing downs against an aggressive pass rush.",
-        "accion": "Sit Bo Nix in 1 QB leagues for week 16 and only deploy him as a Superflex option."
-      },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "DEN",
-      "equipos": [
-        "DEN",
-        "BUF"
-      ],
-      "jugadores": [
-        "11563",
-        "4984"
-      ],
+      "contexto": "Bhayshul Tuten dio un paso importante hacia su participación en la semana 16 al registrar práctica limitada el jueves con Jacksonville Jaguars, reportó Yahoo Sports. El corredor novato lidia con una dolencia en el tobillo que lo mantiene catalogado oficialmente como Questionable. Tras perderse trabajo previo, regresar al emparrillado de forma controlada abre la posibilidad real de que reciba autorización médica para vestirse de corto el fin de semana.",
+      "fantasy": "Para el fantasy football en ligas profundas o dinastía de 12 a 14 equipos, monitorear a Tuten es fundamental. Si queda activo, se proyecta como opción de Flex de riesgo elevado o banca emergente, ya que compartiría toques en el backfield. Si la molestia persiste y no juega, Tank Bigsby capitalizaría la mayor parte del volumen terrestre, ganando valor inmediato como RB2 o Flex confiable en playoffs.",
+      "equipo_impacto": "El ataque terrestre de Jaguars gana versatilidad con la presencia física de Tuten entre los tackles. Su disponibilidad quitaría presión a Trevor Lawrence y mantendría descansado al resto de los corredores, equilibrando la ofensiva en situaciones de zona roja y terceras oportunidades cortas.",
+      "accion": "Monitorea los reportes del viernes antes de arriesgarte a alinearlo como titular en semifinales de playoffs.",
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
-          "t": "\n                        Bills vs. Broncos prediction, odds, where to watch: AFC&#039;s top seed on the line in Christmas Day showdown\n     "
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/limited-practice-bhayshul-tuten-thursday-013229534.html",
+          "t": "Limited practice for Bhayshul Tuten Thursday"
         }
+      ],
+      "en": {
+        "titulo": "Bhayshul Tuten limited in Thursday practice for Jaguars",
+        "claves": [
+          "Jaguars running back practiced with limitations on Thursday",
+          "Currently listed as Questionable due to an ankle injury",
+          "His status impacts touches across Jacksonville backfield"
+        ],
+        "contexto": "Bhayshul Tuten took a step toward suiting up for week 16 after logging a limited practice on Thursday with the Jacksonville Jaguars, according to Yahoo Sports. The running back is officially listed as Questionable while managing an ankle issue. Returning to the field in limited fashion provides optimism that he could avoid a game-day inactive designation and contribute in late-season action.",
+        "fantasy": "From a fantasy perspective in 12-team and 14-team leagues, Tuten remains a risky Flex consideration if active. His ankle injury could cap his workload, limiting him to goal-line or rotational snaps. Should he be sidelined, Tank Bigsby would inherit primary backfield volume, boosting Bigsby into solid RB2 or top Flex territory during fantasy semifinal week.",
+        "equipo_impacto": "Jacksonville offense benefits from Tuten powerful downhill running style on early downs and goal-line packages. Having him active provides balance, taking pressure off Trevor Lawrence while keeping the running back rotation fresh across 4 quarters.",
+        "accion": "Track Friday injury report before committing to Tuten in your fantasy playoff lineups."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "NEUTRO",
+      "equipo": "JAX",
+      "equipos": [
+        "JAX"
+      ],
+      "jugadores": [
+        "12490"
       ],
       "menciona": []
     }
@@ -246,8 +244,8 @@
     "9754",
     "13296",
     "TB",
-    "9230",
-    "2747"
+    "2747",
+    "9230"
   ],
   "soltados": [
     "12472",
