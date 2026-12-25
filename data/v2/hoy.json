@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T00:23:39.692Z",
-  "ultimaIA": "2026-12-25T00:03:39.128Z",
+  "actualizado": "2026-12-25T00:28:41.055Z",
+  "ultimaIA": "2026-12-25T00:28:41.055Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,109 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261225000300",
-      "fecha": "2026-12-25T00:03:39.128Z",
+      "id": "n20261225002800",
+      "fecha": "2026-12-25T00:28:41.055Z",
       "semana": 16,
-      "titulo": "Trevor Lawrence supera el protocolo y reaparecerá con Jaguars",
+      "titulo": "Texans D/ST se proyecta sólida ante Eagles",
       "claves": [
-        "Salió del protocolo de concusión tras perderse la semana 15.",
-        "Será titular en el duelo estelar ante Cowboys en semana 16.",
-        "Proyecta 21.1 pts PPR en el modelo FX para este juego."
+        "Texans y Eagles disputan el duelo de jueves por la noche.",
+        "Philadelphia llega mermada por bajas sensibles en su ofensiva.",
+        "La defensiva de Houston proyecta 8.5 pts para este compromiso."
       ],
-      "contexto": "Trevor Lawrence superó el protocolo de concusión de la NFL y confirmó su regreso tras perderse la victoria de la semana 15. El pasador de Jacksonville declaró sentirse excelente y listo para comandar la ofensiva de nuevo. Los Jaguars disputarán un duelo clave de domingo por la noche contra Dallas, buscando afianzar sus aspiraciones ofensivas en este cierre de temporada regular.",
-      "fantasy": "La vuelta de Lawrence revive el valor de sus receptores principales en ligas PPR y de formato Superflex. Con una proyección de 21.1 pts en el modelo FX, Lawrence se instala de inmediato como una opción sólida QB1 en la semana 16. Su presencia eleva el piso de la ofensiva, haciéndolo una opción confiable para semifinales de fantasy football frente a una defensiva vulnerable.",
-      "equipo_impacto": "El ataque aéreo de Jacksonville recupera estabilidad y eficiencia en la bolsa de protección. Sus armas principales ganan valor inmediato en formatos PPR, dinamizando el plan de juego terrestre y aéreo en la semana 16.",
-      "accion": "Inserta a Trevor Lawrence como tu QB1 titular si buscabas una opción sólida para la semana 16.",
+      "contexto": "Yahoo Sports reporta el arranque del partido de Thursday Night Football entre Houston Texans y Philadelphia Eagles en la semana 16. Ambos conjuntos chocan en un juego trascendental de cierre de campaña. Philadelphia encara el cotejo con ausencias de peso tras tener fuera a Saquon Barkley por cuello y Jalen Hurts por pantorrilla en la lista de reservas lesionados, cambiando por completo el panorama ofensivo de este duelo inaugural.",
+      "fantasy": "La unidad de Texans D/ST sube con fuerza y tiene una proyección de 8.5 pts en nuestro modelo FX. Frente a un ataque rival sin sus principales figuras terrestres y aéreas, Houston se establece como una opción confiable de inicio en ligas tradicionales de 10 y 12 equipos. Por su parte, la ofensiva de Houston no contará con Tank Dell por abdomen ni David Montgomery por pie, limitando techos individuales en formatos PPR.",
+      "equipo_impacto": "Para Houston, perder piezas como Tank Dell y David Montgomery obliga a replantear el volumen hacia otros elementos. Para Philadelphia, las bajas simultáneas de Jalen Hurts y Saquon Barkley golpean severamente la generación de yardas y puntos, convirtiendo a este compromiso de jueves en un escenario propicio para las defensivas.",
+      "accion": "Alinea a Texans D/ST con confianza en tus semifinales de fantasy este jueves.",
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/thursday-night-football-houston-texans-001500310.html",
+          "t": "Thursday Night Football: Houston Texans Vs Philadelphia Eagles Discussion & Game Information"
+        }
+      ],
       "en": {
-        "titulo": "Trevor Lawrence clears concussion protocol to start for Jaguars",
+        "titulo": "Texans D/ST looks strong facing Eagles on TNF",
         "claves": [
-          "Cleared concussion protocol after missing Week 15 action.",
-          "Set to start against Cowboys on Sunday Night Football.",
-          "Projected for 21.1 PPR points in Week 16."
+          "Texans and Eagles clash in Thursday Night Football week 16.",
+          "Philadelphia offense enters heavily depleted by major injury absences.",
+          "Houston defense projects 8.5 pts in FX model."
         ],
-        "contexto": "Trevor Lawrence cleared the NFL concussion protocol and confirmed his return after missing the Week 15 victory. Jacksonville's quarterback stated he feels great and is ready to lead the offense once again. The Jaguars face a crucial Sunday Night Football matchup against Dallas as they look to strengthen their offensive rhythm during the final stretch of the regular season.",
-        "fantasy": "Lawrence's return immediately boosts the fantasy value of his pass-catchers in PPR and Superflex formats. Projected at 21.1 PPR points by the FX model, Lawrence slots in as a high-end QB1 candidate for Week 16. His presence raises the floor of the entire offense, making him a dependable starting option in fantasy playoff matchups.",
-        "equipo_impacto": "Jacksonville's passing attack regains stability and downfield accuracy. His main targets receive an immediate boost across all fantasy scoring formats for this Week 16 matchup.",
-        "accion": "Plug Trevor Lawrence straight into your lineup as a confident QB1 for Week 16."
+        "contexto": "Yahoo Sports reports the kickoff of the Thursday Night Football clash between the Houston Texans and Philadelphia Eagles in week 16. Both squads enter this matchup dealing with critical roster updates. Philadelphia faces this prime-time contest without star quarterback Jalen Hurts due to a calf injury and Saquon Barkley due to a neck issue, with both players sidelined on injured reserve for this contest.",
+        "fantasy": "Texans D/ST rises significantly, projected for 8.5 pts by the FX model. Going against a decimated Eagles unit missing its premier playmakers, Houston provides a high-floor starting option in 10 and 12-team leagues. Meanwhile, Houston will also operate without Tank Dell due to an abdomen injury and David Montgomery with a foot issue, capping offensive expectations on both sides of the ball in PPR formats.",
+        "equipo_impacto": "For Houston, missing Tank Dell and David Montgomery limits explosive scoring plays. For Philadelphia, simultaneously missing Jalen Hurts and Saquon Barkley completely alters their game plan, decreasing overall efficiency and turning this Thursday night showdown into an advantageous environment for opposing fantasy defenses.",
+        "accion": "Start Texans D/ST with confidence in your week 16 fantasy matchups."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "JAX",
+      "equipo": "HOU",
       "equipos": [
-        "JAX",
-        "DAL"
+        "HOU",
+        "PHI"
       ],
       "jugadores": [
-        "7523"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/preview?gameId=401873154",
-          "t": "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
-          "t": "Jaguars' Trevor Lawrence clears concussion protocol, to start"
-        },
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
-          "t": "\n                        Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on &#039;Sunday Night Football&"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261225000302",
-      "fecha": "2026-12-25T00:03:39.128Z",
-      "semana": 16,
-      "titulo": "Zach Charbonnet fuera en semana 16 por concusión",
-      "claves": [
-        "Charbonnet descartado para el juego navideño ante los Rams.",
-        "Kenneth Walker III asumirá casi todo el trabajo terrestre.",
-        "Walker proyecta 19.0 pts PPR en el modelo FX."
-      ],
-      "contexto": "Seattle descartó al corredor Zach Charbonnet para el duelo estelar de Navidad contra Los Angeles Rams tras sufrir una concusión. Sin Charbonnet disponible, la ofensiva de Seahawks reconfigura su backfield para encarar un enfrentamiento divisional vital en las aspiraciones de playoffs dentro de la NFC. Joe Mixon se perfila para debutar como respaldo tras una larga ausencia desde 2024.",
-      "fantasy": "La baja de Charbonnet catapulta a Kenneth Walker III como un RB1 de volumen estelar para la semana 16. Con una proyección de 19.0 pts PPR en el modelo FX, Walker absorberá la mayor parte de los toques y oportunidades en zona roja. Es un momento ideal para darle la titularidad en ligas de todos los formatos frente a un rival directo de división.",
-      "equipo_impacto": "El ataque terrestre de los Seahawks concentrará casi todas las repeticiones en Kenneth Walker III. La integración de Joe Mixon en el sistema ofrecerá descanso en series específicas, pero la carga principal y toques en zona de gol recaerán totalmente en Walker durante la semana 16.",
-      "accion": "Sienta a Zach Charbonnet y alinea a Kenneth Walker III como un RB1 de alto volumen.",
-      "en": {
-        "titulo": "Zach Charbonnet ruled out for Week 16 with concussion",
-        "claves": [
-          "Charbonnet ruled out for Christmas Day game against Rams.",
-          "Kenneth Walker III set to absorb heavy workload.",
-          "Walker projected for 19.0 PPR points in Week 16."
-        ],
-        "contexto": "Seattle ruled out running back Zach Charbonnet for their Christmas Day showdown against the Los Angeles Rams due to a concussion. With Charbonnet sidelined, the Seahawks backfield shifts ahead of a critical NFC West matchup with heavy playoff implications. Veteran Joe Mixon could potentially make his team debut as depth behind the starter.",
-        "fantasy": "Charbonnet's absence elevates Kenneth Walker III into high-end RB1 territory for Week 16 fantasy matchups. Projected for 19.0 PPR points by the FX model, Walker should handle dominant touch volume and red-zone opportunities. Lock Walker into your starting lineup across all formats while leaving Charbonnet safely on your bench.",
-        "equipo_impacto": "Seattle's rushing attack will lean heavily on Kenneth Walker III as the lead back. Joe Mixon's potential addition provides depth, but primary touches and goal-line work belong strictly to Walker for this key divisional clash.",
-        "accion": "Sit Zach Charbonnet and start Kenneth Walker III confidently as a top RB option."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "SEA",
-      "equipos": [
-        "SEA",
-        "LAR",
-        "KC"
-      ],
-      "jugadores": [
-        "9753",
-        "8151"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
-          "t": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield"
-        },
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams/",
-          "t": "\n                        Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams\n             "
-        }
+        "HOU"
       ],
       "menciona": []
     }
@@ -329,11 +267,11 @@
     "13968",
     "12524",
     "13276",
+    "11557",
     "6130",
     "13281",
-    "11557",
-    "11566",
     "9502",
+    "11566",
     "9482",
     "13317"
   ],
