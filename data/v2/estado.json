@@ -1,12 +1,15 @@
 {
-  "fecha": "2026-12-25T06:14:00.308Z",
+  "fecha": "2026-12-25T06:19:02.571Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 0 nuevos, 60 en total",
-    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[1.9s] ESPN: lesiones 799 · noticias 50",
-    "[1.9s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[2.6s] Fuentes nuevas: 1 · horario normal · toca IA: false",
-    "[3.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 22/40"
+    "[0.8s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.4s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[2.9s] Fuentes nuevas: 2 · horario normal · toca IA: true",
+    "[3.1s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[5.8s] IA OK con gemini-3.5-flash-lite",
+    "[5.9s] Noticias nuevas verificadas: 1",
+    "[6.3s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 23/40"
   ]
 }

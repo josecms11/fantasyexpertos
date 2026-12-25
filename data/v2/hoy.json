@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T06:13:58.871Z",
-  "ultimaIA": "2026-12-25T04:48:42.031Z",
+  "actualizado": "2026-12-25T06:18:58.684Z",
+  "ultimaIA": "2026-12-25T06:18:58.684Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261225044800",
-      "fecha": "2026-12-25T04:48:42.031Z",
+      "id": "n20261225061800",
+      "fecha": "2026-12-25T06:18:58.684Z",
       "semana": 16,
-      "titulo": "Marvin Harrison Jr. rescata triunfo de Texans",
+      "titulo": "Zach Ertz se queda sin targets históricos en derrota",
       "claves": [
-        "Stroud lanza pase de 29 yardas para TD",
-        "Victoria de 17-13 sobre Philadelphia",
-        "Harrison Jr. define el juego en el final"
+        "Zach Ertz necesitaba una recepción para romper récord",
+        "Nick Sirianni asume toda la responsabilidad tras el juego",
+        "Eagles caen 17-13 ante los Texans"
       ],
-      "contexto": "En un duelo marcado por la lluvia, C.J. Stroud conectó un pase de anotación de 29 yardas con Marvin Harrison Jr. cuando restaban solo 46 segundos en el reloj. Esta jugada fue decisiva para que los Texans remontaran y se impusieran 17-13 frente a los Eagles, rompiendo así una racha negativa de 3 derrotas consecutivas.",
-      "fantasy": "El impacto de Marvin Harrison Jr. en ligas de fantasy es inmediato tras este cierre de partido. Su capacidad para ser el objetivo principal en momentos críticos lo mantiene como una opción de WR2 con techo alto. Para quienes lo tienen en sus rosters, este desempeño confirma que sigue siendo la pieza central del ataque aéreo de Houston incluso en condiciones climáticas adversas.",
-      "equipo_impacto": "La ofensiva de Houston mostró resiliencia al ejecutar la serie ganadora bajo presión. C.J. Stroud recupera confianza y la conexión con Harrison Jr. se consolida como el eje del equipo, dejando atrás la mala racha reciente.",
-      "accion": "Mantén a Marvin Harrison Jr. en tu alineación titular sin dudarlo.",
+      "contexto": "Durante la derrota por 17-13 de los Eagles ante los Texans, el ala cerrada Zach Ertz se fue en blanco sin recibir ningún target, quedándose a solo una recepción de romper el récord histórico de franquicia en recepciones. El entrenador Nick Sirianni asumió toda la responsabilidad en la conferencia de prensa posterior al partido por no haberle conseguido el balón al veterano en lo que pudo ser su despedida como local.",
+      "fantasy": "Este suceso confirma que el rol de Zach Ertz en las ofensivas actuales es sumamente volátil y dependiente del diseño de jugadas específicas. Para las ligas de fantasy en formatos profundos o de eliminatorias en semana 16, confiar en Ertz representa un riesgo innecesario debido a la falta de volumen constante en el juego aéreo.",
+      "equipo_impacto": "La falla en la ejecución ofensiva limita las opciones de veteranos en la zona roja y genera cuestionamientos sobre el reparto de pases del equipo en momentos clave de los partidos.",
+      "accion": "Manten a Zach Ertz en la banca para tus alineaciones de semana 16.",
       "en": {
-        "titulo": "Marvin Harrison Jr. saves Texans win",
+        "titulo": "Zach Ertz misses historic target mark in loss",
         "claves": [
-          "Stroud 29-yard TD pass",
-          "17-13 win over Philadelphia",
-          "Harrison Jr. seals the game late"
+          "Zach Ertz needed one catch to break record",
+          "Nick Sirianni takes full blame postgame",
+          "Eagles fall 17-13 to the Texans"
         ],
-        "contexto": "In a rain-soaked game, C.J. Stroud connected with Marvin Harrison Jr. for a 29-yard touchdown pass with 46 seconds remaining. This play proved decisive as the Texans completed a comeback, winning 17-13 against the Eagles and snapping a 3-game losing streak.",
-        "fantasy": "Marvin Harrison Jr.'s fantasy outlook remains strong after this clutch performance. His ability to serve as the primary target in high-leverage moments cements him as a high-upside WR2. Managers should feel confident starting him as the focal point of the Houston passing attack.",
-        "equipo_impacto": "The Houston offense showed resilience by executing the game-winning drive under pressure. C.J. Stroud regains confidence, and the chemistry with Harrison Jr. anchors the team as they move past their recent slump.",
-        "accion": "Keep Marvin Harrison Jr. in your starting lineup with confidence."
+        "contexto": "During the 17-13 loss against the Texans, tight end Zach Ertz finished without a single target, missing a chance to set the franchise career receptions record. Head coach Nick Sirianni took full responsibility after the game for failing to get the veteran the historic catch in his likely home finale.",
+        "fantasy": "This performance highlights the volatile nature of Zach Ertz and his reliance on scripted touches. For fantasy managers in deep formats or championship week matchups, trusting Ertz carries too much risk given his lack of consistent target volume.",
+        "equipo_impacto": "The lack of execution in the passing game limits red-zone options and raises questions about play-calling priorities in tight contests.",
+        "accion": "Keep Zach Ertz on your bench for week 16 lineups."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "HOU",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "PHI",
       "equipos": [
-        "HOU",
-        "PHI"
+        "PHI",
+        "HOU"
       ],
       "jugadores": [
-        "11628",
-        "9758"
+        "1339"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873140",
-          "t": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly"
+          "u": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+          "t": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
         }
       ],
       "menciona": []
