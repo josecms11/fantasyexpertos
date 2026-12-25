@@ -1,24 +1,12 @@
 {
-  "fecha": "2026-12-25T00:06:34.770Z",
+  "fecha": "2026-12-25T00:08:40.492Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[3.0s] ESPN: lesiones 799 · noticias 50",
-    "[3.1s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
-    "[3.3s] Fuentes nuevas: 50 · horario pico · toca IA: true",
-    "[3.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[42.8s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[61.2s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
-    "[119.0s] IA OK con gemini-3.6-flash",
-    "[119.0s] Descartada: Amon-Ra St. Brown planea jugar con costilla fracturada → duplicada",
-    "[119.1s] Noticias nuevas verificadas: 2",
-    "[121.6s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[157.7s] IA OK con gemini-3.5-flash",
-    "[157.7s] Blog: ¿Vender o aguantar a Emmett Johnson? Valor de trade semana 16 / Should you sell or hold Emmett Johnson? Week 16 trade value",
-    "[173.6s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[178.7s] IA OK con gemini-3.5-flash-lite",
-    "[178.7s] Blog: ¿Arrancar o sentar a Emanuel Wilson en la semana 16? / Should you start Emanuel Wilson in Week 16?",
-    "[178.7s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 3/40"
+    "[1.2s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.9s] ESPN: lesiones 799 · noticias 50",
+    "[3.0s] Modelo FX v4 : 450 proyecciones propias para la semana 16",
+    "[3.7s] Fuentes nuevas: 6 · horario pico · toca IA: false",
+    "[4.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 3/40"
   ]
 }
