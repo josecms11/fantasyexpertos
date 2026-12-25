@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T01:18:42.796Z",
-  "ultimaIA": "2026-12-25T00:28:41.055Z",
+  "actualizado": "2026-12-25T01:23:42.206Z",
+  "ultimaIA": "2026-12-25T01:23:42.206Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261225002800",
-      "fecha": "2026-12-25T00:28:41.055Z",
+      "id": "n20261225012300",
+      "fecha": "2026-12-25T01:23:42.206Z",
       "semana": 16,
-      "titulo": "Texans D/ST se proyecta sólida ante Eagles",
+      "titulo": "Bo Nix encara reto mayúsculo ante Buffalo en Navidad",
       "claves": [
-        "Texans y Eagles disputan el duelo de jueves por la noche.",
-        "Philadelphia llega mermada por bajas sensibles en su ofensiva.",
-        "La defensiva de Houston proyecta 8.5 pts para este compromiso."
+        "Denver y Buffalo disputan el liderato de la AFC en Navidad.",
+        "Bo Nix lidera a unos Broncos enrachados ante Josh Allen.",
+        "Partido de alto riesgo que limita a Nix como QB2 semanal."
       ],
-      "contexto": "Yahoo Sports reporta el arranque del partido de Thursday Night Football entre Houston Texans y Philadelphia Eagles en la semana 16. Ambos conjuntos chocan en un juego trascendental de cierre de campaña. Philadelphia encara el cotejo con ausencias de peso tras tener fuera a Saquon Barkley por cuello y Jalen Hurts por pantorrilla en la lista de reservas lesionados, cambiando por completo el panorama ofensivo de este duelo inaugural.",
-      "fantasy": "La unidad de Texans D/ST sube con fuerza y tiene una proyección de 8.5 pts en nuestro modelo FX. Frente a un ataque rival sin sus principales figuras terrestres y aéreas, Houston se establece como una opción confiable de inicio en ligas tradicionales de 10 y 12 equipos. Por su parte, la ofensiva de Houston no contará con Tank Dell por abdomen ni David Montgomery por pie, limitando techos individuales en formatos PPR.",
-      "equipo_impacto": "Para Houston, perder piezas como Tank Dell y David Montgomery obliga a replantear el volumen hacia otros elementos. Para Philadelphia, las bajas simultáneas de Jalen Hurts y Saquon Barkley golpean severamente la generación de yardas y puntos, convirtiendo a este compromiso de jueves en un escenario propicio para las defensivas.",
-      "accion": "Alinea a Texans D/ST con confianza en tus semifinales de fantasy este jueves.",
-      "fuentes": [
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/thursday-night-football-houston-texans-001500310.html",
-          "t": "Thursday Night Football: Houston Texans Vs Philadelphia Eagles Discussion & Game Information"
-        }
-      ],
+      "contexto": "Denver recibe a Buffalo en el juego navideño de la semana 16 con implicaciones directas en la siembra de la AFC. Bo Nix comanda a unos Broncos enrachados que intentan frenar a Josh Allen y arrebatar la cima de la conferencia. El mariscal afronta el examen más exigente de su campaña frente a una defensiva que busca consolidar a los Bills como el sembrado 1 antes de playoffs.",
+      "fantasy": "Para instancias definitorias de fantasy en semana 16, Nix representa una opción de QB2 con perfil de riesgo elevado ante la defensiva de Buffalo. Si compites en ligas de 1 QB, lo prudente es sentarlo en favor de opciones más seguras como Josh Allen, quien proyecta 23.4 pts. Únicamente en formatos Superflex o ligas profundas de 2 QB tiene cabida en tu alineación titular.",
+      "equipo_impacto": "El nivel de Nix definirá el ritmo de Denver; si logra mover las cadenas contra Bills, mantendrá el duelo cerrado. De lo contrario, Buffalo dominará la posesión, obligando a los Broncos a pasar constantemente bajo presión.",
+      "accion": "En ligas de 1 QB manda a Bo Nix a la banca en la semana 16 y resérvalo solo para formatos Superflex.",
       "en": {
-        "titulo": "Texans D/ST looks strong facing Eagles on TNF",
+        "titulo": "Bo Nix Faces Major Test Against Buffalo on Christmas",
         "claves": [
-          "Texans and Eagles clash in Thursday Night Football week 16.",
-          "Philadelphia offense enters heavily depleted by major injury absences.",
-          "Houston defense projects 8.5 pts in FX model."
+          "Denver battles Buffalo on Christmas Day for AFC playoff positioning.",
+          "Bo Nix leads a surging Broncos squad against Josh Allen.",
+          "Tough matchup limits Nix to high-risk QB2 status in fantasy."
         ],
-        "contexto": "Yahoo Sports reports the kickoff of the Thursday Night Football clash between the Houston Texans and Philadelphia Eagles in week 16. Both squads enter this matchup dealing with critical roster updates. Philadelphia faces this prime-time contest without star quarterback Jalen Hurts due to a calf injury and Saquon Barkley due to a neck issue, with both players sidelined on injured reserve for this contest.",
-        "fantasy": "Texans D/ST rises significantly, projected for 8.5 pts by the FX model. Going against a decimated Eagles unit missing its premier playmakers, Houston provides a high-floor starting option in 10 and 12-team leagues. Meanwhile, Houston will also operate without Tank Dell due to an abdomen injury and David Montgomery with a foot issue, capping offensive expectations on both sides of the ball in PPR formats.",
-        "equipo_impacto": "For Houston, missing Tank Dell and David Montgomery limits explosive scoring plays. For Philadelphia, simultaneously missing Jalen Hurts and Saquon Barkley completely alters their game plan, decreasing overall efficiency and turning this Thursday night showdown into an advantageous environment for opposing fantasy defenses.",
-        "accion": "Start Texans D/ST with confidence in your week 16 fantasy matchups."
+        "contexto": "Denver hosts Buffalo on Christmas Day in week 16 with huge implications for the top seed in the AFC. Bo Nix commands a surging Broncos squad looking to slow down Josh Allen and alter the playoff picture. The quarterback faces his toughest test yet against a Buffalo squad determined to protect their grip on the conference's number 1 spot ahead of the postseason.",
+        "fantasy": "Entering fantasy playoff matchups in week 16, Nix projects as a volatile QB2 against a disciplined Buffalo defense. In standard 1 QB formats, benching him for established stars like Josh Allen, who projects for 23.4 pts, remains the smart play. Limit Nix to Superflex or 2 QB leagues where starting volume at quarterback is mandatory, though his ceiling remains capped in this high-stakes clash.",
+        "equipo_impacto": "Nix's efficiency under pressure directly dictates Denver's offensive tempo. Moving the ball consistently keeps Buffalo off the field; falling behind quickly will force Denver into obvious passing downs against an aggressive pass rush.",
+        "accion": "Sit Bo Nix in 1 QB leagues for week 16 and only deploy him as a Superflex option."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "HOU",
+      "etiqueta": "SIT",
+      "impacto": "BAJA",
+      "equipo": "DEN",
       "equipos": [
-        "HOU",
-        "PHI"
+        "DEN",
+        "BUF"
       ],
       "jugadores": [
-        "HOU"
+        "11563",
+        "4984"
+      ],
+      "fuentes": [
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
+          "t": "\n                        Bills vs. Broncos prediction, odds, where to watch: AFC&#039;s top seed on the line in Christmas Day showdown\n     "
+        }
       ],
       "menciona": []
     }
