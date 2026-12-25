@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T09:33:59.244Z",
-  "ultimaIA": "2026-12-25T06:18:58.684Z",
+  "actualizado": "2026-12-25T09:38:58.164Z",
+  "ultimaIA": "2026-12-25T09:38:58.164Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,48 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261225061800",
-      "fecha": "2026-12-25T06:18:58.684Z",
+      "id": "n20261225093800",
+      "fecha": "2026-12-25T09:38:58.164Z",
       "semana": 16,
-      "titulo": "Zach Ertz se queda sin targets históricos en derrota",
+      "titulo": "NFL domina la televisión en Navidad con tres juegos",
       "claves": [
-        "Zach Ertz necesitaba una recepción para romper récord",
-        "Nick Sirianni asume toda la responsabilidad tras el juego",
-        "Eagles caen 17-13 ante los Texans"
+        "La NFL programa tres juegos en Navidad por cuarta ocasión",
+        "Se analiza el impacto de la transmisión frente a la NBA",
+        "El crecimiento en audiencia sigue marcando la pauta navideña"
       ],
-      "contexto": "Durante la derrota por 17-13 de los Eagles ante los Texans, el ala cerrada Zach Ertz se fue en blanco sin recibir ningún target, quedándose a solo una recepción de romper el récord histórico de franquicia en recepciones. El entrenador Nick Sirianni asumió toda la responsabilidad en la conferencia de prensa posterior al partido por no haberle conseguido el balón al veterano en lo que pudo ser su despedida como local.",
-      "fantasy": "Este suceso confirma que el rol de Zach Ertz en las ofensivas actuales es sumamente volátil y dependiente del diseño de jugadas específicas. Para las ligas de fantasy en formatos profundos o de eliminatorias en semana 16, confiar en Ertz representa un riesgo innecesario debido a la falta de volumen constante en el juego aéreo.",
-      "equipo_impacto": "La falla en la ejecución ofensiva limita las opciones de veteranos en la zona roja y genera cuestionamientos sobre el reparto de pases del equipo en momentos clave de los partidos.",
-      "accion": "Manten a Zach Ertz en la banca para tus alineaciones de semana 16.",
-      "en": {
-        "titulo": "Zach Ertz misses historic target mark in loss",
-        "claves": [
-          "Zach Ertz needed one catch to break record",
-          "Nick Sirianni takes full blame postgame",
-          "Eagles fall 17-13 to the Texans"
-        ],
-        "contexto": "During the 17-13 loss against the Texans, tight end Zach Ertz finished without a single target, missing a chance to set the franchise career receptions record. Head coach Nick Sirianni took full responsibility after the game for failing to get the veteran the historic catch in his likely home finale.",
-        "fantasy": "This performance highlights the volatile nature of Zach Ertz and his reliance on scripted touches. For fantasy managers in deep formats or championship week matchups, trusting Ertz carries too much risk given his lack of consistent target volume.",
-        "equipo_impacto": "The lack of execution in the passing game limits red-zone options and raises questions about play-calling priorities in tight contests.",
-        "accion": "Keep Zach Ertz on your bench for week 16 lineups."
-      },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "PHI",
-      "equipos": [
-        "PHI",
-        "HOU"
-      ],
-      "jugadores": [
-        "1339"
-      ],
+      "contexto": "La NFL continúa su intensa batalla televisiva en fechas navideñas programando tres partidos por cuarta ocasión en cinco años recientes. Este fenómeno de audiencia atrae millones de espectadores, compitiendo directamente con la programación tradicional de la NBA durante las festividades decembrinas.",
+      "fantasy": "Para el fantasy football, los jugadores que participan en estos duelos de alta audiencia suelen recibir un enfoque mediático masivo, aunque no altera directamente las proyecciones semanales de puntos PPR para la semana 16 que dicta nuestro modelo.",
+      "equipo_impacto": "Las franquicias involucradas en estos encuentros especiales ajustan sus rutinas de preparación para encarar el escaparate nacional en plena recta final de la temporada regular.",
+      "accion": "Sigue de cerca los reportes de inactivos para los duelos navideños antes de confirmar tus alineaciones.",
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-          "t": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/nfl-nba-continue-christmas-tv-093047910.html",
+          "t": "NFL and NBA continue their Christmas TV battle. Who is winning?"
         }
       ],
+      "en": {
+        "titulo": "NFL dominates Christmas TV battle with three games",
+        "claves": [
+          "NFL schedules three Christmas games for fourth time",
+          "Viewership and schedule compared directly against the NBA",
+          "Holiday audience growth continues setting new broadcast standards"
+        ],
+        "contexto": "The NFL continues its holiday TV battle by scheduling three games on Christmas Day for the fourth time in five years, attracting massive viewership and competing directly with traditional NBA holiday broadcasts.",
+        "fantasy": "For fantasy football, players in these high-profile games draw massive media attention, though it does not directly alter the weekly PPR point projections for week 16.",
+        "equipo_impacto": "The franchises involved in these special matchups adjust their preparation routines to handle the national showcase during the final stretch of the regular season.",
+        "accion": "Monitor the inactive reports closely for the holiday matchups before locking in your lineups."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "NFL",
+      "equipos": [
+        "NFL"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
