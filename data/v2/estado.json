@@ -1,17 +1,12 @@
 {
-  "fecha": "2026-12-26T06:33:11.127Z",
+  "fecha": "2026-12-26T06:37:28.311Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 0 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[1.7s] ESPN: lesiones 799 · noticias 50",
-    "[1.8s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[2.2s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[2.3s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[2.4s] Modelo sin cuota hoy gemini-3.6-flash 429",
-    "[45.6s] IA OK con gemini-3.5-flash",
-    "[45.7s] Descartada: Matthew Stafford y Rams se juegan la vida en semana 16 → duplicada",
-    "[45.7s] Noticias nuevas verificadas: 0",
-    "[46.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 20/40"
+    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[1.9s] ESPN: lesiones 799 · noticias 50",
+    "[2.0s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[2.6s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[3.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 20/40"
   ]
 }
