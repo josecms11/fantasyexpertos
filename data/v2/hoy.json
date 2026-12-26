@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T00:22:05.573Z",
-  "ultimaIA": "2026-12-26T00:00:08.583Z",
+  "actualizado": "2026-12-26T00:27:05.062Z",
+  "ultimaIA": "2026-12-26T00:27:05.062Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,97 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261226000001",
-      "fecha": "2026-12-26T00:00:08.583Z",
+      "id": "n20261226002700",
+      "fecha": "2026-12-26T00:27:05.062Z",
       "semana": 16,
-      "titulo": "Quinshon Judkins reaparece con Browns tras superar concusión",
+      "titulo": "DJ Moore sale cojeando pero vuelve con Bills",
       "claves": [
-        "Quinshon Judkins regresa tras perderse 2 partidos consecutivos",
-        "Superó el protocolo de concusión antes de la semana 16",
-        "Enfrentará a Ravens en un duelo vital divisional"
+        "Sufre aparente lesión en rodilla izquierda",
+        "Pierde balón tras pisar de forma extraña",
+        "Regresa al terreno de juego después"
       ],
-      "contexto": "El corredor novato de los Browns, Quinshon Judkins, regresará al emparrillado para el duelo de la semana 16 frente a los Ravens. Judkins quedó fuera en los últimos 2 encuentros debido a una concusión sufrida semanas atrás, pero tras ser dado de alta por el protocolo médico, entrenó sin contratiempos y tomará nuevamente las riendas del ataque terrestre de Cleveland en Baltimore.",
-      "fantasy": "El retorno de Quinshon Judkins devuelve estabilidad al backfield de Cleveland en plenas semifinales o finales de fantasy. Aunque Baltimore posee una defensa física, el volumen garantizado de 15 a 18 toques coloca a Judkins en el rango de RB2 o Flex en ligas PPR de 12 equipos. Si avanzaste en tus playoffs, confía en su toque constante en la zona roja.",
-      "equipo_impacto": "La presencia de Quinshon Judkins le quita carga de trabajo a los mariscales de Cleveland y abre espacios en el juego de pase corto. El ataque recupera balance en zona de gol.",
-      "accion": "Arranca a Quinshon Judkins como tu RB2 o Flex en la semana 16.",
+      "contexto": "Durante el enfrentamiento ante Broncos, el receptor DJ Moore encendió las alarmas al salir cojeando del campo tras sufrir una aparente lesión en la rodilla izquierda. La jugada ocurrió cuando plantó mal la pierna al mismo tiempo que perdía un balón suelto. Afortunadamente para sus entrenadores, el jugador logró regresar al partido, mitigando el temor inicial de una baja prolongada en esta recta final de la temporada.",
+      "fantasy": "Su regreso inmediato al emparrillado mantiene su valor en las alineaciones de fantasy. Si estabas preocupado por su estatus de cara a la semana 16, esta reaparición indica que puedes mantenerlo en tu esquema titular, aunque conviene monitorear su evolución en los reportes de entrenamientos de los siguientes días para evitar sorpresas de última hora en ligas cruciales de playoffs.",
+      "equipo_impacto": "La permanencia de DJ Moore en el emparrillado asegura que la ofensiva de Bills no pierda a su pieza clave por el costado exterior, permitiendo que la ofensiva mantenga su ritmo habitual sin requerir ajustes drásticos en el reparto de rutas y coberturas defensivas rivales.",
+      "accion": "Mantenlo en tu alineación titular de la semana 16 pero revisa los reportes de práctica.",
       "en": {
-        "titulo": "Quinshon Judkins returns for Browns after clearing concussion",
+        "titulo": "DJ Moore limps off but returns for Bills",
         "claves": [
-          "Quinshon Judkins cleared from concussion protocol",
-          "Returns after missing past 2 games",
-          "Set to face Ravens in Week 16"
+          "Suffers apparent left knee injury",
+          "Fumbles after planting leg awkwardly",
+          "Returns to action later in game"
         ],
-        "contexto": "Browns rookie running back Quinshon Judkins will return to the starting lineup for Sunday's Week 16 game against the Ravens. Judkins missed Cleveland's last 2 contests while recovering from a concussion. After fully clearing protocol and practicing without limitations, the young back is set to reclaim his role as the focal point of the team's rushing attack.",
-        "fantasy": "Judkins' return brings immediate RB2 value back to fantasy managers competing in Week 16 playoff matchups. While Baltimore presents a tough defensive front, Judkins' guaranteed touch volume of 15 to 18 carries makes him a safe fantasy option. Expect him to handle all primary early-down and goal-line duties.",
-        "equipo_impacto": "Having Judkins back balances the Browns' offensive scheme, taking weight off the passing game. His physical running style helps set the tempo in short-yardage situations.",
-        "accion": "Insert Quinshon Judkins straight into your RB2 or Flex spot for Week 16."
+        "contexto": "During the matchup against Broncos, receiver DJ Moore caused concern by limping off the field with an apparent left knee injury. The play happened when he planted his leg awkwardly while losing a fumble. Fortunately for his team, he managed to return to the game, mitigating the initial fear of a long-term absence in this crucial stretch of the season.",
+        "fantasy": "His immediate return keeps his value intact in fantasy lineups. If you were worried about his status for week 16, this comeback indicates you can keep him in your starting scheme, though monitoring his practice reports over the coming days remains wise to avoid playoff surprises.",
+        "equipo_impacto": "Moore remaining on the field ensures the Bills offense does not lose its key perimeter target, allowing the scheme to maintain its usual rhythm without requiring drastic adjustments to route distribution or defensive coverages.",
+        "accion": "Keep him in your week 16 starting lineup but monitor practice reports."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CLE",
-      "equipos": [
-        "CLE",
-        "BAL"
-      ],
-      "jugadores": [
-        "12512"
-      ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
-          "t": "Browns RB Judkins to return from 2-game absence vs. Ravens"
-        },
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
-          "t": "\n                        NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push\n               "
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/article/bills-receiver-dj-moore-limps-off-field-after-apparent-knee-injury-vs-broncos-234247766.html",
+          "t": "Bills receiver DJ Moore limps off field after apparent knee injury vs. Broncos"
         }
       ],
-      "menciona": []
-    },
-    {
-      "id": "n20261226000002",
-      "fecha": "2026-12-26T00:00:08.583Z",
-      "semana": 16,
-      "titulo": "Jeremiyah Love regresa con Cardinals bajo restricción de jugadas",
-      "claves": [
-        "Jeremiyah Love activado al roster de 53 jugadores",
-        "El entrenador Mike LaFleur confirmó límite de jugadas",
-        "Enfrenta a Saints en la semana 16"
-      ],
-      "contexto": "Los Cardinals activaron oficialmente al corredor novato Jeremiyah Love al roster de 53 jugadores para el compromiso de la semana 16 ante los Saints. No obstante, el entrenador en jefe Mike LaFleur aclaró que el novato estará sujeto a una restricción en la cantidad de repeticiones tras ser monitoreado de cerca por el cuerpo médico durante los entrenamientos semanales.",
-      "fantasy": "El límite de toques reduce el techo de Jeremiyah Love para la semana 16 de fantasy football. Con James Conner e Trey Benson en la lista de lesionados IR, Love tendrá toques de calidad, pero su restricción de jugadas lo deja únicamente como una opción de riesgo tipo Flex en ligas profundas de 14 equipos. En formatos estándar de 10 o 12 equipos es preferible sentarlo.",
-      "equipo_impacto": "La activación de Jeremiyah Love brinda profundidad al mermado backfield de los Cardinals, repartiendo los acarreos en situaciones de 3er down para mantener fresco al ataque.",
-      "accion": "Sienta a Jeremiyah Love salvo en ligas muy profundas de 14 equipos.",
-      "en": {
-        "titulo": "Jeremiyah Love returns for Cardinals on a snap count",
-        "claves": [
-          "Jeremiyah Love activated to 53-man roster",
-          "Head coach Mike LaFleur confirms snap count limit",
-          "Cardinals face Saints in Week 16"
-        ],
-        "contexto": "The Cardinals activated rookie running back Jeremiyah Love to the 53-man roster ahead of Sunday's Week 16 game against the Saints. However, head coach Mike LaFleur confirmed that Love will play on a managed snap count. The coaching staff plans to monitor his workload carefully after returning to action following practice sessions this week.",
-        "fantasy": "Love's snap restriction severely limits his fantasy ceiling for Week 16 playoffs. With James Conner and Trey Benson both on IR, Love will get high-value touches, but the limited volume places him strictly as a risky Flex play in deep 14-team leagues. Managers in standard 12-team leagues should look for safer alternatives on their bench.",
-        "equipo_impacto": "Love's return gives Arizona's thin backfield much-needed depth, helping distribute carries on passing downs and keeping the backfield rotation manageable against New Orleans.",
-        "accion": "Sit Jeremiyah Love in standard leagues due to his snap limit."
-      },
-      "etiqueta": "SIT",
+      "etiqueta": "LESIÓN",
       "impacto": "NEUTRO",
-      "equipo": "ARI",
+      "equipo": "BUF",
       "equipos": [
-        "ARI",
-        "NO"
+        "BUF",
+        "DEN"
       ],
       "jugadores": [
-        "13287"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
-          "t": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints"
-        }
+        "4983"
       ],
       "menciona": []
     }
@@ -274,8 +224,8 @@
   "agregados": [
     "8154",
     "11435",
-    "NO",
     "12499",
+    "NO",
     "12535",
     "12502",
     "9225",
