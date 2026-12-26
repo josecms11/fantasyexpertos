@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T01:47:05.489Z",
-  "ultimaIA": "2026-12-26T01:27:05.038Z",
+  "actualizado": "2026-12-26T01:52:04.502Z",
+  "ultimaIA": "2026-12-26T01:52:04.502Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,48 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261226012700",
-      "fecha": "2026-12-26T01:27:05.038Z",
+      "id": "n20261226015200",
+      "fecha": "2026-12-26T01:52:04.502Z",
       "semana": 16,
-      "titulo": "Jordan Love y Packers al borde en la semana 16",
-      "claves": [
-        "Green Bay queda con 0 margen tras caer ante Chicago Bears.",
-        "Errores y castigos complican el panorama en la semana 16.",
-        "Jordan Love mantiene valor fantasy con 19.0 pts proyectados."
-      ],
-      "contexto": "La derrota de Packers ante Chicago Bears dejó al equipo de Green Bay al borde de la eliminación de los playoffs. En el vestidor hay molestia con los castigos y los errores propios cometidos durante el juego. Esta caída frena las aspiraciones del equipo en la recta final, dejando 0 margen de error a la escuadra rumbo a las semanas 16 y 17.",
-      "fantasy": "A pesar del tropiezo colectivo, el ataque de Packers mantiene dividendos utilizables en playoffs de fantasy. Jordan Love registra 19.0 pts proyectados en el modelo FX para la semana 16, mientras Christian Watson destaca con 16.6 pts en formatos PPR. La necesidad de ganar obligará a Green Bay a mover el balón por aire, manteniendo a Love como QB1 utilizable en tus alineaciones.",
-      "equipo_impacto": "Con Jayden Reed y Tucker Kraft en IR, además de Kaleb Johnson descartado, la carga ofensiva recae por completo en Jordan Love y Christian Watson para sostener el volumen aéreo del equipo.",
-      "accion": "Mantén a Jordan Love alineado como QB1 en la semana 16 debido al alto volumen aéreo proyectado.",
-      "en": {
-        "titulo": "Jordan Love and Packers on Brink After Week 16",
-        "claves": [
-          "Packers face elimination after critical loss to Bears.",
-          "Costly penalties and errors defined the week 16 defeat.",
-          "Jordan Love projects for 19.0 PPR fantasy points."
-        ],
-        "contexto": "The Green Bay Packers' recent loss to the Chicago Bears placed the team on the brink of playoff elimination. Inside the locker room, frustration boiled over regarding key officiating calls and self-inflicted mistakes during the game. This setback leaves Green Bay with virtually 0 margin for error as they navigate the crucial closing stretch of the NFL regular season.",
-        "fantasy": "Despite the team's stumble, Green Bay's core offensive weapons remain fantasy-relevant for Week 16 playoffs. Jordan Love carries a 19.0 PPR point projection in the FX model, while Christian Watson projects for 16.6 PPR points. With Green Bay forced into aggressive passing scripts to save their season, Love remains a viable low-end QB1 option across standard and PPR leagues.",
-        "equipo_impacto": "With Jayden Reed and Tucker Kraft on IR, plus Kaleb Johnson out, offensive responsibility falls heavily on Jordan Love and Christian Watson to sustain overall production.",
-        "accion": "Start Jordan Love as a solid QB1 option for your Week 16 lineup."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "GB",
-      "equipos": [
-        "GB",
-        "CHI"
-      ],
-      "jugadores": [
-        "6804",
-        "8167"
-      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney",
-          "t": "Packers not happy with calls, mistakes after loss to Bears"
+          "u": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+          "t": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades"
         }
+      ],
+      "titulo": "Drake Maye fuera en semana 16 activa alternativas",
+      "claves": [
+        "Drake Maye califica recetas navideñas mientras recupera su tobillo",
+        "El mariscal de NE queda oficialmente descartado para semana 16",
+        "Tommy DeVito aparece como Cuestionable por lesión de pecho"
+      ],
+      "contexto": "Drake Maye aprovecha su tiempo fuera del emparrillado evaluando las recetas navideñas de Bakemas de Ann Michael Maye [1]. No obstante, el mariscal titular de NE quedó descartado de manera oficial para el duelo de la semana 16 por una molestia en el tobillo. Sin posibilidad de ver acción el fin de semana, la franquicia deberá modificar su esquema aéreo en la recta final.",
+      "fantasy": "Con Drake Maye descartado como OUT por lesión de tobillo, debes retirarlo de tu alineación titular en la semana 16 de inmediato. Si dependías de él en formatos Superflex o ligas de 2 QB, es momento de acudir al alambre de waivers. El modelo FX proyecta opciones sólidas en la posición como Joe Burrow con 24.3 pts o Trevor Lawrence con 21.3 pts para cubrir la vacante.",
+      "equipo_impacto": "La baja del mariscal sacude la estructura ofensiva de NE. Con Tommy DeVito catalogado como Questionable por una lesión en el pecho, el ataque podría recaer en Rhamondre Stevenson (Cuestionable por rodilla), elevando la exigencia terrestre del equipo para la semana 16.",
+      "accion": "Mueve a Drake Maye a la banca y busca un QB en waivers para la semana 16.",
+      "en": {
+        "titulo": "Drake Maye Out for Week 16 Forces Lineup Adjustments",
+        "claves": [
+          "Drake Maye grades holiday recipes while recovering from ankle injury",
+          "Patriots quarterback officially ruled Out for Week 16 matchup",
+          "Tommy DeVito listed as Questionable with a chest injury"
+        ],
+        "contexto": "Drake Maye has spent off-field time grading Ann Michael Maye's annual Bakemas holiday recipes [1]. However, on the field, NE starting quarterback has been officially ruled OUT for Week 16 due to an ankle injury. With 0 chance of playing this weekend, the franchise must alter its passing attack ahead of a crucial stretch in the 2024 season.",
+        "fantasy": "With Drake Maye officially declared OUT with an ankle injury, fantasy managers must bench him immediately for Week 16. If you relied on him in Superflex or 2 QB leagues, check the waiver wire. The FX model projects strong replacements like Joe Burrow with 24.3 pts or Trevor Lawrence with 21.3 pts to cover your quarterback slot.",
+        "equipo_impacto": "The absence of the starting quarterback disrupts NE offensive setup. With Tommy DeVito listed as Questionable due to a chest injury, the workload may shift heavily onto Rhamondre Stevenson (Questionable, knee) to sustain the ground game in Week 16.",
+        "accion": "Bench Drake Maye immediately and stream a replacement quarterback for Week 16."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NE",
+      "equipos": [
+        "NE"
+      ],
+      "jugadores": [
+        "11564",
+        "11292",
+        "7611"
       ],
       "menciona": []
     }
