@@ -1,12 +1,24 @@
 {
-  "fecha": "2026-12-25T23:55:09.871Z",
+  "fecha": "2026-12-26T00:06:58.254Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.4s] ESPN: lesiones 799 · noticias 50",
     "[2.4s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[3.4s] Fuentes nuevas: 50 · horario pico · toca IA: false",
-    "[3.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 37/40"
+    "[2.9s] Fuentes nuevas: 51 · horario pico · toca IA: true",
+    "[3.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[78.0s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[153.0s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
+    "[205.8s] IA OK con gemini-3.6-flash",
+    "[205.8s] Descartada: Joe Mixon regresa con Seahawks para arrancar en semana 16 → duplicada",
+    "[205.8s] Noticias nuevas verificadas: 2",
+    "[281.6s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
+    "[356.6s] Gemini sin respuesta gemini-3.5-flash The operation was aborted due to timeout",
+    "[362.5s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"¿Vender o aguantar a Jeremiyah Love? Trade semana 16\",\n    \"descripcion\": \"Analizamos el valor de trade de Jeremiyah Love para la sem",
+    "[362.5s] Blog: respuesta incompleta para Jeremiyah Love",
+    "[412.1s] IA OK con gemini-3.6-flash",
+    "[412.1s] Blog: ¿Debes arrancar a Brian Robinson Jr. en la Semana 16? / Should You Start Brian Robinson Jr. in Week 16?",
+    "[412.1s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 3/40"
   ]
 }

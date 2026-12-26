@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-25T23:55:08.416Z",
-  "ultimaIA": "2026-12-25T09:38:58.164Z",
+  "actualizado": "2026-12-26T00:00:08.583Z",
+  "ultimaIA": "2026-12-26T00:00:08.583Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,98 @@
   ],
   "noticias": [
     {
-      "id": "n20261225093800",
-      "fecha": "2026-12-25T09:38:58.164Z",
+      "id": "n20261226000001",
+      "fecha": "2026-12-26T00:00:08.583Z",
       "semana": 16,
-      "titulo": "NFL domina la televisión en Navidad con tres juegos",
+      "titulo": "Quinshon Judkins reaparece con Browns tras superar concusión",
       "claves": [
-        "La NFL programa tres juegos en Navidad por cuarta ocasión",
-        "Se analiza el impacto de la transmisión frente a la NBA",
-        "El crecimiento en audiencia sigue marcando la pauta navideña"
+        "Quinshon Judkins regresa tras perderse 2 partidos consecutivos",
+        "Superó el protocolo de concusión antes de la semana 16",
+        "Enfrentará a Ravens en un duelo vital divisional"
       ],
-      "contexto": "La NFL continúa su intensa batalla televisiva en fechas navideñas programando tres partidos por cuarta ocasión en cinco años recientes. Este fenómeno de audiencia atrae millones de espectadores, compitiendo directamente con la programación tradicional de la NBA durante las festividades decembrinas.",
-      "fantasy": "Para el fantasy football, los jugadores que participan en estos duelos de alta audiencia suelen recibir un enfoque mediático masivo, aunque no altera directamente las proyecciones semanales de puntos PPR para la semana 16 que dicta nuestro modelo.",
-      "equipo_impacto": "Las franquicias involucradas en estos encuentros especiales ajustan sus rutinas de preparación para encarar el escaparate nacional en plena recta final de la temporada regular.",
-      "accion": "Sigue de cerca los reportes de inactivos para los duelos navideños antes de confirmar tus alineaciones.",
+      "contexto": "El corredor novato de los Browns, Quinshon Judkins, regresará al emparrillado para el duelo de la semana 16 frente a los Ravens. Judkins quedó fuera en los últimos 2 encuentros debido a una concusión sufrida semanas atrás, pero tras ser dado de alta por el protocolo médico, entrenó sin contratiempos y tomará nuevamente las riendas del ataque terrestre de Cleveland en Baltimore.",
+      "fantasy": "El retorno de Quinshon Judkins devuelve estabilidad al backfield de Cleveland en plenas semifinales o finales de fantasy. Aunque Baltimore posee una defensa física, el volumen garantizado de 15 a 18 toques coloca a Judkins en el rango de RB2 o Flex en ligas PPR de 12 equipos. Si avanzaste en tus playoffs, confía en su toque constante en la zona roja.",
+      "equipo_impacto": "La presencia de Quinshon Judkins le quita carga de trabajo a los mariscales de Cleveland y abre espacios en el juego de pase corto. El ataque recupera balance en zona de gol.",
+      "accion": "Arranca a Quinshon Judkins como tu RB2 o Flex en la semana 16.",
+      "en": {
+        "titulo": "Quinshon Judkins returns for Browns after clearing concussion",
+        "claves": [
+          "Quinshon Judkins cleared from concussion protocol",
+          "Returns after missing past 2 games",
+          "Set to face Ravens in Week 16"
+        ],
+        "contexto": "Browns rookie running back Quinshon Judkins will return to the starting lineup for Sunday's Week 16 game against the Ravens. Judkins missed Cleveland's last 2 contests while recovering from a concussion. After fully clearing protocol and practicing without limitations, the young back is set to reclaim his role as the focal point of the team's rushing attack.",
+        "fantasy": "Judkins' return brings immediate RB2 value back to fantasy managers competing in Week 16 playoff matchups. While Baltimore presents a tough defensive front, Judkins' guaranteed touch volume of 15 to 18 carries makes him a safe fantasy option. Expect him to handle all primary early-down and goal-line duties.",
+        "equipo_impacto": "Having Judkins back balances the Browns' offensive scheme, taking weight off the passing game. His physical running style helps set the tempo in short-yardage situations.",
+        "accion": "Insert Quinshon Judkins straight into your RB2 or Flex spot for Week 16."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CLE",
+      "equipos": [
+        "CLE",
+        "BAL"
+      ],
+      "jugadores": [
+        "12512"
+      ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/nfl-nba-continue-christmas-tv-093047910.html",
-          "t": "NFL and NBA continue their Christmas TV battle. Who is winning?"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
+          "t": "Browns RB Judkins to return from 2-game absence vs. Ravens"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
+          "t": "\n                        NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push\n               "
         }
       ],
-      "en": {
-        "titulo": "NFL dominates Christmas TV battle with three games",
-        "claves": [
-          "NFL schedules three Christmas games for fourth time",
-          "Viewership and schedule compared directly against the NBA",
-          "Holiday audience growth continues setting new broadcast standards"
-        ],
-        "contexto": "The NFL continues its holiday TV battle by scheduling three games on Christmas Day for the fourth time in five years, attracting massive viewership and competing directly with traditional NBA holiday broadcasts.",
-        "fantasy": "For fantasy football, players in these high-profile games draw massive media attention, though it does not directly alter the weekly PPR point projections for week 16.",
-        "equipo_impacto": "The franchises involved in these special matchups adjust their preparation routines to handle the national showcase during the final stretch of the regular season.",
-        "accion": "Monitor the inactive reports closely for the holiday matchups before locking in your lineups."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NFL",
-      "equipos": [
-        "NFL"
+      "menciona": []
+    },
+    {
+      "id": "n20261226000002",
+      "fecha": "2026-12-26T00:00:08.583Z",
+      "semana": 16,
+      "titulo": "Jeremiyah Love regresa con Cardinals bajo restricción de jugadas",
+      "claves": [
+        "Jeremiyah Love activado al roster de 53 jugadores",
+        "El entrenador Mike LaFleur confirmó límite de jugadas",
+        "Enfrenta a Saints en la semana 16"
       ],
-      "jugadores": [],
+      "contexto": "Los Cardinals activaron oficialmente al corredor novato Jeremiyah Love al roster de 53 jugadores para el compromiso de la semana 16 ante los Saints. No obstante, el entrenador en jefe Mike LaFleur aclaró que el novato estará sujeto a una restricción en la cantidad de repeticiones tras ser monitoreado de cerca por el cuerpo médico durante los entrenamientos semanales.",
+      "fantasy": "El límite de toques reduce el techo de Jeremiyah Love para la semana 16 de fantasy football. Con James Conner e Trey Benson en la lista de lesionados IR, Love tendrá toques de calidad, pero su restricción de jugadas lo deja únicamente como una opción de riesgo tipo Flex en ligas profundas de 14 equipos. En formatos estándar de 10 o 12 equipos es preferible sentarlo.",
+      "equipo_impacto": "La activación de Jeremiyah Love brinda profundidad al mermado backfield de los Cardinals, repartiendo los acarreos en situaciones de 3er down para mantener fresco al ataque.",
+      "accion": "Sienta a Jeremiyah Love salvo en ligas muy profundas de 14 equipos.",
+      "en": {
+        "titulo": "Jeremiyah Love returns for Cardinals on a snap count",
+        "claves": [
+          "Jeremiyah Love activated to 53-man roster",
+          "Head coach Mike LaFleur confirms snap count limit",
+          "Cardinals face Saints in Week 16"
+        ],
+        "contexto": "The Cardinals activated rookie running back Jeremiyah Love to the 53-man roster ahead of Sunday's Week 16 game against the Saints. However, head coach Mike LaFleur confirmed that Love will play on a managed snap count. The coaching staff plans to monitor his workload carefully after returning to action following practice sessions this week.",
+        "fantasy": "Love's snap restriction severely limits his fantasy ceiling for Week 16 playoffs. With James Conner and Trey Benson both on IR, Love will get high-value touches, but the limited volume places him strictly as a risky Flex play in deep 14-team leagues. Managers in standard 12-team leagues should look for safer alternatives on their bench.",
+        "equipo_impacto": "Love's return gives Arizona's thin backfield much-needed depth, helping distribute carries on passing downs and keeping the backfield rotation manageable against New Orleans.",
+        "accion": "Sit Jeremiyah Love in standard leagues due to his snap limit."
+      },
+      "etiqueta": "SIT",
+      "impacto": "NEUTRO",
+      "equipo": "ARI",
+      "equipos": [
+        "ARI",
+        "NO"
+      ],
+      "jugadores": [
+        "13287"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
+          "t": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints"
+        }
+      ],
       "menciona": []
     }
   ],
@@ -259,13 +312,13 @@
     "13287",
     "2505",
     "12469",
+    "9482",
     "9502",
     "421",
     "CLE",
     "6130",
     "3271",
     "13276",
-    "9482",
     "12524",
     "9225",
     "13281",
@@ -275,9 +328,9 @@
   "duelo": {
     "a": "Joe Burrow",
     "b": "Josh Allen",
-    "veredicto": "Arranca a Joe Burrow (23.6 pts FX) sobre Josh Allen (23.4 pts FX). Burrow tiene un enfrentamiento más favorable en semana 16, mientras Allen lidia con condiciones climáticas complejas en su visita a Denver."
+    "veredicto": "Arranca a Joe Burrow. Su proyección de 24.0 pts PPR lidera a todos los QB en la semana 16, superando los 23.7 pts de Josh Allen en un duelo clave de playoffs."
   },
-  "dueloFecha": "2026-12-25T00:03:39.128Z",
+  "dueloFecha": "2026-12-26T00:00:08.583Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
