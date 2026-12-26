@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T02:52:05.345Z",
-  "ultimaIA": "2026-12-26T02:32:05.376Z",
+  "actualizado": "2026-12-26T02:57:06.248Z",
+  "ultimaIA": "2026-12-26T02:57:06.248Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261226023200",
-      "fecha": "2026-12-26T02:32:05.376Z",
+      "id": "n20261226025700",
+      "fecha": "2026-12-26T02:57:06.248Z",
       "semana": 16,
-      "titulo": "Pat Bryant asume error tras fúmbol decisivo",
+      "titulo": "Rams y Seahawks empatan 10-10 al descanso",
       "claves": [
-        "Pat Bryant cometió un fúmbol al final del juego.",
-        "El error frenó la remontada de Broncos ante Bills.",
-        "Bo Nix respalda al receptor para los próximos duelos."
+        "Rams y Seahawks empatan 10-10 al descanso en Navidad",
+        "Los Angeles igualó con gol de campo de 31 yardas",
+        "Duelo defensivo apretado impacta la semana 16 de fantasy"
       ],
-      "contexto": "El receptor Pat Bryant se hizo responsable de su fúmbol en los minutos finales del partido donde Denver buscaba remontar ante Buffalo. El castigo fue directo al marcador, pero el pasador Bo Nix declaró de inmediato que confía plenamente en él y no dudará en buscarlo de nuevo en momentos de alta presión durante la semana 16.",
-      "fantasy": "En formatos de ligas profundas de 14 o 16 equipos, el respaldo de Bo Nix le otorga estabilidad al valor fantasy de Pat Bryant. Aunque su fúmbol afectó el puntaje semanal, saber que mantendrá su volumen de pases calma la volatilidad. No obstante, en ligas tradicionales de 12 equipos sigue siendo una opción arriesgada y sin garantía de puntos constantes.",
-      "equipo_impacto": "El respaldo público de Bo Nix evita que el cuerpo de receptores de Denver pierda confianza tras la derrota. Pat Bryant mantendrá sus repeticiones en la ofensiva, asegurando que la rotación aérea de Broncos se mantenga estable para encarar el cierre de temporada regular.",
-      "accion": "Déjalo en la banca en ligas de 12 equipos hasta ver consistencia.",
+      "contexto": "Los Angeles Rams y Seattle Seahawks llegaron empatados 10-10 al descanso en el partido de noche de Navidad de la semana 16. El equipo de Los Angeles logró igualar el marcador a 10 puntos gracias a un gol de campo de 31 yardas justo cuando se agotaba el tiempo en el 2do cuarto. Este duelo defensivo apretado ha dejado un trámite muy parejo.",
+      "fantasy": "Un empate 10-10 al medio tiempo en la semana 16 refleja una batalla de baja anotación que beneficia a las defensivas de SEA y LAR en formatos de fantasy. El ritmo trabado limita la explosividad de los receptores en ligas PPR y proyecta una segunda mitad dominada por el juego terrestre y goles de campo. Ambas defensivas cumplen con creces en este escenario.",
+      "equipo_impacto": "El ajuste antes del descanso beneficia a Los Angeles tras conectar ese gol de campo de 31 yardas. Para Seattle, mantener la paridad 10-10 implica ajustar su plan ofensivo para romper el cerrojo en la segunda mitad de la semana 16.",
+      "accion": "Monitorea el desarrollo de partidos apretados de 10-10 para proyectar uso de pateadores y defensas en tus ligas.",
       "en": {
-        "titulo": "Pat Bryant takes blame after costly late fumble",
+        "titulo": "Rams and Seahawks tied 10-10 at halftime",
         "claves": [
-          "Pat Bryant fumbled late during Denver's comeback attempt.",
-          "The turnover sealed a tough loss against Buffalo.",
-          "Bo Nix expressed complete trust in his young receiver."
+          "Rams and Seahawks locked at 10-10 at halftime",
+          "Los Angeles tied the game with a 31-yard field goal",
+          "Low-scoring Christmas battle impacts Week 16 fantasy matchups"
         ],
-        "contexto": "Wide receiver Pat Bryant took full responsibility for his late-game fumble that halted Denver's comeback effort in their loss to Buffalo. Despite the game-sealing turnover, quarterback Bo Nix publicly defended Bryant, stating he maintains complete confidence in his receiver and will not hesitate to throw to him again during high-stakes situations in week 16.",
-        "fantasy": "In deep fantasy leagues of 14 or 16 teams, Bo Nix's public endorsement protects Pat Bryant's target projection and keeps his baseline stable. While the costly turnover lowered his fantasy output for the week, knowing his role remains safe reduces long-term volatility. Still, in standard 12-team leagues, Bryant remains a risky option who belongs on the bench.",
-        "equipo_impacto": "Bo Nix's public backing prevents Denver's receiving corps from losing confidence following the loss. Pat Bryant will retain his snapped share in the passing game, ensuring the Broncos maintain their offensive rhythm and rotation as they prepare for the remainder of week 16.",
-        "accion": "Keep him on your bench in 12-team leagues until targets stabilize."
+        "contexto": "The Los Angeles Rams and Seattle Seahawks went into halftime tied 10-10 in their Week 16 Christmas night matchup. Los Angeles managed to level the score at 10-10 as time expired in the 2nd quarter, drilling a 31-yard field goal. The tight battle showcases strong defensive execution from both teams in a crucial holiday divisional showdown.",
+        "fantasy": "A 10-10 halftime score in Week 16 indicates a low-scoring defensive duel that favors fantasy defenses like SEA D/ST and LAR D/ST. The grind-it-out game script keeps high-flying wide receivers quiet in PPR formats while raising the floor for kickers and rushers. Expect both coaching staffs to lean heavily on safe, ground-based drives during the 2nd half.",
+        "equipo_impacto": "The late 31-yard field goal gives Los Angeles momentum heading into the locker room. Seattle must retool its offensive strategy to break the 10-10 deadlock in a pivotal Week 16 divisional clash.",
+        "accion": "Target defensive units and stable kickers in low-scoring game scripts like this 10-10 matchup."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "DEN",
+      "equipo": "LAR",
       "equipos": [
-        "DEN",
-        "BUF"
+        "LAR",
+        "SEA"
       ],
-      "jugadores": [
-        "12492",
-        "11563"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
-          "t": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/rams-seahawks-tied-10-10-024717058.html",
+          "t": "Rams, Seahawks tied 10-10 at halftime on Christmas night"
         }
       ],
       "menciona": []
@@ -234,8 +231,8 @@
     "13269",
     "11653",
     "DET",
-    "5995",
     "8119",
+    "5995",
     "13296",
     "12520",
     "12492",
