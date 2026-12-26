@@ -1,17 +1,12 @@
 {
-  "fecha": "2026-12-26T12:33:00.834Z",
+  "fecha": "2026-12-26T12:37:50.815Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 60 en total",
-    "[0.8s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[3.0s] ESPN: lesiones 799 · noticias 50",
-    "[3.1s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[3.8s] Fuentes nuevas: 3 · horario normal · toca IA: false",
-    "[4.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[9.4s] IA OK con gemini-3.5-flash-lite",
-    "[9.4s] Blog: ¿Arrancar o sentar a Josh Allen en la semana 16? / Should you start Josh Allen in Week 16?",
-    "[14.2s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"¿Vale la pena agregar a Joe Mixon en la semana 16?\",\n    \"descripcion\": \"Descubre si Joe Mixon es una buena opción para tu equipo de ",
-    "[14.2s] Blog: respuesta incompleta para Joe Mixon",
-    "[14.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 34/40"
+    "[0.2s] YouTube: 15 nuevos, 60 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.9s] ESPN: lesiones 799 · noticias 50",
+    "[3.0s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[3.4s] Fuentes nuevas: 3 · horario normal · toca IA: false",
+    "[3.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 34/40"
   ]
 }
