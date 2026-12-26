@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T00:57:05.068Z",
-  "ultimaIA": "2026-12-26T00:27:05.062Z",
+  "actualizado": "2026-12-26T01:02:06.810Z",
+  "ultimaIA": "2026-12-26T01:02:06.810Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261226002700",
-      "fecha": "2026-12-26T00:27:05.062Z",
+      "id": "n20261226010200",
+      "fecha": "2026-12-26T01:02:06.810Z",
       "semana": 16,
-      "titulo": "DJ Moore sale cojeando pero vuelve con Bills",
+      "titulo": "Josh Allen asegura el sembrado 1 del AFC",
       "claves": [
-        "Sufre aparente lesión en rodilla izquierda",
-        "Pierde balón tras pisar de forma extraña",
-        "Regresa al terreno de juego después"
+        "Josh Allen lanzó TD del triunfo contra Broncos en duelo apretado.",
+        "Bills toman control total del sembrado 1 en la Conferencia Americana.",
+        "Proyección de 23.7 pts fantasy para la semana 16 de playoffs."
       ],
-      "contexto": "Durante el enfrentamiento ante Broncos, el receptor DJ Moore encendió las alarmas al salir cojeando del campo tras sufrir una aparente lesión en la rodilla izquierda. La jugada ocurrió cuando plantó mal la pierna al mismo tiempo que perdía un balón suelto. Afortunadamente para sus entrenadores, el jugador logró regresar al partido, mitigando el temor inicial de una baja prolongada en esta recta final de la temporada.",
-      "fantasy": "Su regreso inmediato al emparrillado mantiene su valor en las alineaciones de fantasy. Si estabas preocupado por su estatus de cara a la semana 16, esta reaparición indica que puedes mantenerlo en tu esquema titular, aunque conviene monitorear su evolución en los reportes de entrenamientos de los siguientes días para evitar sorpresas de última hora en ligas cruciales de playoffs.",
-      "equipo_impacto": "La permanencia de DJ Moore en el emparrillado asegura que la ofensiva de Bills no pierda a su pieza clave por el costado exterior, permitiendo que la ofensiva mantenga su ritmo habitual sin requerir ajustes drásticos en el reparto de rutas y coberturas defensivas rivales.",
-      "accion": "Mantenlo en tu alineación titular de la semana 16 pero revisa los reportes de práctica.",
+      "contexto": "Josh Allen volvió a vestirse de héroe para Buffalo al conectar un pase de 1 TD decisivo con D.J. Moore, superando a Broncos en un enfrentamiento sumamente parejo disputado en Denver. Con este resultado agónico, Bills toman el control absoluto del sembrado 1 de la Conferencia Americana rumbo a la postemporada. El mariscal de campo demostró sangre fría en momentos de máxima presión durante este intenso e importante choque de la semana 16.",
+      "fantasy": "Para fantasy football, Josh Allen mantiene su estatus de mariscal de campo de élite indiscutible. Nuestro modelo FX lo posiciona con 23.7 pts proyectados para la semana 16, ocupando el puesto 2 entre los mariscales. Su capacidad para definir partidos apretados asegura un techo altísimo en formatos PPR, Superflex y ligas estándar. Debes alinearlo sin dudarlo como QB1 en las semifinales o finales de tu liga de fantasy.",
+      "equipo_impacto": "El triunfo fortalece el valor fantasy de toda la ofensiva de Buffalo. D.J. Moore gana bastante tracción como receptor confiable en momentos clave, mientras la ofensiva mantendrá un volumen constante de jugadas explosivas en la semana 16.",
+      "accion": "Alinea a Josh Allen como tu QB1 titular sin dudar en la semana 16.",
       "en": {
-        "titulo": "DJ Moore limps off but returns for Bills",
+        "titulo": "Josh Allen secures AFC No. 1 seed",
         "claves": [
-          "Suffers apparent left knee injury",
-          "Fumbles after planting leg awkwardly",
-          "Returns to action later in game"
+          "Josh Allen threw game-winning TD against Broncos in close matchup.",
+          "Bills take full control of AFC No. 1 playoff seed.",
+          "Projected for 23.7 fantasy pts in Week 16 fantasy playoffs."
         ],
-        "contexto": "During the matchup against Broncos, receiver DJ Moore caused concern by limping off the field with an apparent left knee injury. The play happened when he planted his leg awkwardly while losing a fumble. Fortunately for his team, he managed to return to the game, mitigating the initial fear of a long-term absence in this crucial stretch of the season.",
-        "fantasy": "His immediate return keeps his value intact in fantasy lineups. If you were worried about his status for week 16, this comeback indicates you can keep him in your starting scheme, though monitoring his practice reports over the coming days remains wise to avoid playoff surprises.",
-        "equipo_impacto": "Moore remaining on the field ensures the Bills offense does not lose its key perimeter target, allowing the scheme to maintain its usual rhythm without requiring drastic adjustments to route distribution or defensive coverages.",
-        "accion": "Keep him in your week 16 starting lineup but monitor practice reports."
+        "contexto": "Josh Allen stepped up big for Buffalo by throwing a game-winning 1 TD pass to D.J. Moore to defeat Denver in a tight, tense game on the road. With this crucial victory, Bills capture control of the AFC No. 1 seed heading into the final stretch. Allen delivered when it mattered most, solidifying his status as an elite passer under pressure during Week 16 action.",
+        "fantasy": "In fantasy football, Josh Allen solidifies his tier 1 elite status. Our FX model projects him with 23.7 fantasy pts for Week 16, ranking as QB2 overall. His ability to produce game-winning plays gives him a massive ceiling across PPR, Superflex, and standard leagues. Lock him in as a must-start QB1 during the most critical matchups of your fantasy football postseason run.",
+        "equipo_impacto": "This clutch victory boosts confidence across Buffalo's offense. D.J. Moore gains significant fantasy momentum as a trusted target in high-leverage situations, ensuring steady volume for Buffalo's passing game entering Week 16.",
+        "accion": "Start Josh Allen as your locked-in QB1 in Week 16."
       },
-      "fuentes": [
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/bills-receiver-dj-moore-limps-off-field-after-apparent-knee-injury-vs-broncos-234247766.html",
-          "t": "Bills receiver DJ Moore limps off field after apparent knee injury vs. Broncos"
-        }
-      ],
-      "etiqueta": "LESIÓN",
-      "impacto": "NEUTRO",
+      "etiqueta": "START",
+      "impacto": "SUBE",
       "equipo": "BUF",
       "equipos": [
         "BUF",
         "DEN"
       ],
       "jugadores": [
+        "4984",
         "4983"
+      ],
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/live/bills-broncos-score-live-updates-highlights-stats-week-16-christmas-game-201941999.html",
+          "t": "Josh Allen comes up big with a game-winning TD to D.J. Moore to beat Broncos and get control of AFC&#39;s No. 1 seed"
+        }
       ],
       "menciona": []
     }
@@ -258,9 +259,9 @@
     "11729",
     "8111",
     "12533",
+    "9482",
     "2505",
     "10219",
-    "9482",
     "13287",
     "12469",
     "421",
