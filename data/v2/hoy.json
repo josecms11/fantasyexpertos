@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T03:17:04.941Z",
-  "ultimaIA": "2026-12-26T02:57:06.248Z",
+  "actualizado": "2026-12-26T03:22:05.068Z",
+  "ultimaIA": "2026-12-26T03:22:05.068Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,44 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261226025700",
-      "fecha": "2026-12-26T02:57:06.248Z",
+      "id": "n20261226032200",
+      "fecha": "2026-12-26T03:22:05.068Z",
       "semana": 16,
-      "titulo": "Rams y Seahawks empatan 10-10 al descanso",
+      "titulo": "Justin Jefferson y Vikings buscan playoffs en semana 16",
       "claves": [
-        "Rams y Seahawks empatan 10-10 al descanso en Navidad",
-        "Los Angeles igualó con gol de campo de 31 yardas",
-        "Duelo defensivo apretado impacta la semana 16 de fantasy"
+        "Vikings pueden asegurar su pase a playoffs en la semana 16.",
+        "Commanders buscan evitar la eliminación definitiva de la postemporada.",
+        "Justin Jefferson llega proyectado con 17.9 pts en formato PPR."
       ],
-      "contexto": "Los Angeles Rams y Seattle Seahawks llegaron empatados 10-10 al descanso en el partido de noche de Navidad de la semana 16. El equipo de Los Angeles logró igualar el marcador a 10 puntos gracias a un gol de campo de 31 yardas justo cuando se agotaba el tiempo en el 2do cuarto. Este duelo defensivo apretado ha dejado un trámite muy parejo.",
-      "fantasy": "Un empate 10-10 al medio tiempo en la semana 16 refleja una batalla de baja anotación que beneficia a las defensivas de SEA y LAR en formatos de fantasy. El ritmo trabado limita la explosividad de los receptores en ligas PPR y proyecta una segunda mitad dominada por el juego terrestre y goles de campo. Ambas defensivas cumplen con creces en este escenario.",
-      "equipo_impacto": "El ajuste antes del descanso beneficia a Los Angeles tras conectar ese gol de campo de 31 yardas. Para Seattle, mantener la paridad 10-10 implica ajustar su plan ofensivo para romper el cerrojo en la segunda mitad de la semana 16.",
-      "accion": "Monitorea el desarrollo de partidos apretados de 10-10 para proyectar uso de pateadores y defensas en tus ligas.",
+      "contexto": "En la semana 16 de la NFL, Minnesota Vikings tiene la oportunidad directa de amarrar su boleto a la postemporada en su enfrentamiento de sábado contra Washington Commanders. Por su parte, el equipo de Washington llega a este compromiso con la urgencia al máximo, intentando evitar la eliminación definitiva y mantenerse con vida en la carrera por los playoffs. Este choque sabatino define el futuro inmediato de ambas franquicias en la temporada.",
+      "fantasy": "Para las finales o semifinales de fantasy football en la semana 16, este duelo sabatino presenta escenarios clave. Con la motivación de amarrar postemporada, Justin Jefferson mantiene un techo elevado como receptor estrella con 17.9 pts proyectados en formato PPR. Además, la unidad de Vikings D/ST destaca con una proyección de 8.7 pts ante un rival presionado. Es un momento decisivo donde debes confiar en tus piezas titulares de Minnesota en alineación.",
+      "equipo_impacto": "Minnesota saldrá a controlar el ritmo del partido desde el primer cuarto para asegurar su lugar en postemporada. Washington jugará sin margen de error, lo que puede provocar un trámite agresivo pero propenso a entregas de balón, beneficiando el volumen ofensivo de Vikings y a su defensiva.",
+      "accion": "Alinea a Justin Jefferson y a la defensiva de Vikings con total confianza en la semana 16.",
       "en": {
-        "titulo": "Rams and Seahawks tied 10-10 at halftime",
+        "titulo": "Justin Jefferson and Vikings seek playoffs in Week 16",
         "claves": [
-          "Rams and Seahawks locked at 10-10 at halftime",
-          "Los Angeles tied the game with a 31-yard field goal",
-          "Low-scoring Christmas battle impacts Week 16 fantasy matchups"
+          "Vikings can secure a postseason spot with Week 16 victory.",
+          "Commanders fight to avoid playoff elimination on Saturday.",
+          "Justin Jefferson projected for 17.9 PPR pts in crucial matchup."
         ],
-        "contexto": "The Los Angeles Rams and Seattle Seahawks went into halftime tied 10-10 in their Week 16 Christmas night matchup. Los Angeles managed to level the score at 10-10 as time expired in the 2nd quarter, drilling a 31-yard field goal. The tight battle showcases strong defensive execution from both teams in a crucial holiday divisional showdown.",
-        "fantasy": "A 10-10 halftime score in Week 16 indicates a low-scoring defensive duel that favors fantasy defenses like SEA D/ST and LAR D/ST. The grind-it-out game script keeps high-flying wide receivers quiet in PPR formats while raising the floor for kickers and rushers. Expect both coaching staffs to lean heavily on safe, ground-based drives during the 2nd half.",
-        "equipo_impacto": "The late 31-yard field goal gives Los Angeles momentum heading into the locker room. Seattle must retool its offensive strategy to break the 10-10 deadlock in a pivotal Week 16 divisional clash.",
-        "accion": "Target defensive units and stable kickers in low-scoring game scripts like this 10-10 matchup."
+        "contexto": "In Week 16 of the NFL season, the Minnesota Vikings have a direct opportunity to clinch a playoff spot in their Saturday clash against the Washington Commanders. On the other side, Washington enters this matchup facing elimination, fighting to keep their postseason hopes alive. This Saturday game carries massive stakes for both teams as they battle for their season survival and playoff positioning.",
+        "fantasy": "For fantasy football playoff matchups in Week 16, this Saturday contest offers strong starting options. With Minnesota playing for a playoff berth, Justin Jefferson projects for 17.9 PPR pts as a top-tier WR option. Additionally, Vikings D/ST is a solid starter with 8.7 projected pts against a desperate Commanders offense. Trust your core Minnesota assets in your fantasy lineups during this high-stakes weekend.",
+        "equipo_impacto": "Minnesota will aim to establish control early to secure their postseason berth. Washington must play with extreme urgency, which could lead to aggressive play-calling and turnover opportunities for Minnesota's defense while sustaining offensive drives.",
+        "accion": "Start Justin Jefferson and Vikings D/ST with confidence in Week 16."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "LAR",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "MIN",
       "equipos": [
-        "LAR",
-        "SEA"
+        "MIN",
+        "WAS"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "6794"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/rams-seahawks-tied-10-10-024717058.html",
-          "t": "Rams, Seahawks tied 10-10 at halftime on Christmas night"
+          "u": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
+          "t": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders"
         }
       ],
       "menciona": []
