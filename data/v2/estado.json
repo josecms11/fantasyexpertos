@@ -1,24 +1,12 @@
 {
-  "fecha": "2026-12-26T09:24:16.548Z",
+  "fecha": "2026-12-26T09:27:50.309Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 60 en total",
+    "[0.3s] YouTube: 15 nuevos, 60 en total",
     "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[3.8s] ESPN: lesiones 799 · noticias 50",
-    "[3.9s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[4.3s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[4.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[6.2s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[81.2s] Gemini sin respuesta gemini-3.1-flash-lite The operation was aborted due to timeout",
-    "[81.4s] Modelo sin cuota hoy gemini-2.5-flash 404",
-    "[81.4s] Modelo sin cuota hoy gemini-2.5-flash-lite 404",
-    "[85.1s] Modelo saturado, pruebo otro gemini-flash-latest 503",
-    "[85.2s] Modelo sin cuota hoy gemini-omni-1.1-flash 429",
-    "[85.2s] Modelo sin cuota hoy gemini-omni-1.2-flash 429",
-    "[86.1s] Modelo saturado, pruebo otro gemini-flash-lite-latest 503",
-    "[86.1s] Noticias nuevas verificadas: 0",
-    "[89.5s] IA OK con gemini-3.5-flash-lite",
-    "[89.5s] Resumen semana 16",
-    "[89.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 28/40"
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.4s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[2.8s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[3.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 28/40"
   ]
 }
