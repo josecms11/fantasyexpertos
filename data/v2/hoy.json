@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T04:47:27.709Z",
-  "ultimaIA": "2026-12-26T03:22:05.068Z",
+  "actualizado": "2026-12-26T04:52:26.504Z",
+  "ultimaIA": "2026-12-26T04:52:26.504Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,46 +14,63 @@
   ],
   "noticias": [
     {
-      "id": "n20261226032200",
-      "fecha": "2026-12-26T03:22:05.068Z",
+      "id": "n20261226045200",
+      "fecha": "2026-12-26T04:52:26.504Z",
       "semana": 16,
-      "titulo": "Justin Jefferson y Vikings buscan playoffs en semana 16",
+      "titulo": "Jaxon Smith-Njigba persigue récord histórico tras vencer a Rams",
       "claves": [
-        "Vikings pueden asegurar su pase a playoffs en la semana 16.",
-        "Commanders buscan evitar la eliminación definitiva de la postemporada.",
-        "Justin Jefferson llega proyectado con 17.9 pts en formato PPR."
+        "Acumula 1,734 yardas por aire en 15 partidos disputados.",
+        "Anotó el TD de la ventaja en el triunfo 20-13 sobre Rams.",
+        "Persigue la marca de 1,964 yardas de Calvin Johnson."
       ],
-      "contexto": "En la semana 16 de la NFL, Minnesota Vikings tiene la oportunidad directa de amarrar su boleto a la postemporada en su enfrentamiento de sábado contra Washington Commanders. Por su parte, el equipo de Washington llega a este compromiso con la urgencia al máximo, intentando evitar la eliminación definitiva y mantenerse con vida en la carrera por los playoffs. Este choque sabatino define el futuro inmediato de ambas franquicias en la temporada.",
-      "fantasy": "Para las finales o semifinales de fantasy football en la semana 16, este duelo sabatino presenta escenarios clave. Con la motivación de amarrar postemporada, Justin Jefferson mantiene un techo elevado como receptor estrella con 17.9 pts proyectados en formato PPR. Además, la unidad de Vikings D/ST destaca con una proyección de 8.7 pts ante un rival presionado. Es un momento decisivo donde debes confiar en tus piezas titulares de Minnesota en alineación.",
-      "equipo_impacto": "Minnesota saldrá a controlar el ritmo del partido desde el primer cuarto para asegurar su lugar en postemporada. Washington jugará sin margen de error, lo que puede provocar un trámite agresivo pero propenso a entregas de balón, beneficiando el volumen ofensivo de Vikings y a su defensiva.",
-      "accion": "Alinea a Justin Jefferson y a la defensiva de Vikings con total confianza en la semana 16.",
+      "contexto": "Seattle amarró su triunfo 10 de la temporada tras superar 20-13 a Los Angeles Rams. La jugada clave ocurrió en 4o down, cuando Jarran Reed y Byron Murphy II frenaron a Matthew Stafford. De inmediato, Sam Darnold conectó con Jaxon Smith-Njigba para el TD de la ventaja definitiva. Con esta actuación, el receptor llega a 1,734 yardas recibidas en 15 partidos disputados.",
+      "fantasy": "El receptor de Seahawks mantiene un volumen élite y proyecta 22.6 pts PPR para la semana 16. Su persecución por alcanzar las 1,964 yardas de Calvin Johnson e incluso rebasar las 2,000 yardas garantiza targets en las semanas 16 y 17. En cualquier formato fantasy, ya sea PPR o Estándar, se mantiene como un WR1 titular inamovible.",
+      "equipo_impacto": "El gran momento de Jaxon Smith-Njigba consolida a Sam Darnold como una opción confiable en fantasy. Además, Seattle amarra 10 victorias y fortalece su lugar rumbo a los playoffs de la NFC.",
+      "accion": "Asegura a Jaxon Smith-Njigba en tu alineación titular sin dudarlo ni 1 segundo.",
       "en": {
-        "titulo": "Justin Jefferson and Vikings seek playoffs in Week 16",
+        "titulo": "Jaxon Smith-Njigba Chases Record After Defeating Rams",
         "claves": [
-          "Vikings can secure a postseason spot with Week 16 victory.",
-          "Commanders fight to avoid playoff elimination on Saturday.",
-          "Justin Jefferson projected for 17.9 PPR pts in crucial matchup."
+          "Has 1,734 receiving yards through 15 games played.",
+          "Scored go-ahead TD in 20-13 victory against Rams.",
+          "Chasing Calvin Johnson's record of 1,964 receiving yards."
         ],
-        "contexto": "In Week 16 of the NFL season, the Minnesota Vikings have a direct opportunity to clinch a playoff spot in their Saturday clash against the Washington Commanders. On the other side, Washington enters this matchup facing elimination, fighting to keep their postseason hopes alive. This Saturday game carries massive stakes for both teams as they battle for their season survival and playoff positioning.",
-        "fantasy": "For fantasy football playoff matchups in Week 16, this Saturday contest offers strong starting options. With Minnesota playing for a playoff berth, Justin Jefferson projects for 17.9 PPR pts as a top-tier WR option. Additionally, Vikings D/ST is a solid starter with 8.7 projected pts against a desperate Commanders offense. Trust your core Minnesota assets in your fantasy lineups during this high-stakes weekend.",
-        "equipo_impacto": "Minnesota will aim to establish control early to secure their postseason berth. Washington must play with extreme urgency, which could lead to aggressive play-calling and turnover opportunities for Minnesota's defense while sustaining offensive drives.",
-        "accion": "Start Justin Jefferson and Vikings D/ST with confidence in Week 16."
+        "contexto": "Seattle secured its 10th win of the season by defeating the Los Angeles Rams 20-13. The decisive play came on 4th down when Jarran Reed and Byron Murphy II stopped Matthew Stafford. Immediately after, Sam Darnold threw the go-ahead touchdown pass to Jaxon Smith-Njigba. The wideout has now accumulated 1,734 receiving yards across 15 games played this year.",
+        "fantasy": "The Seahawks wide receiver commands elite target volume and sits atop fantasy projections with 22.6 PPR points. His chase for Calvin Johnson's 1,964 yards record and potential 2,000-yard milestone ensures heavy usage down the stretch. In all fantasy formats, including PPR and Half-PPR, he remains a locked-in WR1 starter for your championship rounds.",
+        "equipo_impacto": "Jaxon Smith-Njigba's dominant stretch elevates Sam Darnold as a steady fantasy quarterback option. Furthermore, Seattle reaches 10 wins and solidifies its NFC playoff position heading into late December.",
+        "accion": "Keep Jaxon Smith-Njigba locked into your starting lineup with complete confidence."
       },
-      "etiqueta": "START",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "MIN",
+      "equipo": "SEA",
       "equipos": [
-        "MIN",
-        "WAS"
+        "SEA",
+        "LAR"
       ],
       "jugadores": [
-        "6794"
+        "9488",
+        "4943",
+        "421"
       ],
       "fuentes": [
         {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873143",
+          "t": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+          "t": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
+          "t": "Seahawks take down Rams to secure third straight 10-win season"
+        },
+        {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
-          "t": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders"
+          "u": "https://sports.yahoo.com/nfl/articles/seahawks-playoff-picture-seattle-needs-044207179.html",
+          "t": "Seahawks playoff picture: What Seattle needs to make the playoffs after Christmas win"
         }
       ],
       "menciona": []
