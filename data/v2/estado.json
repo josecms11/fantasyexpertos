@@ -1,12 +1,19 @@
 {
-  "fecha": "2026-12-26T07:27:27.099Z",
+  "fecha": "2026-12-26T07:32:37.558Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 0 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[1.7s] ESPN: lesiones 799 · noticias 50",
-    "[1.8s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[2.1s] Fuentes nuevas: 0 · horario normal · toca IA: false",
-    "[2.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 23/40"
+    "[0.1s] YouTube: 0 nuevos, 60 en total",
+    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.0s] ESPN: lesiones 799 · noticias 50",
+    "[2.1s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[2.8s] Fuentes nuevas: 2 · horario normal · toca IA: true",
+    "[2.9s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[3.5s] IA OK con gemini-3.5-flash-lite",
+    "[3.5s] Noticias nuevas verificadas: 0",
+    "[7.8s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"¿Vale la pena agregar a Joe Mixon en la semana 16?\",\n    \"descripcion\": \"Análisis experto sobre Joe Mixon en la semana 16 de fantasy ",
+    "[7.8s] Blog: respuesta incompleta para Joe Mixon",
+    "[13.1s] IA OK con gemini-3.5-flash-lite",
+    "[13.1s] Blog: ¿Arrancar o sentar a Gunnar Helm en semana 16? / Should you start Gunnar Helm in Week 16?",
+    "[13.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 26/40"
   ]
 }
