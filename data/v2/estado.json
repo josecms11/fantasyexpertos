@@ -1,18 +1,17 @@
 {
-  "fecha": "2026-12-26T01:24:04.337Z",
+  "fecha": "2026-12-26T01:27:56.049Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
-    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.6s] ESPN: lesiones 799 · noticias 50",
-    "[2.7s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[3.2s] Fuentes nuevas: 6 · horario pico · toca IA: false",
-    "[4.1s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[7.5s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[82.5s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
-    "[88.0s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[121.7s] IA OK con gemini-3.5-flash",
-    "[121.7s] Resumen semana 16",
-    "[121.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 7/40"
+    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.4s] ESPN: lesiones 799 · noticias 50",
+    "[2.5s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[3.2s] Fuentes nuevas: 5 · horario pico · toca IA: true",
+    "[3.3s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[5.4s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[8.1s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[53.1s] IA OK con gemini-3.6-flash",
+    "[53.1s] Noticias nuevas verificadas: 1",
+    "[53.5s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 8/40"
   ]
 }

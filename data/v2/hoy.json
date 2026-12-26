@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T01:22:05.269Z",
-  "ultimaIA": "2026-12-26T01:02:06.810Z",
+  "actualizado": "2026-12-26T01:27:05.038Z",
+  "ultimaIA": "2026-12-26T01:27:05.038Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261226010200",
-      "fecha": "2026-12-26T01:02:06.810Z",
+      "id": "n20261226012700",
+      "fecha": "2026-12-26T01:27:05.038Z",
       "semana": 16,
-      "titulo": "Josh Allen asegura el sembrado 1 del AFC",
+      "titulo": "Jordan Love y Packers al borde en la semana 16",
       "claves": [
-        "Josh Allen lanzó TD del triunfo contra Broncos en duelo apretado.",
-        "Bills toman control total del sembrado 1 en la Conferencia Americana.",
-        "Proyección de 23.7 pts fantasy para la semana 16 de playoffs."
+        "Green Bay queda con 0 margen tras caer ante Chicago Bears.",
+        "Errores y castigos complican el panorama en la semana 16.",
+        "Jordan Love mantiene valor fantasy con 19.0 pts proyectados."
       ],
-      "contexto": "Josh Allen volvió a vestirse de héroe para Buffalo al conectar un pase de 1 TD decisivo con D.J. Moore, superando a Broncos en un enfrentamiento sumamente parejo disputado en Denver. Con este resultado agónico, Bills toman el control absoluto del sembrado 1 de la Conferencia Americana rumbo a la postemporada. El mariscal de campo demostró sangre fría en momentos de máxima presión durante este intenso e importante choque de la semana 16.",
-      "fantasy": "Para fantasy football, Josh Allen mantiene su estatus de mariscal de campo de élite indiscutible. Nuestro modelo FX lo posiciona con 23.7 pts proyectados para la semana 16, ocupando el puesto 2 entre los mariscales. Su capacidad para definir partidos apretados asegura un techo altísimo en formatos PPR, Superflex y ligas estándar. Debes alinearlo sin dudarlo como QB1 en las semifinales o finales de tu liga de fantasy.",
-      "equipo_impacto": "El triunfo fortalece el valor fantasy de toda la ofensiva de Buffalo. D.J. Moore gana bastante tracción como receptor confiable en momentos clave, mientras la ofensiva mantendrá un volumen constante de jugadas explosivas en la semana 16.",
-      "accion": "Alinea a Josh Allen como tu QB1 titular sin dudar en la semana 16.",
+      "contexto": "La derrota de Packers ante Chicago Bears dejó al equipo de Green Bay al borde de la eliminación de los playoffs. En el vestidor hay molestia con los castigos y los errores propios cometidos durante el juego. Esta caída frena las aspiraciones del equipo en la recta final, dejando 0 margen de error a la escuadra rumbo a las semanas 16 y 17.",
+      "fantasy": "A pesar del tropiezo colectivo, el ataque de Packers mantiene dividendos utilizables en playoffs de fantasy. Jordan Love registra 19.0 pts proyectados en el modelo FX para la semana 16, mientras Christian Watson destaca con 16.6 pts en formatos PPR. La necesidad de ganar obligará a Green Bay a mover el balón por aire, manteniendo a Love como QB1 utilizable en tus alineaciones.",
+      "equipo_impacto": "Con Jayden Reed y Tucker Kraft en IR, además de Kaleb Johnson descartado, la carga ofensiva recae por completo en Jordan Love y Christian Watson para sostener el volumen aéreo del equipo.",
+      "accion": "Mantén a Jordan Love alineado como QB1 en la semana 16 debido al alto volumen aéreo proyectado.",
       "en": {
-        "titulo": "Josh Allen secures AFC No. 1 seed",
+        "titulo": "Jordan Love and Packers on Brink After Week 16",
         "claves": [
-          "Josh Allen threw game-winning TD against Broncos in close matchup.",
-          "Bills take full control of AFC No. 1 playoff seed.",
-          "Projected for 23.7 fantasy pts in Week 16 fantasy playoffs."
+          "Packers face elimination after critical loss to Bears.",
+          "Costly penalties and errors defined the week 16 defeat.",
+          "Jordan Love projects for 19.0 PPR fantasy points."
         ],
-        "contexto": "Josh Allen stepped up big for Buffalo by throwing a game-winning 1 TD pass to D.J. Moore to defeat Denver in a tight, tense game on the road. With this crucial victory, Bills capture control of the AFC No. 1 seed heading into the final stretch. Allen delivered when it mattered most, solidifying his status as an elite passer under pressure during Week 16 action.",
-        "fantasy": "In fantasy football, Josh Allen solidifies his tier 1 elite status. Our FX model projects him with 23.7 fantasy pts for Week 16, ranking as QB2 overall. His ability to produce game-winning plays gives him a massive ceiling across PPR, Superflex, and standard leagues. Lock him in as a must-start QB1 during the most critical matchups of your fantasy football postseason run.",
-        "equipo_impacto": "This clutch victory boosts confidence across Buffalo's offense. D.J. Moore gains significant fantasy momentum as a trusted target in high-leverage situations, ensuring steady volume for Buffalo's passing game entering Week 16.",
-        "accion": "Start Josh Allen as your locked-in QB1 in Week 16."
+        "contexto": "The Green Bay Packers' recent loss to the Chicago Bears placed the team on the brink of playoff elimination. Inside the locker room, frustration boiled over regarding key officiating calls and self-inflicted mistakes during the game. This setback leaves Green Bay with virtually 0 margin for error as they navigate the crucial closing stretch of the NFL regular season.",
+        "fantasy": "Despite the team's stumble, Green Bay's core offensive weapons remain fantasy-relevant for Week 16 playoffs. Jordan Love carries a 19.0 PPR point projection in the FX model, while Christian Watson projects for 16.6 PPR points. With Green Bay forced into aggressive passing scripts to save their season, Love remains a viable low-end QB1 option across standard and PPR leagues.",
+        "equipo_impacto": "With Jayden Reed and Tucker Kraft on IR, plus Kaleb Johnson out, offensive responsibility falls heavily on Jordan Love and Christian Watson to sustain overall production.",
+        "accion": "Start Jordan Love as a solid QB1 option for your Week 16 lineup."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "BUF",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "GB",
       "equipos": [
-        "BUF",
-        "DEN"
+        "GB",
+        "CHI"
       ],
       "jugadores": [
-        "4984",
-        "4983"
+        "6804",
+        "8167"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/bills-broncos-score-live-updates-highlights-stats-week-16-christmas-game-201941999.html",
-          "t": "Josh Allen comes up big with a game-winning TD to D.J. Moore to beat Broncos and get control of AFC&#39;s No. 1 seed"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney",
+          "t": "Packers not happy with calls, mistakes after loss to Bears"
         }
       ],
       "menciona": []
@@ -237,16 +237,16 @@
     "9225",
     "5995",
     "13296",
-    "11562",
     "8119",
+    "11562",
     "12492",
     "12520",
     "9754",
     "7694",
     "6083",
     "TB",
-    "BAL",
     "4147",
+    "BAL",
     "9480"
   ],
   "soltados": [
