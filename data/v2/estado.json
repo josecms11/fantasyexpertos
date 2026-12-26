@@ -1,12 +1,19 @@
 {
-  "fecha": "2026-12-26T02:07:06.521Z",
+  "fecha": "2026-12-26T02:14:54.741Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.4s] ESPN: lesiones 799 · noticias 50",
-    "[2.5s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[2.9s] Fuentes nuevas: 3 · horario pico · toca IA: false",
-    "[3.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 9/40"
+    "[0.1s] YouTube: 15 nuevos, 60 en total",
+    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.1s] ESPN: lesiones 799 · noticias 50",
+    "[2.2s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[2.6s] Fuentes nuevas: 3 · horario pico · toca IA: true",
+    "[2.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[77.8s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[80.6s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[155.6s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
+    "[166.5s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[171.4s] IA OK con gemini-3.5-flash-lite",
+    "[171.4s] Noticias nuevas verificadas: 0",
+    "[172.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 10/40"
   ]
 }
