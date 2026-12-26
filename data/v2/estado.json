@@ -1,15 +1,16 @@
 {
-  "fecha": "2026-12-26T07:12:28.397Z",
+  "fecha": "2026-12-26T07:17:29.321Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 0 nuevos, 60 en total",
-    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[1.9s] ESPN: lesiones 799 · noticias 50",
-    "[2.0s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[2.3s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[2.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[3.6s] IA OK con gemini-3.5-flash-lite",
-    "[3.6s] Noticias nuevas verificadas: 0",
-    "[4.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 22/40"
+    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[1.7s] ESPN: lesiones 799 · noticias 50",
+    "[1.7s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[2.4s] Fuentes nuevas: 1 · horario normal · toca IA: true",
+    "[2.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[4.6s] IA OK con gemini-3.5-flash-lite",
+    "[4.6s] Descartada: Seahawks hila cuatro triunfos rumbo a playoffs → duplicada",
+    "[4.6s] Noticias nuevas verificadas: 0",
+    "[4.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 23/40"
   ]
 }
