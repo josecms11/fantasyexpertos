@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-27T02:24:30.941Z",
-  "ultimaIA": "2026-12-27T01:39:31.038Z",
+  "actualizado": "2026-12-27T02:29:31.288Z",
+  "ultimaIA": "2026-12-27T02:29:31.288Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,95 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261227013900",
-      "fecha": "2026-12-27T01:39:31.038Z",
+      "id": "n20261227022900",
+      "fecha": "2026-12-27T02:29:31.288Z",
       "semana": 16,
-      "titulo": "Chuba Hubbard lidera a Panthers ante Steelers en semana 16",
+      "titulo": "Denver Broncos D/ST presiona en la semana 16",
       "claves": [
-        "Panthers buscan dar la sorpresa frente a Steelers en semana 16.",
-        "Chuba Hubbard proyecta 19.7 pts PPR con carga terrestre titular.",
-        "Pittsburgh sufrirá para contener el volumen constante del corredor."
+        "Denver pelea por puestos de postemporada en la semana 16.",
+        "El panorama en la división AFC Oeste se mantiene cerrado.",
+        "Su defensiva adquiere relevancia crítica para las finales de fantasy."
       ],
-      "contexto": "Los análisis y proyecciones de la semana 16 colocan a Panthers con oportunidad real de superar a Steelers. Carolina llega buscando afianzar su juego terrestre para controlar el reloj, utilizando a Chuba Hubbard como motor principal del ataque. Con 19.7 pts proyectados en formato PPR, el corredor se perfila como la pieza central en la ofensiva de Panthers ante 1 defensiva de Pittsburgh bastante exigida.",
-      "fantasy": "Hubbard se consolida como 1 RB1 indispensable en tus alineaciones de semana 16. Su proyección de 19.7 pts en formato PPR lo coloca entre los corredores más dominantes del fin de semana. En ligas estándar y PPR, debes alinearlo sin dudarlo. El volumen de toques garantizados ante Steelers compensa cualquier riesgo, por lo que no hay razón para dejarlo en la banca de tu equipo.",
-      "equipo_impacto": "El ataque de Panthers dependerá fuertemente de los acarreos de Hubbard para abrir espacios por aire. Con 1 volumen alto en el terreno de juego, Carolina busca controlar el ritmo de las acciones y sorprender a Pittsburgh en este duelo clave.",
-      "accion": "Alinea a Chuba Hubbard como tu RB1 titular en la semana 16.",
+      "contexto": "De acuerdo con un reporte de Yahoo Sports, Denver mantiene vivas sus aspiraciones rumbo a la postemporada tras la semana 16. La franquicia se encuentra en plena batalla tanto en la división AFC Oeste como en la contienda global de comodines de la conferencia. Con cada resultado pesando al máximo en el cierre del calendario regular, la intensidad competitiva del conjunto aumenta de cara a sus compromisos definitorios.",
+      "fantasy": "El hecho de pelear por playoffs asegura que no habrá descanso para las piezas estelares ni rotaciones experimentales. Denver Broncos D/ST sube a opción de streaming viable en formatos estándar y ligas de 12 equipos debido a la urgencia competitiva. En ligas por eliminación directa o peleas de campeonato en semana 16, una unidad que disputa juegos decisivos ofrece un piso seguro sin riesgo de que sienten a jugadores por haber quedado eliminados.",
+      "equipo_impacto": "La presión de postemporada obliga al cuerpo técnico a ejecutar un plan conservador y disciplinado. El enfoque colectivo prioriza minimizar errores en ofensiva y exigir capturas a la defensiva, lo que beneficia el tiempo de posesión y la producción defensiva semana a semana.",
+      "accion": "Alinea a Denver Broncos D/ST si necesitas una opción defensiva que compita con intensidad total por boleto a playoffs en semana 16.",
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-011534700.html",
+          "t": "Where the Broncos stand in the AFC playoff picture after Week 16"
+        }
+      ],
       "en": {
-        "titulo": "Chuba Hubbard leads Panthers against Steelers in Week 16",
+        "titulo": "Denver Broncos D/ST fights for playoff positioning",
         "claves": [
-          "Panthers aim for upset victory over Steelers in Week 16.",
-          "Chuba Hubbard projected for 19.7 PPR pts as lead back.",
-          "Pittsburgh will struggle against high-volume rushing attack."
+          "Denver remains alive in the AFC playoff hunt in Week 16.",
+          "AFC West picture tightens as postseason spots are determined.",
+          "Their defense holds streaming value in fantasy championship matchups."
         ],
-        "contexto": "Week 16 predictions highlight Carolina Panthers as a serious contender to pull off an upset against Pittsburgh Steelers. Carolina relies on its ground game to manage clock management, leaning heavily on Chuba Hubbard. Projected for 19.7 PPR pts, Hubbard serves as the focal point of the Panthers offensive game plan facing a tested Pittsburgh defense.",
-        "fantasy": "Hubbard solidifies his status as a high-end RB1 in Week 16 fantasy lineups. His 19.7 PPR projection places him among top-tier running backs this week. Start him with complete confidence across all standard and PPR formats. Heavy workload expectations against the Steelers make him an essential play for your fantasy playoff matchups.",
-        "equipo_impacto": "The Panthers offensive scheme centers on Hubbard's touch volume to open play-action passing opportunities. A heavy ground attack gives Carolina its best chance to dictate tempo and secure a victory.",
-        "accion": "Start Chuba Hubbard as a top-tier RB1 in Week 16."
+        "contexto": "According to a report from Yahoo Sports, Denver remains firmly in the postseason hunt following Week 16. The team is currently battling for position both within the AFC West and across the crowded conference playoff landscape. With every single matchup carrying immense weight down the final stretch of the regular season, the organization faces must-win conditions that should keep its primary starters fully engaged and playing with urgency.",
+        "fantasy": "Remaining in playoff contention eliminates concerns about starters resting or coaching staffs evaluating young backups early. Denver Broncos D/ST sees a boost as a viable streaming option in 12-team leagues and standard redraft formats. For managers navigating fantasy semifinals or finals in Week 16, targeting units in high-stakes football guarantees full motivation, providing a dependable floor without fear of reduced snaps due to team elimination.",
+        "equipo_impacto": "High-leverage football forces Denver's coaching staff into a disciplined game plan centered on ball control. Minimizing turnovers on offense while asking the defense to create pressure protects game script, heavily favoring defensive production and steady field position down the stretch.",
+        "accion": "Start Denver Broncos D/ST if you need a high-motor streaming defense fighting with full urgency for a playoff berth in Week 16."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "CAR",
+      "equipo": "DEN",
       "equipos": [
-        "CAR",
-        "PIT"
+        "DEN"
       ],
-      "jugadores": [
-        "7594"
-      ],
-      "fuentes": [
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
-          "t": "\n                        NFL Week 16 odds, predictions, expert picks: Can Chiefs beat 49ers? Panthers over Steelers?\n                    "
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261227013901",
-      "fecha": "2026-12-27T01:39:31.038Z",
-      "semana": 16,
-      "titulo": "Christian McCaffrey busca dominar a Chiefs en semana 16",
-      "claves": [
-        "49ers se miden a Chiefs en duelo clave de semana 16.",
-        "McCaffrey proyecta 19.6 pts PPR pese a bajas en pase.",
-        "Brock Purdy proyecta 20.4 pts para sostener la ofensiva."
-      ],
-      "contexto": "El choque entre 49ers y Chiefs se perfila como 1 de los duelos más atractivos de la semana 16. San Francisco requiere de Christian McCaffrey en su máxima capacidad para mover las cadenas. Con 19.6 pts proyectados en PPR, el estelar corredor cargará con la responsabilidad ofensiva junto al mariscal Brock Purdy, quien tiene 1 proyección de 20.4 pts para este enfrentamiento.",
-      "fantasy": "McCaffrey es 1 RB1 obligatorio en cualquier formato fantasy para la semana 16. A pesar de enfrentarse a 1 defensiva exigente de Kansas City, su involucramiento por tierra y aire garantiza 1 piso altísimo de puntos. Por su parte, Brock Purdy se mantiene como 1 QB1 confiable con 20.4 pts proyectados, ideal para ligas Superflex y formatos de 12 equipos.",
-      "equipo_impacto": "Sin receptores como Deebo Samuel Sr. y Mike Evans descartados por lesión, San Francisco canalizará el juego mediante McCaffrey y el ala cerrada George Kittle, quien proyecta 13 pts, para mantener la competitividad.",
-      "accion": "Alinea a Christian McCaffrey como RB1 estelar en semana 16.",
-      "en": {
-        "titulo": "Christian McCaffrey aims to dominate Chiefs in Week 16",
-        "claves": [
-          "49ers face Chiefs in marquee Week 16 matchup.",
-          "McCaffrey projected for 19.6 PPR pts as primary weapon.",
-          "Brock Purdy projected for 20.4 pts to guide offense."
-        ],
-        "contexto": "The Week 16 clash between San Francisco 49ers and Kansas City Chiefs highlights the weekend slate. San Francisco relies heavily on Christian McCaffrey to control the game. Projected for 19.6 PPR pts, the star running back serves as the offensive focal point alongside quarterback Brock Purdy, who projects for 20.4 pts in this crucial contest.",
-        "fantasy": "McCaffrey remains a must-start RB1 across all fantasy formats for Week 16. Despite facing a tough Kansas City defense, his dual-threat usage provides an elite fantasy floor. Meanwhile, Brock Purdy projects as a solid QB1 option with 20.4 pts, making him highly viable in Superflex and standard 12-team leagues.",
-        "equipo_impacto": "With wide receivers Deebo Samuel Sr. and Mike Evans ruled out, San Francisco will funnel targets through McCaffrey and George Kittle, who projects for 13 pts, to keep the offense moving.",
-        "accion": "Start Christian McCaffrey as a lock RB1 in Week 16."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "SF",
-      "equipos": [
-        "SF",
-        "KC"
-      ],
-      "jugadores": [
-        "4034",
-        "8183",
-        "4217"
-      ],
-      "fuentes": [
-        {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
-          "t": "\n                        NFL Week 16 odds, predictions, expert picks: Can Chiefs beat 49ers? Panthers over Steelers?\n                    "
-        }
-      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
@@ -317,8 +267,8 @@
     "13968",
     "13287",
     "12524",
-    "11566",
     "12512",
+    "11566",
     "9502",
     "11834"
   ],
