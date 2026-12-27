@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-27T01:04:03.312Z",
-  "ultimaIA": "2026-12-27T00:39:03.826Z",
+  "actualizado": "2026-12-27T01:09:03.373Z",
+  "ultimaIA": "2026-12-27T01:09:03.373Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,44 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261227003900",
-      "fecha": "2026-12-27T00:39:03.826Z",
+      "id": "n20261227010900",
+      "fecha": "2026-12-27T01:09:03.373Z",
       "semana": 16,
-      "titulo": "Shemar Stewart y Dax Hill salen lesionados ante Colts",
+      "titulo": "Samaje Perine brilla con 137 yardas y 2 TD",
       "claves": [
-        "Shemar Stewart abandona por lesión en la rodilla izquierda en semana 16.",
-        "Dax Hill entra al protocolo de conmoción durante el duelo.",
-        "Baja defensiva que beneficia a pasadores rivales en semana 16."
+        "Samaje Perine sumó 137 yardas terrestres",
+        "El corredor consiguió 2 anotaciones clave",
+        "Bengals vencieron 41-23 a los Colts"
       ],
-      "contexto": "El ala defensivo Shemar Stewart sufrió una lesión en la rodilla izquierda durante el encuentro del sábado frente a Colts. Por su parte, el esquinero Dax Hill abandonó el mismo partido tras registrar una conmoción cerebral. Ambos pilares defensivos de Cincinnati quedaron fuera de acción de forma prematura, complicando el esquema del equipo en pleno cierre de la semana 16 y dejando dudas.",
-      "fantasy": "La pérdida simultánea de 2 titulares golpea directo el valor de la defensiva de Bengals en fantasy football. En formatos IDP, perdiste 2 piezas utilizables para la semana 16. En ligas tradicionales, la unidad D/ST de Cincinnati pierde atractivo y se vuelve totalmente descartable. Además, el ataque aéreo y terrestre de los futuros rivales recibe un impulso inmediato, convirtiendo a pasadores y receptores opuestos en opciones ideales para arrancar en playoffs.",
-      "equipo_impacto": "Sin Shemar Stewart presionando al mariscal y Dax Hill cubriendo el perímetro, la secundaria de Bengals queda expuesta ante series ofensivas largas. La falta de presión en 1 o 2 trincheras obligará a ajustar coberturas, abriendo huecos enormes para los receptores rivales.",
-      "accion": "Evita la defensiva de Cincinnati en la semana 16 y ataca a sus esquineros alineando receptores rivales.",
+      "contexto": "En la victoria 41-23 de los Cincinnati Bengals sobre los Indianapolis Colts, Samaje Perine tuvo una actuación estelar al acarrear el ovoide para 137 yardas y llegar a las diagonales en 2 ocasiones, aprovechando al máximo la ausencia de Chase Brown en el backfield para liderar el ataque terrestre.",
+      "fantasy": "El impacto en fantasy para Samaje Perine es enorme, elevándolo como un indiscutible titular en formato PPR y estándar para esta semana 16, donde el modelo FX lo proyecta con sólidos 16.6 pts, ideal para quienes buscan alternativas tras lesiones en la posición.",
+      "equipo_impacto": "La ofensiva de los Cincinnati Bengals lució imparable con Joe Burrow lanzando 4 TD y Perine dominando por tierra, consolidando al equipo en la cima del Norte de la AFC.",
+      "accion": "Alinea a Samaje Perine como titular indiscutible en tu alineación de fantasy esta semana.",
       "en": {
-        "titulo": "Shemar Stewart and Dax Hill Injured Against Colts",
+        "titulo": "Samaje Perine shines with 137 yards and 2 TD",
         "claves": [
-          "Shemar Stewart left with a left knee injury in Week 16.",
-          "Dax Hill entered concussion protocol during Saturday's contest.",
-          "Bengals defense loses 2 key starters for upcoming matchups."
+          "Samaje Perine totaled 137 rushing yards",
+          "The running back scored 2 touchdowns",
+          "Bengals defeated the Colts 41-23"
         ],
-        "contexto": "Defensive end Shemar Stewart suffered a left knee injury during Saturday's matchup against Colts. Additionally, cornerback Dax Hill was forced out of the game after entering the concussion protocol. Both key starters for Cincinnati left early, severely impacting the defensive game plan during this crucial stretch of Week 16 and creating uncertainty for the team's rotation moving forward.",
-        "fantasy": "Losing 2 key starters damages the fantasy value of the Bengals D/ST unit in Week 16. In IDP formats, managers lose 2 viable starters during a critical playoff week. In standard formats, Cincinnati's D/ST becomes a clear drop candidate. Opposing quarterbacks and wide receivers get a fantasy boost, making them stronger starting options against a weakened Bengals secondary.",
-        "equipo_impacto": "Without Shemar Stewart creating pass rush pressure and Dax Hill in coverage, the Bengals defense faces serious vulnerability. The lack of depth in 1 or 2 key positions will force secondary adjustments, giving opponent passing attacks easier secondary matchups.",
-        "accion": "Bench the Bengals D/ST in Week 16 and target opposing pass-catchers in your lineups."
+        "contexto": "During the Cincinnati Bengals' 41-23 victory over the Indianapolis Colts, Samaje Perine delivered a stellar performance by rushing for 137 yards and scoring twice, making the most of Chase Brown's absence to lead the ground attack.",
+        "fantasy": "The fantasy impact for Samaje Perine is massive, elevating him as a must-start running back in all formats for week 16, where the FX model projects him for a solid 16.6 pts.",
+        "equipo_impacto": "The Cincinnati Bengals offense looked unstoppable with Joe Burrow throwing 4 TD and Perine dominating on the ground, solidifying the team atop the AFC North.",
+        "accion": "Start Samaje Perine with confidence in your fantasy lineup this week."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
       "equipo": "CIN",
       "equipos": [
         "CIN",
         "IND"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "4147",
+        "6770",
+        "9224"
+      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury",
-          "t": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt"
+          "u": "http://www.espn.com/nfl/recap?gameId=401873145",
+          "t": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts"
         }
       ],
       "menciona": []
