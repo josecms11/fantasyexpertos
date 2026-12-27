@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-27T00:34:04.046Z",
-  "ultimaIA": "2026-12-27T00:04:03.827Z",
+  "actualizado": "2026-12-27T00:39:03.826Z",
+  "ultimaIA": "2026-12-27T00:39:03.826Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,53 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261227000400",
-      "fecha": "2026-12-27T00:04:03.827Z",
+      "id": "n20261227003900",
+      "fecha": "2026-12-27T00:39:03.826Z",
       "semana": 16,
-      "titulo": "Samaje Perine asume titularidad por Chase Brown",
+      "titulo": "Shemar Stewart y Dax Hill salen lesionados ante Colts",
       "claves": [
-        "Chase Brown fuera por lesión de tobillo",
-        "Samaje Perine toma el rol estelar",
-        "Impacto inmediato en ligas de fantasía"
+        "Shemar Stewart abandona por lesión en la rodilla izquierda en semana 16.",
+        "Dax Hill entra al protocolo de conmoción durante el duelo.",
+        "Baja defensiva que beneficia a pasadores rivales en semana 16."
       ],
-      "contexto": "La ausencia de Chase Brown por una lesión de tobillo para el partido sabatino contra los Colts deja la puerta abierta para que Samaje Perine se encargue del backfield de los Bengals como la opción principal en la semana 16, según los reportes recientes.",
-      "fantasy": "Con una proyección sólida de 16.6 pts, Samaje Perine sube de categoría de manera drástica para las ligas de fantasía. Debes alinearlo como titular indiscutible en formatos PPR y estándar ante la carga de trabajo que asumirá en el ataque terrestre.",
-      "equipo_impacto": "La ofensiva de Cincinnati modifica su estrategia terrestre al depender casi en su totalidad de Samaje Perine, reduciendo la rotación habitual en el backfield para este crucial compromiso de temporada regular.",
-      "accion": "Coloca a Samaje Perine en tu alineación titular de inmediato.",
+      "contexto": "El ala defensivo Shemar Stewart sufrió una lesión en la rodilla izquierda durante el encuentro del sábado frente a Colts. Por su parte, el esquinero Dax Hill abandonó el mismo partido tras registrar una conmoción cerebral. Ambos pilares defensivos de Cincinnati quedaron fuera de acción de forma prematura, complicando el esquema del equipo en pleno cierre de la semana 16 y dejando dudas.",
+      "fantasy": "La pérdida simultánea de 2 titulares golpea directo el valor de la defensiva de Bengals en fantasy football. En formatos IDP, perdiste 2 piezas utilizables para la semana 16. En ligas tradicionales, la unidad D/ST de Cincinnati pierde atractivo y se vuelve totalmente descartable. Además, el ataque aéreo y terrestre de los futuros rivales recibe un impulso inmediato, convirtiendo a pasadores y receptores opuestos en opciones ideales para arrancar en playoffs.",
+      "equipo_impacto": "Sin Shemar Stewart presionando al mariscal y Dax Hill cubriendo el perímetro, la secundaria de Bengals queda expuesta ante series ofensivas largas. La falta de presión en 1 o 2 trincheras obligará a ajustar coberturas, abriendo huecos enormes para los receptores rivales.",
+      "accion": "Evita la defensiva de Cincinnati en la semana 16 y ataca a sus esquineros alineando receptores rivales.",
       "en": {
-        "titulo": "Samaje Perine takes over for Chase Brown",
+        "titulo": "Shemar Stewart and Dax Hill Injured Against Colts",
         "claves": [
-          "Chase Brown out with ankle injury",
-          "Samaje Perine assumes primary RB role",
-          "Immediate impact for fantasy leagues"
+          "Shemar Stewart left with a left knee injury in Week 16.",
+          "Dax Hill entered concussion protocol during Saturday's contest.",
+          "Bengals defense loses 2 key starters for upcoming matchups."
         ],
-        "contexto": "Chase Brown being inactive due to an ankle injury for Saturday's game against the Colts paves the way for Samaje Perine to serve as the primary option in the backfield for the Bengals in week 16.",
-        "fantasy": "With a solid projection of 16.6 pts, Samaje Perine gets a massive fantasy boost. You must start him in all PPR and standard formats given the heavy workload expected coming his way.",
-        "equipo_impacto": "Cincinnati's offense shifts its ground game reliance almost entirely onto Samaje Perine, limiting the usual backfield rotation for this crucial matchup.",
-        "accion": "Lock Samaje Perine into your starting lineup right now."
+        "contexto": "Defensive end Shemar Stewart suffered a left knee injury during Saturday's matchup against Colts. Additionally, cornerback Dax Hill was forced out of the game after entering the concussion protocol. Both key starters for Cincinnati left early, severely impacting the defensive game plan during this crucial stretch of Week 16 and creating uncertainty for the team's rotation moving forward.",
+        "fantasy": "Losing 2 key starters damages the fantasy value of the Bengals D/ST unit in Week 16. In IDP formats, managers lose 2 viable starters during a critical playoff week. In standard formats, Cincinnati's D/ST becomes a clear drop candidate. Opposing quarterbacks and wide receivers get a fantasy boost, making them stronger starting options against a weakened Bengals secondary.",
+        "equipo_impacto": "Without Shemar Stewart creating pass rush pressure and Dax Hill in coverage, the Bengals defense faces serious vulnerability. The lack of depth in 1 or 2 key positions will force secondary adjustments, giving opponent passing attacks easier secondary matchups.",
+        "accion": "Bench the Bengals D/ST in Week 16 and target opposing pass-catchers in your lineups."
       },
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
-          "t": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1"
-        },
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/bengals-colts-score-live-updates-highlights-stats-week-16-saturday-200648110.html",
-          "t": "Bengals vs. Colts live updates, where to watch: Chase Brown inactive for Week 16 with ankle injury after optimism he&#39;d play"
-        }
-      ],
-      "etiqueta": "START",
-      "impacto": "SUBE",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
       "equipo": "CIN",
       "equipos": [
         "CIN",
         "IND"
       ],
-      "jugadores": [
-        "4147",
-        "9224"
+      "jugadores": [],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury",
+          "t": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt"
+        }
       ],
       "menciona": []
     }
@@ -229,24 +221,24 @@
   ],
   "agregados": [
     "8154",
-    "12499",
     "4147",
+    "12499",
     "12535",
     "12502",
-    "8119",
     "5995",
+    "8119",
     "9754",
     "11653",
     "9506",
-    "NO",
     "1479",
+    "NO",
     "12520",
     "13269",
     "7553",
-    "13296",
-    "11435",
     "9480",
+    "13296",
     "7694",
+    "11435",
     "11562",
     "12482",
     "DET",
