@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-26T23:59:02.845Z",
-  "ultimaIA": "2026-12-26T04:52:26.504Z",
+  "actualizado": "2026-12-27T00:04:03.827Z",
+  "ultimaIA": "2026-12-27T00:04:03.827Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,64 +14,53 @@
   ],
   "noticias": [
     {
-      "id": "n20261226045200",
-      "fecha": "2026-12-26T04:52:26.504Z",
+      "id": "n20261227000400",
+      "fecha": "2026-12-27T00:04:03.827Z",
       "semana": 16,
-      "titulo": "Jaxon Smith-Njigba persigue récord histórico tras vencer a Rams",
+      "titulo": "Samaje Perine asume titularidad por Chase Brown",
       "claves": [
-        "Acumula 1,734 yardas por aire en 15 partidos disputados.",
-        "Anotó el TD de la ventaja en el triunfo 20-13 sobre Rams.",
-        "Persigue la marca de 1,964 yardas de Calvin Johnson."
+        "Chase Brown fuera por lesión de tobillo",
+        "Samaje Perine toma el rol estelar",
+        "Impacto inmediato en ligas de fantasía"
       ],
-      "contexto": "Seattle amarró su triunfo 10 de la temporada tras superar 20-13 a Los Angeles Rams. La jugada clave ocurrió en 4o down, cuando Jarran Reed y Byron Murphy II frenaron a Matthew Stafford. De inmediato, Sam Darnold conectó con Jaxon Smith-Njigba para el TD de la ventaja definitiva. Con esta actuación, el receptor llega a 1,734 yardas recibidas en 15 partidos disputados.",
-      "fantasy": "El receptor de Seahawks mantiene un volumen élite y proyecta 22.6 pts PPR para la semana 16. Su persecución por alcanzar las 1,964 yardas de Calvin Johnson e incluso rebasar las 2,000 yardas garantiza targets en las semanas 16 y 17. En cualquier formato fantasy, ya sea PPR o Estándar, se mantiene como un WR1 titular inamovible.",
-      "equipo_impacto": "El gran momento de Jaxon Smith-Njigba consolida a Sam Darnold como una opción confiable en fantasy. Además, Seattle amarra 10 victorias y fortalece su lugar rumbo a los playoffs de la NFC.",
-      "accion": "Asegura a Jaxon Smith-Njigba en tu alineación titular sin dudarlo ni 1 segundo.",
+      "contexto": "La ausencia de Chase Brown por una lesión de tobillo para el partido sabatino contra los Colts deja la puerta abierta para que Samaje Perine se encargue del backfield de los Bengals como la opción principal en la semana 16, según los reportes recientes.",
+      "fantasy": "Con una proyección sólida de 16.6 pts, Samaje Perine sube de categoría de manera drástica para las ligas de fantasía. Debes alinearlo como titular indiscutible en formatos PPR y estándar ante la carga de trabajo que asumirá en el ataque terrestre.",
+      "equipo_impacto": "La ofensiva de Cincinnati modifica su estrategia terrestre al depender casi en su totalidad de Samaje Perine, reduciendo la rotación habitual en el backfield para este crucial compromiso de temporada regular.",
+      "accion": "Coloca a Samaje Perine en tu alineación titular de inmediato.",
       "en": {
-        "titulo": "Jaxon Smith-Njigba Chases Record After Defeating Rams",
+        "titulo": "Samaje Perine takes over for Chase Brown",
         "claves": [
-          "Has 1,734 receiving yards through 15 games played.",
-          "Scored go-ahead TD in 20-13 victory against Rams.",
-          "Chasing Calvin Johnson's record of 1,964 receiving yards."
+          "Chase Brown out with ankle injury",
+          "Samaje Perine assumes primary RB role",
+          "Immediate impact for fantasy leagues"
         ],
-        "contexto": "Seattle secured its 10th win of the season by defeating the Los Angeles Rams 20-13. The decisive play came on 4th down when Jarran Reed and Byron Murphy II stopped Matthew Stafford. Immediately after, Sam Darnold threw the go-ahead touchdown pass to Jaxon Smith-Njigba. The wideout has now accumulated 1,734 receiving yards across 15 games played this year.",
-        "fantasy": "The Seahawks wide receiver commands elite target volume and sits atop fantasy projections with 22.6 PPR points. His chase for Calvin Johnson's 1,964 yards record and potential 2,000-yard milestone ensures heavy usage down the stretch. In all fantasy formats, including PPR and Half-PPR, he remains a locked-in WR1 starter for your championship rounds.",
-        "equipo_impacto": "Jaxon Smith-Njigba's dominant stretch elevates Sam Darnold as a steady fantasy quarterback option. Furthermore, Seattle reaches 10 wins and solidifies its NFC playoff position heading into late December.",
-        "accion": "Keep Jaxon Smith-Njigba locked into your starting lineup with complete confidence."
+        "contexto": "Chase Brown being inactive due to an ankle injury for Saturday's game against the Colts paves the way for Samaje Perine to serve as the primary option in the backfield for the Bengals in week 16.",
+        "fantasy": "With a solid projection of 16.6 pts, Samaje Perine gets a massive fantasy boost. You must start him in all PPR and standard formats given the heavy workload expected coming his way.",
+        "equipo_impacto": "Cincinnati's offense shifts its ground game reliance almost entirely onto Samaje Perine, limiting the usual backfield rotation for this crucial matchup.",
+        "accion": "Lock Samaje Perine into your starting lineup right now."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "SEA",
-      "equipos": [
-        "SEA",
-        "LAR"
-      ],
-      "jugadores": [
-        "9488",
-        "4943",
-        "421"
-      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873143",
-          "t": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
-          "t": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
-          "t": "Seahawks take down Rams to secure third straight 10-win season"
+          "u": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+          "t": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1"
         },
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/seahawks-playoff-picture-seattle-needs-044207179.html",
-          "t": "Seahawks playoff picture: What Seattle needs to make the playoffs after Christmas win"
+          "u": "https://sports.yahoo.com/nfl/live/bengals-colts-score-live-updates-highlights-stats-week-16-saturday-200648110.html",
+          "t": "Bengals vs. Colts live updates, where to watch: Chase Brown inactive for Week 16 with ankle injury after optimism he&#39;d play"
         }
+      ],
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CIN",
+      "equipos": [
+        "CIN",
+        "IND"
+      ],
+      "jugadores": [
+        "4147",
+        "9224"
       ],
       "menciona": []
     }
@@ -158,6 +147,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "9229",
+      "estatus": "Duda"
+    },
+    {
       "id": "2133",
       "estatus": "Fuera"
     },
@@ -232,10 +225,6 @@
     {
       "id": "12474",
       "estatus": "Duda"
-    },
-    {
-      "id": "11646",
-      "estatus": "Duda"
     }
   ],
   "agregados": [
@@ -250,10 +239,10 @@
     "9506",
     "NO",
     "1479",
+    "11653",
     "12520",
     "13269",
     "7553",
-    "11653",
     "13296",
     "11435",
     "9480",
@@ -287,17 +276,17 @@
     "13287",
     "421",
     "9502",
-    "12524",
     "12512",
+    "12524",
     "11834",
     "11566"
   ],
   "duelo": {
-    "a": "Joe Burrow",
-    "b": "Josh Allen",
-    "veredicto": "Arranca a Joe Burrow. Su proyección de 24.0 pts PPR lidera a todos los QB en la semana 16, superando los 23.7 pts de Josh Allen en un duelo clave de playoffs."
+    "a": "Samaje Perine",
+    "b": "Tony Pollard",
+    "veredicto": "Arranca a Samaje Perine por su volumen garantizado como titular indiscutible esta semana, superando la buena proyección de Tony Pollard."
   },
-  "dueloFecha": "2026-12-26T00:00:08.583Z",
+  "dueloFecha": "2026-12-27T00:04:03.827Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
