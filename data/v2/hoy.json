@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T11:01:45.962Z",
-  "ultimaIA": "2026-12-28T09:21:24.657Z",
+  "actualizado": "2026-12-28T11:06:46.553Z",
+  "ultimaIA": "2026-12-28T11:06:46.553Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,54 @@
   ],
   "noticias": [
     {
-      "id": "n20261228092100",
-      "fecha": "2026-12-28T09:21:24.657Z",
+      "id": "n20261228110602",
+      "fecha": "2026-12-28T11:06:46.553Z",
       "semana": 16,
-      "titulo": "CeeDee Lamb bajo protocolo tras confuso reporte",
+      "titulo": "Jahmyr Gibbs consolida su paso histórico de anotaciones",
       "claves": [
-        "Brian Schottenheimer reporta conmoción cerebral",
-        "Jerry Jones minimiza la gravedad del golpe",
-        "Estatus oficial marcado como Questionable"
+        "Protagoniza una racha histórica de touchdowns en la NFL",
+        "Su éxito actual se gestó desde sus años escolares",
+        "Lidera las proyecciones semanales con 27.4 pts"
       ],
-      "contexto": "La situación de CeeDee Lamb es un caos informativo. Mientras el coordinador ofensivo Brian Schottenheimer confirmó que el receptor sufrió una conmoción cerebral tras un fuerte impacto en la zona de anotación el domingo, Jerry Jones declaró públicamente que el jugador está bien. Esta discrepancia deja en el aire su disponibilidad real para la semana 16, a pesar de que oficialmente aparece como Questionable.",
-      "fantasy": "Impacto crítico para tus alineaciones. Si Lamb no juega, pierdes a un activo proyectado para 20.5 pts. Monitorea los reportes de última hora; si se confirma la conmoción, es una baja total. En ligas profundas, busca opciones de reemplazo en el waiver wire inmediatamente, ya que el riesgo de un cero es altísimo en un partido de alta relevancia.",
-      "equipo_impacto": "La ausencia de Lamb obligaría a Dallas a depender de otros receptores para compensar su volumen de targets. Esto podría elevar el valor de otros jugadores de los Cowboys, pero nadie tiene el techo de puntos que ofrece Lamb en este esquema ofensivo.",
-      "accion": "Ten listo un reemplazo en tu banca por si CeeDee Lamb es descartado antes del kickoff.",
+      "contexto": "El corredor estrella de los Lions vive un momento dulce en su carrera profesional, registrando una racha sin precedentes de anotaciones en la NFL que comenzó a fraguarse desde sus épocas en el fútbol americano colegial y de preparatoria en Georgia.",
+      "fantasy": "Con una proyección imponente de 27.4 pts en formato PPR para la semana 16, es una pieza absolutamente intocable y la base de cualquier alineación ganadora en ligas de campeonato.",
+      "equipo_impacto": "La presencia dominante de Gibbs abre espacios masivos para el resto de la ofensiva terrestre y aérea de Detroit, manteniéndolos como una de las unidades más temidas.",
+      "accion": "Alinea a Jahmyr Gibbs como capitán indiscutible en todas tus ligas.",
       "en": {
-        "titulo": "CeeDee Lamb in concussion protocol after conflicting reports",
+        "titulo": "Jahmyr Gibbs solidifies his historic touchdown streak",
         "claves": [
-          "Brian Schottenheimer reports a concussion",
-          "Jerry Jones downplays the injury severity",
-          "Official status remains Questionable"
+          "Currently on a historic NFL touchdown run",
+          "Current success traces back to his high school days",
+          "Leads weekly projections with 27.4 points"
         ],
-        "contexto": "The situation surrounding CeeDee Lamb is a mess. While offensive coordinator Brian Schottenheimer confirmed the receiver suffered a concussion after a hard hit in the end zone Sunday, Jerry Jones publicly stated the player is fine. This discrepancy leaves his availability for week 16 in doubt, despite his official Questionable status.",
-        "fantasy": "This is a critical blow to your lineups. If Lamb is out, you lose a player projected for 20.5 pts. Monitor late-breaking reports; if the concussion is confirmed, he is a total scratch. In deep leagues, look for waiver wire replacements immediately, as the risk of a zero in a high-stakes matchup is extremely high.",
-        "equipo_impacto": "Lamb's absence would force Dallas to rely on other receivers to make up for his target volume. This could slightly boost the value of other Cowboys pass-catchers, but no one matches Lamb's ceiling in this offense.",
-        "accion": "Have a backup ready on your bench in case CeeDee Lamb is ruled out before kickoff."
+        "contexto": "The Lions star running back is enjoying a stellar professional stretch, putting together an unprecedented NFL touchdown run that traces its roots back to his high school football days in Georgia.",
+        "fantasy": " Sporting a massive 27.4 PPR projection for week 16, he is an absolute must-start and the foundational anchor of any championship fantasy lineup.",
+        "equipo_impacto": "Gibbs' dominant presence creates huge spacing for the rest of Detroit's ground and air attack, keeping them as a feared unit.",
+        "accion": "Start Jahmyr Gibbs with absolute confidence in all your leagues.",
+        "etiqueta": "START",
+        "impacto": "SUBE",
+        "equipo": "DET",
+        "equipos": [
+          "DET"
+        ],
+        "jugadores": [
+          "Jahmyr Gibbs"
+        ]
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "DAL",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "DET",
       "equipos": [
-        "DAL"
+        "DET"
       ],
       "jugadores": [
-        "6786"
+        "9221"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/brian-schottenheimer-says-ceedee-lamb-090946721.html",
-          "t": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he&#39;s &quot;fine&quot;"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50869080/jahmyr-gibbs-lions-touchdown-record-dalton-high-school",
+          "t": "Looking back at the night Lions' RB Jahmyr Gibbs became a touchdown machine"
         }
       ],
       "menciona": []
@@ -235,13 +244,13 @@
     "4147",
     "1479",
     "CLE",
-    "13269",
     "13296",
+    "13269",
     "9480",
     "12520",
     "11655",
-    "NO",
     "12533",
+    "NO",
     "LV"
   ],
   "soltados": [
