@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-28T07:26:26.166Z",
+  "fecha": "2026-12-28T07:31:38.990Z",
   "log": [
     "[0.0s] Inicio",
     "[0.4s] YouTube: 0 nuevos, 60 en total",
-    "[1.6s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[4.3s] ESPN: lesiones 799 · noticias 50",
-    "[4.4s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[4.8s] Fuentes nuevas: 2 · horario normal · toca IA: false",
-    "[5.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 24/40"
+    "[1.7s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[4.7s] ESPN: lesiones 799 · noticias 50",
+    "[4.8s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[5.3s] Fuentes nuevas: 2 · horario normal · toca IA: false",
+    "[5.9s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[12.0s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"¿Vale la pena agregar a Spencer Rattler en la semana 16?\",\n    \"descripcion\": \"Descubre si debes fichar a Spencer Rattler de Saints p",
+    "[12.0s] Blog: respuesta incompleta para Spencer Rattler",
+    "[18.2s] IA OK con gemini-3.5-flash-lite",
+    "[18.2s] Blog: ¿Arrancar o sentar a Brock Purdy en la semana 16? / Should you start Brock Purdy in Week 16?",
+    "[18.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 26/40"
   ]
 }
