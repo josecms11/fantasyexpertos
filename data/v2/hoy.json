@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T02:46:02.993Z",
-  "ultimaIA": "2026-12-28T02:30:55.162Z",
+  "actualizado": "2026-12-28T02:51:03.565Z",
+  "ultimaIA": "2026-12-28T02:51:03.565Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,88 @@
   ],
   "noticias": [
     {
-      "id": "n20261228023000",
-      "fecha": "2026-12-28T02:30:55.162Z",
+      "id": "n20261228025100",
+      "fecha": "2026-12-28T02:51:03.565Z",
       "semana": 16,
-      "titulo": "Rashee Rice surge como opción titular en semana 16",
+      "titulo": "Daniel Jones rompe récord negativo de intercepciones en Falcons",
       "claves": [
-        "Rashee Rice destaca como opción viable para la semana 16",
-        "Su volumen lo coloca en la conversación de alineación titular",
-        "Los managers de fantasy deben evaluarlo en la semana 16"
+        "Daniel Jones es el 6° jugador de Falcons con intercepción este año.",
+        "Atlanta rompe el récord de la era moderna de la NFL.",
+        "La inestabilidad aérea frena el valor de las armas de Atlanta."
       ],
-      "contexto": "Reportes de ESPN destacan a Rashee Rice como un receptor a considerar en las alineaciones titulares para la semana 16. En plena semana de campeonato de fantasy, su participación en la ofensiva genera interés directo para quienes buscan un impulso en la posición de WR. Su perfil ofensivo y carga de trabajo reciente lo perfilan como una alternativa atractiva en momentos decisivos.",
-      "fantasy": "Para la semana 16, la recomendación principal es evaluarlo seriamente como opción de WR2 o FLEX en formatos PPR y Half-PPR. Su proyección sube de valor en ligas de 10 y 12 equipos que juegan la final del torneo. Al enfrentarse a una semana clave, alinear a Rashee Rice ofrece un piso sólido con potencial de sumar puntos valiosos en las definiciones de campeonato.",
-      "equipo_impacto": "La presencia activa de Rashee Rice mantiene el flujo en el ataque aéreo de los Chiefs. Esto beneficia el ritmo ofensivo de Kansas City, generando espacios adicionales para sus compañeros en el esquema aéreo durante la semana 16.",
-      "accion": "Alinea a Rashee Rice como WR2 o FLEX en la semana 16.",
+      "contexto": "Daniel Jones se convirtió en el 6° jugador de Atlanta en lanzar 1 intercepción esta temporada. Con este envío interceptado, Falcons rompió un récord de la era moderna de la NFL establecido previamente por Bears en 1987 durante la huelga con jugadores de reemplazo. La constante rotación y fallas bajo el centro reflejan el desorden ofensivo que vive el equipo en esta recta final del año.",
+      "fantasy": "Para fines de fantasy football, este dato confirma el desastre del ataque aéreo de Atlanta en la semana 16. Ningún QB del equipo ofrece garantías para alinear en formatos Superflex o ligas profundas de 12 equipos. La falta de continuidad en la posición castiga severamente el potencial de receptores y corredores, reduciendo el volumen de yardas y oportunidades de anotar en momentos decisivos.",
+      "equipo_impacto": "El ataque aéreo de Falcons carece de identidad y consistencia. Romper una marca de intercepciones que databa de 1987 evidencia los problemas del sistema. La producción ofensiva baja dramáticamente y complica las series en zona de anotación.",
+      "accion": "Evita arrancar a cualquier mariscal de campo de Atlanta en la semana 16.",
       "en": {
-        "titulo": "Rashee Rice emerges as championship week start option",
+        "titulo": "Daniel Jones sets Falcons record with season interception",
         "claves": [
-          "Rashee Rice highlighted as start candidate for week 16",
-          "Volume puts him in fantasy championship lineup conversation",
-          "Managers should consider him for week 16 finals"
+          "Daniel Jones becomes 6th Falcon to throw an INT this year.",
+          "Atlanta breaks modern-era NFL record set by 1987 Bears.",
+          "Passing game instability limits Atlanta offensive fantasy value."
         ],
-        "contexto": "ESPN reports highlight Rashee Rice as a wide receiver to consider for starting lineups in week 16. In the midst of fantasy championship week, his involvement in the offense creates direct value for managers seeking a boost at receiver. His offensive role and recent workload make him an intriguing play during crucial championship matchups.",
-        "fantasy": "For week 16, the main fantasy recommendation is to consider Rashee Rice as a solid WR2 or FLEX option in PPR and Half-PPR formats. His outlook moves up in 10-team and 12-team leagues playing their championship games. Starting Rashee Rice provides a strong floor with scoring upside when fantasy titles are on the line.",
-        "equipo_impacto": "Rashee Rice's active role maintains fluidity in the Chiefs passing attack. This helps overall offensive momentum for Kansas City, creating additional space for teammates within the passing scheme in week 16.",
-        "accion": "Start Rashee Rice as a WR2 or FLEX in week 16."
+        "contexto": "Daniel Jones became the 6th Atlanta player to throw an interception this season. With that turn, Falcons broke a modern-era NFL record previously held by the 1987 Bears, who played with strike replacement players. The ongoing quarterback turnover and mistakes under center highlight the severe offensive struggles the franchise has faced throughout the closing stretch of the campaign.",
+        "fantasy": "From a fantasy football perspective, this statistic underlines the complete breakdown of Atlanta's passing attack in week 16. No quarterback on this roster offers fantasy viability in Superflex or deep 12-team leagues. The erratic play at quarterback severely caps the ceiling for all skill players, directly diminishing touchdown drives and overall yards in crucial matchups.",
+        "equipo_impacto": "Atlanta's passing offense lacks efficiency and execution. Setting a franchise interception record not seen since 1987 highlights severe system flaws. Overall offensive output drops, limiting sustained drives and red zone efficiency across the board.",
+        "accion": "Avoid starting any Atlanta quarterback in week 16 fantasy matchups."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "KC",
+      "etiqueta": "TENDENCIA",
+      "impacto": "BAJA",
+      "equipo": "ATL",
       "equipos": [
-        "KC"
+        "ATL"
       ],
       "jugadores": [
-        "10229"
+        "5870"
       ],
       "fuentes": [
         {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/article/daniel-jones-becomes-6th-falcon-to-throw-an-interception-this-season-breaking-a-modern-era-nfl-record-024531638.html",
+          "t": "Daniel Jones becomes 6th Falcon to throw an interception this season, breaking a modern-era NFL record"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261228025101",
+      "fecha": "2026-12-28T02:51:03.565Z",
+      "semana": 16,
+      "titulo": "Shavon Revel Jr. sufre lesión de tobillo ante Jaguars",
+      "claves": [
+        "Shavon Revel Jr. salió en carrito por lesión de tobillo.",
+        "El esquinador de Cowboys quedó descartado en el 1er cuarto.",
+        "La baja defensiva abre espacios para la ofensiva de Jaguars."
+      ],
+      "contexto": "El esquinador de Cowboys, Shavon Revel Jr., abandonó el partido del domingo por la noche en carrito tras lesionarse el tobillo izquierdo. El incidente ocurrió durante la cobertura de una patada de despeje en el 1er cuarto frente a Jaguars. Tras la evaluación inicial en el terreno de juego, el equipo confirmó su baja definitiva para el resto del encuentro.",
+      "fantasy": "La ausencia de Shavon Revel Jr. debilita la secundaria de Cowboys en la semana 16. Esto beneficia directamente al juego aéreo de Jaguars en ligas de 12 o más equipos, elevando el valor fantasy de sus receptores principales. Asimismo, Cowboys D/ST pierde profundidad en cobertura de pases, restándole atractivo como opción titular defensiva para las finales o semifinales de fantasy.",
+      "equipo_impacto": "Dallas pierde a un elemento clave en equipos especiales y rotación defensiva. Jaguars aprovecha desajustes en la secundaria rival para generar yardas por aire. La defensiva de Cowboys debe ajustar su esquema para cubrir la baja en la secundaria.",
+      "accion": "Monitorea receptores de Jaguars para aprovechar huecos en la secundaria de Cowboys.",
+      "en": {
+        "titulo": "Shavon Revel Jr. leaves game with ankle injury",
+        "claves": [
+          "Shavon Revel Jr. carted off with left ankle injury.",
+          "Cowboys cornerback quickly ruled out in 1st quarter.",
+          "Secondary loss creates opportunities for Jaguars passing game."
+        ],
+        "contexto": "Cowboys cornerback Shavon Revel Jr. was carted off the field after injuring his left ankle against the Jaguars on Sunday night. The injury took place while covering a kickoff in the 1st quarter. Following an immediate medical evaluation on the sideline, Dallas officially ruled him out for the remainder of the contest.",
+        "fantasy": "The loss of Shavon Revel Jr. hurts the depth of Dallas' secondary in week 16. This development creates favorable matchups for Jacksonville's receivers in 12-team leagues or deeper formats. Additionally, Cowboys D/ST takes a minor hit in pass defense consistency, lowering their ceiling as a elite starting defense for fantasy playoffs.",
+        "equipo_impacto": "Dallas loses secondary depth and special teams stability. Jacksonville gains tactical advantages attacking the perimeter. The Cowboys defensive unit must reassign coverage responsibilities to compensate for his absence.",
+        "accion": "Target Jaguars passing options to exploit gaps in the Cowboys secondary."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "DAL",
+      "equipos": [
+        "DAL",
+        "JAC"
+      ],
+      "jugadores": [],
+      "fuentes": [
+        {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50897093/why-fantasy-managers-consider-starting-rashee-rice-championship-week",
-          "t": "Why fantasy managers should consider starting Rashee Rice in championship week"
+          "u": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
+          "t": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars"
         }
       ],
       "menciona": []
