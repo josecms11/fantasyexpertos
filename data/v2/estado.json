@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-28T12:26:47.285Z",
+  "fecha": "2026-12-28T12:32:05.883Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[1.2s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[3.3s] ESPN: lesiones 799 · noticias 50",
-    "[3.3s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[1.4s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[3.5s] ESPN: lesiones 799 · noticias 50",
+    "[3.6s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
     "[4.2s] Fuentes nuevas: 3 · horario normal · toca IA: false",
-    "[4.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 32/40"
+    "[5.1s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[15.5s] IA OK con gemini-3.5-flash-lite",
+    "[15.5s] Blog: ¿Arrancar o sentar a Christian McCaffrey en la semana 16? / Should you start Christian McCaffrey in Week 16?",
+    "[16.1s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
+    "[22.6s] IA OK con gemini-3.1-flash-lite",
+    "[22.6s] Blog: ¿Vale la pena agregar a Spencer Rattler en la semana 16? / Should you pick up Spencer Rattler in Week 16?",
+    "[22.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 34/40"
   ]
 }
