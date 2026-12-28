@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T09:16:24.194Z",
-  "ultimaIA": "2026-12-28T07:01:24.399Z",
+  "actualizado": "2026-12-28T09:21:24.657Z",
+  "ultimaIA": "2026-12-28T09:21:24.657Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,90 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261228070100",
-      "fecha": "2026-12-28T07:01:24.399Z",
+      "id": "n20261228092100",
+      "fecha": "2026-12-28T09:21:24.657Z",
       "semana": 16,
-      "titulo": "Sean Tucker es imperdible en semana 16",
+      "titulo": "CeeDee Lamb bajo protocolo tras confuso reporte",
       "claves": [
-        "Sean Tucker proyecta 16.6 pts en la semana 16",
-        "Se perfila como una pieza clave para la final",
-        "Los expertos lo consideran un titular indiscutible ahora"
+        "Brian Schottenheimer reporta conmoción cerebral",
+        "Jerry Jones minimiza la gravedad del golpe",
+        "Estatus oficial marcado como Questionable"
       ],
-      "contexto": "De cara a la semana 16 del campeonato de fantasy football, los analistas de ESPN destacan que Sean Tucker se convierte en una opción obligatoria en las alineaciones debido a su gran momento y rol dentro de su ofensiva.",
-      "fantasy": "Impacta de forma directa subiendo su valor a la categoría de must-start absoluto para las finales de liga en formato PPR, donde el modelo lo proyecta con sólidos 16.6 pts.",
-      "equipo_impacto": "Su alta participación asegura estabilidad en el ataque terrestre del equipo y quita presión sobre el resto de las ofensivas.",
-      "accion": "Asegúrate de colocar a Sean Tucker en tu alineación titular sin pensarlo para la semana 16.",
+      "contexto": "La situación de CeeDee Lamb es un caos informativo. Mientras el coordinador ofensivo Brian Schottenheimer confirmó que el receptor sufrió una conmoción cerebral tras un fuerte impacto en la zona de anotación el domingo, Jerry Jones declaró públicamente que el jugador está bien. Esta discrepancia deja en el aire su disponibilidad real para la semana 16, a pesar de que oficialmente aparece como Questionable.",
+      "fantasy": "Impacto crítico para tus alineaciones. Si Lamb no juega, pierdes a un activo proyectado para 20.5 pts. Monitorea los reportes de última hora; si se confirma la conmoción, es una baja total. En ligas profundas, busca opciones de reemplazo en el waiver wire inmediatamente, ya que el riesgo de un cero es altísimo en un partido de alta relevancia.",
+      "equipo_impacto": "La ausencia de Lamb obligaría a Dallas a depender de otros receptores para compensar su volumen de targets. Esto podría elevar el valor de otros jugadores de los Cowboys, pero nadie tiene el techo de puntos que ofrece Lamb en este esquema ofensivo.",
+      "accion": "Ten listo un reemplazo en tu banca por si CeeDee Lamb es descartado antes del kickoff.",
       "en": {
-        "titulo": "Sean Tucker is a must start now",
+        "titulo": "CeeDee Lamb in concussion protocol after conflicting reports",
         "claves": [
-          "Sean Tucker projects for 16.6 pts in week 16",
-          "Emerges as a key piece for the championship",
-          "Experts consider him an absolute must-start"
+          "Brian Schottenheimer reports a concussion",
+          "Jerry Jones downplays the injury severity",
+          "Official status remains Questionable"
         ],
-        "contexto": "Ahead of week 16 championship matchups, ESPN analysts highlight that Sean Tucker is emerging as a mandatory starting option in fantasy lineups due to his current momentum and offensive role.",
-        "fantasy": "He impacts fantasy by instantly becoming a must-start option for championship matchups in PPR formats, where projections place him at a solid 16.6 pts.",
-        "equipo_impacto": "His heavy workload brings stability to the team's rushing attack and relieves pressure from the rest of the offense.",
-        "accion": "Make sure to lock Sean Tucker into your starting lineup for week 16."
+        "contexto": "The situation surrounding CeeDee Lamb is a mess. While offensive coordinator Brian Schottenheimer confirmed the receiver suffered a concussion after a hard hit in the end zone Sunday, Jerry Jones publicly stated the player is fine. This discrepancy leaves his availability for week 16 in doubt, despite his official Questionable status.",
+        "fantasy": "This is a critical blow to your lineups. If Lamb is out, you lose a player projected for 20.5 pts. Monitor late-breaking reports; if the concussion is confirmed, he is a total scratch. In deep leagues, look for waiver wire replacements immediately, as the risk of a zero in a high-stakes matchup is extremely high.",
+        "equipo_impacto": "Lamb's absence would force Dallas to rely on other receivers to make up for his target volume. This could slightly boost the value of other Cowboys pass-catchers, but no one matches Lamb's ceiling in this offense.",
+        "accion": "Have a backup ready on your bench in case CeeDee Lamb is ruled out before kickoff."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "TB",
-      "equipos": [
-        "TB"
-      ],
-      "jugadores": [
-        "9506"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50895287/why-sean-tucker-start-fantasy-championship-week",
-          "t": "Why Sean Tucker is a must start in fantasy championship week"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261228070101",
-      "fecha": "2026-12-28T07:01:24.399Z",
-      "semana": 16,
-      "titulo": "Bhayshul Tuten brilla con touchdown y yardas",
-      "claves": [
-        "Bhayshul Tuten sumó 55 yardas en el SNF",
-        "Anotó su touchdown 11 de la temporada",
-        "Su actuación fue ante los Dallas Cowboys"
-      ],
-      "contexto": "Durante el partido de Sunday Night Football de la semana 16, Bhayshul Tuten tuvo una destacada actuación al conseguir 55 yardas terrestres y cruzar las diagonales para registrar su anotación número 11 de la campaña frente a los Dallas Cowboys.",
-      "fantasy": "Sube su atractivo en ligas profundas y formatos donde cada touchdown cuenta, demostrando que mantiene una cuota anotadora muy rentable en el tramo final de la temporada.",
-      "equipo_impacto": "Su capacidad para concretar en zona roja fortalece las opciones ofensivas del equipo en momentos clave de los partidos.",
-      "accion": "Vigila su rol de cara al cierre de temporada por si necesitas un comodín productivo.",
-      "en": {
-        "titulo": "Bhayshul Tuten shines with touchdown production",
-        "claves": [
-          "Bhayshul Tuten totaled 55 yards on SNF",
-          "Scored his 11th touchdown of the season",
-          "Strong performance came against the Dallas Cowboys"
-        ],
-        "contexto": "During the week 16 Sunday Night Football matchup, Bhayshul Tuten delivered a notable performance by rushing for 55 yards and finding the end zone for his 11th score of the year against the Dallas Cowboys.",
-        "fantasy": "He boosts his fantasy appeal in deeper leagues and formats where touchdown volume is vital, proving to be a consistent scoring threat down the stretch.",
-        "equipo_impacto": "His ability to convert in the red zone reinforces the team's offensive execution during high-leverage situations.",
-        "accion": "Keep an eye on his workload moving forward in case you need a reliable depth option."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
       "equipo": "DAL",
       "equipos": [
-        "DAL",
-        "JAX"
+        "DAL"
       ],
       "jugadores": [
-        "12490"
+        "6786"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/fifty-five-yards-bhayshul-tuten-054449574.html",
-          "t": "Fifty-five yards for Bhayshul Tuten on SNF"
+          "u": "https://sports.yahoo.com/nfl/articles/brian-schottenheimer-says-ceedee-lamb-090946721.html",
+          "t": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he&#39;s &quot;fine&quot;"
         }
       ],
       "menciona": []
