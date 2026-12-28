@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T01:10:54.696Z",
-  "ultimaIA": "2026-12-28T00:51:00.074Z",
+  "actualizado": "2026-12-28T01:15:54.667Z",
+  "ultimaIA": "2026-12-28T01:15:54.667Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,92 +14,87 @@
   ],
   "noticias": [
     {
-      "id": "n20261228005100",
-      "fecha": "2026-12-28T00:51:00.074Z",
+      "id": "n20261228011500",
+      "fecha": "2026-12-28T01:15:54.667Z",
       "semana": 16,
-      "titulo": "Drew Allar será QB titular de Steelers en semana 17",
+      "titulo": "Jets D/ST domina a Patriots con blanqueada 34-0",
       "claves": [
-        "Mike McCarthy nombró a Drew Allar titular para semana 17",
-        "El novato reemplaza a Will Howard frente a los Titans",
-        "Oportunidad clave de reclamo en waivers para ligas Superflex"
+        "Jets blanquean 34-0 a Patriots en semana 16",
+        "Ofensiva de New England colapsa sin Drake Maye",
+        "Jets D/ST se consolida para la semana 17"
       ],
-      "contexto": "El head coach Mike McCarthy confirmó que el novato Drew Allar tomará los controles de Pittsburgh en la semana 17 para enfrentar a Titans. Allar entra al cuadro titular tras reemplazar a Will Howard durante el encuentro pasado. La ofensiva de los Steelers busca un giro aéreo en el cierre de temporada regular, dándole la oportunidad al joven pasador de demostrar su talento tras ganarse la confianza del cuerpo técnico.",
-      "fantasy": "Drew Allar se convierte en una adición obligatoria de waiver wire en formatos 2QB y Superflex para la semana 17. Aunque su techo en ligas de 1QB es limitado, su enfrentamiento contra Titans lo coloca como una opción aceptable de profundidad. Si buscas un reemplazo de emergencia bajo el centro, Allar ofrece un volumen decente de pases. En formatos de 12 equipos tradicionales mantén reserva antes de colocarlo de titular directo.",
-      "equipo_impacto": "El cambio de pasador altera la dinámica ofensiva de Pittsburgh. Los receptores principales podrían ver un ajuste en su volumen de dianas, mientras que el juego terrestre buscará aligerar la presión sobre el mariscal novato en semana 17.",
-      "accion": "Ve por Drew Allar en waivers si juegas en formatos Superflex para la semana 17.",
+      "contexto": "Los Jets firmaron una actuación defensiva dominante en la semana 16 al blanquear 34-0 a los Patriots. New England sufrió un colapso total en su lucha por los playoffs de la AFC tras ser superado de principio a fin. Con la baja del QB Drake Maye por lesión en el tobillo, la ofensiva de los Patriots quedó completamente inoperante frente a la presión constante de la defensiva de New York.",
+      "fantasy": "La defensiva de Jets D/ST demostró su techo elite en la semana 16 anotando puntos fantasy masivos tras permitir 0 puntos. Este resultado destruye el valor fantasy de todas las opciones ofensivas de los Patriots en formatos PPR y estándar para los playoffs. Si estás con vida en la semana 17, Jets D/ST se proyecta como una unidad titular fija gracias a su capacidad de generar capturas y entregas de balón.",
+      "equipo_impacto": "Los Jets ganan un impulso enorme para el cierre de temporada regular, consolidando su defensiva como un activo confiable. En cambio, New England necesita reestructurar su ataque de inmediato tras registrar 0 puntos en un duelo crucial.",
+      "accion": "Alinea a Jets D/ST como defensiva titular top 10 para la semana 17.",
       "en": {
-        "titulo": "Drew Allar named Steelers starting QB for Week 17",
+        "titulo": "Jets D/ST shuts out Patriots 34-0 in Week 16",
         "claves": [
-          "Mike McCarthy named Drew Allar starter for Week 17",
-          "Rookie replaces Will Howard ahead of matchup against Titans",
-          "High priority waiver wire target for Superflex fantasy leagues"
+          "Jets shutout Patriots 34-0 in Week 16",
+          "New England offense collapses without Drake Maye",
+          "Jets D/ST solidifies value for Week 17"
         ],
-        "contexto": "Head coach Mike McCarthy confirmed that rookie quarterback Drew Allar will take over as the starter for Pittsburgh in Week 17 against Titans. Allar steps into the starting lineup after replacing Will Howard during their previous game. The Steelers offense is looking for a spark through the air in the regular season finale, giving the young passer a chance to show his value after earning coaching staff confidence.",
-        "fantasy": "Drew Allar becomes an immediate waiver wire target in 2QB and Superflex formats for Week 17. While his ceiling in 1QB leagues remains modest, his matchup against Titans makes him a viable streamer or depth option. If you need an emergency quarterback replacement, Allar brings decent passing volume potential. In standard 12-team leagues, hold off starting him until observing his initial drive rhythm.",
-        "equipo_impacto": "The quarterback change modifies Pittsburgh's offensive dynamics. Primary receivers may experience target distribution shifts, while the ground attack will attempt to take pressure off the rookie caller in Week 17.",
-        "accion": "Target Drew Allar on waiver wires immediately if competing in Superflex leagues for Week 17."
+        "contexto": "The Jets delivered a dominant defensive performance in Week 16 by shutting out the Patriots 34-0. New England suffered a total collapse in their AFC playoff hunt after being outplayed from start to finish. With QB Drake Maye out due to an ankle injury, the Patriots offense was completely ineffective against New York's constant defensive pressure throughout the entire game.",
+        "fantasy": "The Jets D/ST demonstrated elite fantasy ceiling in Week 16 after posting a shutout and allowing 0 points. This result destroys the fantasy value of all Patriots offensive options across PPR and standard formats for the fantasy playoffs. If you are competing in Week 17, Jets D/ST projects as a solid start due to their pass rush and turnover creation.",
+        "equipo_impacto": "The Jets gain major momentum closing out the regular season, establishing their defense as a top-tier fantasy asset. Meanwhile, New England must reset its offensive game plan after scoring 0 points in a crucial matchup.",
+        "accion": "Start Jets D/ST as a top 10 fantasy defense in Week 17."
       },
-      "etiqueta": "WAIVER",
+      "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "PIT",
+      "equipo": "NYJ",
       "equipos": [
-        "PIT",
-        "TEN"
+        "NYJ",
+        "NE"
       ],
-      "jugadores": [
-        "13289",
-        "12511"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
-          "t": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard"
+          "u": "https://www.espn.com/nfl/story/_/id/50895971/week-16-new-england-patriots-bad-loss-jets-shutout-playoff-hunt",
+          "t": "Patriots must reset in the AFC playoff hunt after their brutal 34-0 loss to Jets"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261228005101",
-      "fecha": "2026-12-28T00:51:00.074Z",
+      "id": "n20261228011501",
+      "fecha": "2026-12-28T01:15:54.667Z",
       "semana": 16,
-      "titulo": "Fernando Mendoza suma 241 yardas en triunfo de Raiders",
+      "titulo": "Panthers D/ST consolida su nivel defensivo rumbo a playoffs",
       "claves": [
-        "Fernando Mendoza lanzó para 241 yardas en victoria 16-10",
-        "Raiders superan a Titans en duelo de selecciones número 1",
-        "Mendoza registra proyección FX de 19.3 pts en fantasy"
+        "Panthers frenan a Steelers en la semana 16",
+        "Defensiva de Carolina encaja piezas clave a tiempo",
+        "Opción de streamer para finales de liga fantasy"
       ],
-      "contexto": "El mariscal de campo novato Fernando Mendoza firmó una actuación sólida al registrar 241 yardas por aire, guiando a Las Vegas Raiders a un triunfo 16-10 sobre Tennessee Titans. En un duelo marcado por la presencia de las 2 selecciones número 1 más recientes del draft, Mendoza aguantó el intento de remontada rival en los minutos finales para asegurar la victoria de su equipo en la semana 16.",
-      "fantasy": "La actuación de Fernando Mendoza ratifica su valor como mariscal de campo titular rentable en ligas Superflex y 2QB. Con una proyección del modelo FX de 19.3 pts, Mendoza demuestra capacidad para mover las cadenas de forma constante. Aunque su techo en formatos 1QB se mantiene en rango promedio, su volumen aéreo lo consolida como un streamer confiable en matchups favorables para finales de fantasy.",
-      "equipo_impacto": "El ritmo que impuso Fernando Mendoza estabiliza al ataque de Las Vegas. Sus 241 yardas repartidas entre sus armas benefician la producción de sus receptores principales y sostienen el valor del cuerpo de atrapadores del equipo.",
-      "accion": "Considera a Fernando Mendoza como streamer titular en formatos Superflex para tu alineación.",
+      "contexto": "La defensiva de Carolina selló la victoria ante Pittsburgh en la semana 16, mostrando una evolución sostenida justo antes de la postemporada. Mientras el ataque de los Panthers vive un gran momento, la unidad defensiva está encajando las piezas clave en el momento oportuno. Carolina ha logrado frenar ataques rivales con consistencia, convirtiéndose en un equipo balanceado que compite al máximo nivel semana a semana.",
+      "fantasy": "El resurgimiento de Panthers D/ST en la semana 16 eleva su atractivo en ligas fantasy profundas de 12 y 14 equipos. Aunque arrancaron el año como una unidad a evitar, su capacidad para contener rivales y asegurar triunfos ajustados los convierte en una opción de streamer viable en la semana 17. No son una defensa de elite absoluta, pero su rendimiento reciente otorga un piso bastante seguro.",
+      "equipo_impacto": "Carolina encuentra el equilibrio perfecto entre ataque y defensa rumbo a los playoffs. Este crecimiento defensivo le quita presión al ataque y beneficia el tiempo de posesión para sus corredores principales.",
+      "accion": "Considera a Panthers D/ST como opción de waiver streamer en semana 17.",
       "en": {
-        "titulo": "Fernando Mendoza throws 241 yards in Raiders victory",
+        "titulo": "Panthers D/ST locks down defense ahead of playoffs",
         "claves": [
-          "Fernando Mendoza passes for 241 yards in 16-10 victory",
-          "Raiders edge Titans in battle of recent top overall picks",
-          "Mendoza posts 19.3 pts in FX model projections"
+          "Panthers contain Steelers in Week 16 win",
+          "Carolina defense clicks at the right time",
+          "Viable streaming defense for fantasy championship week"
         ],
-        "contexto": "Rookie quarterback Fernando Mendoza delivered a composed performance, passing for 241 yards to lead the Las Vegas Raiders to a 16-10 victory against the Tennessee Titans. In a matchup featuring the 2 most recent number 1 overall draft picks, Mendoza held off a late comeback attempt to secure the win for his squad during Week 16 action.",
-        "fantasy": "Fernando Mendoza's performance solidifies his status as a reliable starting quarterback option in Superflex and 2QB setups. Backed by an FX model projection of 19.3 pts, Mendoza shows consistency moving the offense. While his ceiling in standard 1QB leagues stays moderate, his steady passing volume makes him a trustworthy streaming choice during fantasy playoff matchups.",
-        "equipo_impacto": "The passing tempo set by Fernando Mendoza stabilizes Las Vegas' offensive unit. Distributing 241 yards among his targets elevates overall receiver output while maintaining fantasy relevance across the receiving corps.",
-        "accion": "Stream Fernando Mendoza in Superflex formats if searching for QB stability."
+        "contexto": "Carolina's defense sealed a victory against Pittsburgh in Week 16, showing sustained improvement right before the postseason. While the Panthers offense is thriving, the defensive unit is putting the puzzle together at the right time. Carolina has consistently contained opposing offenses, transforming into a balanced team competing at a high level week after week.",
+        "fantasy": "The resurgence of Panthers D/ST in Week 16 boosts their appeal in deep 12 and 14-team fantasy leagues. Although they started the year as a unit to avoid, their ability to contain opponents makes them a viable streaming option for Week 17. While not an elite defense, their recent consistency provides a dependable fantasy floor.",
+        "equipo_impacto": "Carolina finds ideal balance between offense and defense heading into the playoffs. This defensive growth takes pressure off the offense and improves time of possession for their backfield.",
+        "accion": "Target Panthers D/ST as a waiver streaming candidate in Week 17."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "WAIVER",
       "impacto": "SUBE",
-      "equipo": "LV",
+      "equipo": "CAR",
       "equipos": [
-        "LV",
-        "TEN"
+        "CAR",
+        "PIT"
       ],
-      "jugadores": [
-        "13269"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873152",
-          "t": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10"
+          "u": "https://www.espn.com/nfl/story/_/id/50895488/carolina-panthers-defense-steelers-puzzle-playoffs-2026",
+          "t": "Panthers' defenders putting 'puzzle' together ahead of playoffs"
         }
       ],
       "menciona": []
