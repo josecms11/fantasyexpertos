@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T00:20:54.228Z",
-  "ultimaIA": "2026-12-28T00:00:54.780Z",
+  "actualizado": "2026-12-28T00:25:55.403Z",
+  "ultimaIA": "2026-12-28T00:25:55.403Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,102 +14,91 @@
   ],
   "noticias": [
     {
-      "id": "n20261228000000",
-      "fecha": "2026-12-28T00:00:54.780Z",
+      "id": "n20261228002500",
+      "fecha": "2026-12-28T00:25:55.403Z",
       "semana": 16,
-      "titulo": "Spencer Rattler explota con 293 yardas y 3 TD",
+      "titulo": "D.K. Metcalf critica el coacheo tras caer ante Panthers",
       "claves": [
-        "Lideró a Saints con 293 yardas por aire y 3 TD.",
-        "Saints apalearon 41-16 a Cardinals en la semana 16.",
-        "Muestra el talento y potencial que tuvo en preparatoria."
+        "Steelers perdieron 16-6 ante Panthers entre abucheos en semana 16.",
+        "D.K. Metcalf criticó abiertamente la llamada de jugadas de Pittsburgh.",
+        "T.J. Watt declaró que nada funcionó durante el amargo partido."
       ],
-      "contexto": "El mariscal de campo Spencer Rattler dejó atrás un inicio complicado en la NFL para firmar su mejor actuación con 293 yardas pase y 3 anotaciones. New Orleans aplastó 41-16 a Arizona en la semana 16. Rattler mostró el nivel que lo caracterizó en la preparatoria en Arizona, comandando una ofensiva agresiva que no le dio respiro a la defensiva rival desde la primera mitad del encuentro.",
-      "fantasy": "El desempeño de Spencer Rattler lo coloca como una opción relevante en ligas Superflex y formatos profundos de 2 QB para la recta final. Aunque su efectividad suele ser inconsistente, lograr 3 TD demuestra su techo fantasy cuando el emparejamiento es favorable. Si estás disputando la final y buscas un mariscal de campo de reemplazo o cobertura en el alambre de waivers, Rattler gana valor de inmediato.",
-      "equipo_impacto": "La explosión ofensiva de New Orleans beneficia a sus receptores principales, dándole mayor ritmo al ataque aéreo. Spencer Rattler le devolvió la chispa a unos Saints que venían sufriendo para generar jugadas grandes en las últimas semanas.",
-      "accion": "Agrégalo de waivers si necesitas urgentemente un QB2 en ligas Superflex.",
+      "contexto": "La frustración explotó en Pittsburgh luego de caer 16-6 ante Panthers en la semana 16 [3]. La afición abucheó al equipo tras una actuación ofensiva paupérrima. D.K. Metcalf alzó la voz al criticar la llamada de jugadas, mientras que T.J. Watt aceptó públicamente que nada de lo planeado funcionó en el terreno de juego durante este descalabro.",
+      "fantasy": "El colapso ofensivo de Pittsburgh reduce severamente el valor fantasy de sus figuras para la semana 16. D.K. Metcalf pasa a ser un WR2 con techo limitado mientras el ataque siga estancado. Si juegas en ligas PPR o estándar, evalúa alternativas en waivers con mejor enfrentamiento antes de alinearlo a ciegas en momentos decisivos.",
+      "equipo_impacto": "La fricción entre vestidor y cuerpo técnico impacta negativamente a todo el ataque de Pittsburgh. Tanto receptores como corredores ven reducir su techo anotador mientras no se ajusten las jugadas.",
+      "accion": "Banca a D.K. Metcalf si tienes opciones con volumen más seguro en semana 16.",
       "en": {
-        "titulo": "Spencer Rattler shines with 293 yards and 3 TDs",
+        "titulo": "D.K. Metcalf Calls Out Play Calling After Loss",
         "claves": [
-          "Led Saints with 293 passing yards and 3 TDs.",
-          "Saints crushed Cardinals 41-16 in Week 16.",
-          "Fulfilling high school potential in big home victory."
+          "Steelers fell 16-6 to Panthers amid home crowd boos.",
+          "D.K. Metcalf openly criticized Pittsburgh play calling after game.",
+          "T.J. Watt admitted nothing worked for team on offense."
         ],
-        "contexto": "Quarterback Spencer Rattler put a rough NFL start behind him by throwing for 293 yards and 3 touchdowns. New Orleans dominated Arizona 41-16 in Week 16. Rattler showcased the talent that made him a high school star in Arizona, directing an aggressive offense that controlled the game from start to finish.",
-        "fantasy": "Spencer Rattler's strong outing puts him on the radar in Superflex and 2-QB leagues for the fantasy championship run. While his production can be volatile, a 3-TD display highlights his upside in favorable matchups. If you need QB coverage, Rattler provides immediate streaming appeal on the waiver wire.",
-        "equipo_impacto": "New Orleans' offensive outburst elevates all secondary pass catchers while giving the Saints much-needed passing efficiency to finish the season. Spencer Rattler's aggressive play opens up the field and revitalizes an offense that had struggled to hit big plays over recent games.",
-        "accion": "Add him off waivers if you urgently need a QB2 in Superflex leagues."
+        "contexto": "Frustration boiled over in Pittsburgh after a disappointing 16-6 loss to the Panthers in Week 16 [3]. Home fans booed early as the offense stalled. D.K. Metcalf publicly called out the team play calling, while defender T.J. Watt admitted that clearly nothing worked for the squad throughout the entire contest.",
+        "fantasy": "Pittsburgh offensive struggles lower fantasy ceilings across the board for Week 16 playoff matchups. D.K. Metcalf drops to a low-end WR2 option due to inconsistent play calling and lack of rhythm. Fantasy managers in PPR or standard formats should consider benching him if higher-upside alternatives are available on waivers.",
+        "equipo_impacto": "Internal frustration threatens to disrupt Pittsburgh overall chemistry down the stretch. Receiver targets and red-zone trips suffer directly until coaching adjustments improve overall rhythm and play execution.",
+        "accion": "Bench D.K. Metcalf in Week 16 if safer wide receiver options exist."
       },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "NO",
+      "etiqueta": "TENDENCIA",
+      "impacto": "BAJA",
+      "equipo": "PIT",
       "equipos": [
-        "NO",
-        "ARI"
+        "PIT",
+        "CAR"
       ],
       "jugadores": [
-        "11562"
+        "5846"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873148",
-          "t": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
-          "t": "Saints win big over the Cardinals at home"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
+          "t": "\n                        Steelers&#039; frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says &#039;Clearly nothing wo"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261228000001",
-      "fecha": "2026-12-28T00:00:54.780Z",
+      "id": "n20261228002501",
+      "fecha": "2026-12-28T00:25:55.403Z",
       "semana": 16,
-      "titulo": "Cade Klubnik suple al lesionado Geno Smith en victoria",
+      "titulo": "Brock Purdy sufre su peor juego de la temporada",
       "claves": [
-        "Geno Smith sufrió lesión de rodilla en el primer cuarto.",
-        "Cade Klubnik entró al relevo en la victoria 34-0.",
-        "Jets dominaron por completo a Patriots en la semana 16."
+        "49ers cayeron ante Chiefs en su peor actuación del año.",
+        "La defensiva de Kansas City maniató completamente a Brock Purdy.",
+        "Chiefs se reponen con un triunfo contundente en la semana 16."
       ],
-      "contexto": "El mariscal de campo Geno Smith abandonó el partido de la semana 16 tras sufrir una lesión en la rodilla izquierda por un golpe bajo de Milton Williams. Cade Klubnik entró al campo como relevista y guio a New York Jets a una contundente victoria 34-0 sobre New England Patriots. La defensiva y el ataque terrestre sostuvieron la paliza histórica de New York.",
-      "fantasy": "La lesión de rodilla de Geno Smith impacta de inmediato el panorama fantasy de New York. Si Smith se pierde tiempo en la semana 17, Cade Klubnik se vuelve una opción únicamente utilizable en ligas muy profundas de 2 QB o Superflex. El valor fantasy de receptores como Garrett Wilson dependerá del reporte médico de Smith, por lo que Klubnik baja el techo de todo el ataque aéreo.",
-      "equipo_impacto": "El ingreso de Cade Klubnik cambia el esquema de los Jets hacia un juego más cauteloso. Sin Geno Smith en los controles, el ataque dependerá más del juego terrestre y la defensiva para mantenerse competitivo.",
-      "accion": "Monitorea los reportes de Geno Smith antes de considerar a Cade Klubnik en waivers.",
+      "contexto": "Brock Purdy y 49ers firmaron su peor actuación del año tras ser neutralizados por Chiefs [4]. Kansas City llegó con una gran exhibición defensiva que frenó el ritmo arrollador que llevaba San Francisco. Los 49ers no lograron establecer el pase ni sostener series ofensivas largas durante el encuentro de la semana 16.",
+      "fantasy": "A pesar de ser proyectado con 20.2 pts en el modelo FX para la semana 16, Brock Purdy demostró que sufrirá ante defensivas élite. En formatos Superflex o ligas profundas de 12 equipos se mantiene como QB2 titular, pero su techo en ligas estándar de 10 equipos baja considerablemente cuando enfrenta esquemas presionantes.",
+      "equipo_impacto": "La defensiva rival descifró el esquema de San Francisco, afectando la producción general de pases y avances profundos para todos los receptores del equipo en momentos clave del partido.",
+      "accion": "Evalúa opciones de QB con mejor emparejamiento antes de alinear a Brock Purdy.",
       "en": {
-        "titulo": "Cade Klubnik steps in for injured Geno Smith",
+        "titulo": "Brock Purdy Struggles as Chiefs Stifle 49ers Offense",
         "claves": [
-          "Geno Smith suffered a left knee injury in Week 16.",
-          "Cade Klubnik stepped in during 34-0 blowout win.",
-          "Jets completely dominated Patriots in blowout fashion."
+          "49ers suffered their worst game of the season against Chiefs.",
+          "Kansas City defense completely shutdown Brock Purdy passing attack.",
+          "Chiefs bounced back with dominant victory in Week 16."
         ],
-        "contexto": "Quarterback Geno Smith left Sunday's Week 16 contest after sustaining a left knee injury from a low hit by Milton Williams. Cade Klubnik took over under center and managed New York Jets to a stunning 34-0 victory against New England Patriots, supported by a dominant defensive display throughout the game.",
-        "fantasy": "Geno Smith's knee issue directly alters New York's fantasy outlook. Should Smith miss Week 17, Cade Klubnik becomes relevant only in deep Superflex formats. The upside of target monster Garrett Wilson takes a hit with Klubnik under center, capping the passing game's ceiling in championship week.",
-        "equipo_impacto": "Cade Klubnik taking over forces New York into a more conservative game plan. Without Geno Smith, the offense will lean heavily on the running game and defense to keep games manageable.",
-        "accion": "Monitor Geno Smith's injury status before considering Cade Klubnik on waivers."
+        "contexto": "Brock Purdy and the 49ers experienced their worst performance of the season against Kansas City [4]. San Francisco entered on a strong roll, but the Chiefs defense completely shut them down. Purdy was unable to find any passing rhythm or sustain drive opportunities throughout the Week 16 showdown.",
+        "fantasy": "Despite a 20.2 pts projection in the FX model for Week 16, Brock Purdy shows vulnerability against elite defensive units. He remains a viable QB2 option in Superflex or deep 12-team leagues, but his overall fantasy ceiling drops in shallow 10-team leagues when facing aggressive pressure schemes.",
+        "equipo_impacto": "Kansas City defensive blueprint exposed protection issues along San Francisco offensive line, reducing overall time in the pocket and capping receiver upside across the board during key possessions.",
+        "accion": "Consider streaming higher-upside quarterback options over Brock Purdy in Week 16."
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "TENDENCIA",
       "impacto": "BAJA",
-      "equipo": "NYJ",
+      "equipo": "SF",
       "equipos": [
-        "NYJ",
-        "NE"
+        "SF",
+        "KC"
       ],
       "jugadores": [
-        "13303",
-        "1373"
+        "8183"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873151",
-          "t": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee"
-        },
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
-          "t": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/live/49ers-chiefs-score-live-updates-highlights-stats-week-16-201134561.html",
+          "t": "Brock Purdy and 49ers have their worst day of the season as Chiefs bounce back with a big win"
         }
       ],
       "menciona": []
