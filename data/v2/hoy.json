@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-27T23:55:55.426Z",
-  "ultimaIA": "2026-12-27T02:29:31.288Z",
+  "actualizado": "2026-12-28T00:00:54.780Z",
+  "ultimaIA": "2026-12-28T00:00:54.780Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,104 @@
   ],
   "noticias": [
     {
-      "id": "n20261227022900",
-      "fecha": "2026-12-27T02:29:31.288Z",
+      "id": "n20261228000000",
+      "fecha": "2026-12-28T00:00:54.780Z",
       "semana": 16,
-      "titulo": "Denver Broncos D/ST presiona en la semana 16",
+      "titulo": "Spencer Rattler explota con 293 yardas y 3 TD",
       "claves": [
-        "Denver pelea por puestos de postemporada en la semana 16.",
-        "El panorama en la división AFC Oeste se mantiene cerrado.",
-        "Su defensiva adquiere relevancia crítica para las finales de fantasy."
+        "Lideró a Saints con 293 yardas por aire y 3 TD.",
+        "Saints apalearon 41-16 a Cardinals en la semana 16.",
+        "Muestra el talento y potencial que tuvo en preparatoria."
       ],
-      "contexto": "De acuerdo con un reporte de Yahoo Sports, Denver mantiene vivas sus aspiraciones rumbo a la postemporada tras la semana 16. La franquicia se encuentra en plena batalla tanto en la división AFC Oeste como en la contienda global de comodines de la conferencia. Con cada resultado pesando al máximo en el cierre del calendario regular, la intensidad competitiva del conjunto aumenta de cara a sus compromisos definitorios.",
-      "fantasy": "El hecho de pelear por playoffs asegura que no habrá descanso para las piezas estelares ni rotaciones experimentales. Denver Broncos D/ST sube a opción de streaming viable en formatos estándar y ligas de 12 equipos debido a la urgencia competitiva. En ligas por eliminación directa o peleas de campeonato en semana 16, una unidad que disputa juegos decisivos ofrece un piso seguro sin riesgo de que sienten a jugadores por haber quedado eliminados.",
-      "equipo_impacto": "La presión de postemporada obliga al cuerpo técnico a ejecutar un plan conservador y disciplinado. El enfoque colectivo prioriza minimizar errores en ofensiva y exigir capturas a la defensiva, lo que beneficia el tiempo de posesión y la producción defensiva semana a semana.",
-      "accion": "Alinea a Denver Broncos D/ST si necesitas una opción defensiva que compita con intensidad total por boleto a playoffs en semana 16.",
+      "contexto": "El mariscal de campo Spencer Rattler dejó atrás un inicio complicado en la NFL para firmar su mejor actuación con 293 yardas pase y 3 anotaciones. New Orleans aplastó 41-16 a Arizona en la semana 16. Rattler mostró el nivel que lo caracterizó en la preparatoria en Arizona, comandando una ofensiva agresiva que no le dio respiro a la defensiva rival desde la primera mitad del encuentro.",
+      "fantasy": "El desempeño de Spencer Rattler lo coloca como una opción relevante en ligas Superflex y formatos profundos de 2 QB para la recta final. Aunque su efectividad suele ser inconsistente, lograr 3 TD demuestra su techo fantasy cuando el emparejamiento es favorable. Si estás disputando la final y buscas un mariscal de campo de reemplazo o cobertura en el alambre de waivers, Rattler gana valor de inmediato.",
+      "equipo_impacto": "La explosión ofensiva de New Orleans beneficia a sus receptores principales, dándole mayor ritmo al ataque aéreo. Spencer Rattler le devolvió la chispa a unos Saints que venían sufriendo para generar jugadas grandes en las últimas semanas.",
+      "accion": "Agrégalo de waivers si necesitas urgentemente un QB2 en ligas Superflex.",
+      "en": {
+        "titulo": "Spencer Rattler shines with 293 yards and 3 TDs",
+        "claves": [
+          "Led Saints with 293 passing yards and 3 TDs.",
+          "Saints crushed Cardinals 41-16 in Week 16.",
+          "Fulfilling high school potential in big home victory."
+        ],
+        "contexto": "Quarterback Spencer Rattler put a rough NFL start behind him by throwing for 293 yards and 3 touchdowns. New Orleans dominated Arizona 41-16 in Week 16. Rattler showcased the talent that made him a high school star in Arizona, directing an aggressive offense that controlled the game from start to finish.",
+        "fantasy": "Spencer Rattler's strong outing puts him on the radar in Superflex and 2-QB leagues for the fantasy championship run. While his production can be volatile, a 3-TD display highlights his upside in favorable matchups. If you need QB coverage, Rattler provides immediate streaming appeal on the waiver wire.",
+        "equipo_impacto": "New Orleans' offensive outburst elevates all secondary pass catchers while giving the Saints much-needed passing efficiency to finish the season. Spencer Rattler's aggressive play opens up the field and revitalizes an offense that had struggled to hit big plays over recent games.",
+        "accion": "Add him off waivers if you urgently need a QB2 in Superflex leagues."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "NO",
+      "equipos": [
+        "NO",
+        "ARI"
+      ],
+      "jugadores": [
+        "11562"
+      ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-011534700.html",
-          "t": "Where the Broncos stand in the AFC playoff picture after Week 16"
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873148",
+          "t": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
+          "t": "Saints win big over the Cardinals at home"
         }
       ],
-      "en": {
-        "titulo": "Denver Broncos D/ST fights for playoff positioning",
-        "claves": [
-          "Denver remains alive in the AFC playoff hunt in Week 16.",
-          "AFC West picture tightens as postseason spots are determined.",
-          "Their defense holds streaming value in fantasy championship matchups."
-        ],
-        "contexto": "According to a report from Yahoo Sports, Denver remains firmly in the postseason hunt following Week 16. The team is currently battling for position both within the AFC West and across the crowded conference playoff landscape. With every single matchup carrying immense weight down the final stretch of the regular season, the organization faces must-win conditions that should keep its primary starters fully engaged and playing with urgency.",
-        "fantasy": "Remaining in playoff contention eliminates concerns about starters resting or coaching staffs evaluating young backups early. Denver Broncos D/ST sees a boost as a viable streaming option in 12-team leagues and standard redraft formats. For managers navigating fantasy semifinals or finals in Week 16, targeting units in high-stakes football guarantees full motivation, providing a dependable floor without fear of reduced snaps due to team elimination.",
-        "equipo_impacto": "High-leverage football forces Denver's coaching staff into a disciplined game plan centered on ball control. Minimizing turnovers on offense while asking the defense to create pressure protects game script, heavily favoring defensive production and steady field position down the stretch.",
-        "accion": "Start Denver Broncos D/ST if you need a high-motor streaming defense fighting with full urgency for a playoff berth in Week 16."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "DEN",
-      "equipos": [
-        "DEN"
+      "menciona": []
+    },
+    {
+      "id": "n20261228000001",
+      "fecha": "2026-12-28T00:00:54.780Z",
+      "semana": 16,
+      "titulo": "Cade Klubnik suple al lesionado Geno Smith en victoria",
+      "claves": [
+        "Geno Smith sufrió lesión de rodilla en el primer cuarto.",
+        "Cade Klubnik entró al relevo en la victoria 34-0.",
+        "Jets dominaron por completo a Patriots en la semana 16."
       ],
-      "jugadores": [],
+      "contexto": "El mariscal de campo Geno Smith abandonó el partido de la semana 16 tras sufrir una lesión en la rodilla izquierda por un golpe bajo de Milton Williams. Cade Klubnik entró al campo como relevista y guio a New York Jets a una contundente victoria 34-0 sobre New England Patriots. La defensiva y el ataque terrestre sostuvieron la paliza histórica de New York.",
+      "fantasy": "La lesión de rodilla de Geno Smith impacta de inmediato el panorama fantasy de New York. Si Smith se pierde tiempo en la semana 17, Cade Klubnik se vuelve una opción únicamente utilizable en ligas muy profundas de 2 QB o Superflex. El valor fantasy de receptores como Garrett Wilson dependerá del reporte médico de Smith, por lo que Klubnik baja el techo de todo el ataque aéreo.",
+      "equipo_impacto": "El ingreso de Cade Klubnik cambia el esquema de los Jets hacia un juego más cauteloso. Sin Geno Smith en los controles, el ataque dependerá más del juego terrestre y la defensiva para mantenerse competitivo.",
+      "accion": "Monitorea los reportes de Geno Smith antes de considerar a Cade Klubnik en waivers.",
+      "en": {
+        "titulo": "Cade Klubnik steps in for injured Geno Smith",
+        "claves": [
+          "Geno Smith suffered a left knee injury in Week 16.",
+          "Cade Klubnik stepped in during 34-0 blowout win.",
+          "Jets completely dominated Patriots in blowout fashion."
+        ],
+        "contexto": "Quarterback Geno Smith left Sunday's Week 16 contest after sustaining a left knee injury from a low hit by Milton Williams. Cade Klubnik took over under center and managed New York Jets to a stunning 34-0 victory against New England Patriots, supported by a dominant defensive display throughout the game.",
+        "fantasy": "Geno Smith's knee issue directly alters New York's fantasy outlook. Should Smith miss Week 17, Cade Klubnik becomes relevant only in deep Superflex formats. The upside of target monster Garrett Wilson takes a hit with Klubnik under center, capping the passing game's ceiling in championship week.",
+        "equipo_impacto": "Cade Klubnik taking over forces New York into a more conservative game plan. Without Geno Smith, the offense will lean heavily on the running game and defense to keep games manageable.",
+        "accion": "Monitor Geno Smith's injury status before considering Cade Klubnik on waivers."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NYJ",
+      "equipos": [
+        "NYJ",
+        "NE"
+      ],
+      "jugadores": [
+        "13303",
+        "1373"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873151",
+          "t": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee"
+        },
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
+          "t": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams"
+        }
+      ],
       "menciona": []
     }
   ],
@@ -232,8 +291,8 @@
     "11562",
     "12520",
     "NO",
-    "11653",
     "9480",
+    "11653",
     "13285",
     "13296",
     "7553",
@@ -258,12 +317,12 @@
     "10219",
     "8111",
     "6130",
-    "12511",
     "12502",
+    "12511",
     "11584",
     "9480",
-    "12469",
     "DET",
+    "12469",
     "CLE",
     "9756",
     "JAX",
@@ -271,11 +330,11 @@
     "12524"
   ],
   "duelo": {
-    "a": "Samaje Perine",
-    "b": "Tony Pollard",
-    "veredicto": "Arranca a Samaje Perine por su volumen garantizado como titular indiscutible esta semana, superando la buena proyección de Tony Pollard."
+    "a": "CeeDee Lamb",
+    "b": "Ja'Marr Chase",
+    "veredicto": "Arranca a CeeDee Lamb. Con proyección de 20.5 pts PPR frente a 19.7 pts de Ja'Marr Chase, Lamb ofrece mayor volumen de targets y consistencia para asegurar la semana 16 en tu alineación."
   },
-  "dueloFecha": "2026-12-27T00:04:03.827Z",
+  "dueloFecha": "2026-12-28T00:00:54.780Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
