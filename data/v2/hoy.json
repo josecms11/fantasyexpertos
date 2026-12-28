@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T03:36:02.434Z",
-  "ultimaIA": "2026-12-28T03:16:03.300Z",
+  "actualizado": "2026-12-28T03:41:03.439Z",
+  "ultimaIA": "2026-12-28T03:41:03.439Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,46 +14,44 @@
   ],
   "noticias": [
     {
-      "id": "n20261228031600",
-      "fecha": "2026-12-28T03:16:03.300Z",
+      "id": "n20261228034100",
+      "fecha": "2026-12-28T03:41:03.439Z",
       "semana": 16,
-      "titulo": "Tony Pollard explota en volumen con 24 toques",
+      "titulo": "Kyle Shanahan suma 6 derrotas seguidas ante Chiefs",
       "claves": [
-        "Tony Pollard registró 24 toques frente a Las Vegas Raiders.",
-        "El corredor anotó 1 TD en la acción del partido.",
-        "Pollard tiene proyectados 18.4 pts PPR en la semana 16."
+        "6 derrotas consecutivas de Shanahan ante Chiefs desde 2017.",
+        "SF cae nuevamente ante KC en duelo de semana 16.",
+        "El esquema ofensivo de 49ers sufre ante este rival."
       ],
-      "contexto": "El corredor Tony Pollard tuvo una participación activa en el ataque terrestre de Tennessee Titans frente a Las Vegas Raiders. Pollard registró un total de 24 toques en el encuentro y logró anotar 1 TD. Su volumen de trabajo en la ofensiva confirmó su rol como la principal opción en el acarreo de balón para Tennessee en este tramo decisivo de la campaña.",
-      "fantasy": "El uso de 24 toques consolida a Tony Pollard como una opción confiable en alineaciones titulares de fantasy football para la semana 16. Con una proyección de 18.4 pts PPR según el modelo FX, Pollard se posiciona como un RB2 con techo de RB1 en formatos PPR y Half-PPR. Su alta carga de trabajo compensa cualquier inconsistencia en la ofensiva de Titans.",
-      "equipo_impacto": "La alta cantidad de 24 toques para Tony Pollard reafirma su dominio absoluto sobre el backfield de Tennessee Titans. La ofensiva busca mantener el control del reloj a través de su juego por tierra ante rivales defensivos de la liga.",
-      "accion": "Mantén a Tony Pollard firmemente en tu alineación titular como RB2 para la semana 16.",
+      "contexto": "La racha negativa de Kyle Shanahan frente a los Chiefs se extendió en la semana 16. Los 49ers sufrieron su 6ta derrota consecutiva ante Kansas City desde que el entrenador en jefe tomó el mando del equipo en 2017. Este dominio de KC sigue marcando una tendencia preocupante para San Francisco, incapaz de resolver los ajustes defensivos en partidos de alto perfil contra este rival.",
+      "fantasy": "El dominio de KC limita el techo fantasy de las armas de San Francisco. Cuando los 49ers enfrentan esquemas que maniatan a Shanahan, la producción en ligas PPR y Estándar disminuye de forma notable. Aunque piezas estelares mantienen volumen por talento, la eficiencia general del ataque baja. De cara a los playoffs de fantasy, hay que ser cautelosos con el techo de puntos cuando enfrenten defensas dominantes similares.",
+      "equipo_impacto": "La incapacidad de Shanahan para vencer a KC afecta la fluidez colectiva de 49ers. El ataque terrestre pierde consistencia y la protección en pases se compromete, reduciendo las oportunidades en la zona roja para todo el equipo.",
+      "accion": "Ajusta expectativas con tus titulares de 49ers cuando enfrenten defensas dominantes en playoffs.",
       "en": {
-        "titulo": "Tony Pollard sees heavy workload with 24 touches",
+        "titulo": "Kyle Shanahan drops 6th straight game against Chiefs",
         "claves": [
-          "Tony Pollard logged 24 touches against Las Vegas Raiders.",
-          "The running back scored 1 TD during the game.",
-          "Pollard is projected for 18.4 PPR pts in Week 16."
+          "6 consecutive losses for Shanahan against Chiefs since 2017.",
+          "SF drops another matchup against KC in week 16.",
+          "49ers offensive scheme continues to struggle against Chiefs defense."
         ],
-        "contexto": "Tennessee Titans running back Tony Pollard took on a heavy workload against the Las Vegas Raiders, handling 24 total touches in the contest. Pollard capitalized on his volume by finding the end zone for 1 TD. This heavy usage underscores his central role in Tennessee's ground attack down the stretch of the fantasy season.",
-        "fantasy": "Handling 24 touches solidifies Tony Pollard as a high-volume fantasy starting option for Week 16. Backed by an FX model projection of 18.4 PPR pts, Pollard profiles as a solid RB2 with RB1 upside across PPR and Half-PPR formats. His heavy touch count provides a high floor for managers in playoff matchups.",
-        "equipo_impacto": "Pollard's 24 touches demonstrate his clear command of the Tennessee Titans backfield. The team continues to rely on his durability to establish a ground game and control game tempo.",
-        "accion": "Lock Tony Pollard into your fantasy starting lineup as a reliable RB2 in Week 16."
+        "contexto": "Kyle Shanahan's losing streak against the Chiefs continued in week 16. The 49ers suffered their 6th consecutive defeat against Kansas City since the head coach took charge in 2017. This dominance by KC highlights a worrying trend for San Francisco, as they consistently fail to solve defensive adjustments in high-profile matchups against this non-conference opponent.",
+        "fantasy": "KC's dominance caps the fantasy ceiling for San Francisco playmakers. When the 49ers face schemes that neutralize Shanahan, production in PPR and Standard formats takes a hit. Although elite options maintain baseline target volume, overall offensive efficiency declines. Looking ahead to fantasy playoffs, managers should temper expectations for high ceiling output when facing elite defensive units.",
+        "equipo_impacto": "Shanahan's inability to defeat KC impacts overall offensive flow for the 49ers. The running game loses rhythm and pass protection suffers, limiting red-zone scoring opportunities across the entire unit.",
+        "accion": "Temper expectations for 49ers starters when facing elite defenses in playoffs."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "TEN",
+      "impacto": "BAJA",
+      "equipo": "SF",
       "equipos": [
-        "TEN",
-        "LV"
+        "SF",
+        "KC"
       ],
-      "jugadores": [
-        "5967"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/tony-pollard-runs-td-against-030523818.html",
-          "t": "Tony Pollard runs for TD against Raiders"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
+          "t": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan"
         }
       ],
       "menciona": []
@@ -226,22 +224,22 @@
     "8154",
     "12502",
     "12499",
-    "9754",
     "5995",
+    "9754",
     "11562",
-    "1479",
     "DET",
+    "1479",
     "13285",
-    "4147",
     "11579",
+    "4147",
     "13269",
     "12520",
-    "9480",
     "12482",
+    "9480",
     "13296",
+    "CLE",
     "NO",
     "12533",
-    "CLE",
     "9506",
     "7553",
     "11655"
@@ -253,11 +251,11 @@
     "13337",
     "9482",
     "7694",
+    "12502",
     "12535",
     "2505",
-    "12502",
-    "12534",
     "12511",
+    "12534",
     "8205",
     "11729",
     "10219",
