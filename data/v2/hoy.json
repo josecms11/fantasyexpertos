@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T02:05:54.249Z",
-  "ultimaIA": "2026-12-28T01:15:54.667Z",
+  "actualizado": "2026-12-28T02:10:55.517Z",
+  "ultimaIA": "2026-12-28T02:10:55.517Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,87 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261228011500",
-      "fecha": "2026-12-28T01:15:54.667Z",
+      "id": "n20261228021000",
+      "fecha": "2026-12-28T02:10:55.517Z",
       "semana": 16,
-      "titulo": "Jets D/ST domina a Patriots con blanqueada 34-0",
+      "titulo": "Ashton Jeanty es alineación obligada en semana 16",
       "claves": [
-        "Jets blanquean 34-0 a Patriots en semana 16",
-        "Ofensiva de New England colapsa sin Drake Maye",
-        "Jets D/ST se consolida para la semana 17"
+        "Eric Moody lo considera titular imperdible en finales.",
+        "El modelo proyecta 17.5 pts PPR esta semana 16.",
+        "Alto volumen proyectado para la semana de campeonato."
       ],
-      "contexto": "Los Jets firmaron una actuación defensiva dominante en la semana 16 al blanquear 34-0 a los Patriots. New England sufrió un colapso total en su lucha por los playoffs de la AFC tras ser superado de principio a fin. Con la baja del QB Drake Maye por lesión en el tobillo, la ofensiva de los Patriots quedó completamente inoperante frente a la presión constante de la defensiva de New York.",
-      "fantasy": "La defensiva de Jets D/ST demostró su techo elite en la semana 16 anotando puntos fantasy masivos tras permitir 0 puntos. Este resultado destruye el valor fantasy de todas las opciones ofensivas de los Patriots en formatos PPR y estándar para los playoffs. Si estás con vida en la semana 17, Jets D/ST se proyecta como una unidad titular fija gracias a su capacidad de generar capturas y entregas de balón.",
-      "equipo_impacto": "Los Jets ganan un impulso enorme para el cierre de temporada regular, consolidando su defensiva como un activo confiable. En cambio, New England necesita reestructurar su ataque de inmediato tras registrar 0 puntos en un duelo crucial.",
-      "accion": "Alinea a Jets D/ST como defensiva titular top 10 para la semana 17.",
+      "contexto": "El analista Eric Moody de ESPN catalogó al corredor Ashton Jeanty como una opción de alineación obligada para la semana 16 de fantasy football. Con las ligas disputando la semana de campeonato o semifinales cruciales, Moody confía plenamente en el impacto que Jeanty puede generar en el backfield durante este enfrentamiento definitivo de la temporada.",
+      "fantasy": "Ashton Jeanty sube a la categoría de RB1 sólido para la semana 16, respaldado por una proyección de 17.5 pts PPR. En formatos Redraft, PPR y Medio PPR, debes meterlo en tu alineación sin dudarlo. Su capacidad para generar yardas tras el contacto y su volumen en el ataque terrestre le otorgan un piso elevado y un techo ideal para ganar tu trofeo.",
+      "equipo_impacto": "La presencia constante de Ashton Jeanty consolida la identidad terrestre de su ofensiva para la semana 16. Su alto volumen de toques equilibra el plan de juego, aliviando la presión sobre el juego aéreo y abriendo espacios en la zona de anotación para todo el ataque.",
+      "accion": "Pon a Ashton Jeanty como RB1 o RB2 titular en tu alineación de semana 16.",
       "en": {
-        "titulo": "Jets D/ST shuts out Patriots 34-0 in Week 16",
+        "titulo": "Ashton Jeanty is a must start in week 16",
         "claves": [
-          "Jets shutout Patriots 34-0 in Week 16",
-          "New England offense collapses without Drake Maye",
-          "Jets D/ST solidifies value for Week 17"
+          "Eric Moody calls Jeanty a must-start for week 16.",
+          "Model projects 17.5 PPR pts in championship week.",
+          "High volume RB1 option for fantasy managers today."
         ],
-        "contexto": "The Jets delivered a dominant defensive performance in Week 16 by shutting out the Patriots 34-0. New England suffered a total collapse in their AFC playoff hunt after being outplayed from start to finish. With QB Drake Maye out due to an ankle injury, the Patriots offense was completely ineffective against New York's constant defensive pressure throughout the entire game.",
-        "fantasy": "The Jets D/ST demonstrated elite fantasy ceiling in Week 16 after posting a shutout and allowing 0 points. This result destroys the fantasy value of all Patriots offensive options across PPR and standard formats for the fantasy playoffs. If you are competing in Week 17, Jets D/ST projects as a solid start due to their pass rush and turnover creation.",
-        "equipo_impacto": "The Jets gain major momentum closing out the regular season, establishing their defense as a top-tier fantasy asset. Meanwhile, New England must reset its offensive game plan after scoring 0 points in a crucial matchup.",
-        "accion": "Start Jets D/ST as a top 10 fantasy defense in Week 17."
+        "contexto": "ESPN analyst Eric Moody officially labeled running back Ashton Jeanty as a must-start option ahead of week 16 in fantasy football. With fantasy leagues reaching their championship matches, Moody trusts Jeanty's heavy workload and talent to deliver maximum production for managers chasing a league title in this critical week.",
+        "fantasy": "Ashton Jeanty trends up as a confident RB1 play with a model projection of 17.5 PPR pts for week 16. Across all PPR, Half-PPR, and standard formats, he must be locked into starting lineups. His heavy workload provides both a safe volume floor and high potential for fantasy championship week.",
+        "equipo_impacto": "Jeanty's primary role stabilizes the ground attack for week 16. Heavy usage on the ground controls tempo, takes pressure off the passing game, and creates scoring opportunities inside the red zone.",
+        "accion": "Start Ashton Jeanty as a locked-in RB1 in your week 16 fantasy finals."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "NYJ",
+      "equipo": "NFL",
       "equipos": [
-        "NYJ",
-        "NE"
+        "NFL",
+        "LV"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "12527"
+      ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50895971/week-16-new-england-patriots-bad-loss-jets-shutout-playoff-hunt",
-          "t": "Patriots must reset in the AFC playoff hunt after their brutal 34-0 loss to Jets"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261228011501",
-      "fecha": "2026-12-28T01:15:54.667Z",
-      "semana": 16,
-      "titulo": "Panthers D/ST consolida su nivel defensivo rumbo a playoffs",
-      "claves": [
-        "Panthers frenan a Steelers en la semana 16",
-        "Defensiva de Carolina encaja piezas clave a tiempo",
-        "Opción de streamer para finales de liga fantasy"
-      ],
-      "contexto": "La defensiva de Carolina selló la victoria ante Pittsburgh en la semana 16, mostrando una evolución sostenida justo antes de la postemporada. Mientras el ataque de los Panthers vive un gran momento, la unidad defensiva está encajando las piezas clave en el momento oportuno. Carolina ha logrado frenar ataques rivales con consistencia, convirtiéndose en un equipo balanceado que compite al máximo nivel semana a semana.",
-      "fantasy": "El resurgimiento de Panthers D/ST en la semana 16 eleva su atractivo en ligas fantasy profundas de 12 y 14 equipos. Aunque arrancaron el año como una unidad a evitar, su capacidad para contener rivales y asegurar triunfos ajustados los convierte en una opción de streamer viable en la semana 17. No son una defensa de elite absoluta, pero su rendimiento reciente otorga un piso bastante seguro.",
-      "equipo_impacto": "Carolina encuentra el equilibrio perfecto entre ataque y defensa rumbo a los playoffs. Este crecimiento defensivo le quita presión al ataque y beneficia el tiempo de posesión para sus corredores principales.",
-      "accion": "Considera a Panthers D/ST como opción de waiver streamer en semana 17.",
-      "en": {
-        "titulo": "Panthers D/ST locks down defense ahead of playoffs",
-        "claves": [
-          "Panthers contain Steelers in Week 16 win",
-          "Carolina defense clicks at the right time",
-          "Viable streaming defense for fantasy championship week"
-        ],
-        "contexto": "Carolina's defense sealed a victory against Pittsburgh in Week 16, showing sustained improvement right before the postseason. While the Panthers offense is thriving, the defensive unit is putting the puzzle together at the right time. Carolina has consistently contained opposing offenses, transforming into a balanced team competing at a high level week after week.",
-        "fantasy": "The resurgence of Panthers D/ST in Week 16 boosts their appeal in deep 12 and 14-team fantasy leagues. Although they started the year as a unit to avoid, their ability to contain opponents makes them a viable streaming option for Week 17. While not an elite defense, their recent consistency provides a dependable fantasy floor.",
-        "equipo_impacto": "Carolina finds ideal balance between offense and defense heading into the playoffs. This defensive growth takes pressure off the offense and improves time of possession for their backfield.",
-        "accion": "Target Panthers D/ST as a waiver streaming candidate in Week 17."
-      },
-      "etiqueta": "WAIVER",
-      "impacto": "SUBE",
-      "equipo": "CAR",
-      "equipos": [
-        "CAR",
-        "PIT"
-      ],
-      "jugadores": [],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50895488/carolina-panthers-defense-steelers-puzzle-playoffs-2026",
-          "t": "Panthers' defenders putting 'puzzle' together ahead of playoffs"
+          "u": "https://www.espn.com/video/clip/_/id/50896957/why-eric-moody-calls-ashton-jeanty-start-ahead-fantasy-championship-week",
+          "t": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week"
         }
       ],
       "menciona": []
@@ -296,8 +255,8 @@
     "2505",
     "7694",
     "12535",
-    "8205",
     "12534",
+    "8205",
     "12502",
     "12511",
     "11729",
@@ -308,8 +267,8 @@
     "9480",
     "DET",
     "9756",
-    "JAX",
     "11625",
+    "JAX",
     "NO",
     "12469",
     "CLE"
