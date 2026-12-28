@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T05:21:24.726Z",
-  "ultimaIA": "2026-12-28T03:41:03.439Z",
+  "actualizado": "2026-12-28T05:26:25.739Z",
+  "ultimaIA": "2026-12-28T05:26:25.739Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,50 @@
   ],
   "noticias": [
     {
-      "id": "n20261228034100",
-      "fecha": "2026-12-28T03:41:03.439Z",
+      "id": "n20261228052600",
+      "fecha": "2026-12-28T05:26:25.739Z",
       "semana": 16,
-      "titulo": "Kyle Shanahan suma 6 derrotas seguidas ante Chiefs",
+      "titulo": "Jason Garrett propone a Mike Tomlin para Dallas",
       "claves": [
-        "6 derrotas consecutivas de Shanahan ante Chiefs desde 2017.",
-        "SF cae nuevamente ante KC en duelo de semana 16.",
-        "El esquema ofensivo de 49ers sufre ante este rival."
+        "Jason Garrett sugiere a Mike Tomlin en plena transmisión",
+        "El comentario genera debate sobre el banquillo de Dallas",
+        "Sin impacto directo en alineaciones de semana 16"
       ],
-      "contexto": "La racha negativa de Kyle Shanahan frente a los Chiefs se extendió en la semana 16. Los 49ers sufrieron su 6ta derrota consecutiva ante Kansas City desde que el entrenador en jefe tomó el mando del equipo en 2017. Este dominio de KC sigue marcando una tendencia preocupante para San Francisco, incapaz de resolver los ajustes defensivos en partidos de alto perfil contra este rival.",
-      "fantasy": "El dominio de KC limita el techo fantasy de las armas de San Francisco. Cuando los 49ers enfrentan esquemas que maniatan a Shanahan, la producción en ligas PPR y Estándar disminuye de forma notable. Aunque piezas estelares mantienen volumen por talento, la eficiencia general del ataque baja. De cara a los playoffs de fantasy, hay que ser cautelosos con el techo de puntos cuando enfrenten defensas dominantes similares.",
-      "equipo_impacto": "La incapacidad de Shanahan para vencer a KC afecta la fluidez colectiva de 49ers. El ataque terrestre pierde consistencia y la protección en pases se compromete, reduciendo las oportunidades en la zona roja para todo el equipo.",
-      "accion": "Ajusta expectativas con tus titulares de 49ers cuando enfrenten defensas dominantes en playoffs.",
+      "contexto": "Durante una transmisión en vivo por NBC, el exentrenador de los Cowboys, Jason Garrett, sugirió públicamente que Mike Tomlin debería tomar las riendas del equipo de Dallas en el futuro. La declaración causó sorpresa y reacciones inmediatas en el estudio.",
+      "fantasy": "Este reporte no tiene ninguna consecuencia para tus alineaciones de fantasy en la semana 16. Los cambios en la dirección técnica se analizan en temporada baja y no alteran el valor actual de CeeDee Lamb o Dak Prescott para tus playoffs.",
+      "equipo_impacto": "La especulación sobre el cuerpo técnico de los Cowboys se mantiene activa, pero la ofensiva sigue enfocada en sus próximos duelos sin cambios inmediatos en el esquema de juego.",
+      "accion": "Ignora este rumor en tu planeación y enfócate en alinear a tus titulares habituales.",
       "en": {
-        "titulo": "Kyle Shanahan drops 6th straight game against Chiefs",
+        "titulo": "Jason Garrett suggests Mike Tomlin for Dallas",
         "claves": [
-          "6 consecutive losses for Shanahan against Chiefs since 2017.",
-          "SF drops another matchup against KC in week 16.",
-          "49ers offensive scheme continues to struggle against Chiefs defense."
+          "Jason Garrett pitches Mike Tomlin during live broadcast",
+          "Comment sparks heavy debate regarding Dallas coaching",
+          "Zero direct impact on week 16 fantasy lineups"
         ],
-        "contexto": "Kyle Shanahan's losing streak against the Chiefs continued in week 16. The 49ers suffered their 6th consecutive defeat against Kansas City since the head coach took charge in 2017. This dominance by KC highlights a worrying trend for San Francisco, as they consistently fail to solve defensive adjustments in high-profile matchups against this non-conference opponent.",
-        "fantasy": "KC's dominance caps the fantasy ceiling for San Francisco playmakers. When the 49ers face schemes that neutralize Shanahan, production in PPR and Standard formats takes a hit. Although elite options maintain baseline target volume, overall offensive efficiency declines. Looking ahead to fantasy playoffs, managers should temper expectations for high ceiling output when facing elite defensive units.",
-        "equipo_impacto": "Shanahan's inability to defeat KC impacts overall offensive flow for the 49ers. The running game loses rhythm and pass protection suffers, limiting red-zone scoring opportunities across the entire unit.",
-        "accion": "Temper expectations for 49ers starters when facing elite defenses in playoffs."
+        "contexto": "While live on NBC, former Cowboys coach Jason Garrett publicly pitched the idea of Mike Tomlin taking over as the next head coach in Dallas, drawing an immediate and notable reaction.",
+        "fantasy": "This report carries zero weight for your week 16 fantasy matchups. Coaching rumors belong in the offseason and will not alter CeeDee Lamb or Dak Prescott's current projections for your playoff run.",
+        "equipo_impacto": "Speculation surrounding the Cowboys coaching staff continues to swirl, but the offensive game plan remains untouched for the immediate future.",
+        "accion": "Ignore this rumor completely and lock in your standard weekly starters.",
+        "en": "Ignore this rumor completely and lock in your standard weekly starters."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "SF",
+      "impacto": "NEUTRO",
+      "equipo": "DAL",
       "equipos": [
-        "SF",
-        "KC"
+        "DAL"
       ],
       "jugadores": [],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
-          "t": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/jason-garrett-stumps-mike-tomlin-050748279.html",
+          "t": "Jason Garrett stumps for Mike Tomlin to coach Cowboys as they’re live on NBC"
         }
       ],
-      "menciona": []
+      "menciona": [
+        "6786",
+        "3294"
+      ]
     }
   ],
   "lesionados": [
@@ -236,8 +239,8 @@
     "12482",
     "13296",
     "CLE",
-    "12520",
     "9480",
+    "12520",
     "NO",
     "12533",
     "11655",
