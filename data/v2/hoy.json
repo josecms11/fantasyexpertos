@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T02:25:55.409Z",
-  "ultimaIA": "2026-12-28T02:10:55.517Z",
+  "actualizado": "2026-12-28T02:30:55.162Z",
+  "ultimaIA": "2026-12-28T02:30:55.162Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,46 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261228021000",
-      "fecha": "2026-12-28T02:10:55.517Z",
+      "id": "n20261228023000",
+      "fecha": "2026-12-28T02:30:55.162Z",
       "semana": 16,
-      "titulo": "Ashton Jeanty es alineación obligada en semana 16",
+      "titulo": "Rashee Rice surge como opción titular en semana 16",
       "claves": [
-        "Eric Moody lo considera titular imperdible en finales.",
-        "El modelo proyecta 17.5 pts PPR esta semana 16.",
-        "Alto volumen proyectado para la semana de campeonato."
+        "Rashee Rice destaca como opción viable para la semana 16",
+        "Su volumen lo coloca en la conversación de alineación titular",
+        "Los managers de fantasy deben evaluarlo en la semana 16"
       ],
-      "contexto": "El analista Eric Moody de ESPN catalogó al corredor Ashton Jeanty como una opción de alineación obligada para la semana 16 de fantasy football. Con las ligas disputando la semana de campeonato o semifinales cruciales, Moody confía plenamente en el impacto que Jeanty puede generar en el backfield durante este enfrentamiento definitivo de la temporada.",
-      "fantasy": "Ashton Jeanty sube a la categoría de RB1 sólido para la semana 16, respaldado por una proyección de 17.5 pts PPR. En formatos Redraft, PPR y Medio PPR, debes meterlo en tu alineación sin dudarlo. Su capacidad para generar yardas tras el contacto y su volumen en el ataque terrestre le otorgan un piso elevado y un techo ideal para ganar tu trofeo.",
-      "equipo_impacto": "La presencia constante de Ashton Jeanty consolida la identidad terrestre de su ofensiva para la semana 16. Su alto volumen de toques equilibra el plan de juego, aliviando la presión sobre el juego aéreo y abriendo espacios en la zona de anotación para todo el ataque.",
-      "accion": "Pon a Ashton Jeanty como RB1 o RB2 titular en tu alineación de semana 16.",
+      "contexto": "Reportes de ESPN destacan a Rashee Rice como un receptor a considerar en las alineaciones titulares para la semana 16. En plena semana de campeonato de fantasy, su participación en la ofensiva genera interés directo para quienes buscan un impulso en la posición de WR. Su perfil ofensivo y carga de trabajo reciente lo perfilan como una alternativa atractiva en momentos decisivos.",
+      "fantasy": "Para la semana 16, la recomendación principal es evaluarlo seriamente como opción de WR2 o FLEX en formatos PPR y Half-PPR. Su proyección sube de valor en ligas de 10 y 12 equipos que juegan la final del torneo. Al enfrentarse a una semana clave, alinear a Rashee Rice ofrece un piso sólido con potencial de sumar puntos valiosos en las definiciones de campeonato.",
+      "equipo_impacto": "La presencia activa de Rashee Rice mantiene el flujo en el ataque aéreo de los Chiefs. Esto beneficia el ritmo ofensivo de Kansas City, generando espacios adicionales para sus compañeros en el esquema aéreo durante la semana 16.",
+      "accion": "Alinea a Rashee Rice como WR2 o FLEX en la semana 16.",
       "en": {
-        "titulo": "Ashton Jeanty is a must start in week 16",
+        "titulo": "Rashee Rice emerges as championship week start option",
         "claves": [
-          "Eric Moody calls Jeanty a must-start for week 16.",
-          "Model projects 17.5 PPR pts in championship week.",
-          "High volume RB1 option for fantasy managers today."
+          "Rashee Rice highlighted as start candidate for week 16",
+          "Volume puts him in fantasy championship lineup conversation",
+          "Managers should consider him for week 16 finals"
         ],
-        "contexto": "ESPN analyst Eric Moody officially labeled running back Ashton Jeanty as a must-start option ahead of week 16 in fantasy football. With fantasy leagues reaching their championship matches, Moody trusts Jeanty's heavy workload and talent to deliver maximum production for managers chasing a league title in this critical week.",
-        "fantasy": "Ashton Jeanty trends up as a confident RB1 play with a model projection of 17.5 PPR pts for week 16. Across all PPR, Half-PPR, and standard formats, he must be locked into starting lineups. His heavy workload provides both a safe volume floor and high potential for fantasy championship week.",
-        "equipo_impacto": "Jeanty's primary role stabilizes the ground attack for week 16. Heavy usage on the ground controls tempo, takes pressure off the passing game, and creates scoring opportunities inside the red zone.",
-        "accion": "Start Ashton Jeanty as a locked-in RB1 in your week 16 fantasy finals."
+        "contexto": "ESPN reports highlight Rashee Rice as a wide receiver to consider for starting lineups in week 16. In the midst of fantasy championship week, his involvement in the offense creates direct value for managers seeking a boost at receiver. His offensive role and recent workload make him an intriguing play during crucial championship matchups.",
+        "fantasy": "For week 16, the main fantasy recommendation is to consider Rashee Rice as a solid WR2 or FLEX option in PPR and Half-PPR formats. His outlook moves up in 10-team and 12-team leagues playing their championship games. Starting Rashee Rice provides a strong floor with scoring upside when fantasy titles are on the line.",
+        "equipo_impacto": "Rashee Rice's active role maintains fluidity in the Chiefs passing attack. This helps overall offensive momentum for Kansas City, creating additional space for teammates within the passing scheme in week 16.",
+        "accion": "Start Rashee Rice as a WR2 or FLEX in week 16."
       },
       "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "NFL",
+      "equipo": "KC",
       "equipos": [
-        "NFL",
-        "LV"
+        "KC"
       ],
       "jugadores": [
-        "12527"
+        "10229"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50896957/why-eric-moody-calls-ashton-jeanty-start-ahead-fantasy-championship-week",
-          "t": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week"
+          "u": "https://www.espn.com/video/clip/_/id/50897093/why-fantasy-managers-consider-starting-rashee-rice-championship-week",
+          "t": "Why fantasy managers should consider starting Rashee Rice in championship week"
         }
       ],
       "menciona": []
@@ -238,8 +237,8 @@
     "11579",
     "9480",
     "13296",
-    "NO",
     "12482",
+    "NO",
     "12533",
     "CLE",
     "9506",
@@ -250,8 +249,8 @@
     "12472",
     "12787",
     "13337",
-    "9482",
     "8154",
+    "9482",
     "2505",
     "7694",
     "12535",
@@ -267,8 +266,8 @@
     "9480",
     "DET",
     "9756",
-    "11625",
     "NO",
+    "11625",
     "JAX",
     "12469",
     "CLE"
