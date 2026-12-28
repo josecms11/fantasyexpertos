@@ -1,24 +1,16 @@
 {
-  "fecha": "2026-12-28T00:05:20.301Z",
+  "fecha": "2026-12-28T00:08:16.429Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[0.9s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.8s] ESPN: lesiones 799 · noticias 50",
-    "[2.9s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[3.4s] Fuentes nuevas: 61 · horario pico · toca IA: true",
-    "[3.6s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[15.6s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
-    "[19.1s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
-    "[67.2s] IA OK con gemini-3.6-flash",
-    "[67.2s] Noticias nuevas verificadas: 2",
-    "[106.0s] Gemini respuesta inválida gemini-3.6-flash MAX_TOKENS {\"titulo\":\"Lecciones clave y estrellas fantasy de la Semana 16\",\"claves\":[\"Josh Allen lideró los QB con 26.1 pts tras ganar 24-20 a Denver este fin de semana.\",",
-    "[181.0s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
-    "[256.0s] Gemini sin respuesta gemini-3.5-flash The operation was aborted due to timeout",
-    "[263.1s] IA OK con gemini-3.5-flash-lite",
-    "[263.1s] Blog: Lesión de Garrett Wilson: ¿juega en la semana 16 y qué hacer en fantasy? / Garrett Wilson injury update: will he play in Week 16? Fantasy impact",
-    "[268.4s] IA OK con gemini-3.5-flash-lite",
-    "[268.4s] Blog: ¿Vender o aguantar a Tommy Tremble? Semana 16 / Should you sell or hold Tommy Tremble? Week 16",
-    "[268.4s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 4/40"
+    "[0.1s] YouTube: 15 nuevos, 60 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.4s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
+    "[2.8s] Fuentes nuevas: 2 · horario pico · toca IA: false",
+    "[3.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[78.4s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[97.6s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[144.2s] Gemini respuesta inválida gemini-3.6-flash MAX_TOKENS {\n  \"titulo\": \"Lecciones y estrellas fantasy de la semana 16\",\n  \"claves\": [\n    \"Samaje Perine lideró a todos los corredores registrando 31.6 pts PPR en la sem",
+    "[144.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 5/40"
   ]
 }
