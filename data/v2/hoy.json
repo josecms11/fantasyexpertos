@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T00:45:54.197Z",
-  "ultimaIA": "2026-12-28T00:25:55.403Z",
+  "actualizado": "2026-12-28T00:51:00.074Z",
+  "ultimaIA": "2026-12-28T00:51:00.074Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,91 +14,92 @@
   ],
   "noticias": [
     {
-      "id": "n20261228002500",
-      "fecha": "2026-12-28T00:25:55.403Z",
+      "id": "n20261228005100",
+      "fecha": "2026-12-28T00:51:00.074Z",
       "semana": 16,
-      "titulo": "D.K. Metcalf critica el coacheo tras caer ante Panthers",
+      "titulo": "Drew Allar será QB titular de Steelers en semana 17",
       "claves": [
-        "Steelers perdieron 16-6 ante Panthers entre abucheos en semana 16.",
-        "D.K. Metcalf criticó abiertamente la llamada de jugadas de Pittsburgh.",
-        "T.J. Watt declaró que nada funcionó durante el amargo partido."
+        "Mike McCarthy nombró a Drew Allar titular para semana 17",
+        "El novato reemplaza a Will Howard frente a los Titans",
+        "Oportunidad clave de reclamo en waivers para ligas Superflex"
       ],
-      "contexto": "La frustración explotó en Pittsburgh luego de caer 16-6 ante Panthers en la semana 16 [3]. La afición abucheó al equipo tras una actuación ofensiva paupérrima. D.K. Metcalf alzó la voz al criticar la llamada de jugadas, mientras que T.J. Watt aceptó públicamente que nada de lo planeado funcionó en el terreno de juego durante este descalabro.",
-      "fantasy": "El colapso ofensivo de Pittsburgh reduce severamente el valor fantasy de sus figuras para la semana 16. D.K. Metcalf pasa a ser un WR2 con techo limitado mientras el ataque siga estancado. Si juegas en ligas PPR o estándar, evalúa alternativas en waivers con mejor enfrentamiento antes de alinearlo a ciegas en momentos decisivos.",
-      "equipo_impacto": "La fricción entre vestidor y cuerpo técnico impacta negativamente a todo el ataque de Pittsburgh. Tanto receptores como corredores ven reducir su techo anotador mientras no se ajusten las jugadas.",
-      "accion": "Banca a D.K. Metcalf si tienes opciones con volumen más seguro en semana 16.",
+      "contexto": "El head coach Mike McCarthy confirmó que el novato Drew Allar tomará los controles de Pittsburgh en la semana 17 para enfrentar a Titans. Allar entra al cuadro titular tras reemplazar a Will Howard durante el encuentro pasado. La ofensiva de los Steelers busca un giro aéreo en el cierre de temporada regular, dándole la oportunidad al joven pasador de demostrar su talento tras ganarse la confianza del cuerpo técnico.",
+      "fantasy": "Drew Allar se convierte en una adición obligatoria de waiver wire en formatos 2QB y Superflex para la semana 17. Aunque su techo en ligas de 1QB es limitado, su enfrentamiento contra Titans lo coloca como una opción aceptable de profundidad. Si buscas un reemplazo de emergencia bajo el centro, Allar ofrece un volumen decente de pases. En formatos de 12 equipos tradicionales mantén reserva antes de colocarlo de titular directo.",
+      "equipo_impacto": "El cambio de pasador altera la dinámica ofensiva de Pittsburgh. Los receptores principales podrían ver un ajuste en su volumen de dianas, mientras que el juego terrestre buscará aligerar la presión sobre el mariscal novato en semana 17.",
+      "accion": "Ve por Drew Allar en waivers si juegas en formatos Superflex para la semana 17.",
       "en": {
-        "titulo": "D.K. Metcalf Calls Out Play Calling After Loss",
+        "titulo": "Drew Allar named Steelers starting QB for Week 17",
         "claves": [
-          "Steelers fell 16-6 to Panthers amid home crowd boos.",
-          "D.K. Metcalf openly criticized Pittsburgh play calling after game.",
-          "T.J. Watt admitted nothing worked for team on offense."
+          "Mike McCarthy named Drew Allar starter for Week 17",
+          "Rookie replaces Will Howard ahead of matchup against Titans",
+          "High priority waiver wire target for Superflex fantasy leagues"
         ],
-        "contexto": "Frustration boiled over in Pittsburgh after a disappointing 16-6 loss to the Panthers in Week 16 [3]. Home fans booed early as the offense stalled. D.K. Metcalf publicly called out the team play calling, while defender T.J. Watt admitted that clearly nothing worked for the squad throughout the entire contest.",
-        "fantasy": "Pittsburgh offensive struggles lower fantasy ceilings across the board for Week 16 playoff matchups. D.K. Metcalf drops to a low-end WR2 option due to inconsistent play calling and lack of rhythm. Fantasy managers in PPR or standard formats should consider benching him if higher-upside alternatives are available on waivers.",
-        "equipo_impacto": "Internal frustration threatens to disrupt Pittsburgh overall chemistry down the stretch. Receiver targets and red-zone trips suffer directly until coaching adjustments improve overall rhythm and play execution.",
-        "accion": "Bench D.K. Metcalf in Week 16 if safer wide receiver options exist."
+        "contexto": "Head coach Mike McCarthy confirmed that rookie quarterback Drew Allar will take over as the starter for Pittsburgh in Week 17 against Titans. Allar steps into the starting lineup after replacing Will Howard during their previous game. The Steelers offense is looking for a spark through the air in the regular season finale, giving the young passer a chance to show his value after earning coaching staff confidence.",
+        "fantasy": "Drew Allar becomes an immediate waiver wire target in 2QB and Superflex formats for Week 17. While his ceiling in 1QB leagues remains modest, his matchup against Titans makes him a viable streamer or depth option. If you need an emergency quarterback replacement, Allar brings decent passing volume potential. In standard 12-team leagues, hold off starting him until observing his initial drive rhythm.",
+        "equipo_impacto": "The quarterback change modifies Pittsburgh's offensive dynamics. Primary receivers may experience target distribution shifts, while the ground attack will attempt to take pressure off the rookie caller in Week 17.",
+        "accion": "Target Drew Allar on waiver wires immediately if competing in Superflex leagues for Week 17."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
       "equipo": "PIT",
       "equipos": [
         "PIT",
-        "CAR"
+        "TEN"
       ],
       "jugadores": [
-        "5846"
+        "13289",
+        "12511"
       ],
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
-          "t": "\n                        Steelers&#039; frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says &#039;Clearly nothing wo"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+          "t": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261228002501",
-      "fecha": "2026-12-28T00:25:55.403Z",
+      "id": "n20261228005101",
+      "fecha": "2026-12-28T00:51:00.074Z",
       "semana": 16,
-      "titulo": "Brock Purdy sufre su peor juego de la temporada",
+      "titulo": "Fernando Mendoza suma 241 yardas en triunfo de Raiders",
       "claves": [
-        "49ers cayeron ante Chiefs en su peor actuación del año.",
-        "La defensiva de Kansas City maniató completamente a Brock Purdy.",
-        "Chiefs se reponen con un triunfo contundente en la semana 16."
+        "Fernando Mendoza lanzó para 241 yardas en victoria 16-10",
+        "Raiders superan a Titans en duelo de selecciones número 1",
+        "Mendoza registra proyección FX de 19.3 pts en fantasy"
       ],
-      "contexto": "Brock Purdy y 49ers firmaron su peor actuación del año tras ser neutralizados por Chiefs [4]. Kansas City llegó con una gran exhibición defensiva que frenó el ritmo arrollador que llevaba San Francisco. Los 49ers no lograron establecer el pase ni sostener series ofensivas largas durante el encuentro de la semana 16.",
-      "fantasy": "A pesar de ser proyectado con 20.2 pts en el modelo FX para la semana 16, Brock Purdy demostró que sufrirá ante defensivas élite. En formatos Superflex o ligas profundas de 12 equipos se mantiene como QB2 titular, pero su techo en ligas estándar de 10 equipos baja considerablemente cuando enfrenta esquemas presionantes.",
-      "equipo_impacto": "La defensiva rival descifró el esquema de San Francisco, afectando la producción general de pases y avances profundos para todos los receptores del equipo en momentos clave del partido.",
-      "accion": "Evalúa opciones de QB con mejor emparejamiento antes de alinear a Brock Purdy.",
+      "contexto": "El mariscal de campo novato Fernando Mendoza firmó una actuación sólida al registrar 241 yardas por aire, guiando a Las Vegas Raiders a un triunfo 16-10 sobre Tennessee Titans. En un duelo marcado por la presencia de las 2 selecciones número 1 más recientes del draft, Mendoza aguantó el intento de remontada rival en los minutos finales para asegurar la victoria de su equipo en la semana 16.",
+      "fantasy": "La actuación de Fernando Mendoza ratifica su valor como mariscal de campo titular rentable en ligas Superflex y 2QB. Con una proyección del modelo FX de 19.3 pts, Mendoza demuestra capacidad para mover las cadenas de forma constante. Aunque su techo en formatos 1QB se mantiene en rango promedio, su volumen aéreo lo consolida como un streamer confiable en matchups favorables para finales de fantasy.",
+      "equipo_impacto": "El ritmo que impuso Fernando Mendoza estabiliza al ataque de Las Vegas. Sus 241 yardas repartidas entre sus armas benefician la producción de sus receptores principales y sostienen el valor del cuerpo de atrapadores del equipo.",
+      "accion": "Considera a Fernando Mendoza como streamer titular en formatos Superflex para tu alineación.",
       "en": {
-        "titulo": "Brock Purdy Struggles as Chiefs Stifle 49ers Offense",
+        "titulo": "Fernando Mendoza throws 241 yards in Raiders victory",
         "claves": [
-          "49ers suffered their worst game of the season against Chiefs.",
-          "Kansas City defense completely shutdown Brock Purdy passing attack.",
-          "Chiefs bounced back with dominant victory in Week 16."
+          "Fernando Mendoza passes for 241 yards in 16-10 victory",
+          "Raiders edge Titans in battle of recent top overall picks",
+          "Mendoza posts 19.3 pts in FX model projections"
         ],
-        "contexto": "Brock Purdy and the 49ers experienced their worst performance of the season against Kansas City [4]. San Francisco entered on a strong roll, but the Chiefs defense completely shut them down. Purdy was unable to find any passing rhythm or sustain drive opportunities throughout the Week 16 showdown.",
-        "fantasy": "Despite a 20.2 pts projection in the FX model for Week 16, Brock Purdy shows vulnerability against elite defensive units. He remains a viable QB2 option in Superflex or deep 12-team leagues, but his overall fantasy ceiling drops in shallow 10-team leagues when facing aggressive pressure schemes.",
-        "equipo_impacto": "Kansas City defensive blueprint exposed protection issues along San Francisco offensive line, reducing overall time in the pocket and capping receiver upside across the board during key possessions.",
-        "accion": "Consider streaming higher-upside quarterback options over Brock Purdy in Week 16."
+        "contexto": "Rookie quarterback Fernando Mendoza delivered a composed performance, passing for 241 yards to lead the Las Vegas Raiders to a 16-10 victory against the Tennessee Titans. In a matchup featuring the 2 most recent number 1 overall draft picks, Mendoza held off a late comeback attempt to secure the win for his squad during Week 16 action.",
+        "fantasy": "Fernando Mendoza's performance solidifies his status as a reliable starting quarterback option in Superflex and 2QB setups. Backed by an FX model projection of 19.3 pts, Mendoza shows consistency moving the offense. While his ceiling in standard 1QB leagues stays moderate, his steady passing volume makes him a trustworthy streaming choice during fantasy playoff matchups.",
+        "equipo_impacto": "The passing tempo set by Fernando Mendoza stabilizes Las Vegas' offensive unit. Distributing 241 yards among his targets elevates overall receiver output while maintaining fantasy relevance across the receiving corps.",
+        "accion": "Stream Fernando Mendoza in Superflex formats if searching for QB stability."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "SF",
+      "impacto": "SUBE",
+      "equipo": "LV",
       "equipos": [
-        "SF",
-        "KC"
+        "LV",
+        "TEN"
       ],
       "jugadores": [
-        "8183"
+        "13269"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/49ers-chiefs-score-live-updates-highlights-stats-week-16-201134561.html",
-          "t": "Brock Purdy and 49ers have their worst day of the season as Chiefs bounce back with a big win"
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873152",
+          "t": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10"
         }
       ],
       "menciona": []
@@ -282,8 +283,8 @@
     "13285",
     "NO",
     "9480",
-    "13296",
     "11579",
+    "13296",
     "12482",
     "7553",
     "9506",
@@ -302,8 +303,8 @@
     "12535",
     "7694",
     "12534",
-    "10219",
     "12502",
+    "10219",
     "11729",
     "12511",
     "8111",
