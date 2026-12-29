@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T02:52:46.961Z",
-  "ultimaIA": "2026-12-29T02:37:45.959Z",
+  "actualizado": "2026-12-29T02:57:46.719Z",
+  "ultimaIA": "2026-12-29T02:57:46.719Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,47 +14,50 @@
   ],
   "noticias": [
     {
-      "id": "n20261229023700",
-      "fecha": "2026-12-29T02:37:45.959Z",
+      "id": "n20261229025700",
+      "fecha": "2026-12-29T02:57:46.719Z",
       "semana": 16,
-      "titulo": "Joe Burrow lanza 4 TD frente a Colts",
+      "titulo": "Jahmyr Gibbs comanda ventaja de Lions",
       "claves": [
-        "Joe Burrow lanzó 4 TD ante Colts tras superar un incidente previo.",
-        "Lidera las proyecciones de mariscales con 23.9 pts para la semana 16.",
-        "Potencia notablemente el valor fantasy de Ja'Marr Chase y Tee Higgins."
+        "Jahmyr Gibbs anota 2 TD en la primera mitad",
+        "Detroit toma ventaja de 14-0 ante Giants",
+        "El duelo cierra la semana 16 en Ford Field"
       ],
-      "contexto": "Tras superar un tropiezo precompetitivo con una bandera gigante en el protocolo previo, Joe Burrow comandó la ofensiva de Cincinnati lanzando 4 TD frente a Indianapolis Colts. El pasador estelar mostró precisión quirúrgica en zona roja, dejando atrás cualquier duda física o de ritmo en un momento crítico de la temporada regular, consolidándose en ritmo absoluto dentro del terreno de juego.",
-      "fantasy": "Con una proyección líder de 23.9 pts en el modelo para la semana 16, la exhibición de 4 TD coloca a Burrow como un QB1 de élite indiscutible. En ligas de 1 QB, Superflex y formatos dynasty, debes alinearlo sin dudar. Su alto volumen aéreo eleva a Ja'Marr Chase (proyectado en 19.7 pts) y Tee Higgins (17.2 pts) a techos altísimos para tus duelos de playoffs.",
-      "equipo_impacto": "La producción aérea de Burrow dinamiza todo el esquema de Cincinnati. Con 4 TD por aire, abre espacios terrestres y consolida a su cuerpo de receptores como una de las unidades más peligrosas rumbo a la postemporada.",
-      "accion": "Alinea a Joe Burrow como titular indiscutible en todas tus ligas de playoffs.",
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts",
-          "t": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts"
-        }
-      ],
+      "contexto": "Durante el cierre de la semana 16 en el Ford Field, los Lions toman una cómoda ventaja de 14-0 al medio tiempo frente a los Giants. El corredor Jahmyr Gibbs brilla con 2 anotaciones que encaminan el rumbo del encuentro y confirman su gran momento dentro de la ofensiva de Detroit.",
+      "fantasy": "Jahmyr Gibbs sigue entregando números monstruosos para las ligas de fantasy, respaldando su proyección alta en la semana 16. Su impacto como pieza central en formato PPR y estándar se consolida, obligando a mantenerlo alineado sin dudar en cualquier ronda de postemporada.",
+      "equipo_impacto": "La ofensiva terrestre de los Lions domina el ritmo del partido desde temprano, restándole presión al juego aéreo y obligando a los Giants a replegarse en la segunda mitad.",
+      "accion": "Asegúrate de revisar el marcador final, pero Gibbs ya cumplió con creces en tu alineación titular.",
       "en": {
-        "titulo": "Joe Burrow Throws 4 TD Against Colts",
+        "titulo": "Jahmyr Gibbs commands Lions halftime lead",
         "claves": [
-          "Burrow threw 4 TD against the Colts after a pregame incident.",
-          "Projects as FX model QB1 with 23.9 pts in Week 16.",
-          "Boosts ceiling for Ja'Marr Chase and Tee Higgins in fantasy playoffs."
+          "Jahmyr Gibbs scores 2 TDs in first half",
+          "Detroit takes 14-0 lead against Giants",
+          "Matchup closes Week 16 at Ford Field"
         ],
-        "contexto": "After dealing with a bizarre pregame encounter with a giant American flag, Joe Burrow guided Cincinnati by throwing 4 TD against the Indianapolis Colts. The star quarterback displayed pinpoint accuracy in the red zone and handled pressure efficiently, removing any lingering doubts about his form and putting together a vintage performance on the field during a crucial late-season stretch.",
-        "fantasy": "Projected at 23.9 pts as the QB1 in Week 16, Burrow's 4 TD explosion confirms him as an elite must-start in all 1 QB and Superflex formats. His aggressive downfield passing keeps teammates Ja'Marr Chase (19.7 projected pts) and Tee Higgins (17.2 projected pts) locked in as top-tier fantasy weapons with enormous weekly ceilings for your postseason matchups.",
-        "equipo_impacto": "Burrow's passing dominance unlocks Cincinnati's entire offensive potential. By tossing 4 TD through the air, he forces defenses to back off, creating cleaner running lanes and sustaining offensive drives throughout the game.",
-        "accion": "Lock Joe Burrow into your fantasy lineups as an elite QB1 this week."
+        "contexto": "During the close of Week 16 at Ford Field, the Lions take a comfortable 14-0 halftime lead against the Giants. Running back Jahmyr Gibbs shines with 2 touchdowns that steer the game and confirm his great momentum in Detroit's offense.",
+        "fantasy": "Jahmyr Gibbs continues delivering massive numbers for fantasy leagues, backing up his high Week 16 projection. His impact as a centerpiece in PPR and standard formats is solidified, making him a must-start in any playoff round.",
+        "equipo_impacto": "The Lions' ground offense dictates the pace early, easing pressure on the aerial attack and forcing the Giants to adjust in the second half.",
+        "accion": "Make sure to check the final score, but Gibbs has already delivered heavily in your starting lineup.",
+        "en": {
+          "titulo": "Jahmyr Gibbs commands Lions halftime lead"
+        }
       },
-      "etiqueta": "START",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
-      "equipo": "CIN",
+      "equipo": "DET",
       "equipos": [
-        "CIN",
-        "IND"
+        "DET",
+        "NYG"
       ],
       "jugadores": [
-        "6770"
+        "9221"
+      ],
+      "fuentes": [
+        {
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/live/giants-lions-score-live-updates-highlights-stats-week-16-monday-night-football-235213555.html",
+          "t": "Giants vs. Lions score, live updates: Jahmyr Gibbs&#39; 2 TDs stake Detroit to 14-0 halftime lead"
+        }
       ],
       "menciona": []
     }
@@ -271,7 +274,7 @@
     "13269",
     "11783",
     "2505",
-    "11435"
+    "10219"
   ],
   "duelo": {
     "a": "Joe Burrow",
