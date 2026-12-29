@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T08:58:26.910Z",
-  "ultimaIA": "2026-12-29T07:33:10.222Z",
+  "actualizado": "2026-12-29T09:03:26.574Z",
+  "ultimaIA": "2026-12-29T09:03:26.574Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,46 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261229073300",
-      "fecha": "2026-12-29T07:33:10.222Z",
+      "id": "n20261229090300",
+      "fecha": "2026-12-29T09:03:26.574Z",
       "semana": 17,
-      "titulo": "John Harbaugh defiende sus arriesgadas decisiones",
+      "titulo": "J.J. McCarthy sufre lesión en pulgar derecho",
       "claves": [
-        "John Harbaugh justifica no buscar goles de campo",
-        "Derrota dolorosa ante los Lions",
-        "Mentalidad ofensiva frente a la crítica"
+        "Lesión en pulgar de mano de lanzar",
+        "Evaluación médica pendiente este martes",
+        "Estatus actual reportado como Questionable"
       ],
-      "contexto": "John Harbaugh salió a defender su postura de evitar los goles de campo en la reciente derrota ante los Lions. El entrenador explicó que no se puede vencer a rivales de jerarquía jugando a la defensiva o achicándose en momentos clave del partido, manteniendo su filosofía agresiva a pesar de que el marcador final no les favoreció en esta ocasión de la semana 17.",
-      "fantasy": "Esta derrota y la filosofía agresiva de John Harbaugh no alteran de forma directa las proyecciones individuales en fantasy, pero reflejan que la ofensiva seguirá buscando jugadas grandes en cuarta oportunidad. Esto mantiene un perfil de alto riesgo y beneficio para los pocos armas disponibles en ligas profundas, aunque sin cambiar decisiones titulares para esta semana 17.",
-      "equipo_impacto": "Las decisiones de John Harbaugh muestran que Baltimore mantendrá un enfoque audaz en zona roja, buscando siempre la anotación en lugar de asegurar puntos seguros con patadas.",
-      "accion": "Monitorea la ofensiva de Baltimore, pero no hagas cambios drásticos en tus alineaciones por estas declaraciones.",
-      "fuentes": [
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/john-harbaugh-defends-bypassing-field-071626839.html",
-          "t": "John Harbaugh defends bypassing field goals in loss to Lions"
-        }
-      ],
+      "contexto": "Tras la derrota 17-10 ante Detroit, el QB de Giants, J.J. McCarthy, terminó con molestias en su pulgar derecho. La lesión ocurrió en los minutos finales del partido del lunes por la noche. El equipo realizará estudios médicos este martes para determinar la gravedad y el tiempo de recuperación, un factor crítico considerando su estatus de Questionable para la semana 17.",
+      "fantasy": "Impacto negativo inmediato. Si eres dueño de McCarthy en ligas SF o de 2 QB, debes buscar un reemplazo de emergencia en la agencia libre. Su disponibilidad para la semana 17 es incierta y el riesgo de una actuación limitada o inactividad es alto. No cuentes con él como una opción segura hasta tener el reporte médico final.",
+      "equipo_impacto": "La ofensiva de Giants pierde a su líder bajo centro en un momento crucial. Si McCarthy no juega, el resto de los receptores y el sistema ofensivo verán su techo de puntos drásticamente reducido.",
+      "accion": "Busca un quarterback suplente en el waiver wire de inmediato.",
       "en": {
-        "titulo": "John Harbaugh defends his aggressive coaching decisions",
+        "titulo": "J.J. McCarthy suffers right thumb injury",
         "claves": [
-          "John Harbaugh defends skipping field goals",
-          "Tough loss against the Lions",
-          "Aggressive mindset despite the criticism"
+          "Throwing hand thumb injury",
+          "Medical evaluation scheduled for Tuesday",
+          "Currently listed as Questionable"
         ],
-        "contexto": "John Harbaugh defended his decision to bypass field goals in the recent loss to the Lions. The coach explained that elite teams cannot be beaten by playing conservatively, keeping his aggressive philosophy despite the final score in week 17.",
-        "fantasy": "This loss and John Harbaugh's aggressive approach do not directly alter individual fantasy projections, but they show the offense will keep taking risks on fourth downs. This maintains a high-risk profile for remaining options in deep leagues, though it doesn't change starter decisions for week 17.",
-        "equipo_impacto": "John Harbaugh's decisions show Baltimore will keep an aggressive approach in the red zone, looking for touchdowns instead of settling for safe kicks.",
-        "accion": "Monitor Baltimore's offense, but do not make drastic changes to your lineups based on these quotes."
+        "contexto": "Following the 17-10 loss to Detroit, Giants QB J.J. McCarthy sustained a right thumb injury late in the game. The team will evaluate the severity on Tuesday. Given his Questionable status for Week 17, his availability for the upcoming fantasy matchups remains highly uncertain.",
+        "fantasy": "Immediate negative impact. If you own McCarthy in SF or 2 QB leagues, secure a backup immediately. His status is in jeopardy, and the risk of him missing time or playing limited is significant. Avoid relying on him until official medical updates are provided.",
+        "equipo_impacto": "The Giants' offense loses stability at quarterback. If McCarthy sits, the ceiling for all receiving options and the overall offensive production will drop significantly.",
+        "accion": "Pick up a backup quarterback from the waiver wire immediately."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "BAL",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "NYG",
       "equipos": [
-        "BAL",
+        "NYG",
         "DET"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "11565"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+          "t": "Giants' J.J. McCarthy injures right thumb in loss to Lions, will know more Tue."
+        }
+      ],
       "menciona": []
     }
   ],
