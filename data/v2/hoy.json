@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T01:37:49.053Z",
-  "ultimaIA": "2026-12-29T01:22:46.193Z",
+  "actualizado": "2026-12-29T01:42:46.149Z",
+  "ultimaIA": "2026-12-29T01:42:46.149Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,44 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261229012200",
-      "fecha": "2026-12-29T01:22:46.193Z",
+      "id": "n20261229014200",
+      "fecha": "2026-12-29T01:42:46.149Z",
       "semana": 16,
-      "titulo": "Jason McCourty atrapa balón y envía fan al Super Bowl",
+      "titulo": "Derrick Henry defiende su nivel a los 32 años",
       "claves": [
-        "Jason McCourty realiza gran atrapada promocional",
-        "Aficionado de Lions gana viaje al Super Bowl",
-        "Evento sin repercusión en rosters de fantasy"
+        "Henry rechaza declive físico a sus 32 años con Ravens.",
+        "El corredor atraviesa su peor campaña estadística en 9 años.",
+        "Su valor fantasy cae al rango de RB2 en semana 16."
       ],
-      "contexto": "Jason McCourty protagonizó una jugada promocional al completar una gran atrapada en las últimas horas para enviar a 1 aficionado de Detroit Lions al Super Bowl. El exjugador de la NFL participó en esta dinámica publicitaria que sorprendió a los seguidores del equipo, generando interacción mediática en la recta final de la campaña regular rumbo a la semana 16.",
-      "fantasy": "Este acontecimiento publicitario no genera ningún impacto directo en tus ligas de fantasy football para la semana 16. Al tratarse de una dinámica fuera del emparrillado con 1 exjugador retirado, no altera los puntos proyectados, las alineaciones ni las decisiones en el waiver wire. Puedes ignorar este reporte por completo al ajustar la alineación titular de tu equipo en los playoffs de fantasy.",
-      "equipo_impacto": "Detroit Lions no sufre ninguna alteración en su roster activo ni en el esquema táctico para la semana 16 tras este anuncio promocional. El ataque del equipo mantiene su valor proyectado sin cambios en sus figuras ofensivas principales.",
-      "accion": "Mantén la atención centrada únicamente en los jugadores activos de tu roster para la semana 16.",
-      "en": {
-        "titulo": "Jason McCourty Sends Lions Fan to Super Bowl",
-        "claves": [
-          "Jason McCourty makes promotional catch for fan",
-          "Lions supporter awarded trip to Super Bowl",
-          "Zero fantasy impact for week 16 rosters"
-        ],
-        "contexto": "Jason McCourty completed a promotional catch in recent hours to send 1 Detroit Lions fan to the Super Bowl. The former NFL player participated in this media event, which generated buzz among football supporters during the closing stages of the regular season heading into week 16. The stunt was organized as a special fan reward.",
-        "fantasy": "This promotional event carries 0 fantasy football impact for week 16. Because it involves a retired player in an off-field marketing activity, it does not affect projected fantasy points, starting rosters, or waiver wire decisions. Fantasy managers should completely disregard this news when setting their active lineups for the playoff matchups this week.",
-        "equipo_impacto": "The Detroit Lions experience 0 changes to their active roster or tactical depth chart heading into week 16. The team's key offensive starters maintain their standard fantasy projections and baseline value without any adjustments.",
-        "accion": "Focus exclusively on active player news when finalizing your fantasy lineup for week 16."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "DET",
-      "equipos": [
-        "DET"
-      ],
-      "jugadores": [],
+      "contexto": "Derrick Henry descartó tajantemente que su rendimiento esté decayendo debido a sus 32 años. En medio de lo que estadísticamente representa su peor campaña en 9 años dentro de la NFL, el corredor de Baltimore defendió su vigencia y capacidad física. Pese al ruido exterior y las dudas generadas por su producción, el veterano mantiene la confianza plena en su juego de cara al tramo decisivo de la temporada.",
+      "fantasy": "A pesar de su discurso optimista, Henry transita por su registro numérico más bajo en 9 años, lo que golpea su valor en ligas redraft y formatos PPR. Sin Lamar Jackson disponible en la ofensiva, las defensas rivales cargan la caja con mayor facilidad. Para la semana 16, Henry pasa de ser un RB1 indiscutible a considerarse un RB2 dependiente del volumen y de conseguir anotaciones en zona roja.",
+      "equipo_impacto": "La ofensiva de Baltimore necesita recuperar contundencia terrestre para quitarle presión al ataque. Si Henry no logra imponer condiciones en las primeras yardas, corredores complementarios como Justice Hill podrían ver incrementada su participación en situaciones de pase y terceras oportunidades.",
+      "accion": "Evalúa a Henry como una opción de piso moderado para tu alineación titular.",
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/video/clip/_/id/50905187/jason-mccourty-makes-super-catch-send-lions-fan-super-bowl",
-          "t": "Jason McCourty makes 'Super Catch' to send Lions fan to Super Bowl"
+          "u": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years",
+          "t": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years"
         }
+      ],
+      "en": {
+        "titulo": "Derrick Henry Rejects Age Decline Concerns at 32",
+        "claves": [
+          "Henry dismisses worries regarding his age at 32 years old.",
+          "Ravens running back navigates worst statistical output in 9 years.",
+          "Expectations settle into RB2 range entering week 16 matchups."
+        ],
+        "contexto": "Baltimore Ravens running back Derrick Henry firmly pushed back against suggestions that his physical skills are declining at 32 years of age. Amid what stands as his lowest statistical output in 9 NFL campaigns, Henry expressed total confidence in his capabilities. The veteran ball-carrier insists age is not an obstacle as Baltimore navigates a critical phase of the season.",
+        "fantasy": "Regardless of his public confidence, Henry posting his lowest numbers in 9 seasons negatively impacts fantasy rosters in PPR and half-PPR formats. Facing stacked boxes with Lamar Jackson sidelined on injured reserve, Henry loses elite RB1 consistency. For week 16 playoff matchups, Henry projects as a volume-reliant RB2 whose weekly ceiling hinges primarily on short-yardage touchdown conversions.",
+        "equipo_impacto": "Baltimore must establish ground efficiency to sustain drives without their franchise quarterback. If Henry fails to gain chunk yardage early, passing-down specialist Justice Hill may claim extra snaps in obvious passing situations.",
+        "accion": "Treat Henry as a touchdown-dependent RB2 in week 16 lineups."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "BAJA",
+      "equipo": "BAL",
+      "equipos": [
+        "BAL"
+      ],
+      "jugadores": [
+        "3198"
       ],
       "menciona": []
     }
@@ -231,14 +233,14 @@
     "13296",
     "11729",
     "8250",
-    "12533",
-    "9754",
-    "11655",
     "8134",
+    "9754",
+    "12533",
+    "11655",
     "13269",
     "11435",
-    "9497",
     "SF",
+    "9497",
     "9225",
     "12492",
     "13301"
@@ -268,7 +270,7 @@
     "8161",
     "11783",
     "2505",
-    "11435"
+    "10219"
   ],
   "duelo": {
     "a": "Joe Burrow",
