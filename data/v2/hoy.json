@@ -1,8 +1,8 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T04:18:08.021Z",
+  "actualizado": "2026-12-29T04:23:08.925Z",
   "ultimaIA": "2026-12-29T02:57:46.719Z",
-  "semana": 16,
+  "semana": 17,
   "semanaStats": 16,
   "temporada": "2026",
   "semanas": [
@@ -128,16 +128,16 @@
       "estatus": "Fuera"
     },
     {
-      "id": "6786",
-      "estatus": "Duda"
-    },
-    {
       "id": "12534",
       "estatus": "Fuera"
     },
     {
       "id": "10232",
       "estatus": "Fuera"
+    },
+    {
+      "id": "6786",
+      "estatus": "Duda"
     },
     {
       "id": "9482",
@@ -160,16 +160,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9229",
-      "estatus": "Duda"
-    },
-    {
       "id": "2133",
       "estatus": "Fuera"
-    },
-    {
-      "id": "4147",
-      "estatus": "Duda"
     },
     {
       "id": "11610",
@@ -180,15 +172,15 @@
       "estatus": "Fuera"
     },
     {
+      "id": "4983",
+      "estatus": "Duda"
+    },
+    {
       "id": "9753",
       "estatus": "Fuera"
     },
     {
-      "id": "8146",
-      "estatus": "Duda"
-    },
-    {
-      "id": "4983",
+      "id": "9229",
       "estatus": "Duda"
     },
     {
@@ -222,14 +214,24 @@
     {
       "id": "4227",
       "estatus": "Fuera"
+    },
+    {
+      "id": "8146",
+      "estatus": "Duda"
+    },
+    {
+      "id": "7571",
+      "estatus": "Fuera"
     }
   ],
   "agregados": [
+    "13303",
     "12535",
     "11579",
     "11562",
     "12482",
     "5995",
+    "13289",
     "13285",
     "CLE",
     "LV",
@@ -238,7 +240,6 @@
     "11729",
     "8134",
     "13269",
-    "8250",
     "12533",
     "SF",
     "9754",
@@ -260,7 +261,6 @@
     "HOU",
     "TB",
     "12534",
-    "12511",
     "12499",
     "13337",
     "DET",
