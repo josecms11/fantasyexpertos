@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T13:58:28.353Z",
-  "ultimaIA": "2026-12-29T12:38:28.281Z",
+  "actualizado": "2026-12-29T14:03:27.586Z",
+  "ultimaIA": "2026-12-29T14:03:27.586Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261229123800",
-      "fecha": "2026-12-29T12:38:28.281Z",
+      "id": "n20261229140300",
+      "fecha": "2026-12-29T14:03:27.586Z",
       "semana": 17,
-      "titulo": "Brock Bowers brilla y domina la temporada 17",
+      "titulo": "Lesión de Mike Evans compromete ataque de 49ers",
       "claves": [
-        "Rendimiento sobresaliente en la temporada 17",
-        "Impacto directo en ligas fantasy",
-        "Consolidación en la posición de ala cerrada"
+        "Mike Evans reportado fuera por lesión en el talón de Aquiles.",
+        "San Francisco sufre bajas importantes rumbo a la semana 17.",
+        "Brock Purdy y George Kittle absorberán el volumen aéreo."
       ],
-      "contexto": "El análisis de cara a la semana 17 destaca el impresionante nivel competitivo que ha mostrado Brock Bowers, consolidándose como una pieza fundamental en el emparrillado y generando altas expectativas para el cierre de temporada gracias a su consistencia ofensiva.",
-      "fantasy": "Con una proyección de 17.3 pts, Brock Bowers se mantiene como una opción obligatoria en el puesto de ala cerrada para cualquier formato de ligas fantasy, asegurando un piso alto de puntos que marca diferencia en semifinales o finales.",
-      "equipo_impacto": "Su presencia constante abre espacios vitales en el esquema ofensivo, obligando a las defensivas rivales a redoblar marcas y facilitando opciones para el resto de los receptores.",
-      "accion": "Asegúrate de alinearlo sin dudar en tu cuadro titular esta semana.",
+      "contexto": "Las alarmas se encendieron en San Francisco tras reaparecer los problemas físicos en la ofensiva. El receptor Mike Evans quedó fuera para la semana 17 por una lesión en el talón de Aquiles, según los reportes oficiales del equipo. Esta baja representa un golpe severo para la estructura del esquema aéreo de los 49ers en la recta final de la temporada regular, donde necesitaban a su estelar listo para competir.",
+      "fantasy": "Con Mike Evans fuera por lesión de Aquiles, queda estrictamente prohibido alinearlo en tus finales de fantasy de semana 17. Su ausencia reduce el techo aéreo general, pero consolida el volumen del ala cerrada George Kittle, proyectado con 12.6 pts PPR. El pasador Brock Purdy mantiene una proyección de 22.1 pts PPR, aunque su margen de error se reduce drásticamente en formatos de 12 equipos sin su objetivo profundo principal.",
+      "equipo_impacto": "La baja de Mike Evans obliga al coordinador ofensivo a reestructurar las trayectorias profundas. George Kittle tomará el rol como primera opción en la zona roja, mientras el ataque terrestre buscará proteger a Brock Purdy ajustando las lecturas tras la línea de golpeo.",
+      "accion": "Sienta inmediatamente a Mike Evans en la semana 17 y busca receptores en el waiver.",
       "en": {
-        "titulo": "Brock Bowers shines and dominates week 17",
+        "titulo": "Mike Evans Achilles Injury Dents 49ers Offense",
         "claves": [
-          "Outstanding performance in week 17",
-          "Direct impact in fantasy leagues",
-          "Consolidation at the tight end position"
+          "Mike Evans ruled out with Achilles tendon injury.",
+          "San Francisco faces major offensive setbacks heading into week 17.",
+          "Brock Purdy and George Kittle must absorb target volume."
         ],
-        "contexto": "Analysis heading into week 17 highlights the impressive competitive level shown by Brock Bowers, establishing himself as a fundamental piece on the gridiron and generating high expectations for the end of the season thanks to his offensive consistency.",
-        "fantasy": "With a projection of 17.3 pts, Brock Bowers remains a must-start tight end option for any fantasy league format, securing a high floor of points that makes a difference in semifinals or finals.",
-        "equipo_impacto": "His constant presence opens up vital spaces in the offensive scheme, forcing opposing defenses to double-team and creating opportunities for other receivers.",
-        "accion": "Make sure to lock him into your starting lineup this week without hesitation."
+        "contexto": "Alarm bells rang in San Francisco as injury troubles resurfaced for their offense. Wide receiver Mike Evans has been ruled out for week 17 due to an Achilles injury, according to team reports. This absence strikes a severe blow to the 49ers passing scheme down the stretch of the regular season, right when they needed their star receiver available to maintain momentum for playoff contention.",
+        "fantasy": "With Mike Evans officially out with an Achilles injury, he must sit on your bench for week 17 fantasy championship matchups. His absence lowers the overall passing ceiling but locks in high target volume for tight end George Kittle, projected for 12.6 PPR pts. Quarterback Brock Purdy maintains a 22.1 PPR pts projection, though his floor becomes riskier in 12-team leagues without his top deep target available.",
+        "equipo_impacto": "Mike Evans being out forces the offensive coordinator to restructure deep passing routes. George Kittle becomes the clear top target in the red zone, while the run game must help protect Brock Purdy by simplifying read options behind the line of scrimmage.",
+        "accion": "Bench Mike Evans immediately in week 17 and target wide receiver replacements on waivers."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "LV",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "SF",
       "equipos": [
-        "LV"
+        "SF"
       ],
       "jugadores": [
-        "11604"
+        "2216"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
-          "t": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more"
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/six-lessons-learned-week-16-49ers-injury-worry-afc-race-heats-up/",
+          "t": "\n                        Six lessons learned in Week 16: 49ers&#039; familiar injury worries reemerge, under-the-radar AFC race heats up\n   "
         }
       ],
       "menciona": []
