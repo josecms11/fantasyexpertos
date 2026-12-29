@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T00:22:45.235Z",
-  "ultimaIA": "2026-12-29T00:02:46.676Z",
+  "actualizado": "2026-12-29T00:27:45.479Z",
+  "ultimaIA": "2026-12-29T00:27:45.479Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,96 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261229000200",
-      "fecha": "2026-12-29T00:02:46.676Z",
+      "id": "n20261229002700",
+      "fecha": "2026-12-29T00:27:45.479Z",
       "semana": 16,
-      "titulo": "Amon-Ra St. Brown jugará con costilla rota",
+      "titulo": "Lamar Jackson queda fuera todo el año con Ravens",
       "claves": [
-        "Juega el partido de lunes por la noche",
-        "Proyección de 18 pts en PPR",
-        "Titular indiscutible en playoffs de fantasy"
+        "Lamar Jackson fue descartado formalmente para el resto de la campaña.",
+        "El mariscal de campo permanece en la reserva de lesionados.",
+        "Baltimore encara dudas sobre el futuro contractual de su pasador."
       ],
-      "contexto": "El receptor de Detroit, Amon-Ra St. Brown, confirmó que estará presente en el campo para el partido de lunes por la noche frente a Giants. A pesar de sufrir una fractura de costilla, el estelar del ataque aéreo no piensa perderse este compromiso clave de la semana 16 de la NFL.",
-      "fantasy": "Con una proyección estimada de 18 pts en formato PPR, St. Brown se mantiene como una opción de inicio obligado en todos los formatos. Su alto volumen de objetivos compensa cualquier molestia física. En ligas con puntos por recepción, su techo supera el promedio de la posición durante la semana 16.",
-      "equipo_impacto": "La presencia de St. Brown da estabilidad al esquema aéreo de Detroit. Mantiene el valor de su mariscal de campo y evita que los defensivos concentren toda la cobertura únicamente en el juego terrestre.",
-      "accion": "Alinea a Amon-Ra St. Brown como tu receptor titular esta semana.",
+      "contexto": "De acuerdo con CBS Sports, Baltimore Ravens decidió apagar por completo a Lamar Jackson por lo que resta de la temporada. El mariscal estrella permanece en la reserva de lesionados tras lastimarse el pulgar, lo que imposibilita cualquier intento de regreso en la semana 16 y semana 17. Su baja definitiva abre además una profunda incertidumbre sobre su continuidad debido a su contrato.",
+      "fantasy": "En formatos de redraft, Lamar Jackson ya no tiene ningún valor y debes soltarlo inmediatamente para abrir un espacio vital en tu banca durante las semifinales o finales de la semana 16. En ligas dynasty o keeper, retenerlo es obligatorio, pero su valor de canje futuro sufrirá volatilidad por las dudas sobre su permanencia en Ravens. Busca opciones emergentes en waivers como Drew Allar o Spencer Rattler si sigues vivo.",
+      "equipo_impacto": "Sin Lamar Jackson en los controles, la ofensiva de Baltimore pierde su dinamismo terrestre característico. El volumen aéreo y terrestre recae con mayor peso sobre figuras como Isaiah Likely y Justice Hill, limitando el techo anotador global de la escuadra en este cierre de año.",
+      "accion": "Corta a Lamar Jackson en todas tus ligas de redraft para sumar talento activo en waivers.",
       "en": {
-        "titulo": "Amon-Ra St. Brown playing through broken rib",
+        "titulo": "Lamar Jackson shut down for season by Ravens",
         "claves": [
-          "Active for Monday Night Football game",
-          "Projected for 18 PPR points",
-          "Must-start wide receiver in all formats"
+          "Lamar Jackson is officially shut down for the regular season.",
+          "The quarterback remains on injured reserve with a thumb issue.",
+          "Baltimore faces a pivotal offseason regarding his long-term contract situation."
         ],
-        "contexto": "Detroit wide receiver Amon-Ra St. Brown will play through a broken rib in the Monday night game against Giants. Despite dealing with a painful injury, the star receiver refuses to sit out this crucial Week 16 matchup for his team as they push forward late in the season.",
-        "fantasy": "With a projection of 18 PPR points, St. Brown remains a mandatory start in all fantasy football leagues. His heavy target volume gives him a high floor despite the physical risk. Do not bench your star receiver in Week 16 playoffs regardless of the injury report status.",
-        "equipo_impacto": "St. Brown playing maintains the structure of Detroit's passing attack. His presence draws secondary coverage away from secondary options and keeps the offense balanced in key situations.",
-        "accion": "Start Amon-Ra St. Brown in all fantasy lineups."
+        "contexto": "According to CBS Sports, the Baltimore Ravens have officially shut down Lamar Jackson for the remainder of the season. The star quarterback remains placed on injured reserve due to a thumb injury, eliminating any hope of a late comeback for week 16 or week 17. His absence also triggers serious uncertainty surrounding his future with Baltimore as the front office prepares to handle his major salary cap hit and trade speculation.",
+        "fantasy": "In redraft formats, Lamar Jackson holds zero value moving forward and must be dropped immediately to free up a critical roster spot during your week 16 playoff matchups. For dynasty or keeper leagues, you must hold him, though his trade value faces short-term volatility given the offseason questions surrounding Baltimore. Fantasy managers scrambling for signal-caller production should target waiver options like Drew Allar or Spencer Rattler to survive.",
+        "equipo_impacto": "Without Lamar Jackson orchestrating the offense, Baltimore loses its signature rushing explosion. The offense must lean on targets like Isaiah Likely and backfield contributors like Justice Hill, significantly capping the unit's scoring ceiling during the final stretch of the season.",
+        "accion": "Drop Lamar Jackson in all redraft leagues immediately to stream an active player."
       },
-      "etiqueta": "START",
-      "impacto": "NEUTRO",
-      "equipo": "DET",
-      "equipos": [
-        "DET",
-        "NYG"
-      ],
-      "jugadores": [
-        "7547"
-      ],
       "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
-          "t": "Lions WR Amon-Ra St. Brown active for MNF despite broken rib"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261229000201",
-      "fecha": "2026-12-29T00:02:46.676Z",
-      "semana": 16,
-      "titulo": "Malik Willis operado y fuera el resto del año",
-      "claves": [
-        "Cirugía de músculo core termina su temporada",
-        "Está fuera en reporte oficial de estatus",
-        "Baja el valor de la ofensiva de Miami"
-      ],
-      "contexto": "El mariscal de campo de Miami, Malik Willis, se someterá a una cirugía de músculo core que pone fin a su temporada. Willis batalló con este problema físico y con la falta de talento alrededor durante la campaña 2026, dejando a la franquicia en posición complicada de cara al draft de la NFL.",
-      "fantasy": "Malik Willis está oficialmente en estatus de Out y no debe ser considerado en ninguna liga de fantasy football. Esta baja reduce drásticamente el valor de todos los receptores y alas cerradas de Miami en la semana 16, volviéndolos opciones de alto riesgo en enfrentamientos de eliminación directa.",
-      "equipo_impacto": "La baja de Willis leaves la posición de mariscal de campo en crisis para Miami. El ataque terrestre sufrirá ante defensas que cargarán la caja en la recta final de la temporada.",
-      "accion": "Corta a Malik Willis de tu plantilla inmediatamente en ligas Dynasty o Superflex.",
-      "en": {
-        "titulo": "Malik Willis out for season following core surgery",
-        "claves": [
-          "Core muscle surgery ends 2026 campaign",
-          "Officially ruled Out on status report",
-          "Downgrades overall Miami offense value"
-        ],
-        "contexto": "Miami quarterback Malik Willis will undergo season-ending core muscle surgery after battling through the injury during the 2026 campaign. The young passer struggled amidst physical limitations and roster deficiencies, leaving Miami focused on securing a high selection in the upcoming NFL draft for next year.",
-        "fantasy": "Malik Willis is officially listed as Out and must be removed from all active lineups. His absence severely downgrades the fantasy outlook of all Miami pass catchers for Week 16 playoffs, turning options in this passing offense into extremely risky plays across standard and PPR leagues.",
-        "equipo_impacto": "The loss of Willis leaves Miami QB room unstable for the rest of the year. Opposing defenses will stack the box, limiting the efficiency of the ground game as well.",
-        "accion": "Drop Malik Willis in all fantasy formats immediately."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "MIA",
-      "equipos": [
-        "MIA"
-      ],
-      "jugadores": [
-        "8161"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis",
-          "t": "Sources: Dolphins QB Malik Willis to have season-ending core muscle surgery"
-        },
         {
           "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
-          "t": "\n                        Dolphins&#039; Malik Willis will reportedly undergo core muscle surgery as Miami closes in on No. 1 draft pick\n    "
+          "u": "https://www.cbssports.com/nfl/news/ravens-shut-down-lamar-jackson-for-season-qb-2026/",
+          "t": "\n                        Ravens shut down Lamar Jackson for season as QB faces uncertain future in Baltimore\n                    "
         }
+      ],
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "BAL",
+      "equipos": [
+        "BAL"
+      ],
+      "jugadores": [
+        "4881"
       ],
       "menciona": []
     }
@@ -214,6 +164,10 @@
       "estatus": "Fuera"
     },
     {
+      "id": "4147",
+      "estatus": "Duda"
+    },
+    {
       "id": "11610",
       "estatus": "Fuera"
     },
@@ -264,10 +218,6 @@
     {
       "id": "4227",
       "estatus": "Fuera"
-    },
-    {
-      "id": "7571",
-      "estatus": "Fuera"
     }
   ],
   "agregados": [
@@ -310,10 +260,10 @@
     "12499",
     "DET",
     "13414",
-    "11625",
     "8205",
-    "10213",
+    "11625",
     "9756",
+    "10213",
     "13269",
     "11729",
     "10219",
