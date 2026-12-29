@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T15:28:49.510Z",
+  "actualizado": "2026-12-29T15:33:50.467Z",
   "ultimaIA": "2026-12-29T14:03:27.586Z",
   "semana": 17,
   "semanaStats": 17,
@@ -172,20 +172,20 @@
       "estatus": "Fuera"
     },
     {
-      "id": "11557",
-      "estatus": "Fuera"
-    },
-    {
       "id": "4983",
       "estatus": "Duda"
     },
     {
-      "id": "9753",
+      "id": "11557",
       "estatus": "Fuera"
     },
     {
       "id": "9229",
       "estatus": "Duda"
+    },
+    {
+      "id": "9753",
+      "estatus": "Fuera"
     },
     {
       "id": "6904",
@@ -269,9 +269,9 @@
     "9756",
     "8161",
     "2133",
-    "8205",
     "1166",
-    "13285"
+    "13285",
+    "8205"
   ],
   "duelo": {
     "a": "Joe Burrow",
