@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T05:58:09.129Z",
-  "ultimaIA": "2026-12-29T04:28:09.783Z",
+  "actualizado": "2026-12-29T06:03:10.513Z",
+  "ultimaIA": "2026-12-29T06:03:10.513Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,35 +14,36 @@
   ],
   "noticias": [
     {
-      "id": "n20261229042800",
-      "fecha": "2026-12-29T04:28:09.783Z",
+      "id": "n20261229060300",
+      "fecha": "2026-12-29T06:03:10.513Z",
       "semana": 17,
-      "titulo": "Brian Branch fuera tras hospitalización por lesión de espalda",
+      "titulo": "Bears disputarán el título divisional tras triunfo de Lions",
       "claves": [
-        "Conmoción y golpe de espalda sufrió el defensivo",
-        "Fue trasladado al hospital para revisiones tras el juego",
-        "Lions ganaron 17-10 a Giants sumando 12 victorias"
+        "Lions vencieron 17-10 a Giants en juego de lunes por noche.",
+        "La victoria de Detroit asegura choque directo contra Bears en semana 17.",
+        "El título de la NFC Norte disputará su dueño en semana 17."
       ],
-      "contexto": "El profundo Brian Branch abandonó el encuentro de la semana 17 tras sufrir una conmoción cerebral y una dolencia en la espalda. La reportera Lisa Salters confirmó su traslado a un hospital cercano para ser evaluado minuciosamente. A pesar de las entregas de balón y las bajas, Detroit superó 17-10 a New York Giants para registrar su triunfo 12 del año.",
-      "fantasy": "La posible ausencia de Brian Branch merma directamente a la unidad defensiva Lions D/ST de cara a la definición del campeonato en la semana 17. En formatos de defensivos individuales (IDP), pierde valor inmediato para tu alineación titular. Si dependes de la defensa de Detroit, considera buscar alternativas en la agencia libre por la baja de su profundo estrella.",
-      "equipo_impacto": "La secundaria de Detroit pierde a un elemento clave en la captura de balones y tacleadas. Su defensiva deberá ajustar esquemas tras sufrir múltiples bajas en la victoria 17-10 sobre Giants.",
-      "accion": "Mueve a Brian Branch a tu banca en ligas IDP y busca un reemplazo en la agencia libre.",
+      "contexto": "Según reportes de ESPN, Detroit hilvanó su cuarta victoria consecutiva al superar 17-10 a New York en el juego nocturno del lunes. La defensiva de los felinos contuvo los embates rivales para dejar a New York con su tercera derrota en 4 partidos. Este resultado prepara el escenario para un enfrentamiento vital en la semana 17 contra Chicago, donde ambos contendientes definirán al campeón de la división NFC Norte.",
+      "fantasy": "El duelo de la semana 17 entre Chicago y Detroit tendrá intensidad de postemporada, lo que eleva el valor de Caleb Williams como opción QB2 de alto techo o QB1 en ligas superflex. La defensiva de los felinos ha mostrado solidez limitando puntos, pero el volumen de pases en un juego de eliminación directa beneficia a las piezas aéreas de Chicago. Inicia a Williams con confianza moderada si buscas un piso proyectado de 20.8 pts.",
+      "equipo_impacto": "El esquema de Chicago enfrentará máxima presión defensiva. Las oportunidades de anotación aumentarán para los titulares ofensivos de Bears, impulsando la carga de trabajo en series cortas y situaciones de red zone durante la semana 17.",
+      "accion": "Considera arrancar a Caleb Williams como QB con potencial elevado en la semana 17.",
       "en": {
-        "titulo": "Brian Branch Taken to Hospital with Back Injury",
+        "titulo": "Bears set for division title clash following Lions win",
         "claves": [
-          "Safety exited game with concussion and back injury",
-          "Transported to local hospital for further medical evaluation",
-          "Lions secured 17-10 victory over Giants for 12th win"
+          "Lions defeated Giants 17-10 on Monday Night Football.",
+          "Detroit's victory sets up direct matchup against Bears in Week 17.",
+          "The NFC North division title is on the line in Week 17."
         ],
-        "contexto": "Safety Brian Branch left the Week 17 matchup after suffering a concussion and a back issue. ESPN reporter Lisa Salters confirmed he was transported to a local hospital for further evaluation. Despite turnovers and several injuries, Detroit managed to earn a 17-10 victory against the New York Giants to secure their 12th win of the season.",
-        "fantasy": "The potential absence of Brian Branch impacts the Lions D/ST unit heading into fantasy championship matchups. In IDP formats, Branch loses immediate value as a starting option until further medical updates are provided. Fantasy managers relying on Detroit's defense should monitor waiver options closely as key defensive players deal with injuries.",
-        "equipo_impacto": "Detroit's secondary loses a crucial playmaker responsible for tackles and coverage. The defensive unit must adjust its rotation following multiple injuries sustained during their 17-10 win over New York.",
-        "accion": "Bench Brian Branch in IDP leagues and stream an alternative safety for your matchup."
+        "contexto": "Per ESPN reports, Detroit secured its fourth consecutive victory by holding off New York 17-10 on Monday night. The unit contained opponent drives, handing New York its third loss in 4 games. This outcome sets the stage for a crucial Week 17 matchup against Chicago, where both franchises will clash directly to decide the NFC North division crown.",
+        "fantasy": "The Week 17 showdown between Chicago and Detroit carries postseason intensity, boosting Caleb Williams' fantasy outlook as a high-upside QB2 or superflex QB1. Detroit's defensive unit has tightened up lately, but projected passing volume in a high-stakes divisional battle benefits key aerial targets. Start Williams with moderate confidence if searching for a solid baseline near his 20.8 projected pts.",
+        "equipo_impacto": "Chicago's offensive unit faces intense pressure against a hot opponent. Goal-line opportunities and overall drive counts should rise for starters, increasing usage across key red zone situations in Week 17.",
+        "accion": "Consider starting Caleb Williams as a high-ceiling QB choice in Week 17."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "DET",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "CHI",
       "equipos": [
+        "CHI",
         "DET",
         "NYG"
       ],
@@ -50,16 +51,18 @@
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50906457/lions-safety-brian-branch-exits-concussion-back-injury",
-          "t": "Lions safety Brian Branch exits with concussion, back injury"
+          "u": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
+          "t": "Lions hold off Giants as defense fuels fourth straight win"
         },
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/lions-vs-giants-live-score-010000161.html",
-          "t": "Recap, highlights: Lions survive injuries, turnovers for 12th win"
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873155",
+          "t": "Gibbs scores 2 TDs, helps Lions hold on for 17-10 win over Giants to set up matchup with Bears"
         }
       ],
-      "menciona": []
+      "menciona": [
+        "11560"
+      ]
     }
   ],
   "lesionados": [
@@ -241,12 +244,12 @@
     "13269",
     "SF",
     "12718",
-    "8134",
     "BUF",
+    "8134",
     "11435",
     "12533",
-    "9754",
     "13301",
+    "9754",
     "11783",
     "12492",
     "9225"
