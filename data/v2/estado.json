@@ -1,13 +1,24 @@
 {
-  "fecha": "2026-12-28T23:57:48.509Z",
+  "fecha": "2026-12-29T00:05:25.428Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 60 en total",
-    "[0.8s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
-    "[2.3s] ESPN: lesiones 799 · noticias 50",
-    "[4.1s] Auto-ajuste FX: {\"hl\":6,\"mEf\":30,\"mTd\":120,\"aPrev\":0.2} error 4.740 → 4.714 · mezcla {\"QB\":0,\"RB\":0,\"WR\":0.1,\"TE\":0.5,\"K\":0.15,\"DEF\":0} {\"n\":1681,\"fx\":4.641,\"ref\":4.337,\"mix\":4.324}",
+    "[0.9s] YouTube: 15 nuevos, 60 en total",
+    "[1.6s] Sleeper: 3233 activos, semana 16 · proyecciones S16: 9420",
+    "[4.0s] ESPN: lesiones 799 · noticias 50",
     "[4.1s] Modelo FX v4 : 451 proyecciones propias para la semana 16",
-    "[4.4s] Fuentes nuevas: 64 · horario pico · toca IA: false",
-    "[5.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 37/40"
+    "[4.7s] Fuentes nuevas: 67 · horario pico · toca IA: true",
+    "[4.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[13.4s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[17.9s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[72.8s] IA OK con gemini-3.6-flash",
+    "[72.8s] Noticias nuevas verificadas: 2",
+    "[74.1s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[74.6s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[81.0s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"es\": {\n    \"titulo\": \"Brian Robinson Jr.: ¿Vender o aguantar para semana 16?\",\n    \"descripcion\": \"Analizamos si debes retener o negociar a Brian Robinson ",
+    "[81.0s] Blog: respuesta incompleta para Brian Robinson Jr.",
+    "[156.0s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
+    "[162.9s] IA OK con gemini-3.5-flash-lite",
+    "[162.9s] Blog: ¿Arrancar o sentar a Kenneth Walker III en la semana 16? / Should you start Kenneth Walker III in Week 16?",
+    "[162.9s] Listo: 2 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 16 · IA usada hoy 3/40"
   ]
 }

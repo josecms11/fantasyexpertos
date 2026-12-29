@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-28T23:57:47.303Z",
-  "ultimaIA": "2026-12-28T11:06:46.553Z",
+  "actualizado": "2026-12-29T00:02:46.676Z",
+  "ultimaIA": "2026-12-29T00:02:46.676Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,54 +14,95 @@
   ],
   "noticias": [
     {
-      "id": "n20261228110602",
-      "fecha": "2026-12-28T11:06:46.553Z",
+      "id": "n20261229000200",
+      "fecha": "2026-12-29T00:02:46.676Z",
       "semana": 16,
-      "titulo": "Jahmyr Gibbs consolida su paso histórico de anotaciones",
+      "titulo": "Amon-Ra St. Brown jugará con costilla rota",
       "claves": [
-        "Protagoniza una racha histórica de touchdowns en la NFL",
-        "Su éxito actual se gestó desde sus años escolares",
-        "Lidera las proyecciones semanales con 27.4 pts"
+        "Juega el partido de lunes por la noche",
+        "Proyección de 18 pts en PPR",
+        "Titular indiscutible en playoffs de fantasy"
       ],
-      "contexto": "El corredor estrella de los Lions vive un momento dulce en su carrera profesional, registrando una racha sin precedentes de anotaciones en la NFL que comenzó a fraguarse desde sus épocas en el fútbol americano colegial y de preparatoria en Georgia.",
-      "fantasy": "Con una proyección imponente de 27.4 pts en formato PPR para la semana 16, es una pieza absolutamente intocable y la base de cualquier alineación ganadora en ligas de campeonato.",
-      "equipo_impacto": "La presencia dominante de Gibbs abre espacios masivos para el resto de la ofensiva terrestre y aérea de Detroit, manteniéndolos como una de las unidades más temidas.",
-      "accion": "Alinea a Jahmyr Gibbs como capitán indiscutible en todas tus ligas.",
+      "contexto": "El receptor de Detroit, Amon-Ra St. Brown, confirmó que estará presente en el campo para el partido de lunes por la noche frente a Giants. A pesar de sufrir una fractura de costilla, el estelar del ataque aéreo no piensa perderse este compromiso clave de la semana 16 de la NFL.",
+      "fantasy": "Con una proyección estimada de 18 pts en formato PPR, St. Brown se mantiene como una opción de inicio obligado en todos los formatos. Su alto volumen de objetivos compensa cualquier molestia física. En ligas con puntos por recepción, su techo supera el promedio de la posición durante la semana 16.",
+      "equipo_impacto": "La presencia de St. Brown da estabilidad al esquema aéreo de Detroit. Mantiene el valor de su mariscal de campo y evita que los defensivos concentren toda la cobertura únicamente en el juego terrestre.",
+      "accion": "Alinea a Amon-Ra St. Brown como tu receptor titular esta semana.",
       "en": {
-        "titulo": "Jahmyr Gibbs solidifies his historic touchdown streak",
+        "titulo": "Amon-Ra St. Brown playing through broken rib",
         "claves": [
-          "Currently on a historic NFL touchdown run",
-          "Current success traces back to his high school days",
-          "Leads weekly projections with 27.4 points"
+          "Active for Monday Night Football game",
+          "Projected for 18 PPR points",
+          "Must-start wide receiver in all formats"
         ],
-        "contexto": "The Lions star running back is enjoying a stellar professional stretch, putting together an unprecedented NFL touchdown run that traces its roots back to his high school football days in Georgia.",
-        "fantasy": " Sporting a massive 27.4 PPR projection for week 16, he is an absolute must-start and the foundational anchor of any championship fantasy lineup.",
-        "equipo_impacto": "Gibbs' dominant presence creates huge spacing for the rest of Detroit's ground and air attack, keeping them as a feared unit.",
-        "accion": "Start Jahmyr Gibbs with absolute confidence in all your leagues.",
-        "etiqueta": "START",
-        "impacto": "SUBE",
-        "equipo": "DET",
-        "equipos": [
-          "DET"
-        ],
-        "jugadores": [
-          "Jahmyr Gibbs"
-        ]
+        "contexto": "Detroit wide receiver Amon-Ra St. Brown will play through a broken rib in the Monday night game against Giants. Despite dealing with a painful injury, the star receiver refuses to sit out this crucial Week 16 matchup for his team as they push forward late in the season.",
+        "fantasy": "With a projection of 18 PPR points, St. Brown remains a mandatory start in all fantasy football leagues. His heavy target volume gives him a high floor despite the physical risk. Do not bench your star receiver in Week 16 playoffs regardless of the injury report status.",
+        "equipo_impacto": "St. Brown playing maintains the structure of Detroit's passing attack. His presence draws secondary coverage away from secondary options and keeps the offense balanced in key situations.",
+        "accion": "Start Amon-Ra St. Brown in all fantasy lineups."
       },
       "etiqueta": "START",
-      "impacto": "SUBE",
+      "impacto": "NEUTRO",
       "equipo": "DET",
       "equipos": [
-        "DET"
+        "DET",
+        "NYG"
       ],
       "jugadores": [
-        "9221"
+        "7547"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50869080/jahmyr-gibbs-lions-touchdown-record-dalton-high-school",
-          "t": "Looking back at the night Lions' RB Jahmyr Gibbs became a touchdown machine"
+          "u": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
+          "t": "Lions WR Amon-Ra St. Brown active for MNF despite broken rib"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261229000201",
+      "fecha": "2026-12-29T00:02:46.676Z",
+      "semana": 16,
+      "titulo": "Malik Willis operado y fuera el resto del año",
+      "claves": [
+        "Cirugía de músculo core termina su temporada",
+        "Está fuera en reporte oficial de estatus",
+        "Baja el valor de la ofensiva de Miami"
+      ],
+      "contexto": "El mariscal de campo de Miami, Malik Willis, se someterá a una cirugía de músculo core que pone fin a su temporada. Willis batalló con este problema físico y con la falta de talento alrededor durante la campaña 2026, dejando a la franquicia en posición complicada de cara al draft de la NFL.",
+      "fantasy": "Malik Willis está oficialmente en estatus de Out y no debe ser considerado en ninguna liga de fantasy football. Esta baja reduce drásticamente el valor de todos los receptores y alas cerradas de Miami en la semana 16, volviéndolos opciones de alto riesgo en enfrentamientos de eliminación directa.",
+      "equipo_impacto": "La baja de Willis leaves la posición de mariscal de campo en crisis para Miami. El ataque terrestre sufrirá ante defensas que cargarán la caja en la recta final de la temporada.",
+      "accion": "Corta a Malik Willis de tu plantilla inmediatamente en ligas Dynasty o Superflex.",
+      "en": {
+        "titulo": "Malik Willis out for season following core surgery",
+        "claves": [
+          "Core muscle surgery ends 2026 campaign",
+          "Officially ruled Out on status report",
+          "Downgrades overall Miami offense value"
+        ],
+        "contexto": "Miami quarterback Malik Willis will undergo season-ending core muscle surgery after battling through the injury during the 2026 campaign. The young passer struggled amidst physical limitations and roster deficiencies, leaving Miami focused on securing a high selection in the upcoming NFL draft for next year.",
+        "fantasy": "Malik Willis is officially listed as Out and must be removed from all active lineups. His absence severely downgrades the fantasy outlook of all Miami pass catchers for Week 16 playoffs, turning options in this passing offense into extremely risky plays across standard and PPR leagues.",
+        "equipo_impacto": "The loss of Willis leaves Miami QB room unstable for the rest of the year. Opposing defenses will stack the box, limiting the efficiency of the ground game as well.",
+        "accion": "Drop Malik Willis in all fantasy formats immediately."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "MIA",
+      "equipos": [
+        "MIA"
+      ],
+      "jugadores": [
+        "8161"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis",
+          "t": "Sources: Dolphins QB Malik Willis to have season-ending core muscle surgery"
+        },
+        {
+          "m": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
+          "t": "\n                        Dolphins&#039; Malik Willis will reportedly undergo core muscle surgery as Miami closes in on No. 1 draft pick\n    "
         }
       ],
       "menciona": []
@@ -243,9 +284,9 @@
     "9754",
     "12533",
     "8134",
+    "11729",
     "13269",
     "11655",
-    "11729",
     "11435",
     "SF",
     "9225",
@@ -280,11 +321,11 @@
     "2505"
   ],
   "duelo": {
-    "a": "CeeDee Lamb",
-    "b": "Ja'Marr Chase",
-    "veredicto": "Arranca a CeeDee Lamb. Con proyección de 20.5 pts PPR frente a 19.7 pts de Ja'Marr Chase, Lamb ofrece mayor volumen de targets y consistencia para asegurar la semana 16 en tu alineación."
+    "a": "Joe Burrow",
+    "b": "Josh Allen",
+    "veredicto": "Arranca a Joe Burrow por su proyección de 23.9 pts frente a 23.7 pts de Josh Allen. Ambos son mariscales de campo élite para la semana 16, pero Burrow presenta un techo ligeramente superior en duelos cerrados."
   },
-  "dueloFecha": "2026-12-28T00:00:54.780Z",
+  "dueloFecha": "2026-12-29T00:02:46.676Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
