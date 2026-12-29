@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T02:32:45.691Z",
-  "ultimaIA": "2026-12-29T02:02:46.185Z",
+  "actualizado": "2026-12-29T02:37:45.959Z",
+  "ultimaIA": "2026-12-29T02:37:45.959Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,45 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261229020200",
-      "fecha": "2026-12-29T02:02:46.185Z",
+      "id": "n20261229023700",
+      "fecha": "2026-12-29T02:37:45.959Z",
       "semana": 16,
-      "titulo": "Jeremiah y Josiah Trotter sufren rotura de ligamento",
+      "titulo": "Joe Burrow lanza 4 TD frente a Colts",
       "claves": [
-        "Ambos hermanos sufrieron rotura de ligamento cruzado anterior en semana 16.",
-        "Jeremiah Trotter Jr. y Josiah Trotter quedan fuera en 2026.",
-        "Bajas durísimas para las defensivas IDP de Eagles y Buccaneers."
+        "Joe Burrow lanzó 4 TD ante Colts tras superar un incidente previo.",
+        "Lidera las proyecciones de mariscales con 23.9 pts para la semana 16.",
+        "Potencia notablemente el valor fantasy de Ja'Marr Chase y Tee Higgins."
       ],
-      "contexto": "Una cruel coincidencia sacudió a la NFL en la semana 16 de la temporada 2026. Los hermanos Jeremiah Trotter Jr. y Josiah Trotter sufrieron la rotura del ligamento cruzado anterior en sus respectivos partidos. Ambos jugadores venían teniendo un año destacado, pero estas graves lesiones terminan abruptamente con su campaña actual, dejando huecos sensibles tanto en la defensiva de Philadelphia Eagles como en la de Tampa Bay Buccaneers.",
-      "fantasy": "El impacto inmediato de estas lesiones se siente de lleno en las ligas con formato IDP. Si contabas con Jeremiah Trotter Jr. o Josiah Trotter en tu alineación defensiva, debes cortarlos de inmediato en ligas redraft. Perder a estos apoyadores reduce la solidez de las unidades IDP de Eagles y Buccaneers, afectando las proyecciones semanales de ambas defensivas D/ST para el cierre de los playoffs en la semana 16.",
-      "equipo_impacto": "La pérdida simultánea de los hermanos Trotter descoloca a Philadelphia y Tampa Bay en pleno cierre de temporada. Ambas defensivas pierden cobertura en el centro del campo y tacleadas clave, lo que podría beneficiar a los corredores y alas cerradas rivales en los próximos enfrentamientos.",
-      "accion": "Corta a Jeremiah y Josiah Trotter de inmediato si juegas en formatos IDP.",
-      "en": {
-        "titulo": "Jeremiah and Josiah Trotter Suffer Season Ending ACL Tears",
-        "claves": [
-          "Both Trotter brothers tore their ACLs during Week 16 action.",
-          "Jeremiah Trotter Jr. and Josiah Trotter are out for 2026.",
-          "Major blow for Eagles and Buccaneers IDP fantasy managers."
-        ],
-        "contexto": "In a tragic turn of events during Week 16 of the 2026 season, brothers Jeremiah Trotter Jr. and Josiah Trotter both suffered torn ACLs. Both linebackers were having outstanding campaigns before these injuries cut their seasons short. The news leaves significant voids in the defensive units for both the Philadelphia Eagles and the Tampa Bay Buccaneers as the fantasy playoffs reach their critical phase.",
-        "fantasy": "This double injury hits IDP formats directly. If you were starting Jeremiah Trotter Jr. or Josiah Trotter in individual defensive player leagues, you must drop them immediately in redraft formats. Losing these middle linebackers lowers the floor for both Eagles and Buccaneers IDP units, while slightly altering the matchup expectations for opposing running backs and tight ends for the rest of Week 16.",
-        "equipo_impacto": "Both Philadelphia and Tampa Bay lose key defensive tackles and intermediate coverage in the middle of the field. Expect opposing offenses to target the center of the field more frequently against both teams.",
-        "accion": "Drop Jeremiah Trotter Jr. and Josiah Trotter immediately in IDP leagues."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "PHI",
-      "equipos": [
-        "PHI",
-        "TB"
-      ],
-      "jugadores": [],
+      "contexto": "Tras superar un tropiezo precompetitivo con una bandera gigante en el protocolo previo, Joe Burrow comandó la ofensiva de Cincinnati lanzando 4 TD frente a Indianapolis Colts. El pasador estelar mostró precisión quirúrgica en zona roja, dejando atrás cualquier duda física o de ritmo en un momento crítico de la temporada regular, consolidándose en ritmo absoluto dentro del terreno de juego.",
+      "fantasy": "Con una proyección líder de 23.9 pts en el modelo para la semana 16, la exhibición de 4 TD coloca a Burrow como un QB1 de élite indiscutible. En ligas de 1 QB, Superflex y formatos dynasty, debes alinearlo sin dudar. Su alto volumen aéreo eleva a Ja'Marr Chase (proyectado en 19.7 pts) y Tee Higgins (17.2 pts) a techos altísimos para tus duelos de playoffs.",
+      "equipo_impacto": "La producción aérea de Burrow dinamiza todo el esquema de Cincinnati. Con 4 TD por aire, abre espacios terrestres y consolida a su cuerpo de receptores como una de las unidades más peligrosas rumbo a la postemporada.",
+      "accion": "Alinea a Joe Burrow como titular indiscutible en todas tus ligas de playoffs.",
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
-          "t": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs"
+          "u": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts",
+          "t": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts"
         }
+      ],
+      "en": {
+        "titulo": "Joe Burrow Throws 4 TD Against Colts",
+        "claves": [
+          "Burrow threw 4 TD against the Colts after a pregame incident.",
+          "Projects as FX model QB1 with 23.9 pts in Week 16.",
+          "Boosts ceiling for Ja'Marr Chase and Tee Higgins in fantasy playoffs."
+        ],
+        "contexto": "After dealing with a bizarre pregame encounter with a giant American flag, Joe Burrow guided Cincinnati by throwing 4 TD against the Indianapolis Colts. The star quarterback displayed pinpoint accuracy in the red zone and handled pressure efficiently, removing any lingering doubts about his form and putting together a vintage performance on the field during a crucial late-season stretch.",
+        "fantasy": "Projected at 23.9 pts as the QB1 in Week 16, Burrow's 4 TD explosion confirms him as an elite must-start in all 1 QB and Superflex formats. His aggressive downfield passing keeps teammates Ja'Marr Chase (19.7 projected pts) and Tee Higgins (17.2 projected pts) locked in as top-tier fantasy weapons with enormous weekly ceilings for your postseason matchups.",
+        "equipo_impacto": "Burrow's passing dominance unlocks Cincinnati's entire offensive potential. By tossing 4 TD through the air, he forces defenses to back off, creating cleaner running lanes and sustaining offensive drives throughout the game.",
+        "accion": "Lock Joe Burrow into your fantasy lineups as an elite QB1 this week."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CIN",
+      "equipos": [
+        "CIN",
+        "IND"
+      ],
+      "jugadores": [
+        "6770"
       ],
       "menciona": []
     }
@@ -254,8 +256,8 @@
     "HOU",
     "NO",
     "TB",
-    "12511",
     "12534",
+    "12511",
     "12499",
     "13337",
     "DET",
@@ -264,12 +266,12 @@
     "9756",
     "11625",
     "10213",
+    "8161",
     "11729",
     "13269",
-    "8161",
     "11783",
     "2505",
-    "10219"
+    "11435"
   ],
   "duelo": {
     "a": "Joe Burrow",
