@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-29T12:28:29.787Z",
+  "fecha": "2026-12-29T12:35:26.786Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[0.9s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.2s] ESPN: lesiones 799 · noticias 50",
-    "[2.3s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[0.1s] YouTube: 15 nuevos, 60 en total",
+    "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
+    "[2.1s] ESPN: lesiones 799 · noticias 50",
+    "[2.2s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
     "[2.8s] Fuentes nuevas: 5 · horario normal · toca IA: false",
-    "[3.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 25/40"
+    "[3.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[19.3s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[89.4s] IA OK con gemini-3.6-flash",
+    "[89.4s] Blog: ¿Arrancar o sentar a Patrick Mahomes en la semana 17? / Should you start Patrick Mahomes in Week 17?",
+    "[120.5s] IA OK con gemini-3.6-flash",
+    "[120.5s] Blog: ¿Vale la pena agregar a Cade Klubnik en la semana 17? / Should you pick up Cade Klubnik in Week 17?",
+    "[120.6s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 27/40"
   ]
 }
