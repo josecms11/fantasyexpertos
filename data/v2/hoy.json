@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T01:57:45.994Z",
-  "ultimaIA": "2026-12-29T01:42:46.149Z",
+  "actualizado": "2026-12-29T02:02:46.185Z",
+  "ultimaIA": "2026-12-29T02:02:46.185Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,46 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261229014200",
-      "fecha": "2026-12-29T01:42:46.149Z",
+      "id": "n20261229020200",
+      "fecha": "2026-12-29T02:02:46.185Z",
       "semana": 16,
-      "titulo": "Derrick Henry defiende su nivel a los 32 años",
+      "titulo": "Jeremiah y Josiah Trotter sufren rotura de ligamento",
       "claves": [
-        "Henry rechaza declive físico a sus 32 años con Ravens.",
-        "El corredor atraviesa su peor campaña estadística en 9 años.",
-        "Su valor fantasy cae al rango de RB2 en semana 16."
+        "Ambos hermanos sufrieron rotura de ligamento cruzado anterior en semana 16.",
+        "Jeremiah Trotter Jr. y Josiah Trotter quedan fuera en 2026.",
+        "Bajas durísimas para las defensivas IDP de Eagles y Buccaneers."
       ],
-      "contexto": "Derrick Henry descartó tajantemente que su rendimiento esté decayendo debido a sus 32 años. En medio de lo que estadísticamente representa su peor campaña en 9 años dentro de la NFL, el corredor de Baltimore defendió su vigencia y capacidad física. Pese al ruido exterior y las dudas generadas por su producción, el veterano mantiene la confianza plena en su juego de cara al tramo decisivo de la temporada.",
-      "fantasy": "A pesar de su discurso optimista, Henry transita por su registro numérico más bajo en 9 años, lo que golpea su valor en ligas redraft y formatos PPR. Sin Lamar Jackson disponible en la ofensiva, las defensas rivales cargan la caja con mayor facilidad. Para la semana 16, Henry pasa de ser un RB1 indiscutible a considerarse un RB2 dependiente del volumen y de conseguir anotaciones en zona roja.",
-      "equipo_impacto": "La ofensiva de Baltimore necesita recuperar contundencia terrestre para quitarle presión al ataque. Si Henry no logra imponer condiciones en las primeras yardas, corredores complementarios como Justice Hill podrían ver incrementada su participación en situaciones de pase y terceras oportunidades.",
-      "accion": "Evalúa a Henry como una opción de piso moderado para tu alineación titular.",
+      "contexto": "Una cruel coincidencia sacudió a la NFL en la semana 16 de la temporada 2026. Los hermanos Jeremiah Trotter Jr. y Josiah Trotter sufrieron la rotura del ligamento cruzado anterior en sus respectivos partidos. Ambos jugadores venían teniendo un año destacado, pero estas graves lesiones terminan abruptamente con su campaña actual, dejando huecos sensibles tanto en la defensiva de Philadelphia Eagles como en la de Tampa Bay Buccaneers.",
+      "fantasy": "El impacto inmediato de estas lesiones se siente de lleno en las ligas con formato IDP. Si contabas con Jeremiah Trotter Jr. o Josiah Trotter en tu alineación defensiva, debes cortarlos de inmediato en ligas redraft. Perder a estos apoyadores reduce la solidez de las unidades IDP de Eagles y Buccaneers, afectando las proyecciones semanales de ambas defensivas D/ST para el cierre de los playoffs en la semana 16.",
+      "equipo_impacto": "La pérdida simultánea de los hermanos Trotter descoloca a Philadelphia y Tampa Bay en pleno cierre de temporada. Ambas defensivas pierden cobertura en el centro del campo y tacleadas clave, lo que podría beneficiar a los corredores y alas cerradas rivales en los próximos enfrentamientos.",
+      "accion": "Corta a Jeremiah y Josiah Trotter de inmediato si juegas en formatos IDP.",
+      "en": {
+        "titulo": "Jeremiah and Josiah Trotter Suffer Season Ending ACL Tears",
+        "claves": [
+          "Both Trotter brothers tore their ACLs during Week 16 action.",
+          "Jeremiah Trotter Jr. and Josiah Trotter are out for 2026.",
+          "Major blow for Eagles and Buccaneers IDP fantasy managers."
+        ],
+        "contexto": "In a tragic turn of events during Week 16 of the 2026 season, brothers Jeremiah Trotter Jr. and Josiah Trotter both suffered torn ACLs. Both linebackers were having outstanding campaigns before these injuries cut their seasons short. The news leaves significant voids in the defensive units for both the Philadelphia Eagles and the Tampa Bay Buccaneers as the fantasy playoffs reach their critical phase.",
+        "fantasy": "This double injury hits IDP formats directly. If you were starting Jeremiah Trotter Jr. or Josiah Trotter in individual defensive player leagues, you must drop them immediately in redraft formats. Losing these middle linebackers lowers the floor for both Eagles and Buccaneers IDP units, while slightly altering the matchup expectations for opposing running backs and tight ends for the rest of Week 16.",
+        "equipo_impacto": "Both Philadelphia and Tampa Bay lose key defensive tackles and intermediate coverage in the middle of the field. Expect opposing offenses to target the center of the field more frequently against both teams.",
+        "accion": "Drop Jeremiah Trotter Jr. and Josiah Trotter immediately in IDP leagues."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "PHI",
+      "equipos": [
+        "PHI",
+        "TB"
+      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years",
-          "t": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years"
+          "u": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
+          "t": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs"
         }
-      ],
-      "en": {
-        "titulo": "Derrick Henry Rejects Age Decline Concerns at 32",
-        "claves": [
-          "Henry dismisses worries regarding his age at 32 years old.",
-          "Ravens running back navigates worst statistical output in 9 years.",
-          "Expectations settle into RB2 range entering week 16 matchups."
-        ],
-        "contexto": "Baltimore Ravens running back Derrick Henry firmly pushed back against suggestions that his physical skills are declining at 32 years of age. Amid what stands as his lowest statistical output in 9 NFL campaigns, Henry expressed total confidence in his capabilities. The veteran ball-carrier insists age is not an obstacle as Baltimore navigates a critical phase of the season.",
-        "fantasy": "Regardless of his public confidence, Henry posting his lowest numbers in 9 seasons negatively impacts fantasy rosters in PPR and half-PPR formats. Facing stacked boxes with Lamar Jackson sidelined on injured reserve, Henry loses elite RB1 consistency. For week 16 playoff matchups, Henry projects as a volume-reliant RB2 whose weekly ceiling hinges primarily on short-yardage touchdown conversions.",
-        "equipo_impacto": "Baltimore must establish ground efficiency to sustain drives without their franchise quarterback. If Henry fails to gain chunk yardage early, passing-down specialist Justice Hill may claim extra snaps in obvious passing situations.",
-        "accion": "Treat Henry as a touchdown-dependent RB2 in week 16 lineups."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "BAL",
-      "equipos": [
-        "BAL"
-      ],
-      "jugadores": [
-        "3198"
       ],
       "menciona": []
     }
