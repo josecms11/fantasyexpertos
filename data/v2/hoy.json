@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T01:17:46.351Z",
-  "ultimaIA": "2026-12-29T01:02:46.520Z",
+  "actualizado": "2026-12-29T01:22:46.193Z",
+  "ultimaIA": "2026-12-29T01:22:46.193Z",
   "semana": 16,
   "semanaStats": 16,
   "temporada": "2026",
@@ -14,46 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261229010200",
-      "fecha": "2026-12-29T01:02:46.520Z",
+      "id": "n20261229012200",
+      "fecha": "2026-12-29T01:22:46.193Z",
       "semana": 16,
-      "titulo": "Jake Bates afronta el duelo entre Lions y Giants",
+      "titulo": "Jason McCourty atrapa balón y envía fan al Super Bowl",
       "claves": [
-        "Lions y Giants cierran la semana 16 en MNF",
-        "Jake Bates proyecta 9.5 pts en esta jornada",
-        "Duelo clave para resolver enfrentamientos de playoffs de fantasy"
+        "Jason McCourty realiza gran atrapada promocional",
+        "Aficionado de Lions gana viaje al Super Bowl",
+        "Evento sin repercusión en rosters de fantasy"
       ],
-      "contexto": "El choque de Monday Night Football de la semana 16 presenta el enfrentamiento entre Detroit Lions y New York Giants. Este duelo nocturno cierra las acciones de la jornada en un momento crítico para las ligas de fantasy football. Con ambos planteles listos para saltar al emparrillado, los entrenadores virtuales monitorean cada detalle táctico y de alineación en este cierre de semana 16.",
-      "fantasy": "Para la semana 16, el pateador Jake Bates cuenta con una proyección de 9.5 pts según nuestro modelo. En enfrentamientos de lunes por la noche, asegurar puntos sólidos en la posición de Kicker puede definir enfrentamientos apretados de playoffs. Si necesitas un pateador confiable para cerrar la semana 16, Bates ofrece un piso seguro debido a la potencia ofensiva de su equipo en este duelo.",
-      "equipo_impacto": "La presencia de Detroit Lions en este duelo de lunes por la noche mantiene vivas las aspiraciones de sus titulares. Enfrentar a New York Giants representa una oportunidad directa para generar series ofensivas largas que beneficien tanto a su pateador como a la unidad colectiva en la semana 16.",
-      "accion": "Alinea a Jake Bates si necesitas asegurar tu victoria en el cierre de la semana 16.",
+      "contexto": "Jason McCourty protagonizó una jugada promocional al completar una gran atrapada en las últimas horas para enviar a 1 aficionado de Detroit Lions al Super Bowl. El exjugador de la NFL participó en esta dinámica publicitaria que sorprendió a los seguidores del equipo, generando interacción mediática en la recta final de la campaña regular rumbo a la semana 16.",
+      "fantasy": "Este acontecimiento publicitario no genera ningún impacto directo en tus ligas de fantasy football para la semana 16. Al tratarse de una dinámica fuera del emparrillado con 1 exjugador retirado, no altera los puntos proyectados, las alineaciones ni las decisiones en el waiver wire. Puedes ignorar este reporte por completo al ajustar la alineación titular de tu equipo en los playoffs de fantasy.",
+      "equipo_impacto": "Detroit Lions no sufre ninguna alteración en su roster activo ni en el esquema táctico para la semana 16 tras este anuncio promocional. El ataque del equipo mantiene su valor proyectado sin cambios en sus figuras ofensivas principales.",
+      "accion": "Mantén la atención centrada únicamente en los jugadores activos de tu roster para la semana 16.",
       "en": {
-        "titulo": "Jake Bates faces Lions vs Giants MNF matchup",
+        "titulo": "Jason McCourty Sends Lions Fan to Super Bowl",
         "claves": [
-          "Lions vs Giants closes Week 16 on Monday Night Football",
-          "Jake Bates has a 9.5 pts projection for Week 16",
-          "Key matchup for fantasy managers finishing their playoff matchups"
+          "Jason McCourty makes promotional catch for fan",
+          "Lions supporter awarded trip to Super Bowl",
+          "Zero fantasy impact for week 16 rosters"
         ],
-        "contexto": "The Week 16 Monday Night Football matchup features the Detroit Lions taking on the New York Giants. This prime-time contest closes out the week during a crucial moment for fantasy football rosters. With both teams ready for kickoff, managers are tracking every alignment detail to secure final points in this Week 16 matchup.",
-        "fantasy": "For Week 16, kicker Jake Bates holds a 9.5 pts projection in our model. In Monday night games, having a reliable kicker can decide close playoff matchups. If you need steady scoring to finish Week 16, Bates provides a dependable floor given his team's offensive capability in this contest.",
-        "equipo_impacto": "Detroit Lions playing on Monday Night Football keeps their starting assets valuable. Facing the New York Giants offers a direct opportunity to sustain long drives, boosting both their kicker and overall team efficiency in Week 16.",
-        "accion": "Start Jake Bates if you need to lock in a win to close Week 16."
+        "contexto": "Jason McCourty completed a promotional catch in recent hours to send 1 Detroit Lions fan to the Super Bowl. The former NFL player participated in this media event, which generated buzz among football supporters during the closing stages of the regular season heading into week 16. The stunt was organized as a special fan reward.",
+        "fantasy": "This promotional event carries 0 fantasy football impact for week 16. Because it involves a retired player in an off-field marketing activity, it does not affect projected fantasy points, starting rosters, or waiver wire decisions. Fantasy managers should completely disregard this news when setting their active lineups for the playoff matchups this week.",
+        "equipo_impacto": "The Detroit Lions experience 0 changes to their active roster or tactical depth chart heading into week 16. The team's key offensive starters maintain their standard fantasy projections and baseline value without any adjustments.",
+        "accion": "Focus exclusively on active player news when finalizing your fantasy lineup for week 16."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
       "equipo": "DET",
       "equipos": [
-        "DET",
-        "NYG"
+        "DET"
       ],
-      "jugadores": [
-        "11539"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/detroit-lions-vs-york-giants-005434542.html",
-          "t": "Detroit Lions vs. New York Giants, Week 16 ‘MNF’ game chat"
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50905187/jason-mccourty-makes-super-catch-send-lions-fan-super-bowl",
+          "t": "Jason McCourty makes 'Super Catch' to send Lions fan to Super Bowl"
         }
       ],
       "menciona": []
