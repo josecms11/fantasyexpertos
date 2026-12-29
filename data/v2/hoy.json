@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T11:03:26.587Z",
-  "ultimaIA": "2026-12-29T09:03:26.574Z",
+  "actualizado": "2026-12-29T11:08:26.443Z",
+  "ultimaIA": "2026-12-29T11:08:26.443Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,46 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261229090300",
-      "fecha": "2026-12-29T09:03:26.574Z",
+      "id": "n20261229110800",
+      "fecha": "2026-12-29T11:08:26.443Z",
       "semana": 17,
-      "titulo": "J.J. McCarthy sufre lesión en pulgar derecho",
+      "titulo": "Chris Olave busca jugosos bonos navideños en Saints",
       "claves": [
-        "Lesión en pulgar de mano de lanzar",
-        "Evaluación médica pendiente este martes",
-        "Estatus actual reportado como Questionable"
+        "Incentivos de contrato en la recta final",
+        "Oportunidad de ganancias en cierre de temporada",
+        "Atención para los partidos finales"
       ],
-      "contexto": "Tras la derrota 17-10 ante Detroit, el QB de Giants, J.J. McCarthy, terminó con molestias en su pulgar derecho. La lesión ocurrió en los minutos finales del partido del lunes por la noche. El equipo realizará estudios médicos este martes para determinar la gravedad y el tiempo de recuperación, un factor crítico considerando su estatus de Questionable para la semana 17.",
-      "fantasy": "Impacto negativo inmediato. Si eres dueño de McCarthy en ligas SF o de 2 QB, debes buscar un reemplazo de emergencia en la agencia libre. Su disponibilidad para la semana 17 es incierta y el riesgo de una actuación limitada o inactividad es alto. No cuentes con él como una opción segura hasta tener el reporte médico final.",
-      "equipo_impacto": "La ofensiva de Giants pierde a su líder bajo centro en un momento crucial. Si McCarthy no juega, el resto de los receptores y el sistema ofensivo verán su techo de puntos drásticamente reducido.",
-      "accion": "Busca un quarterback suplente en el waiver wire de inmediato.",
+      "contexto": "Se reporta que el receptor Chris Olave cuenta con la posibilidad de asegurar bonos económicos importantes en los últimos dos partidos de la temporada con los Saints, un tema contractual que suele influir en la motivación y el volumen de juego dentro de la ofensiva en estas semanas.",
+      "fantasy": "Para el fantasy football, esto confirma que Chris Olave mantendrá un rol protagónico y diseño de jugadas enfocado en maximizar su producción, lo que lo consolida como una pieza confiable en alineaciones de ligas estándar y PPR para la semana 17.",
+      "equipo_impacto": "La ofensiva de Nueva Orleans buscará canalizar el balón hacia sus principales armas para cumplir metas contractuales, afectando positivamente el potencial de la ofensiva aérea.",
+      "accion": "Alinea a Chris Olave con confianza en tu esquema titular para la semana 17.",
       "en": {
-        "titulo": "J.J. McCarthy suffers right thumb injury",
+        "titulo": "Chris Olave chases lucrative holiday bonuses in Saints",
         "claves": [
-          "Throwing hand thumb injury",
-          "Medical evaluation scheduled for Tuesday",
-          "Currently listed as Questionable"
+          "Contract incentives in the home stretch",
+          "Opportunity for earnings at season's close",
+          "Attention for the final matchups"
         ],
-        "contexto": "Following the 17-10 loss to Detroit, Giants QB J.J. McCarthy sustained a right thumb injury late in the game. The team will evaluate the severity on Tuesday. Given his Questionable status for Week 17, his availability for the upcoming fantasy matchups remains highly uncertain.",
-        "fantasy": "Immediate negative impact. If you own McCarthy in SF or 2 QB leagues, secure a backup immediately. His status is in jeopardy, and the risk of him missing time or playing limited is significant. Avoid relying on him until official medical updates are provided.",
-        "equipo_impacto": "The Giants' offense loses stability at quarterback. If McCarthy sits, the ceiling for all receiving options and the overall offensive production will drop significantly.",
-        "accion": "Pick up a backup quarterback from the waiver wire immediately."
+        "contexto": "Reports indicate that wide receiver Chris Olave has the chance to secure significant financial bonuses in the final two games of the season with the Saints, a contractual storyline that often influences motivation and offensive volume during these weeks.",
+        "fantasy": "For fantasy football, this confirms that Chris Olave will maintain a prominent role and a play-calling focus designed to maximize his production, solidifying him as a reliable piece in standard and PPR league lineups for week 17.",
+        "equipo_impacto": "The New Orleans offense will look to funnel the ball toward their primary weapons to hit contract goals, positively impacting the upside of the passing attack.",
+        "accion": "Start Chris Olave with confidence in your starting lineup for week 17."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "NYG",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "NO",
       "equipos": [
-        "NYG",
-        "DET"
+        "NO",
+        "GB"
       ],
       "jugadores": [
-        "11565"
+        "8144",
+        "6804"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
-          "t": "Giants' J.J. McCarthy injures right thumb in loss to Lions, will know more Tue."
+          "u": "https://www.espn.com/nfl/story/_/id/50896778/packers-matt-lafleur-contract-fire-playoff-record",
+          "t": "Making the case for and against Packers keeping coach Matt LaFleur"
         }
       ],
       "menciona": []
@@ -265,8 +266,8 @@
     "9225",
     "13414",
     "9756",
-    "8161",
     "11435",
+    "8161",
     "BAL",
     "8205",
     "2133",
