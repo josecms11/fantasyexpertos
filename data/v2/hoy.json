@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T07:28:09.698Z",
-  "ultimaIA": "2026-12-29T06:03:10.513Z",
+  "actualizado": "2026-12-29T07:33:10.222Z",
+  "ultimaIA": "2026-12-29T07:33:10.222Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,55 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261229060300",
-      "fecha": "2026-12-29T06:03:10.513Z",
+      "id": "n20261229073300",
+      "fecha": "2026-12-29T07:33:10.222Z",
       "semana": 17,
-      "titulo": "Bears disputarán el título divisional tras triunfo de Lions",
+      "titulo": "John Harbaugh defiende sus arriesgadas decisiones",
       "claves": [
-        "Lions vencieron 17-10 a Giants en juego de lunes por noche.",
-        "La victoria de Detroit asegura choque directo contra Bears en semana 17.",
-        "El título de la NFC Norte disputará su dueño en semana 17."
+        "John Harbaugh justifica no buscar goles de campo",
+        "Derrota dolorosa ante los Lions",
+        "Mentalidad ofensiva frente a la crítica"
       ],
-      "contexto": "Según reportes de ESPN, Detroit hilvanó su cuarta victoria consecutiva al superar 17-10 a New York en el juego nocturno del lunes. La defensiva de los felinos contuvo los embates rivales para dejar a New York con su tercera derrota en 4 partidos. Este resultado prepara el escenario para un enfrentamiento vital en la semana 17 contra Chicago, donde ambos contendientes definirán al campeón de la división NFC Norte.",
-      "fantasy": "El duelo de la semana 17 entre Chicago y Detroit tendrá intensidad de postemporada, lo que eleva el valor de Caleb Williams como opción QB2 de alto techo o QB1 en ligas superflex. La defensiva de los felinos ha mostrado solidez limitando puntos, pero el volumen de pases en un juego de eliminación directa beneficia a las piezas aéreas de Chicago. Inicia a Williams con confianza moderada si buscas un piso proyectado de 20.8 pts.",
-      "equipo_impacto": "El esquema de Chicago enfrentará máxima presión defensiva. Las oportunidades de anotación aumentarán para los titulares ofensivos de Bears, impulsando la carga de trabajo en series cortas y situaciones de red zone durante la semana 17.",
-      "accion": "Considera arrancar a Caleb Williams como QB con potencial elevado en la semana 17.",
-      "en": {
-        "titulo": "Bears set for division title clash following Lions win",
-        "claves": [
-          "Lions defeated Giants 17-10 on Monday Night Football.",
-          "Detroit's victory sets up direct matchup against Bears in Week 17.",
-          "The NFC North division title is on the line in Week 17."
-        ],
-        "contexto": "Per ESPN reports, Detroit secured its fourth consecutive victory by holding off New York 17-10 on Monday night. The unit contained opponent drives, handing New York its third loss in 4 games. This outcome sets the stage for a crucial Week 17 matchup against Chicago, where both franchises will clash directly to decide the NFC North division crown.",
-        "fantasy": "The Week 17 showdown between Chicago and Detroit carries postseason intensity, boosting Caleb Williams' fantasy outlook as a high-upside QB2 or superflex QB1. Detroit's defensive unit has tightened up lately, but projected passing volume in a high-stakes divisional battle benefits key aerial targets. Start Williams with moderate confidence if searching for a solid baseline near his 20.8 projected pts.",
-        "equipo_impacto": "Chicago's offensive unit faces intense pressure against a hot opponent. Goal-line opportunities and overall drive counts should rise for starters, increasing usage across key red zone situations in Week 17.",
-        "accion": "Consider starting Caleb Williams as a high-ceiling QB choice in Week 17."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CHI",
-      "equipos": [
-        "CHI",
-        "DET",
-        "NYG"
-      ],
-      "jugadores": [],
+      "contexto": "John Harbaugh salió a defender su postura de evitar los goles de campo en la reciente derrota ante los Lions. El entrenador explicó que no se puede vencer a rivales de jerarquía jugando a la defensiva o achicándose en momentos clave del partido, manteniendo su filosofía agresiva a pesar de que el marcador final no les favoreció en esta ocasión de la semana 17.",
+      "fantasy": "Esta derrota y la filosofía agresiva de John Harbaugh no alteran de forma directa las proyecciones individuales en fantasy, pero reflejan que la ofensiva seguirá buscando jugadas grandes en cuarta oportunidad. Esto mantiene un perfil de alto riesgo y beneficio para los pocos armas disponibles en ligas profundas, aunque sin cambiar decisiones titulares para esta semana 17.",
+      "equipo_impacto": "Las decisiones de John Harbaugh muestran que Baltimore mantendrá un enfoque audaz en zona roja, buscando siempre la anotación en lugar de asegurar puntos seguros con patadas.",
+      "accion": "Monitorea la ofensiva de Baltimore, pero no hagas cambios drásticos en tus alineaciones por estas declaraciones.",
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
-          "t": "Lions hold off Giants as defense fuels fourth straight win"
-        },
-        {
-          "m": "ESPN",
-          "u": "http://www.espn.com/nfl/recap?gameId=401873155",
-          "t": "Gibbs scores 2 TDs, helps Lions hold on for 17-10 win over Giants to set up matchup with Bears"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/john-harbaugh-defends-bypassing-field-071626839.html",
+          "t": "John Harbaugh defends bypassing field goals in loss to Lions"
         }
       ],
-      "menciona": [
-        "11560"
-      ]
+      "en": {
+        "titulo": "John Harbaugh defends his aggressive coaching decisions",
+        "claves": [
+          "John Harbaugh defends skipping field goals",
+          "Tough loss against the Lions",
+          "Aggressive mindset despite the criticism"
+        ],
+        "contexto": "John Harbaugh defended his decision to bypass field goals in the recent loss to the Lions. The coach explained that elite teams cannot be beaten by playing conservatively, keeping his aggressive philosophy despite the final score in week 17.",
+        "fantasy": "This loss and John Harbaugh's aggressive approach do not directly alter individual fantasy projections, but they show the offense will keep taking risks on fourth downs. This maintains a high-risk profile for remaining options in deep leagues, though it doesn't change starter decisions for week 17.",
+        "equipo_impacto": "John Harbaugh's decisions show Baltimore will keep an aggressive approach in the red zone, looking for touchdowns instead of settling for safe kicks.",
+        "accion": "Monitor Baltimore's offense, but do not make drastic changes to your lineups based on these quotes."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "BAL",
+      "equipos": [
+        "BAL",
+        "DET"
+      ],
+      "jugadores": [],
+      "menciona": []
     }
   ],
   "lesionados": [
