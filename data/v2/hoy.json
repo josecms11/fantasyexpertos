@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T12:33:28.422Z",
-  "ultimaIA": "2026-12-29T11:08:26.443Z",
+  "actualizado": "2026-12-29T12:38:28.281Z",
+  "ultimaIA": "2026-12-29T12:38:28.281Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,47 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261229110800",
-      "fecha": "2026-12-29T11:08:26.443Z",
+      "id": "n20261229123800",
+      "fecha": "2026-12-29T12:38:28.281Z",
       "semana": 17,
-      "titulo": "Chris Olave busca jugosos bonos navideños en Saints",
+      "titulo": "Brock Bowers brilla y domina la temporada 17",
       "claves": [
-        "Incentivos de contrato en la recta final",
-        "Oportunidad de ganancias en cierre de temporada",
-        "Atención para los partidos finales"
+        "Rendimiento sobresaliente en la temporada 17",
+        "Impacto directo en ligas fantasy",
+        "Consolidación en la posición de ala cerrada"
       ],
-      "contexto": "Se reporta que el receptor Chris Olave cuenta con la posibilidad de asegurar bonos económicos importantes en los últimos dos partidos de la temporada con los Saints, un tema contractual que suele influir en la motivación y el volumen de juego dentro de la ofensiva en estas semanas.",
-      "fantasy": "Para el fantasy football, esto confirma que Chris Olave mantendrá un rol protagónico y diseño de jugadas enfocado en maximizar su producción, lo que lo consolida como una pieza confiable en alineaciones de ligas estándar y PPR para la semana 17.",
-      "equipo_impacto": "La ofensiva de Nueva Orleans buscará canalizar el balón hacia sus principales armas para cumplir metas contractuales, afectando positivamente el potencial de la ofensiva aérea.",
-      "accion": "Alinea a Chris Olave con confianza en tu esquema titular para la semana 17.",
+      "contexto": "El análisis de cara a la semana 17 destaca el impresionante nivel competitivo que ha mostrado Brock Bowers, consolidándose como una pieza fundamental en el emparrillado y generando altas expectativas para el cierre de temporada gracias a su consistencia ofensiva.",
+      "fantasy": "Con una proyección de 17.3 pts, Brock Bowers se mantiene como una opción obligatoria en el puesto de ala cerrada para cualquier formato de ligas fantasy, asegurando un piso alto de puntos que marca diferencia en semifinales o finales.",
+      "equipo_impacto": "Su presencia constante abre espacios vitales en el esquema ofensivo, obligando a las defensivas rivales a redoblar marcas y facilitando opciones para el resto de los receptores.",
+      "accion": "Asegúrate de alinearlo sin dudar en tu cuadro titular esta semana.",
       "en": {
-        "titulo": "Chris Olave chases lucrative holiday bonuses in Saints",
+        "titulo": "Brock Bowers shines and dominates week 17",
         "claves": [
-          "Contract incentives in the home stretch",
-          "Opportunity for earnings at season's close",
-          "Attention for the final matchups"
+          "Outstanding performance in week 17",
+          "Direct impact in fantasy leagues",
+          "Consolidation at the tight end position"
         ],
-        "contexto": "Reports indicate that wide receiver Chris Olave has the chance to secure significant financial bonuses in the final two games of the season with the Saints, a contractual storyline that often influences motivation and offensive volume during these weeks.",
-        "fantasy": "For fantasy football, this confirms that Chris Olave will maintain a prominent role and a play-calling focus designed to maximize his production, solidifying him as a reliable piece in standard and PPR league lineups for week 17.",
-        "equipo_impacto": "The New Orleans offense will look to funnel the ball toward their primary weapons to hit contract goals, positively impacting the upside of the passing attack.",
-        "accion": "Start Chris Olave with confidence in your starting lineup for week 17."
+        "contexto": "Analysis heading into week 17 highlights the impressive competitive level shown by Brock Bowers, establishing himself as a fundamental piece on the gridiron and generating high expectations for the end of the season thanks to his offensive consistency.",
+        "fantasy": "With a projection of 17.3 pts, Brock Bowers remains a must-start tight end option for any fantasy league format, securing a high floor of points that makes a difference in semifinals or finals.",
+        "equipo_impacto": "His constant presence opens up vital spaces in the offensive scheme, forcing opposing defenses to double-team and creating opportunities for other receivers.",
+        "accion": "Make sure to lock him into your starting lineup this week without hesitation."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "NO",
+      "equipo": "LV",
       "equipos": [
-        "NO",
-        "GB"
+        "LV"
       ],
       "jugadores": [
-        "8144",
-        "6804"
+        "11604"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50896778/packers-matt-lafleur-contract-fire-playoff-record",
-          "t": "Making the case for and against Packers keeping coach Matt LaFleur"
+          "u": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
+          "t": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more"
         }
       ],
       "menciona": []
@@ -257,8 +255,8 @@
     "8154",
     "12502",
     "12472",
-    "12787",
     "DET",
+    "12787",
     "7694",
     "12534",
     "12499",
