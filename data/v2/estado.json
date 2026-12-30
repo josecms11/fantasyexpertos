@@ -1,16 +1,12 @@
 {
-  "fecha": "2026-12-30T11:39:58.845Z",
+  "fecha": "2026-12-30T11:44:56.352Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.0s] ESPN: lesiones 799 · noticias 50",
-    "[2.1s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[2.6s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[2.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[5.3s] IA OK con gemini-3.5-flash-lite",
-    "[5.3s] Descartada (sin fuente citada): Bengals buscan victoria clave ante Ravens en jueves",
-    "[5.3s] Noticias nuevas verificadas: 0",
-    "[5.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 29/40"
+    "[0.9s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
+    "[2.3s] ESPN: lesiones 799 · noticias 50",
+    "[2.3s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[2.8s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[3.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 29/40"
   ]
 }
