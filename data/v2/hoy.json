@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T08:09:55.726Z",
+  "actualizado": "2026-12-30T08:14:54.928Z",
   "ultimaIA": "2026-12-30T05:24:34.870Z",
   "semana": 17,
   "semanaStats": 17,
@@ -61,19 +61,7 @@
   ],
   "lesionados": [
     {
-      "id": "9509",
-      "estatus": "Fuera"
-    },
-    {
       "id": "11584",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "8112",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "1373",
       "estatus": "Fuera"
     },
     {
@@ -85,15 +73,7 @@
       "estatus": "Fuera"
     },
     {
-      "id": "9224",
-      "estatus": "Fuera"
-    },
-    {
       "id": "9493",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "13279",
       "estatus": "Fuera"
     },
     {
@@ -103,18 +83,6 @@
     {
       "id": "9221",
       "estatus": "Duda"
-    },
-    {
-      "id": "2216",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "5872",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "7600",
-      "estatus": "Fuera"
     },
     {
       "id": "8161",
@@ -157,12 +125,8 @@
       "estatus": "Fuera"
     },
     {
-      "id": "13833",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "2505",
-      "estatus": "Fuera"
+      "id": "9509",
+      "estatus": "Duda"
     },
     {
       "id": "2133",
@@ -173,6 +137,14 @@
       "estatus": "Fuera"
     },
     {
+      "id": "8112",
+      "estatus": "Duda"
+    },
+    {
+      "id": "13279",
+      "estatus": "Duda"
+    },
+    {
       "id": "11557",
       "estatus": "Fuera"
     },
@@ -181,31 +153,19 @@
       "estatus": "Duda"
     },
     {
-      "id": "9229",
-      "estatus": "Duda"
-    },
-    {
       "id": "9753",
-      "estatus": "Fuera"
+      "estatus": "Duda"
     },
     {
       "id": "6904",
       "estatus": "Fuera"
     },
     {
-      "id": "8135",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "13150",
-      "estatus": "Fuera"
+      "id": "2216",
+      "estatus": "Duda"
     },
     {
       "id": "8126",
-      "estatus": "Fuera"
-    },
-    {
-      "id": "12509",
       "estatus": "Fuera"
     },
     {
@@ -217,7 +177,47 @@
       "estatus": "Fuera"
     },
     {
-      "id": "4227",
+      "id": "7571",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "1373",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5892",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "2449",
+      "estatus": "Duda"
+    },
+    {
+      "id": "12536",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "5854",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "4147",
+      "estatus": "Duda"
+    },
+    {
+      "id": "5872",
+      "estatus": "Duda"
+    },
+    {
+      "id": "7083",
+      "estatus": "Fuera"
+    },
+    {
+      "id": "10236",
+      "estatus": "Duda"
+    },
+    {
+      "id": "8110",
       "estatus": "Fuera"
     }
   ],
