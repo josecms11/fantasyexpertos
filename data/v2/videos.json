@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-30T20:55:34.779Z",
+  "actualizado": "2026-12-30T21:00:35.162Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "ct6AhQH6o_A",
+      "titulo": "Derrick Henry te eliminó",
+      "fecha": "2026-12-30T21:00:32+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "0JCIPGJAcl0",
       "titulo": "13-13. Nadie quiso ganar este partido",
@@ -413,13 +420,6 @@
       "titulo": "SEMANA 8 NFL | BUCKY IRVING SE ROBA LOS REFLECTORES Y TODO LO QUE DEJÓ LA JORNADA",
       "fecha": "2026-11-04T04:41:54+00:00",
       "vistas": 6,
-      "corto": false
-    },
-    {
-      "id": "n8S0MyCko14",
-      "titulo": "¡LAMAR JACKSON REGRESA! 👀🔥 | LO QUE SIGNIFICA PARA FANTASY FOOTBALL",
-      "fecha": "2026-10-29T15:00:26+00:00",
-      "vistas": 40,
       "corto": false
     }
   ]
