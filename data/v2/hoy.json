@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T03:04:34.865Z",
-  "ultimaIA": "2026-12-30T02:49:34.295Z",
+  "actualizado": "2026-12-30T03:09:35.915Z",
+  "ultimaIA": "2026-12-30T03:09:35.915Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,47 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261230024900",
-      "fecha": "2026-12-30T02:49:34.295Z",
+      "id": "n20261230030900",
+      "fecha": "2026-12-30T03:09:35.915Z",
       "semana": 17,
-      "titulo": "Stefon Diggs sin práctica por enfermedad en semana 17",
+      "titulo": "Jameis Winston regresa con Giants en semana 17",
       "claves": [
-        "Stefon Diggs figura como no participante",
-        "Reporte estimado emitido sin práctica real",
-        "Comandantes preparan juego ante Jaguars"
+        "Regresa la imprevisibilidad con Jameis Winston",
+        "Nueva oportunidad clave para la ofensiva",
+        "Buscan cumplir metas de la temporada"
       ],
-      "contexto": "Los Comandantes no realizaron práctica el martes, pero la liga les exigió entregar un reporte estimado de lesiones de cara al duelo del sábado contra los Jaguares. En este ejercicio, Stefon Diggs apareció como no participante debido a una enfermedad, encendiendo las alertas sobre su disponibilidad para el cierre de temporada en fantasy football.",
-      "fantasy": "Impacta negativamente la confianza en Stefon Diggs para las ligas de fantasy en la semana 17. Al figurar como questionable por enfermedad, debes monitorear sus siguientes prácticas y tener listo un plan de emergencia en caso de que no logre recuperarse a tiempo para alinearlo en tus alineaciones titulares.",
-      "equipo_impacto": "La ausencia temporal de Stefon Diggs en el reporte obliga al cuerpo técnico de los Comandantes a evaluar alternativas en el juego aéreo, restando estabilidad ofensiva al equipo en un momento crucial de la temporada.",
-      "accion": "Monitorea de cerca el reporte de lesionados y ten una opción de respaldo lista en tu banca.",
+      "contexto": "Los New York Giants recuperan la imprevisibilidad de Jameis Winston en un momento crítico de la temporada. Winston declaró que hará lo necesario para que el equipo logre lo que se propusieron desde el principio del año, señalando que ese momento es ahora.",
+      "fantasy": "Impacto directo en ligas de fantasy para la semana 17. Evalúa con cuidado si confías en la volatilidad de los Giants para tus alineaciones de playoffs, ya que su ofensiva puede regalar grandes puntos o colapsar de la nada.",
+      "equipo_impacto": "La ofensiva cambia drásticamente con el estilo de juego de Jameis Winston, afectando el volumen y la repartición de balón para el resto de los compañeros en el campo.",
+      "accion": "Monitorea los reportes de última hora antes de alinear piezas de Giants.",
       "en": {
-        "titulo": "Stefon Diggs sits out practice with illness",
+        "titulo": "Jameis Winston returns for Giants in week 17",
         "claves": [
-          "Stefon Diggs listed as non-participant",
-          "Estimated injury report released early",
-          "Commanders prepare for Jaguars matchup"
+          "Unpredictability returns with Jameis Winston",
+          "Crucial new opportunity for the offense",
+          "Aiming to fulfill season goals"
         ],
-        "contexto": "The Commanders did not hold a practice on Tuesday but were required to release an estimated injury report ahead of Saturday's game against the Jaguars. In this report, Stefon Diggs was listed as a non-participant due to an illness, raising minor concerns regarding his status for fantasy football lineups.",
-        "fantasy": "This negatively impacts trust in Stefon Diggs for Week 17 fantasy leagues. Listed as questionable due to illness, you must monitor his upcoming practice participation and have a backup plan ready just in case he cannot suit up.",
-        "equipo_impacto": "Diggs' temporary absence forces the Commanders' coaching staff to re-evaluate their aerial attack options, slightly hurting offensive consistency at a critical point in the season.",
-        "accion": "Monitor the injury report closely and keep a backup option ready on your bench."
+        "contexto": "The New York Giants get the unpredictability of Jameis Winston back at a critical time of the season. Winston stated he will do whatever is required for the team to achieve what they set out to do from the very beginning of the year, noting that time is now.",
+        "fantasy": "Direct fantasy impact for week 17. Evaluate carefully if you trust the volatility of the Giants for your playoff lineups, as their offense can deliver huge points or collapse out of nowhere.",
+        "equipo_impacto": "The offense changes drastically with Jameis Winston's playing style, affecting the volume and ball distribution for the rest of the teammates on the field.",
+        "accion": "Monitor last-minute reports before starting any Giants pieces."
       },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "WAS",
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "NYG",
       "equipos": [
-        "WAS",
-        "JAX"
+        "NYG"
       ],
       "jugadores": [
-        "2449",
-        "8135"
+        "2306"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/stefon-diggs-treylon-burks-listed-023107898.html",
-          "t": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday"
+          "u": "https://sports.yahoo.com/nfl/articles/giants-unpredictability-jameis-winston-back-024815871.html",
+          "t": "Giants get the unpredictability of Jameis Winston back at critical time"
         }
       ],
       "menciona": []
@@ -272,8 +270,8 @@
     "11565",
     "1166",
     "8161",
-    "5119",
-    "9482"
+    "9482",
+    "5119"
   ],
   "duelo": {
     "a": "Joe Burrow",
