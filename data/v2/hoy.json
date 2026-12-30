@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T02:19:35.942Z",
-  "ultimaIA": "2026-12-30T01:19:34.574Z",
+  "actualizado": "2026-12-30T02:24:34.517Z",
+  "ultimaIA": "2026-12-30T02:24:34.517Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261230011900",
-      "fecha": "2026-12-30T01:19:34.574Z",
+      "id": "n20261230022400",
+      "fecha": "2026-12-30T02:24:34.517Z",
       "semana": 17,
-      "titulo": "Futuro de Brian Schottenheimer en duda con Cowboys",
+      "titulo": "Jaylinn Hawkins va a la reserva de lesionados",
       "claves": [
-        "Jerry Jones calificó de dolorosa la realidad de Cowboys",
-        "Dallas evalúa opciones para sustituir a Brian Schottenheimer",
-        "Sequía de 30 años sin finales de conferencia pesa"
+        "Jaylinn Hawkins termina la temporada en la lista de lesionados.",
+        "Jesse Minter confirmó la baja con 2 juegos restantes.",
+        "Rayshaun Benny asciende desde el equipo de prácticas."
       ],
-      "contexto": "Jerry Jones detalló la dolorosa realidad que atraviesa Dallas, reconociendo que 2 problemas principales impiden el regreso a playoffs. La franquicia enfrenta una sequía de 30 años sin llegar al juego de campeonato de conferencia. Ante este escenario, la organización comienza a explorar alternativas para relevar al coordinador ofensivo Brian Schottenheimer, buscando corregir el rumbo de una ofensiva que no cumplió los objetivos trazados este año.",
-      "fantasy": "La inestabilidad en el cuerpo técnico no altera de golpe la semana 17, pero genera dudas en ligas dinastía. Con Dak Prescott proyectado en 22.1 pts y CeeDee Lamb en 18.9 pts pese a su estatus Questionable, el esquema actual mantendrá su carga en redraft. Si los Cowboys cambian de mando en 2025, el valor de sus piezas clave podría transformarse favorablemente hacia esquemas de mayor ritmo y volumen por pase.",
-      "equipo_impacto": "El posible relevo de Brian Schottenheimer refleja la frustración de la gerencia con el rendimiento colectivo. Los Cowboys buscan romper 3 décadas de tropiezos y revitalizar un ataque estancado, lo que mantendrá bajo la lupa a todos los titulares en el cierre de campaña.",
-      "accion": "Mantén a los titulares habituales de Dallas en semana 17 mientras monitoreas cambios para dinastía.",
+      "contexto": "Los Baltimore Ravens anunciaron este martes que el profundo Jaylinn Hawkins fue colocado en la reserva de lesionados por el entrenador Jesse Minter, poniendo fin a su campaña de manera anticipada. Con esta baja sensible en la defensiva secundaria a falta de 2 encuentros, el equipo promovió al liniero defensivo novato Rayshaun Benny desde el equipo de prácticas al roster activo para cubrir su lugar.",
+      "fantasy": "Para los managers de fantasy football, este movimiento no altera directamente las proyecciones ofensivas en las ligas estándar. Sin embargo, la ausencia de Hawkins debilita la cobertura secundaria de los Ravens, lo que podría beneficiar sutilmente a los mariscales de campo y receptores rivales en las rondas finales de playoffs de fantasy.",
+      "equipo_impacto": "La defensiva de los Ravens pierde profundidad importante en la parte posterior del campo con la baja de Jaylinn Hawkins, obligando a reajustar asignaciones secundarias mientras el novato Rayshaun Benny intenta aportar solidez en la línea defensiva.",
+      "accion": "Monitorea los ajustes defensivos de Baltimore si enfrentas a su unidad en tu liga.",
+      "en": {
+        "titulo": "Jaylinn Hawkins placed on injured reserve",
+        "claves": [
+          "Jaylinn Hawkins' season ends on injured reserve.",
+          "Jesse Minter confirmed the absence with 2 games left.",
+          "Rayshaun Benny promoted from the practice squad."
+        ],
+        "contexto": "The Baltimore Ravens announced on Tuesday that safety Jaylinn Hawkins is heading to injured reserve, as confirmed by coach Jesse Minter, ending his season early with 2 games remaining. To fill the open spot, the team promoted rookie defensive lineman Rayshaun Benny from the practice squad to the active roster.",
+        "fantasy": "This transaction does not directly shift offensive fantasy values, but losing Hawkins weakens Baltimore's secondary depth, potentially offering a slight boost to opposing quarterbacks and pass-catchers in fantasy leagues.",
+        "equipo_impacto": "Baltimore's defense loses key secondary depth with Hawkins out, forcing scheme adjustments while rookie Rayshaun Benny steps up to reinforce the defensive line.",
+        "accion": "Keep an eye on Baltimore's defensive adjustments if facing their unit in your league."
+      },
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "BAL",
+      "equipos": [
+        "BAL"
+      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/article/as-jerry-jones-details-painful-reality-who-might-cowboys-explore-to-succeed-brian-schottenheimer-011429012.html",
-          "t": "As Jerry Jones details &#39;painful&#39; reality, who might Cowboys explore to succeed Brian Schottenheimer?"
+          "u": "https://sports.yahoo.com/nfl/articles/ravens-place-jaylinn-hawkins-season-021621186.html",
+          "t": "Ravens place S Jaylinn Hawkins on season-ending IR; promote DT Rayshaun Benny to active roster"
         }
       ],
-      "en": {
-        "titulo": "Brian Schottenheimer future in doubt with the Cowboys",
-        "claves": [
-          "Jerry Jones called Dallas current reality painful",
-          "Cowboys explore potential replacements for Brian Schottenheimer",
-          "Franchise faces a 30-year conference championship drought"
-        ],
-        "contexto": "Jerry Jones addressed Dallas painful reality, noting that 2 major issues have derailed another playoff push. The franchise is desperate to snap a 30-year drought without reaching a conference championship game. With expectations unmet, Dallas is now considering potential candidates to replace Brian Schottenheimer as offensive coordinator, signaling that major structural changes could be imminent for an offense that fell short when it mattered most.",
-        "fantasy": "Staff uncertainty does not immediately alter week 17 matchups, but it carries dynasty implications. Dak Prescott is projected for 22.1 pts and CeeDee Lamb for 18.9 pts despite being Questionable, meaning elite starters remain locked in redraft championships. However, a potential coaching shakeup could drastically raise the ceiling of Dallas skill players heading into 2025 if a modernized, pass-heavy offensive coordinator takes control.",
-        "equipo_impacto": "Exploring alternatives to Brian Schottenheimer confirms front office frustration after missing expectations. Dallas seeks to end a 30-year drought, placing every offensive contributor under intense evaluation before inevitable offseason restructuring.",
-        "accion": "Start your trusted Dallas studs in week 17 while evaluating dynasty assets."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "DAL",
-      "equipos": [
-        "DAL"
-      ],
-      "jugadores": [],
       "menciona": []
     }
   ],
@@ -235,8 +235,8 @@
     "11783",
     "13301",
     "13296",
-    "8134",
     "11655",
+    "8134",
     "1264",
     "JAX",
     "2306",
