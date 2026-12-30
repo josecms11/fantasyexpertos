@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T01:14:34.901Z",
-  "ultimaIA": "2026-12-30T00:54:11.701Z",
+  "actualizado": "2026-12-30T01:19:34.574Z",
+  "ultimaIA": "2026-12-30T01:19:34.574Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,49 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261230005400",
-      "fecha": "2026-12-30T00:54:11.701Z",
+      "id": "n20261230011900",
+      "fecha": "2026-12-30T01:19:34.574Z",
       "semana": 17,
-      "titulo": "Caleb Williams comanda a Bears rumbo a semana 17",
+      "titulo": "Futuro de Brian Schottenheimer en duda con Cowboys",
       "claves": [
-        "Bears suben en power rankings para la semana 17.",
-        "Caleb Williams proyecta 20.2 puntos en el modelo FX.",
-        "Kyle Monangai queda descartado por lesión de rodilla."
+        "Jerry Jones calificó de dolorosa la realidad de Cowboys",
+        "Dallas evalúa opciones para sustituir a Brian Schottenheimer",
+        "Sequía de 30 años sin finales de conferencia pesa"
       ],
-      "contexto": "Rumbo a la penúltima semana del calendario regular, Sam Householder de Yahoo Sports recopiló los rankings de poder de toda la NFL, donde Chicago Bears acapara reflectores tras consolidar su ascenso competitivo. El equipo llega a la semana 17 en plena lucha, respaldado por un ataque que ha mostrado consistencia bajo el mando de Caleb Williams.",
-      "fantasy": "Williams aparece con una proyección de 20.2 puntos en el modelo FX, situándose como un titular viable de calibre QB1 en ligas de 10 y 12 equipos para la semana 17. Con Kyle Monangai descartado por problema en la rodilla, el juego aéreo y D'Andre Swift, quien proyecta 17.1 unidades, asumirán toda la carga ofensiva, aumentando el techo de Williams.",
-      "equipo_impacto": "La ausencia oficial de Kyle Monangai por lesión de rodilla despeja el comité terrestre para D'Andre Swift, consolidando un esquema más predecible y eficiente. Esta concentración de toques favorece la cadencia de pases de Williams, brindando estabilidad al ataque de Chicago.",
-      "accion": "Alinea con confianza a Caleb Williams como QB1 confiable en tus finales de fantasy de la semana 17.",
-      "en": {
-        "titulo": "Caleb Williams Leads Bears Surge Into Week 17",
-        "claves": [
-          "Bears climb power rankings heading into week 17.",
-          "Caleb Williams projected at 20.2 fantasy points.",
-          "Kyle Monangai ruled out due to knee injury."
-        ],
-        "contexto": "Heading into the penultimate week of the regular season, Yahoo Sports writer Sam Householder highlighted Chicago's rise across various league-wide power rankings. The Bears enter week 17 carrying major momentum, fueled by consistent offensive execution and leadership under center from Caleb Williams, who has successfully stabilized the unit during high-stakes divisional matchups down the regular season stretch.",
-        "fantasy": "Williams boasts a 20.2-point projection in FX models, cementing him as a solid QB1 start in 10-team and 12-team leagues for week 17. With Kyle Monangai ruled out due to a knee injury, Chicago will funnel touches to D'Andre Swift, who projects for 17.1 fantasy points, giving Williams elevated passing volume and excellent upside in championship matchups.",
-        "equipo_impacto": "Monangai's absence due to his knee injury consolidates the backfield around D'Andre Swift, streamlining Chicago's play-calling. This backfield clarity helps Williams sustain drives and benefits the entire offense, allowing receivers to thrive in single coverage.",
-        "accion": "Start Caleb Williams with confidence as a top QB1 option in week 17 fantasy finals."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CHI",
-      "equipos": [
-        "CHI"
-      ],
-      "jugadores": [
-        "11560",
-        "6790",
-        "12534"
-      ],
+      "contexto": "Jerry Jones detalló la dolorosa realidad que atraviesa Dallas, reconociendo que 2 problemas principales impiden el regreso a playoffs. La franquicia enfrenta una sequía de 30 años sin llegar al juego de campeonato de conferencia. Ante este escenario, la organización comienza a explorar alternativas para relevar al coordinador ofensivo Brian Schottenheimer, buscando corregir el rumbo de una ofensiva que no cumplió los objetivos trazados este año.",
+      "fantasy": "La inestabilidad en el cuerpo técnico no altera de golpe la semana 17, pero genera dudas en ligas dinastía. Con Dak Prescott proyectado en 22.1 pts y CeeDee Lamb en 18.9 pts pese a su estatus Questionable, el esquema actual mantendrá su carga en redraft. Si los Cowboys cambian de mando en 2025, el valor de sus piezas clave podría transformarse favorablemente hacia esquemas de mayor ritmo y volumen por pase.",
+      "equipo_impacto": "El posible relevo de Brian Schottenheimer refleja la frustración de la gerencia con el rendimiento colectivo. Los Cowboys buscan romper 3 décadas de tropiezos y revitalizar un ataque estancado, lo que mantendrá bajo la lupa a todos los titulares en el cierre de campaña.",
+      "accion": "Mantén a los titulares habituales de Dallas en semana 17 mientras monitoreas cambios para dinastía.",
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-17-power-003915004.html",
-          "t": "Chicago Bears week 17 power rankings roundup"
+          "u": "https://sports.yahoo.com/nfl/article/as-jerry-jones-details-painful-reality-who-might-cowboys-explore-to-succeed-brian-schottenheimer-011429012.html",
+          "t": "As Jerry Jones details &#39;painful&#39; reality, who might Cowboys explore to succeed Brian Schottenheimer?"
         }
       ],
+      "en": {
+        "titulo": "Brian Schottenheimer future in doubt with the Cowboys",
+        "claves": [
+          "Jerry Jones called Dallas current reality painful",
+          "Cowboys explore potential replacements for Brian Schottenheimer",
+          "Franchise faces a 30-year conference championship drought"
+        ],
+        "contexto": "Jerry Jones addressed Dallas painful reality, noting that 2 major issues have derailed another playoff push. The franchise is desperate to snap a 30-year drought without reaching a conference championship game. With expectations unmet, Dallas is now considering potential candidates to replace Brian Schottenheimer as offensive coordinator, signaling that major structural changes could be imminent for an offense that fell short when it mattered most.",
+        "fantasy": "Staff uncertainty does not immediately alter week 17 matchups, but it carries dynasty implications. Dak Prescott is projected for 22.1 pts and CeeDee Lamb for 18.9 pts despite being Questionable, meaning elite starters remain locked in redraft championships. However, a potential coaching shakeup could drastically raise the ceiling of Dallas skill players heading into 2025 if a modernized, pass-heavy offensive coordinator takes control.",
+        "equipo_impacto": "Exploring alternatives to Brian Schottenheimer confirms front office frustration after missing expectations. Dallas seeks to end a 30-year drought, placing every offensive contributor under intense evaluation before inevitable offseason restructuring.",
+        "accion": "Start your trusted Dallas studs in week 17 while evaluating dynasty assets."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "DAL",
+      "equipos": [
+        "DAL"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
@@ -257,8 +253,8 @@
     "DET",
     "8154",
     "12502",
-    "7694",
     "12472",
+    "7694",
     "12787",
     "12499",
     "12534",
