@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T00:49:11.253Z",
-  "ultimaIA": "2026-12-30T00:29:12.458Z",
+  "actualizado": "2026-12-30T00:54:11.701Z",
+  "ultimaIA": "2026-12-30T00:54:11.701Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,47 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261230002900",
-      "fecha": "2026-12-30T00:29:12.458Z",
+      "id": "n20261230005400",
+      "fecha": "2026-12-30T00:54:11.701Z",
       "semana": 17,
-      "titulo": "Ty Simpson y el plan estilo Patrick Mahomes",
+      "titulo": "Caleb Williams comanda a Bears rumbo a semana 17",
       "claves": [
-        "Yahoo Sports analiza el plan de Rams para iniciar a Ty Simpson.",
-        "Comparan la estrategia con el desarrollo inicial de Patrick Mahomes en Chiefs.",
-        "Movimiento con impacto clave para ligas de dinastía y formatos Superflex."
+        "Bears suben en power rankings para la semana 17.",
+        "Caleb Williams proyecta 20.2 puntos en el modelo FX.",
+        "Kyle Monangai queda descartado por lesión de rodilla."
       ],
-      "contexto": "De acuerdo con Yahoo Sports, los Rams contemplan una estrategia para darle la titularidad a Ty Simpson similar al plan que usaron los Chiefs con Patrick Mahomes. El análisis expone que llevarlo con calma y proyectar su inicio bajo ese modelo puede marcar la pauta para Los Ángeles. Mientras la franquicia evalúa el futuro inmediato de la posición, el enfoque recae en gestionar su debut sin presiones desmedidas rumbo al cierre de la temporada.",
-      "fantasy": "En ligas de redraft de 1 QB, Ty Simpson no tiene valor inmediato para la semana 17 y debe dejarse libre. Sin embargo, en formatos de dinastía o ligas Superflex, su perfil sube radicalmente como una adición prioritaria para asegurar profundidad a largo plazo. Cualquier mariscal novato proyectado a iniciar bajo un sistema favorable merece ser resguardado en la banca antes de que su costo aumente en el mercado de waivers.",
-      "equipo_impacto": "El ataque de Rams busca certidumbre a futuro en los controles. Con receptores mermados y armas en reserva lesionada, un plan metódico con Ty Simpson busca protegerlo mientras la ofensiva se apoya en su juego terrestre y asignaciones de pase corto para reducir riesgos.",
-      "accion": "Agrega de inmediato a Ty Simpson en ligas de dinastía o Superflex como apuesta a futuro.",
+      "contexto": "Rumbo a la penúltima semana del calendario regular, Sam Householder de Yahoo Sports recopiló los rankings de poder de toda la NFL, donde Chicago Bears acapara reflectores tras consolidar su ascenso competitivo. El equipo llega a la semana 17 en plena lucha, respaldado por un ataque que ha mostrado consistencia bajo el mando de Caleb Williams.",
+      "fantasy": "Williams aparece con una proyección de 20.2 puntos en el modelo FX, situándose como un titular viable de calibre QB1 en ligas de 10 y 12 equipos para la semana 17. Con Kyle Monangai descartado por problema en la rodilla, el juego aéreo y D'Andre Swift, quien proyecta 17.1 unidades, asumirán toda la carga ofensiva, aumentando el techo de Williams.",
+      "equipo_impacto": "La ausencia oficial de Kyle Monangai por lesión de rodilla despeja el comité terrestre para D'Andre Swift, consolidando un esquema más predecible y eficiente. Esta concentración de toques favorece la cadencia de pases de Williams, brindando estabilidad al ataque de Chicago.",
+      "accion": "Alinea con confianza a Caleb Williams como QB1 confiable en tus finales de fantasy de la semana 17.",
       "en": {
-        "titulo": "Ty Simpson Follows The Patrick Mahomes Starting Blueprint",
+        "titulo": "Caleb Williams Leads Bears Surge Into Week 17",
         "claves": [
-          "Yahoo Sports analyzes Rams blueprint to start rookie Ty Simpson.",
-          "Strategy follows the path Chiefs took with Patrick Mahomes.",
-          "High-upside stash for deep dynasty and Superflex leagues."
+          "Bears climb power rankings heading into week 17.",
+          "Caleb Williams projected at 20.2 fantasy points.",
+          "Kyle Monangai ruled out due to knee injury."
         ],
-        "contexto": "According to Yahoo Sports, the Rams are looking at a blueprint to start Ty Simpson that mirrors how the Chiefs brought along Patrick Mahomes. The report emphasizes taking a deliberate approach with the young quarterback rather than rushing him into action. As Los Angeles evaluates its long-term direction under center, modeling his development after Mahomes provides an intriguing structural path for the franchise heading into the final stretch.",
-        "fantasy": "In standard 1 QB redraft leagues, Ty Simpson holds zero standalone value for Week 17 and should remain on waivers. However, his outlook rises dramatically in deep dynasty formats and Superflex leagues as an essential stash. Any quarterback being groomed for starting opportunities under a Sean McVay offense is worth holding before his market price climbs, even if immediate starting lineups cannot trust him yet.",
-        "equipo_impacto": "Los Angeles continues managing severe pass-catching absences on injured reserve. Transitioning toward Ty Simpson under a structured developmental plan would lean heavily on the ground attack and high-percentage throws to ease him in while limiting turnover danger.",
-        "accion": "Stash Ty Simpson immediately in dynasty and Superflex formats as a forward-looking asset."
+        "contexto": "Heading into the penultimate week of the regular season, Yahoo Sports writer Sam Householder highlighted Chicago's rise across various league-wide power rankings. The Bears enter week 17 carrying major momentum, fueled by consistent offensive execution and leadership under center from Caleb Williams, who has successfully stabilized the unit during high-stakes divisional matchups down the regular season stretch.",
+        "fantasy": "Williams boasts a 20.2-point projection in FX models, cementing him as a solid QB1 start in 10-team and 12-team leagues for week 17. With Kyle Monangai ruled out due to a knee injury, Chicago will funnel touches to D'Andre Swift, who projects for 17.1 fantasy points, giving Williams elevated passing volume and excellent upside in championship matchups.",
+        "equipo_impacto": "Monangai's absence due to his knee injury consolidates the backfield around D'Andre Swift, streamlining Chicago's play-calling. This backfield clarity helps Williams sustain drives and benefits the entire offense, allowing receivers to thrive in single coverage.",
+        "accion": "Start Caleb Williams with confidence as a top QB1 option in week 17 fantasy finals."
       },
-      "etiqueta": "WAIVER",
+      "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "LAR",
+      "equipo": "CHI",
       "equipos": [
-        "LAR",
-        "KC"
+        "CHI"
       ],
       "jugadores": [
-        "13275",
-        "4046"
+        "11560",
+        "6790",
+        "12534"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/only-one-example-ty-simpson-001520356.html",
-          "t": "There is only one example for Ty Simpson"
+          "u": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-17-power-003915004.html",
+          "t": "Chicago Bears week 17 power rankings roundup"
         }
       ],
       "menciona": []
@@ -246,8 +246,8 @@
     "2306",
     "11435",
     "12524",
-    "12533",
-    "13281"
+    "13281",
+    "12533"
   ],
   "soltados": [
     "NO",
