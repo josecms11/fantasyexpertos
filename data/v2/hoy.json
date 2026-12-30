@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T05:19:34.861Z",
-  "ultimaIA": "2026-12-30T03:34:34.965Z",
+  "actualizado": "2026-12-30T05:24:34.870Z",
+  "ultimaIA": "2026-12-30T05:24:34.870Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,50 +14,49 @@
   ],
   "noticias": [
     {
-      "id": "n20261230033400",
-      "fecha": "2026-12-30T03:34:34.965Z",
+      "id": "n20261230052400",
+      "fecha": "2026-12-30T05:24:34.870Z",
       "semana": 17,
-      "titulo": "George Pickens y la polémica de su banca",
+      "titulo": "Commanders listos para la acción sabatina",
       "claves": [
-        "Reporte inicial sobre George Pickens fue retractado por NFL Network",
-        "Banca en semana 15 contra Rams generó gran controversia",
-        "Situación de Pickens en Cowboys sigue bajo intenso escrutinio"
+        "Washington enfrenta a Jacksonville este sábado",
+        "El equipo busca cerrar fuerte la campaña",
+        "Jayden Daniels comanda el ataque decisivo"
       ],
-      "contexto": "La NFL Network se retractó de una parte importante del reporte sobre George Pickens. El receptor de los Cowboys fue enviado a la banca durante la primera serie ofensiva en la derrota de la semana 15 ante los Rams, un evento que desató un debate mediático intenso y muchas dudas sobre su estatus actual dentro del esquema de Dallas.",
-      "fantasy": "Impacto en fantasy: Es una situación de alto riesgo. La inestabilidad en su tiempo de juego y la confusión mediática lo convierten en una opción volátil para la semana 17. Evita confiar en él como pieza central de tu alineación; su inconsistencia y los problemas internos de los Cowboys sugieren que es mejor buscar alternativas con mayor seguridad de targets.",
-      "equipo_impacto": "La incertidumbre sobre Pickens altera la jerarquía de receptores en Dallas. Si su tiempo de juego se ve limitado nuevamente, CeeDee Lamb podría absorber mayor volumen, aunque la situación distrae al cuerpo técnico en un momento crítico de la temporada.",
-      "accion": "Mantén a George Pickens en tu banca para evitar sorpresas negativas.",
+      "contexto": "Los Commanders se preparan para un duelo crucial de visita ante los Jaguars programado para este sábado. La gerencia y el cuerpo técnico afinan detalles para mantener la inercia positiva en la recta final de la temporada regular.",
+      "fantasy": "Impacto directo en tus alineaciones de fantasy para la semana 17 al adelantarse el partido al sábado. Asegúrate de mover tus piezas a tiempo en ligas con alineaciones estrictas y revisa los reportes médicos finales antes del silbatazo inicial.",
+      "equipo_impacto": "La ofensiva de Washington ajusta sus horarios de preparación habituales, obligando a los jugadores a modificar su rutina semanal de entrenamientos y descanso de cara al compromiso.",
+      "accion": "Mueve a tus jugadores de Washington al cuadro titular antes del inicio del partido del sábado.",
       "en": {
-        "titulo": "George Pickens benching controversy remains a hot topic",
+        "titulo": "Commanders ready for Saturday action",
         "claves": [
-          "NFL Network retracted initial report on George Pickens",
-          "Week 15 benching against Rams caused major controversy",
-          "Pickens' role in Dallas remains under intense scrutiny"
+          "Washington faces Jacksonville this Saturday",
+          "The team seeks a strong season finish",
+          "Jayden Daniels leads the decisive offense"
         ],
-        "contexto": "NFL Network retracted a portion of their report regarding George Pickens. The Cowboys receiver was benched during the opening drive of the Week 15 loss to the Rams, triggering significant media debate and questions regarding his standing within the Dallas offensive scheme.",
-        "fantasy": "Fantasy impact: This is a high-risk situation. His playing time volatility and media confusion make him a shaky start for Week 17. Avoid relying on him as a core starter; his inconsistency and the Cowboys' internal issues suggest looking for safer alternatives with guaranteed targets.",
-        "equipo_impacto": "The uncertainty surrounding Pickens shifts the receiver hierarchy in Dallas. If his snap count is limited, CeeDee Lamb may see increased volume, though the distraction affects the coaching staff during a critical stretch.",
-        "accion": "Keep George Pickens on your bench to avoid negative surprises."
+        "contexto": "The Commanders are preparing for a crucial away matchup against the Jaguars scheduled for this Saturday. Management and the coaching staff are fine-tuning details to maintain positive momentum down the stretch of the regular season.",
+        "fantasy": "Direct impact on your week 17 fantasy lineups since the game moves to Saturday. Make sure to adjust your roster on time in leagues with strict lineups and check final injury reports before kickoff.",
+        "equipo_impacto": "Washington's offense adjusts its usual preparation schedule, forcing players to modify their weekly training and rest routine ahead of the matchup.",
+        "accion": "Move your Washington players into your starting lineup before Saturday's kickoff."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "DAL",
+      "impacto": "NEUTRO",
+      "equipo": "WAS",
       "equipos": [
-        "DAL",
-        "LAR"
+        "WAS",
+        "JAX"
       ],
-      "jugadores": [
-        "8137",
-        "6786"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/nfl-network-reporter-retracts-portion-032402420.html",
-          "t": "NFL Network reporter retracts portion of George Pickens report"
+          "u": "https://sports.yahoo.com/nfl/articles/job-not-finished-jayden-daniels-050000069.html",
+          "t": "The job’s not finished for Jayden Daniels & Commanders – All aTwitter"
         }
       ],
-      "menciona": []
+      "menciona": [
+        "11566"
+      ]
     }
   ],
   "lesionados": [
@@ -235,8 +234,8 @@
     "13289",
     "13269",
     "BUF",
-    "SF",
     "11783",
+    "SF",
     "13301",
     "11655",
     "2306",
