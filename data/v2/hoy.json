@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-29T23:59:13.740Z",
-  "ultimaIA": "2026-12-29T14:03:27.586Z",
+  "actualizado": "2026-12-30T00:04:12.172Z",
+  "ultimaIA": "2026-12-30T00:04:12.172Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,46 +14,92 @@
   ],
   "noticias": [
     {
-      "id": "n20261229140300",
-      "fecha": "2026-12-29T14:03:27.586Z",
+      "id": "n20261230000400",
+      "fecha": "2026-12-30T00:04:12.172Z",
       "semana": 17,
-      "titulo": "Lesión de Mike Evans compromete ataque de 49ers",
+      "titulo": "Jacory Croskey-Merritt impulsa el ataque de Commanders",
       "claves": [
-        "Mike Evans reportado fuera por lesión en el talón de Aquiles.",
-        "San Francisco sufre bajas importantes rumbo a la semana 17.",
-        "Brock Purdy y George Kittle absorberán el volumen aéreo."
+        "Gran volumen terrestre en Commanders",
+        "Aprovecha bajas en el cuerpo receptor",
+        "Opción valiosa para semana 17"
       ],
-      "contexto": "Las alarmas se encendieron en San Francisco tras reaparecer los problemas físicos en la ofensiva. El receptor Mike Evans quedó fuera para la semana 17 por una lesión en el talón de Aquiles, según los reportes oficiales del equipo. Esta baja representa un golpe severo para la estructura del esquema aéreo de los 49ers en la recta final de la temporada regular, donde necesitaban a su estelar listo para competir.",
-      "fantasy": "Con Mike Evans fuera por lesión de Aquiles, queda estrictamente prohibido alinearlo en tus finales de fantasy de semana 17. Su ausencia reduce el techo aéreo general, pero consolida el volumen del ala cerrada George Kittle, proyectado con 12.6 pts PPR. El pasador Brock Purdy mantiene una proyección de 22.1 pts PPR, aunque su margen de error se reduce drásticamente en formatos de 12 equipos sin su objetivo profundo principal.",
-      "equipo_impacto": "La baja de Mike Evans obliga al coordinador ofensivo a reestructurar las trayectorias profundas. George Kittle tomará el rol como primera opción en la zona roja, mientras el ataque terrestre buscará proteger a Brock Purdy ajustando las lecturas tras la línea de golpeo.",
-      "accion": "Sienta inmediatamente a Mike Evans en la semana 17 y busca receptores en el waiver.",
-      "en": {
-        "titulo": "Mike Evans Achilles Injury Dents 49ers Offense",
-        "claves": [
-          "Mike Evans ruled out with Achilles tendon injury.",
-          "San Francisco faces major offensive setbacks heading into week 17.",
-          "Brock Purdy and George Kittle must absorb target volume."
-        ],
-        "contexto": "Alarm bells rang in San Francisco as injury troubles resurfaced for their offense. Wide receiver Mike Evans has been ruled out for week 17 due to an Achilles injury, according to team reports. This absence strikes a severe blow to the 49ers passing scheme down the stretch of the regular season, right when they needed their star receiver available to maintain momentum for playoff contention.",
-        "fantasy": "With Mike Evans officially out with an Achilles injury, he must sit on your bench for week 17 fantasy championship matchups. His absence lowers the overall passing ceiling but locks in high target volume for tight end George Kittle, projected for 12.6 PPR pts. Quarterback Brock Purdy maintains a 22.1 PPR pts projection, though his floor becomes riskier in 12-team leagues without his top deep target available.",
-        "equipo_impacto": "Mike Evans being out forces the offensive coordinator to restructure deep passing routes. George Kittle becomes the clear top target in the red zone, while the run game must help protect Brock Purdy by simplifying read options behind the line of scrimmage.",
-        "accion": "Bench Mike Evans immediately in week 17 and target wide receiver replacements on waivers."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "BAJA",
-      "equipo": "SF",
-      "equipos": [
-        "SF"
-      ],
-      "jugadores": [
-        "2216"
-      ],
+      "contexto": "Ante la baja de múltiples receptores clave en el equipo de Washington, Jacory Croskey-Merritt asumió un rol protagónico por la vía terrestre. El corredor ha dado una chispa muy necesitada al ataque de Commanders en esta recta final. Su reciente rendimiento lo consolida como el motor principal de la ofensiva terrestre, aprovechando las oportunidades para generar yardas de alto impacto en momentos cruciales.",
+      "fantasy": "Con la escasez de receptores sanos en Washington, Croskey-Merritt adquiere un volumen sustancial de toques por juego. Es una opción sumamente atractiva de flex o RB2 en formatos PPR y estándar para la semana 17. Si disputas la final de tu liga fantasy, su techo de yardas terrestres y oportunidades en zona red lo convierten en una adición prioritaria desde la agencia libre.",
+      "equipo_impacto": "El ascenso de Croskey-Merritt alivia la presión sobre el mariscal de campo de Commanders. El ataque terrestre equilibrado permite sostener series ofensivas más largas y compensar la falta de profundidad en la posición de receptor abierto.",
+      "accion": "Alinea a Jacory Croskey-Merritt como RB2 o flex con confianza en semana 17.",
       "fuentes": [
         {
-          "m": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/news/six-lessons-learned-week-16-49ers-injury-worry-afc-race-heats-up/",
-          "t": "\n                        Six lessons learned in Week 16: 49ers&#039; familiar injury worries reemerge, under-the-radar AFC race heats up\n   "
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50912702/croskey-merritt-commanders-rush-jags-playoffs-nfc-east",
+          "t": "Jacory Croskey-Merritt has given Commanders' run game a needed spark"
         }
+      ],
+      "en": {
+        "titulo": "Jacory Croskey-Merritt sparks Commanders rushing attack",
+        "claves": [
+          "Heavy workload in Washington backfield",
+          "Capitalizing on depleted receiver room",
+          "Strong flex option for Week 17"
+        ],
+        "contexto": "With multiple wide receivers sidelined, Jacory Croskey-Merritt has stepped up to provide a much-needed spark for the Washington ground game. Both player and team have delivered impactful performances down the stretch, taking advantage of increased touches and becoming the focal point of the Commanders' rushing strategy in critical regular-season matchups.",
+        "fantasy": "Given Washington's depleted receiving corps, Croskey-Merritt is securing a safe volume of touches. He serves as a viable RB2 or flex play in all fantasy formats for Week 17 championships. His expanded goal-line usage and rushing efficiency make him a high-floor starter in fantasy lineups.",
+        "equipo_impacto": "Croskey-Merritt's surge takes significant pressure off the Commanders' passing game. A balanced ground attack allows Washington to sustain long drives and compensate for missing playmaker depth across the offense.",
+        "accion": "Start Jacory Croskey-Merritt as an RB2 or flex option in Week 17."
+      },
+      "etiqueta": "WAIVER",
+      "impacto": "SUBE",
+      "equipo": "WAS",
+      "equipos": [
+        "WAS"
+      ],
+      "jugadores": [
+        "12533"
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261230000401",
+      "fecha": "2026-12-30T00:04:12.172Z",
+      "semana": 17,
+      "titulo": "Jared Goff y Bo Nix debaten protagonismo semana 17",
+      "claves": [
+        "Duelo directo de proyección en semana 17",
+        "Goff lidera potente ofensiva de Lions",
+        "Nix aporta valor por aire y tierra"
+      ],
+      "contexto": "Analistas de ESPN abrieron el debate sobre quién tendrá un mejor desempeño en la semana 17 entre Jared Goff y Bo Nix. Ambos mariscales de campo llegan en momentos determinantes para sus respectivos equipos, ofreciendo perfiles distintos para los manejadores de fantasy que disputan la gran final de sus ligas en este cierre de campaña regular.",
+      "fantasy": "Goff proyecta como una opción segura de QB1 gracias al alto volumen aéreo y poderío de Detroit, ideal para quienes buscan un piso elevado. Por su parte, Nix mantiene valor intrínseco debido a su movilidad y yardaje terrestre en Denver. La decisión depende de si requieres el techo explosivo de Nix o la constancia pasadora de Goff en semana 17.",
+      "equipo_impacto": "Goff eleva las proyecciones de todos los receptores de Detroit en duelos de alto puntaje. Nix, por su parte, distribuye el balón eficientemente mientras complementa el ataque con sus propios acarreos.",
+      "accion": "Arranca a Jared Goff si buscas piso seguro o a Bo Nix por su movilidad.",
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/video/clip/_/id/50910457/clay-yates-debate-whether-jared-goff-bo-nix-better-week-17",
+          "t": "Clay, Yates debate whether Jared Goff or Bo Nix will have a better Week 17"
+        }
+      ],
+      "en": {
+        "titulo": "Jared Goff and Bo Nix battle for Week 17 fantasy priority",
+        "claves": [
+          "Key Week 17 matchup projections debate",
+          "Goff powers explosive Lions aerial attack",
+          "Nix provides dual-threat rushing upside"
+        ],
+        "contexto": "ESPN analysts debated whether Jared Goff or Bo Nix will deliver better fantasy numbers in Week 17. Both quarterbacks enter the final stretch of the regular season in crucial matchups, offering distinct fantasy profiles for managers striving to secure a championship title during this pivotal week.",
+        "fantasy": "Goff projects as a steady QB1 given Detroit's elite offensive efficiency, providing a high passing floor. Meanwhile, Nix offers dual-threat upside with his rushing ability for Denver. Fantasy managers must weigh Goff's consistent yardage against Nix's floor elevated by his rushing floor in Week 17.",
+        "equipo_impacto": "Goff maximizes the fantasy ceiling of Detroit's pass catchers in high-scoring environments. Nix keeps Denver's offense moving by extending plays with his mobility and spreading targets effectively.",
+        "accion": "Start Jared Goff for high passing floor or Bo Nix for dual-threat upside."
+      },
+      "etiqueta": "START",
+      "impacto": "NEUTRO",
+      "equipo": "DET",
+      "equipos": [
+        "DET",
+        "DEN"
+      ],
+      "jugadores": [
+        "3163",
+        "11563"
       ],
       "menciona": []
     }
@@ -226,8 +272,8 @@
     "12482",
     "CLE",
     "13303",
-    "LV",
     "12718",
+    "LV",
     "13289",
     "5995",
     "11729",
@@ -245,7 +291,7 @@
     "11435",
     "12524",
     "12533",
-    "6650"
+    "13281"
   ],
   "soltados": [
     "12535",
@@ -276,9 +322,9 @@
   "duelo": {
     "a": "Joe Burrow",
     "b": "Josh Allen",
-    "veredicto": "Arranca a Joe Burrow por su proyección de 23.9 pts frente a 23.7 pts de Josh Allen. Ambos son mariscales de campo élite para la semana 16, pero Burrow presenta un techo ligeramente superior en duelos cerrados."
+    "veredicto": "Arranca a Joe Burrow (26.7 pts proyectados) sobre Josh Allen (26 pts proyectados) en semana 17 debido a su ligera ventaja de volumen pasador en duelos de alta anotación."
   },
-  "dueloFecha": "2026-12-29T00:02:46.676Z",
+  "dueloFecha": "2026-12-30T00:04:12.172Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
