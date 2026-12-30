@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T11:44:55.283Z",
-  "ultimaIA": "2026-12-30T05:24:34.870Z",
+  "actualizado": "2026-12-30T11:49:55.212Z",
+  "ultimaIA": "2026-12-30T11:49:55.212Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,49 +14,49 @@
   ],
   "noticias": [
     {
-      "id": "n20261230052400",
-      "fecha": "2026-12-30T05:24:34.870Z",
+      "id": "n20261230114900",
+      "fecha": "2026-12-30T11:49:55.212Z",
       "semana": 17,
-      "titulo": "Commanders listos para la acción sabatina",
+      "titulo": "John Harbaugh aclara la situación de Cam Skattebo",
       "claves": [
-        "Washington enfrenta a Jacksonville este sábado",
-        "El equipo busca cerrar fuerte la campaña",
-        "Jayden Daniels comanda el ataque decisivo"
+        "John Harbaugh niega recorte de acarreos",
+        "Carga de Cam Skattebo limitada por circunstancias",
+        "Giants cayeron ante los Lions"
       ],
-      "contexto": "Los Commanders se preparan para un duelo crucial de visita ante los Jaguars programado para este sábado. La gerencia y el cuerpo técnico afinan detalles para mantener la inercia positiva en la recta final de la temporada regular.",
-      "fantasy": "Impacto directo en tus alineaciones de fantasy para la semana 17 al adelantarse el partido al sábado. Asegúrate de mover tus piezas a tiempo en ligas con alineaciones estrictas y revisa los reportes médicos finales antes del silbatazo inicial.",
-      "equipo_impacto": "La ofensiva de Washington ajusta sus horarios de preparación habituales, obligando a los jugadores a modificar su rutina semanal de entrenamientos y descanso de cara al compromiso.",
-      "accion": "Mueve a tus jugadores de Washington al cuadro titular antes del inicio del partido del sábado.",
+      "contexto": "Tras la derrota de los Giants frente a los Lions, surgieron dudas sobre el rol del corredor Cam Skattebo. El entrenador John Harbaugh desmintió tajantemente que la reducción en los acarreos del jugador se debiera a un incidente en la banca, aclarando que todo obedeció estrictamente a las circunstancias del desarrollo del partido.",
+      "fantasy": "Para tus alineaciones de fantasy en la semana 17, este reporte disipa los temores sobre un castigo disciplinario que marginara a Cam Skattebo. Aunque el duelo ante Detroit complicó el panorama ofensivo, el corredor se mantiene como una pieza viable en ligas profundas donde necesites volumen en la posición, sin el riesgo de una ausencia por berrinches en la banca.",
+      "equipo_impacto": "La ofensiva terrestre de los Giants depende de mantener el ritmo de juego para involucrar a Cam Skattebo. Despejar los rumores de tensiones internas asegura que el esquema no sufrirá cambios drásticos por motivos extradeportivos de cara al cierre de temporada.",
+      "accion": "Mantén a Cam Skattebo en tus planes de fantasy sin temor a castigos disciplinarios internos.",
       "en": {
-        "titulo": "Commanders ready for Saturday action",
+        "titulo": "John Harbaugh clarifies Cam Skattebo situation",
         "claves": [
-          "Washington faces Jacksonville this Saturday",
-          "The team seeks a strong season finish",
-          "Jayden Daniels leads the decisive offense"
+          "John Harbaugh denies cutting carries",
+          "Cam Skattebo workload limited by game circumstances",
+          "Giants lost to Lions"
         ],
-        "contexto": "The Commanders are preparing for a crucial away matchup against the Jaguars scheduled for this Saturday. Management and the coaching staff are fine-tuning details to maintain positive momentum down the stretch of the regular season.",
-        "fantasy": "Direct impact on your week 17 fantasy lineups since the game moves to Saturday. Make sure to adjust your roster on time in leagues with strict lineups and check final injury reports before kickoff.",
-        "equipo_impacto": "Washington's offense adjusts its usual preparation schedule, forcing players to modify their weekly training and rest routine ahead of the matchup.",
-        "accion": "Move your Washington players into your starting lineup before Saturday's kickoff."
+        "contexto": "Following the Giants loss to the Lions, questions arose regarding running back Cam Skattebos usage. Coach John Harbaugh strongly denied that the reduced workload was due to a sideline incident, clarifying that it was strictly a result of game circumstances.",
+        "fantasy": "For your week 17 fantasy lineups, this report eases fears of disciplinary punishment sidelining Cam Skattebo. Although the matchup against Detroit complicated the offensive outlook, the running back remains a viable piece in deeper leagues where you need volume, without the risk of a benching due to sideline issues.",
+        "equipo_impacto": "The Giants ground game relies on game script to keep Cam Skattebo involved. Clearing up internal tension rumors ensures the scheme wont suffer drastic changes for non-football reasons down the stretch.",
+        "accion": "Keep Cam Skattebo in your fantasy plans without fear of internal disciplinary benchings."
       },
       "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "WAS",
+      "equipo": "NYG",
       "equipos": [
-        "WAS",
-        "JAX"
+        "NYG",
+        "DET"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "12481"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/job-not-finished-jayden-daniels-050000069.html",
-          "t": "The job’s not finished for Jayden Daniels & Commanders – All aTwitter"
+          "u": "https://sports.yahoo.com/nfl/articles/one-day-later-john-harbaugh-113442003.html",
+          "t": "One day later, John Harbaugh denied cutting Cam Skattebo&#39;s carries over sideline incident"
         }
       ],
-      "menciona": [
-        "11566"
-      ]
+      "menciona": []
     }
   ],
   "lesionados": [
