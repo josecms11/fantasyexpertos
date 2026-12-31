@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-31T05:11:24.626Z",
+  "actualizado": "2026-12-31T05:16:25.144Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
     {
       "id": "r6euZiNMVyQ",
       "titulo": "De cortado a héroe: Audric Estimé",
       "fecha": "2026-12-31T02:00:24+00:00",
-      "vistas": 2,
+      "vistas": 0,
       "corto": true
     },
     {
       "id": "JuAwAEzZlVg",
       "titulo": "Davante Adams, la trampa de tu final",
       "fecha": "2026-12-31T01:00:13+00:00",
-      "vistas": 0,
+      "vistas": 32,
       "corto": true
     },
     {
@@ -27,7 +27,7 @@
       "id": "PFwoTs67gMs",
       "titulo": "DJ Moore regresó como Undertaker",
       "fecha": "2026-12-30T23:00:39+00:00",
-      "vistas": 0,
+      "vistas": 1,
       "corto": true
     },
     {
