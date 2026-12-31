@@ -1,18 +1,12 @@
 {
-  "fecha": "2026-12-31T17:37:18.794Z",
+  "fecha": "2026-12-31T17:42:06.964Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[0.9s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.0s] ESPN: lesiones 800 · noticias 50",
-    "[2.1s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[2.5s] Fuentes nuevas: 31 · horario pico · toca IA: false",
-    "[3.1s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[5.0s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[10.3s] IA OK con gemini-3.5-flash-lite",
-    "[10.3s] Blog: Lesión de Geno Smith: ¿juega en la semana 17 y qué hacer en fantasy? / Geno Smith injury update: will he play in Week 17? Fantasy impact",
-    "[15.3s] IA OK con gemini-3.5-flash-lite",
-    "[15.3s] Blog: ¿Vender o aguantar a Emanuel Wilson? Semana 17 / Should you hold or sell Emanuel Wilson? Week 17",
-    "[15.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 36/40"
+    "[2.1s] ESPN: lesiones 800 · noticias 50",
+    "[2.2s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[2.7s] Fuentes nuevas: 32 · horario pico · toca IA: false",
+    "[3.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 36/40"
   ]
 }
