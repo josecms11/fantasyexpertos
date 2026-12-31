@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T01:46:06.266Z",
-  "ultimaIA": "2026-12-31T01:26:04.877Z",
+  "actualizado": "2026-12-31T01:51:05.802Z",
+  "ultimaIA": "2026-12-31T01:51:05.802Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,47 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261231012600",
-      "fecha": "2026-12-31T01:26:04.877Z",
+      "id": "n20261231015100",
+      "fecha": "2026-12-31T01:51:05.802Z",
       "semana": 17,
-      "titulo": "Drake London mantiene duda tras protocolo de conmoción",
-      "claves": [
-        "London figura como cuestionable por conmoción para la semana 17.",
-        "El receptor estrella busca su aprobación médica antes del partido.",
-        "Su presencia define el volumen aéreo en la final fantasy."
-      ],
-      "contexto": "El reporte de lesiones previo a la semana 17 mantiene en zozobra a Falcons. Drake London continúa bajo supervisión tras ingresar al protocolo de conmoción cerebral. Su evolución durante los entrenamientos resulta crítica para determinar si recibe la alta médica a tiempo. Con el campeonato de fantasy en juego, la franquicia monitorea cada paso de su receptor principal antes de definir su disponibilidad oficial frente a su próximo rival.",
-      "fantasy": "Si London libra el protocolo, se mantiene como un WR2 sólido con potencial de WR1 en formatos PPR. En caso de quedar fuera, el volumen de pases se concentraría en Kyle Pitts Sr. siempre que juegue con su molestia en el pie. Quienes tengan a London deben asegurar un reemplazo de cobertura inmediata en la banca para no arriesgar la final si es descartado a última hora.",
-      "equipo_impacto": "La ausencia de London restaría un objetivo primario en la zona roja para la ofensiva de Atlanta. El esquema aéreo dependería más de pases cortos y del trabajo por tierra con Bijan Robinson, proyectado con 18.2 pts PPR esta semana 17.",
-      "accion": "Prepara un receptor sustituto en tu banca por si London no supera el protocolo de conmoción antes del domingo.",
-      "en": {
-        "titulo": "Drake London Questionable Due to Concussion Protocol",
-        "claves": [
-          "London is listed as questionable with a concussion for Week 17.",
-          "The star wide receiver is seeking final medical clearance.",
-          "His status impacts fantasy championship lineups significantly."
-        ],
-        "contexto": "The Week 17 injury report keeps the Falcons on high alert. Drake London remains under evaluation after entering concussion protocol. His daily progress in practice is vital to determine if he gains clearance prior to kickoff. With fantasy football championships on the line, Atlanta continues monitoring their top receiver's status before locking in his game-day availability.",
-        "fantasy": "If London clears protocol, he sits as a firm WR2 with WR1 upside in PPR formats. Should he sit, targets will shift toward Kyle Pitts Sr. provided his foot injury allows him to play. Fantasy managers holding London must secure a reliable replacement option on their bench in case he is ruled out prior to game time.",
-        "equipo_impacto": "Missing London deprives Atlanta of their primary red-zone receiver. The offensive scheme would lean heavily on short passes and ground work via Bijan Robinson, who is projected for 18.2 PPR pts in Week 17.",
-        "accion": "Bench a backup wide receiver ready to step in if London is ruled out."
-      },
-      "etiqueta": "LESIÓN",
-      "impacto": "NEUTRO",
-      "equipo": "ATL",
-      "equipos": [
-        "ATL"
-      ],
-      "jugadores": [
-        "8112"
-      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/fantasy/articles/nfl-week-17-injury-report-191208315.html",
-          "t": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, Jahmyr Gibbs"
+          "u": "https://sports.yahoo.com/nfl/articles/nfl-dominates-nba-christmas-tv-013458302.html",
+          "t": "NFL dominates NBA in Christmas TV ratings after leagues went head-to-head"
         }
       ],
+      "titulo": "El triunfo de Bills sobre Broncos enmarca jornada navideña",
+      "claves": [
+        "Bills superó a Broncos en duelo histórico de Navidad.",
+        "La NFL transmitió 3 juegos navideños frente a 5 de la NBA.",
+        "El impacto televisivo de la liga domina las audiencias en semana 17."
+      ],
+      "contexto": "La NFL volvió a imponer condiciones durante las fechas festivas al transmitir 3 partidos estelares en Navidad. En el choque principal, los Buffalo Bills derrotaron a los Denver Broncos en un encuentro que hizo historia por sus niveles de sintonía. La liga superó los 5 compromisos programados por la NBA en la misma jornada, consolidando el interés de los aficionados al futbol americano a finales de la temporada regular.",
+      "fantasy": "Aunque los ratings de televisión no suman puntos directos en tus ligas de fantasy, los duelos en fechas estelares como Navidad suelen exigir el máximo rendimiento de las estrellas. Jugadores de Bills y Broncos mantuvieron un volumen competitivo alto en la semana 17. Evalúa siempre cómo los calendarios festivos y los juegos en días atípicos modifican los descansos y la producción de tus titulares para los playoffs.",
+      "equipo_impacto": "Buffalo fortalece su impulso anímico tras vencer a Denver en este escenario nacional. La ofensiva de los Bills mantiene un ritmo constante de ejecuciones, lo cual sostiene el valor fantasy de sus piezas principales rumbo al cierre del torneo.",
+      "accion": "Revisa los calendarios de la semana 17 para anticipar descansos de tus jugadores estelares.",
+      "en": {
+        "titulo": "Bills win over Broncos headlines historical Christmas matchup",
+        "claves": [
+          "Bills defeated Broncos in a historic Christmas matchup.",
+          "NFL aired 3 Christmas games compared to NBA 5 games.",
+          "League television dominance continues heading into week 17."
+        ],
+        "contexto": "The NFL once again established its dominance during the holiday schedule by airing 3 marquee games on Christmas. In the primary matchup, the Buffalo Bills defeated the Denver Broncos in a game that made broadcast history. The league comfortably outpaced the 5 games scheduled by the NBA on the same date, solidifying fan engagement as the regular season enters its final stretch.",
+        "fantasy": "While television ratings do not yield direct fantasy points in your leagues, high-profile holiday matchups demand peak performance from key starters. Players from both the Bills and Broncos maintained heavy volume during week 17. Always evaluate how holiday scheduling and non-traditional game days impact rest periods and starter output as you finalize your fantasy playoff lineups.",
+        "equipo_impacto": "Buffalo builds momentum following their victory over Denver on a national stage. The Bills offense maintains consistent execution, preserving the fantasy value of their top options down the stretch.",
+        "accion": "Review week 17 schedules to anticipate rest periods for your key starters."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "BUF",
+      "equipos": [
+        "BUF",
+        "DEN"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
