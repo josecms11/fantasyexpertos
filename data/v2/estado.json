@@ -1,16 +1,12 @@
 {
-  "fecha": "2026-12-31T10:17:31.091Z",
+  "fecha": "2026-12-31T10:21:49.750Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
+    "[0.1s] YouTube: 15 nuevos, 60 en total",
+    "[1.1s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
     "[2.1s] ESPN: lesiones 800 · noticias 50",
     "[2.2s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[2.9s] Fuentes nuevas: 1 · horario normal · toca IA: true",
-    "[3.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[43.6s] IA OK con gemini-3.5-flash",
-    "[43.6s] Descartada: Christian McCaffrey lidera a 49ers en semana 17 → duplicada",
-    "[43.6s] Noticias nuevas verificadas: 0",
-    "[44.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 25/40"
+    "[2.8s] Fuentes nuevas: 0 · horario normal · toca IA: false",
+    "[3.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 25/40"
   ]
 }
