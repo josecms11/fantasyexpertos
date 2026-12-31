@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-30T23:56:05.312Z",
-  "ultimaIA": "2026-12-30T11:49:55.212Z",
+  "actualizado": "2026-12-31T00:01:08.468Z",
+  "ultimaIA": "2026-12-31T00:01:08.468Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,46 +14,90 @@
   ],
   "noticias": [
     {
-      "id": "n20261230114900",
-      "fecha": "2026-12-30T11:49:55.212Z",
+      "id": "n20261231000100",
+      "fecha": "2026-12-31T00:01:08.468Z",
       "semana": 17,
-      "titulo": "John Harbaugh aclara la situación de Cam Skattebo",
+      "titulo": "Bijan Robinson confirma su regreso para la semana 17",
       "claves": [
-        "John Harbaugh niega recorte de acarreos",
-        "Carga de Cam Skattebo limitada por circunstancias",
-        "Giants cayeron ante los Lions"
+        "Regresa en la semana 17 tras superar molestia física",
+        "Confirmado por el propio jugador para retomar actividad",
+        "Opción estelar de RB1 en todos los formatos"
       ],
-      "contexto": "Tras la derrota de los Giants frente a los Lions, surgieron dudas sobre el rol del corredor Cam Skattebo. El entrenador John Harbaugh desmintió tajantemente que la reducción en los acarreos del jugador se debiera a un incidente en la banca, aclarando que todo obedeció estrictamente a las circunstancias del desarrollo del partido.",
-      "fantasy": "Para tus alineaciones de fantasy en la semana 17, este reporte disipa los temores sobre un castigo disciplinario que marginara a Cam Skattebo. Aunque el duelo ante Detroit complicó el panorama ofensivo, el corredor se mantiene como una pieza viable en ligas profundas donde necesites volumen en la posición, sin el riesgo de una ausencia por berrinches en la banca.",
-      "equipo_impacto": "La ofensiva terrestre de los Giants depende de mantener el ritmo de juego para involucrar a Cam Skattebo. Despejar los rumores de tensiones internas asegura que el esquema no sufrirá cambios drásticos por motivos extradeportivos de cara al cierre de temporada.",
-      "accion": "Mantén a Cam Skattebo en tus planes de fantasy sin temor a castigos disciplinarios internos.",
+      "contexto": "El estelar corredor de Falcons, Bijan Robinson, declaró que regresará al emparrillado en la semana 17 tras perderse el juego anterior por una molestia en la rodilla. Robinson confirmó que se siente listo para retomar la carga de trabajo principal. Su presencia le devuelve explosividad al ataque de Atlanta en un momento crítico del calendario de la NFL.",
+      "fantasy": "La vuelta de Bijan Robinson es una excelente noticia para las finales de fantasy. Proyectado con 18.2 pts PPR en el modelo FX para la semana 17, debe ir directo a tu alineación titular como un RB1 indiscutible en ligas PPR y estándar. Su volumen de acarreos y pases atrapados lo convierten en una pieza estelar que no puedes dejar en la banca.",
+      "equipo_impacto": "El regreso de Robinson reduce la carga para los corredores suplentes de Atlanta. Eleva el techo ofensivo del equipo y le quita presión al mariscal de campo al abrir espacios en el juego terrestre.",
+      "accion": "Arranca a Bijan Robinson como RB1 estelar en tu alineación de semana 17.",
       "en": {
-        "titulo": "John Harbaugh clarifies Cam Skattebo situation",
+        "titulo": "Bijan Robinson confirms Week 17 return from injury",
         "claves": [
-          "John Harbaugh denies cutting carries",
-          "Cam Skattebo workload limited by game circumstances",
-          "Giants lost to Lions"
+          "Returns in Week 17 after recovering from knee issue",
+          "Confirmed by the running back himself for key game",
+          "Must start elite RB1 across all fantasy formats"
         ],
-        "contexto": "Following the Giants loss to the Lions, questions arose regarding running back Cam Skattebos usage. Coach John Harbaugh strongly denied that the reduced workload was due to a sideline incident, clarifying that it was strictly a result of game circumstances.",
-        "fantasy": "For your week 17 fantasy lineups, this report eases fears of disciplinary punishment sidelining Cam Skattebo. Although the matchup against Detroit complicated the offensive outlook, the running back remains a viable piece in deeper leagues where you need volume, without the risk of a benching due to sideline issues.",
-        "equipo_impacto": "The Giants ground game relies on game script to keep Cam Skattebo involved. Clearing up internal tension rumors ensures the scheme wont suffer drastic changes for non-football reasons down the stretch.",
-        "accion": "Keep Cam Skattebo in your fantasy plans without fear of internal disciplinary benchings."
+        "contexto": "Falcons star running back Bijan Robinson announced he will return to the field in Week 17 after missing last week with a knee injury. Robinson confirmed he feels fully ready to reclaim his feature workload. His presence restores explosive power to Atlanta's offense at a critical point in the NFL season.",
+        "fantasy": "Robinson's return is huge news for your fantasy football championship matchups. Projected for 18.2 PPR pts in the FX model for Week 17, he belongs straight in your starting lineup as a top tier RB1 in both PPR and standard formats. His heavy rushing and receiving volume makes him an indispensable high impact starter.",
+        "equipo_impacto": "Robinson's return significantly reduces touches for backup running backs in Atlanta. He raises the offense's overall ceiling and takes pressure off the quarterback by commanding defensive focus on the ground.",
+        "accion": "Lock Bijan Robinson into your lineup as a high-end RB1 for Week 17."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NYG",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "ATL",
       "equipos": [
-        "NYG",
-        "DET"
+        "ATL"
       ],
       "jugadores": [
-        "12481"
+        "9509"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/one-day-later-john-harbaugh-113442003.html",
-          "t": "One day later, John Harbaugh denied cutting Cam Skattebo&#39;s carries over sideline incident"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
+          "t": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261231000101",
+      "fecha": "2026-12-31T00:01:08.468Z",
+      "semana": 17,
+      "titulo": "Chase Brown regresa sin restricciones para la semana 17",
+      "claves": [
+        "Sin estatus de lesión para el duelo ante Ravens",
+        "Totalmente disponible para el vital juego de semana 17",
+        "Aumenta su valor de fantasy como corredor principal"
+      ],
+      "contexto": "El corredor de Bengals, Chase Brown, no tiene ningún estatus de lesión reportado para el partido del jueves por la noche frente a Ravens en la semana 17. Tras superar sus molestias físicas, Brown está totalmente habilitado para volver a la acción en un duelo crucial por la división AFC Norte en vísperas de Año Nuevo.",
+      "fantasy": "Brown regresa justo a tiempo para definir campeonatos de fantasy. Sin restricciones médicas, recupera su rol protagónico en el ataque terrestre de Cincinnati. Es una opción sólida de RB2 en formatos PPR y estándar gracias a su participación en el juego aéreo dentro de una ofensiva de Bengals con Joe Burrow proyectando 25.6 pts.",
+      "equipo_impacto": "Su regreso le da balance al ataque de Bengals, quitando carga a Joe Burrow y repartiendo mejor los acarreos. Su capacidad para atrapar pases extiende las series ofensivas de Cincinnati.",
+      "accion": "Alinea a Chase Brown como un RB2 seguro en tus finales de semana 17.",
+      "en": {
+        "titulo": "Chase Brown cleared without injury status for Week 17",
+        "claves": [
+          "No injury designation for Thursday game against Ravens",
+          "Fully cleared for crucial Week 17 divisional clash",
+          "Boosts fantasy value as Bengals primary running back"
+        ],
+        "contexto": "Bengals running back Chase Brown carries no injury designation ahead of Thursday night's Week 17 matchup against the Ravens. After dealing with minor physical issues, Brown is fully cleared to return to action for a pivotal AFC North rivalry game on New Year's Eve.",
+        "fantasy": "Brown returns just in time for fantasy football championship games. Unrestricted by injuries, he reclaims his primary role in Cincinnati's backfield. He serves as a solid RB2 option in PPR and standard formats, benefiting from target share in a high-powered Bengals offense led by Joe Burrow projecting 25.6 pts.",
+        "equipo_impacto": "His return balances Cincinnati's offensive attack, relieving pressure on Joe Burrow while stabilizing the backfield rotation and extending drives with checkdown catches.",
+        "accion": "Start Chase Brown confidently as a high-floor RB2 in Week 17."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CIN",
+      "equipos": [
+        "CIN",
+        "BAL"
+      ],
+      "jugadores": [
+        "9224"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens",
+          "t": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens"
         }
       ],
       "menciona": []
@@ -274,11 +318,11 @@
     "WAS"
   ],
   "duelo": {
-    "a": "Joe Burrow",
-    "b": "Josh Allen",
-    "veredicto": "Arranca a Joe Burrow (26.7 pts proyectados) sobre Josh Allen (26 pts proyectados) en semana 17 debido a su ligera ventaja de volumen pasador en duelos de alta anotación."
+    "a": "Chuba Hubbard",
+    "b": "D'Andre Swift",
+    "veredicto": "Arranca a Chuba Hubbard sobre D'Andre Swift en la semana 17. Ambos proyectan 17.3 pts PPR, pero Hubbard mantiene un volumen de acarreos constante y mayor efectividad cerca de la zona de anotación."
   },
-  "dueloFecha": "2026-12-30T00:04:12.172Z",
+  "dueloFecha": "2026-12-31T00:01:08.468Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
