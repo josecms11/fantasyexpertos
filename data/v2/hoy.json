@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T03:16:05.340Z",
-  "ultimaIA": "2026-12-31T02:56:06.239Z",
+  "actualizado": "2026-12-31T03:21:06.443Z",
+  "ultimaIA": "2026-12-31T03:21:06.443Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,45 +14,89 @@
   ],
   "noticias": [
     {
-      "id": "n20261231025600",
-      "fecha": "2026-12-31T02:56:06.239Z",
+      "id": "n20261231032100",
+      "fecha": "2026-12-31T03:21:06.443Z",
       "semana": 17,
-      "titulo": "Jaxon Smith-Njigba descansa el miércoles con Seattle",
+      "titulo": "Chuba Hubbard encabeza las ausencias del Pro Bowl",
       "claves": [
-        "Jaxon Smith-Njigba no entrenó el miércoles por descanso programado.",
-        "El receptor estelar de Seahawks no presenta ninguna lesión oficial.",
-        "Proyecta 24.9 pts en formato PPR para semana 17."
+        "Quedó fuera de las selecciones oficiales de la NFC.",
+        "Mantiene un volumen estelar en el ataque de Panthers.",
+        "Proyección de 17.3 puntos PPR para la semana 17."
       ],
-      "contexto": "El receptor abierto estelar de Seattle Seahawks, Jaxon Smith-Njigba, se ausentó de la práctica del miércoles. El equipo le otorgó un día de descanso para gestionar cargas de cara a la recta final de la temporada regular. El reporte de prácticas no encendió alarmas médicas de consideración, por lo que su ausencia forma parte del mantenimiento físico habitual antes de disputar el trascendental choque de la semana 17 en la NFL.",
-      "fantasy": "Tranquilidad absoluta para los mánagers en instancias decisivas de campeonato. Smith-Njigba llega como el receptor mejor proyectado de la semana 17 con 24.9 pts en ligas PPR. No hay motivo para el pánico; su estatus dentro de la alineación titular es incuestionable. En todos los formatos, ya sean estándar, redraft o ligas por puntos, debes colocarlo como tu WR1 élite indiscutible sin dudar un solo segundo.",
-      "equipo_impacto": "Seattle depende plenamente del volumen de Smith-Njigba en el juego aéreo. Cuidar sus repeticiones a mitad de semana garantiza que la ofensiva funcione con su principal catalizador al 100 por ciento de capacidad operativa el fin de semana.",
-      "accion": "Mantén a Jaxon Smith-Njigba firmemente alineado en tu alineación titular sin importar el formato.",
+      "contexto": "El corredor Chuba Hubbard fue señalado como una de las ausencias más notorias tras la revelación de las plantillas oficiales del Pro Bowl. A pesar de consolidarse como el motor absoluto del ataque terrestre de Carolina Panthers, el jugador no alcanzó un lugar entre los seleccionados de la conferencia NFC, generando debate entre analistas sobre el reconocimiento a su destacada labor individual en este torneo.",
+      "fantasy": "Para efectos de fantasy football, ser excluido del Pro Bowl no disminuye en absoluto el valor de Chuba Hubbard en la semana 17. El corredor proyecta 17.3 puntos en formato PPR y mantiene un volumen garantizado de acarreos y pases. Es un RB1 indiscutible para las finales de liga en formatos de 10 y 12 equipos, donde su toque de balón constante otorga un piso sumamente elevado.",
+      "equipo_impacto": "Carolina Panthers figura entre los 7 equipos de la NFL que no aportaron un solo jugador al Pro Bowl. Pese a este escenario gris para la franquicia, la presencia de Hubbard monopoliza el volumen terrestre del equipo, limitando la participación de sus suplentes.",
+      "accion": "Alinea a Chuba Hubbard como RB1 de toda confianza en la semana 17.",
       "en": {
-        "titulo": "Jaxon Smith-Njigba takes rest day on Wednesday",
+        "titulo": "Chuba Hubbard Headlines Major Pro Bowl Roster Snubs",
         "claves": [
-          "Jaxon Smith-Njigba sat out Wednesday for scheduled rest.",
-          "Seattle star receiver carries no official injury designation.",
-          "Projected for 24.9 PPR points in week 17."
+          "Left off the official NFC Pro Bowl roster picks.",
+          "Maintains dominant workload in the Panthers offense.",
+          "Projected for 17.3 PPR points in week 17."
         ],
-        "contexto": "Seattle Seahawks wide receiver Jaxon Smith-Njigba sat out Wednesday's practice session. The franchise provided him with a rest day to manage workloads heading into the regular season stretch run. The practice report brought zero medical concerns, confirming this missed practice was merely routine maintenance before their crucial week 17 matchup. He remains on track to handle his typical primary role this weekend.",
-        "fantasy": "Stay calm during fantasy championship week. Smith-Njigba leads our model as the overall WR1 for week 17 with 24.9 projected PPR points. Midweek rest days for marquee wideouts are routine, so there is zero reason to panic or look for alternative options. Across standard, PPR, and half-PPR formats, he remains an untouchable must-start WR1 whose ceiling and target volume are elite.",
-        "equipo_impacto": "Seattle's aerial attack revolves entirely around Smith-Njigba's target volume. Preserving his legs during Wednesday sessions ensures the Seahawks maintain peak operational efficiency through their top playmaker for Sunday's contest.",
-        "accion": "Lock Jaxon Smith-Njigba into your starting lineup as an elite WR1."
+        "contexto": "Running back Chuba Hubbard was named among the most notable roster snubs following the announcement of the official Pro Bowl selections. Despite establishing himself as the primary offensive engine for the Carolina Panthers, the ball carrier was left off the NFC squad, raising discussions regarding the credit given to his productive individual output throughout this campaign.",
+        "fantasy": "In fantasy football, missing the Pro Bowl does not reduce Chuba Hubbard's value for week 17. He projects for 17.3 PPR points and retains a secured touch volume. He remains a top-tier RB1 in 10 and 12-team leagues for championship week, where his consistent touch share delivers a very high floor for managers seeking reliable production.",
+        "equipo_impacto": "The Carolina Panthers are one of 7 NFL teams without a single Pro Bowl selection. Despite the franchise's difficult season, Hubbard's presence heavily concentrates the backfield touches, leaving minimal opportunities for backup running backs.",
+        "accion": "Start Chuba Hubbard as a confident RB1 for week 17."
       },
-      "etiqueta": "START",
+      "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "SEA",
+      "equipo": "CAR",
       "equipos": [
-        "SEA"
+        "CAR"
       ],
       "jugadores": [
-        "9488"
+        "7594"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/day-off-jaxon-smith-njigba-024818318.html",
-          "t": "Day off for Jaxon Smith-Njigba Wednesday"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
+          "t": "2027 Pro Bowl roster snubs: 16 NFL players who should, could or would be in"
+        }
+      ],
+      "menciona": []
+    },
+    {
+      "id": "n20261231032101",
+      "fecha": "2026-12-31T03:21:06.443Z",
+      "semana": 17,
+      "titulo": "Khalil Shakir figura entre los descartados del Pro Bowl",
+      "claves": [
+        "Mencionado entre los descartes destacados del Pro Bowl 2027.",
+        "Pieza constante en el ataque aéreo de Buffalo.",
+        "Mantiene utilidad en formatos PPR para semana 17."
+      ],
+      "contexto": "El receptor Khalil Shakir fue incluido en la lista de jugadores ignorados tras el anuncio de los planteles para el Pro Bowl. El arma de Buffalo Bills ha tenido una campaña constante como objetivo en el esquema aéreo de su equipo, consolidando su presencia en jugadas clave pero quedando fuera del corte final realizado para el juego de estrellas de la conferencia.",
+      "fantasy": "La ausencia de Khalil Shakir en el Pro Bowl no afecta su rendimiento ni su rol de cara a la semana 17 de fantasy football. En ligas PPR de 12 o más equipos, el receptor se mantiene como una opción viable en la posición de flex, respaldado por la efectividad de una ofensiva de Buffalo que suele generar constantes oportunidades de anotación.",
+      "equipo_impacto": "Buffalo Bills distribuye sus envíos entre varios receptores, donde Shakir mantiene una cuota importante de atenciones. Su participación sostiene la fluidez del ataque por aire junto a los demás integrantes del grupo de atrape.",
+      "accion": "Considera a Khalil Shakir como opción Flex profunda en ligas PPR.",
+      "en": {
+        "titulo": "Khalil Shakir Named Among Notable Pro Bowl Snubs",
+        "claves": [
+          "Listed among prominent 2027 Pro Bowl roster snubs.",
+          "Consistent target in the Buffalo passing attack.",
+          "Retains Flex utility in PPR for week 17."
+        ],
+        "contexto": "Wide receiver Khalil Shakir was listed among the notable players left off after the Pro Bowl rosters were unveiled. The Buffalo Bills target has produced a steady season within his team's aerial system, establishing his presence in critical situations but ultimately falling short of a selection for the conference All-Star squad.",
+        "fantasy": "Khalil Shakir's Pro Bowl omission does not impact his fantasy football outlook for week 17. In PPR leagues with 12 or more teams, he remains a solid Flex option, supported by a high-scoring Buffalo offense that regularly produces target volume and scoring opportunities in crucial match-ups.",
+        "equipo_impacto": "The Buffalo Bills spread targets across multiple pass catchers, with Shakir holding a steady role. His involvement helps maintain offensive rhythm alongside his fellow receivers in the passing scheme.",
+        "accion": "Consider Khalil Shakir as a viable Flex option in PPR leagues."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "BUF",
+      "equipos": [
+        "BUF"
+      ],
+      "jugadores": [
+        "8134"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
+          "t": "2027 Pro Bowl roster snubs: 16 NFL players who should, could or would be in"
         }
       ],
       "menciona": []
