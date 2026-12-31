@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T00:56:06.184Z",
-  "ultimaIA": "2026-12-31T00:26:05.695Z",
+  "actualizado": "2026-12-31T01:01:05.189Z",
+  "ultimaIA": "2026-12-31T01:01:05.189Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,91 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20261231002600",
-      "fecha": "2026-12-31T00:26:05.695Z",
+      "id": "n20261231010100",
+      "fecha": "2026-12-31T01:01:05.189Z",
       "semana": 17,
-      "titulo": "Incertidumbre en QB de Giants frena a Malik Nabers",
+      "titulo": "Récord histórico de audiencia en la jornada de Navidad",
       "claves": [
-        "Giants consideran todas las opciones de QB",
-        "Aaron Rodgers entre los nombres rumoreados",
-        "Malik Nabers afectado por la inestabilidad"
+        "Netflix rompió récord de audiencia de hace 37 años",
+        "La jornada triple del 25 de diciembre superó a TV",
+        "Nielsen confirmó cifras históricas para la liga en streaming"
       ],
-      "contexto": "Los Giants están abiertos a cualquier mariscal de campo disponible para reforzar su plantilla, según reportes de ESPN y NFL Network. Entre los nombres mencionados en los rumores se encuentra Aaron Rodgers. El equipo busca respuestas tras perder a Jaxson Dart por lesión en la rodilla, dejando el puesto con incertidumbre de cara a la semana 17.",
-      "fantasy": "La inestabilidad en la posición de QB en Nueva York impacta de forma directa a receptores como Malik Nabers con 16.4 pts proyectados. Sin Jaxson Dart en la alineación, el volumen de pases pierde mucha eficiencia. Si buscas titulares para la semana 17 en ligas de 12 equipos, considera a Nabers como un WR2 con un techo limitado debido a las dudas bajo el centro.",
-      "equipo_impacto": "La rotación en la posición de mariscal frena el ritmo ofensivo de los Giants, perjudicando el valor fantasy de sus receptores y alas cerradas en el cierre de la semana 17.",
-      "accion": "Alinea a Malik Nabers como WR2 y evita usar cualquier mariscal de los Giants en la semana 17.",
+      "contexto": "La transmisión de la jornada triple del 25 de diciembre a través de Netflix impuso marcas históricas. Según datos de Nielsen, el evento superó un récord de audiencia de hace 37 años en la televisión tradicional. Este movimiento consolida el dominio de la liga en fechas festivas, demostrando que la transición hacia plataformas de streaming no frena el consumo masivo de partidos clave en la recta final de la temporada regular.",
+      "fantasy": "Aunque el reporte se enfoca en métricas de transmisión, el éxito de estos duelos navideños asegura que la liga mantendrá ventanas exclusivas de juego en días festivos. Para los manejadores de fantasy, esto significa seguir adaptando alineaciones en calendarios atípicos durante las semanas 16 y 17. Tener claridad sobre horarios especiales evita dejar puntos en la banca durante rondas eliminatorias decisivas dentro de tu liga.",
+      "equipo_impacto": "Las franquicias involucradas en la triple cartelera navideña ganan mayor exposición estelar. Este formato obliga a los cuerpos técnicos a ajustar rotaciones con descansos cortos, afectando el volumen de toques y la carga de trabajo de los titulares para la semana 17.",
+      "accion": "Monitorea constantemente los calendarios con horarios especiales para asegurar que no se te pasen los cierres de alineación en fechas festivas.",
       "en": {
-        "titulo": "Giants open to QB options impacting Malik Nabers",
+        "titulo": "Netflix Smashes Historic NFL Christmas Ratings Record",
         "claves": [
-          "Giants considering all available QBs",
-          "Aaron Rodgers among potential targets",
-          "Malik Nabers impacted by QB turmoil"
+          "Netflix broke a 37-year-old viewership record on Christmas",
+          "Dec 25 tripleheader outperformed traditional network television",
+          "Nielsen Big Data confirms massive streaming audience growth"
         ],
-        "contexto": "The Giants are open to adding any available quarterback to their roster, per reports from ESPN and NFL Network. Aaron Rodgers is among the names mentioned in speculation as New York navigates the loss of Jaxson Dart to a knee injury entering week 17.",
-        "fantasy": "QB uncertainty in New York directly affects wide receivers like Malik Nabers with 16.4 projected pts. Without Jaxson Dart, passing efficiency takes a hit. In 12-team leagues for week 17, treat Nabers as a volatile WR2 with a capped ceiling due to unstable play under center.",
-        "equipo_impacto": "Continuous QB changes limit the upside of all Giants pass-catchers, lowering overall offensive output during fantasy championship week 17.",
-        "accion": "Start Malik Nabers as a WR2 and avoid all Giants QBs in week 17."
+        "contexto": "The Dec 25 Christmas Day tripleheader broadcast on Netflix set unprecedented viewership records. According to Nielsen Big Data, the event shattered a 37-year-old television rating benchmark. This milestone solidifies the league's dominance over holiday programming and highlights a major shift toward streaming platforms for high-stakes games during the final stretch of the regular season.",
+        "fantasy": "While this report focuses on broadcasting metrics, the massive success guarantees continued standalone holiday games. Fantasy managers must adapt to non-traditional scheduling during weeks 16 and 17. Staying alert to unique kickoff times prevents leaving points on your bench during crucial playoff rounds, making roster management and schedule tracking a top priority for championship contenders.",
+        "equipo_impacto": "Teams playing in holiday tripleheaders face short rest schedules, which impacts player recovery and practice time. Head coaches must manage workloads carefully, directly influencing snap counts and touch distribution heading into week 17 action.",
+        "accion": "Track holiday game schedules closely to ensure your fantasy lineup is locked before early kickoffs."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "NYG",
+      "impacto": "NEUTRO",
+      "equipo": "NFL",
       "equipos": [
-        "NYG"
+        "NFL"
       ],
-      "jugadores": [
-        "11632",
-        "12508"
-      ],
-      "fuentes": [
-        {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-          "t": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available"
-        }
-      ],
-      "menciona": []
-    },
-    {
-      "id": "n20261231002601",
-      "fecha": "2026-12-31T00:26:05.695Z",
-      "semana": 17,
-      "titulo": "Isaac TeSlaa aclara su baja con Lions tras sanción",
-      "claves": [
-        "Isaac TeSlaa fue baja por regla interna",
-        "Receptor de Lions disculpa públicamente su falta",
-        "Aumenta en la lista de jugadores cortados"
-      ],
-      "contexto": "El receptor de los Lions, Isaac TeSlaa, ofreció una explicación y disculpa por violar las reglas del equipo, motivo por el cual fue dejado fuera de la convocatoria frente a los Giants. TeSlaa rompió el silencio tras quedarse sin minutos en la jornada previa de la temporada regular en la semana 17.",
-      "fantasy": "TeSlaa no tiene valor sostenido en fantasy football y aparece entre los jugadores más soltados de la semana 17. En ligas profundas o formatos dynasty de 14 equipos, su falta de disciplina y sus pocos objetivos lo convierten en una opción totalmente descartable. No vale la pena mantenerlo en la banca para los playoffs.",
-      "equipo_impacto": "La ofensiva de Detroit mantiene su poderío aéreo enfocado en Amon-Ra St. Brown con 18 pts proyectados y Jameson Williams, sin resentir la ausencia de receptores de complemento en el esquema.",
-      "accion": "Corta a Isaac TeSlaa de inmediato en todas tus ligas fantasy de la semana 17.",
-      "en": {
-        "titulo": "Isaac TeSlaa explains healthy scratch after team rule violation",
-        "claves": [
-          "Isaac TeSlaa sidelined for team rule breach",
-          "Lions WR publicly apologizes for mistake",
-          "Player heavily dropped on waivers this week"
-        ],
-        "contexto": "Lions WR Isaac TeSlaa offered an explanation and apology for a team violation that led to him being a healthy scratch against the Giants. The reserve receiver addressed his absence following Detroit's recent matchup entering week 17.",
-        "fantasy": "TeSlaa holds no fantasy value and ranks among the most dropped players heading into week 17. Even in deep 14-team or dynasty formats, his lack of target share and disciplinary issue make him a roster clogger. Drop him without hesitation before your championship games.",
-        "equipo_impacto": "Detroit's high-powered passing attack remains concentrated around Amon-Ra St. Brown with 18 projected pts and Jameson Williams, unaffected by depth receiver issues.",
-        "accion": "Drop Isaac TeSlaa immediately in all fantasy formats for week 17."
-      },
-      "etiqueta": "WAIVER",
-      "impacto": "BAJA",
-      "equipo": "DET",
-      "equipos": [
-        "DET"
-      ],
-      "jugadores": [
-        "12535",
-        "7547"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/lions-wr-isaac-teslaa-explains-000451876.html",
-          "t": "Lions WR Isaac TeSlaa explains, apologizes for team violation"
+          "u": "https://sports.yahoo.com/sports-business/articles/netflix-smashes-nfl-christmas-ratings-004354539.html",
+          "t": "Netflix Smashes NFL Christmas Ratings Record, Surpasses TV"
         }
       ],
       "menciona": []
