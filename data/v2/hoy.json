@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T02:51:06.370Z",
-  "ultimaIA": "2026-12-31T02:36:05.735Z",
+  "actualizado": "2026-12-31T02:56:06.239Z",
+  "ultimaIA": "2026-12-31T02:56:06.239Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,45 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261231023601",
-      "fecha": "2026-12-31T02:36:05.735Z",
+      "id": "n20261231025600",
+      "fecha": "2026-12-31T02:56:06.239Z",
       "semana": 17,
-      "titulo": "Dak Prescott reitera su compromiso total con Dallas Cowboys",
+      "titulo": "Jaxon Smith-Njigba descansa el miércoles con Seattle",
       "claves": [
-        "El pasador disipa rumores sobre su futuro profesional.",
-        "Declaró explícitamente ser un Cowboy al Dallas Morning News.",
-        "Proyección de 21.7 pts para la semana 17."
+        "Jaxon Smith-Njigba no entrenó el miércoles por descanso programado.",
+        "El receptor estelar de Seahawks no presenta ninguna lesión oficial.",
+        "Proyecta 24.9 pts en formato PPR para semana 17."
       ],
-      "contexto": "Dak Prescott terminó con cualquier especulación sobre su futuro profesional al declarar tajantemente ante el Dallas Morning News que no tiene intención de salir de Dallas. El mariscal de campo dejó claro que se mantendrá como el líder de la franquicia tejana, brindando certidumbre a la organización de cara al cierre de temporada y los siguientes años.",
-      "fantasy": "La ratificación de Dak Prescott brinda tranquilidad a largo plazo en ligas Dynasty y mantiene su estatus de QB1 de élite para la semana 17, donde tiene una proyección de 21.7 pts. En redraft, esta declaración reafirma el valor de sus armas principales, asegurando que el volumen de pases de alta calidad continuará en Dallas.",
-      "equipo_impacto": "La continuidad declarada por Dak Prescott fortalece el entorno ofensivo de Dallas Cowboys, manteniendo altas las expectativas para sus receptores principales y la química con el cuerpo técnico en la semana 17.",
-      "accion": "Mantén a Dak Prescott como tu QB1 titular para la semana 17 de fantasy.",
+      "contexto": "El receptor abierto estelar de Seattle Seahawks, Jaxon Smith-Njigba, se ausentó de la práctica del miércoles. El equipo le otorgó un día de descanso para gestionar cargas de cara a la recta final de la temporada regular. El reporte de prácticas no encendió alarmas médicas de consideración, por lo que su ausencia forma parte del mantenimiento físico habitual antes de disputar el trascendental choque de la semana 17 en la NFL.",
+      "fantasy": "Tranquilidad absoluta para los mánagers en instancias decisivas de campeonato. Smith-Njigba llega como el receptor mejor proyectado de la semana 17 con 24.9 pts en ligas PPR. No hay motivo para el pánico; su estatus dentro de la alineación titular es incuestionable. En todos los formatos, ya sean estándar, redraft o ligas por puntos, debes colocarlo como tu WR1 élite indiscutible sin dudar un solo segundo.",
+      "equipo_impacto": "Seattle depende plenamente del volumen de Smith-Njigba en el juego aéreo. Cuidar sus repeticiones a mitad de semana garantiza que la ofensiva funcione con su principal catalizador al 100 por ciento de capacidad operativa el fin de semana.",
+      "accion": "Mantén a Jaxon Smith-Njigba firmemente alineado en tu alineación titular sin importar el formato.",
       "en": {
-        "titulo": "Dak Prescott shuts down rumors regarding his Dallas future",
+        "titulo": "Jaxon Smith-Njigba takes rest day on Wednesday",
         "claves": [
-          "Quarterback puts an end to speculation about leaving Dallas.",
-          "Explicitly stated 'I'm a Cowboy' to Dallas Morning News.",
-          "Projected for 21.7 pts in fantasy week 17."
+          "Jaxon Smith-Njigba sat out Wednesday for scheduled rest.",
+          "Seattle star receiver carries no official injury designation.",
+          "Projected for 24.9 PPR points in week 17."
         ],
-        "contexto": "Dak Prescott put an end to any speculation surrounding his professional future by telling the Dallas Morning News that he is not leaving Dallas. The star quarterback made it clear that he remains committed as the franchise leader for the Texas team, providing total organizational stability heading into the end of the season and beyond.",
-        "fantasy": "Prescott's commitment brings long-term stability to Dynasty league managers while solidifying his status as a top QB1 option for week 17 with a projection of 21.7 pts. In redraft leagues, this statement reassures the fantasy outlook for his top target CeeDee Lamb, ensuring elite passing volume stays locked into the Cowboys offense.",
-        "equipo_impacto": "Prescott reaffirming his future strengthens the overall environment for the Dallas Cowboys, maintaining high fantasy ceilings for his pass catchers entering week 17.",
-        "accion": "Start Dak Prescott with full confidence as a top QB1 option in week 17."
+        "contexto": "Seattle Seahawks wide receiver Jaxon Smith-Njigba sat out Wednesday's practice session. The franchise provided him with a rest day to manage workloads heading into the regular season stretch run. The practice report brought zero medical concerns, confirming this missed practice was merely routine maintenance before their crucial week 17 matchup. He remains on track to handle his typical primary role this weekend.",
+        "fantasy": "Stay calm during fantasy championship week. Smith-Njigba leads our model as the overall WR1 for week 17 with 24.9 projected PPR points. Midweek rest days for marquee wideouts are routine, so there is zero reason to panic or look for alternative options. Across standard, PPR, and half-PPR formats, he remains an untouchable must-start WR1 whose ceiling and target volume are elite.",
+        "equipo_impacto": "Seattle's aerial attack revolves entirely around Smith-Njigba's target volume. Preserving his legs during Wednesday sessions ensures the Seahawks maintain peak operational efficiency through their top playmaker for Sunday's contest.",
+        "accion": "Lock Jaxon Smith-Njigba into your starting lineup as an elite WR1."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "START",
       "impacto": "NEUTRO",
-      "equipo": "DAL",
+      "equipo": "SEA",
       "equipos": [
-        "DAL"
+        "SEA"
       ],
       "jugadores": [
-        "3294"
+        "9488"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50925593/cowboy",
-          "t": "Dak Prescott ends speculation about future: 'I'm a Cowboy'"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/day-off-jaxon-smith-njigba-024818318.html",
+          "t": "Day off for Jaxon Smith-Njigba Wednesday"
         }
       ],
       "menciona": []
