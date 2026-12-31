@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-31T00:01:03.427Z",
+  "actualizado": "2026-12-31T00:06:02.820Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "e43yu2ZDfMY",
+      "titulo": "Perine, el héroe de la calle",
+      "fecha": "2026-12-31T00:00:07+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "PFwoTs67gMs",
       "titulo": "DJ Moore regresó como Undertaker",
@@ -413,13 +420,6 @@
       "titulo": "¡ESTOS MATCHUPS PUEDEN SALVAR TU FANTASY! 🚨 | SEMANA 9 NFL",
       "fecha": "2026-11-07T09:08:02+00:00",
       "vistas": 79,
-      "corto": false
-    },
-    {
-      "id": "gJv86dsvW8g",
-      "titulo": "¿CALEB WILLIAMS ES REALMENTE ÉLITE? | LOS BEARS IMPONEN CONDICIONES EN SEMANA 8 NFL",
-      "fecha": "2026-11-04T16:00:11+00:00",
-      "vistas": 20,
       "corto": false
     }
   ]
