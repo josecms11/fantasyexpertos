@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-31T01:56:03.084Z",
+  "actualizado": "2026-12-31T02:01:04.579Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "r6euZiNMVyQ",
+      "titulo": "De cortado a héroe: Audric Estimé",
+      "fecha": "2026-12-31T02:00:24+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "JuAwAEzZlVg",
       "titulo": "Davante Adams, la trampa de tu final",
@@ -413,13 +420,6 @@
       "titulo": "🚨 ¡ESTAS NOTICIAS PUEDEN CAMBIAR TU FANTASY! | NFL SEMANA 10",
       "fecha": "2026-11-12T07:19:38+00:00",
       "vistas": 29,
-      "corto": false
-    },
-    {
-      "id": "s12O2PmE4w8",
-      "titulo": "¡QUÉ SEMANA NOS ACABA DE REGALAR LA NFL! 😳 | FANTASY FOOTBALL🤯 | LO MEJOR Y LO PEOR DE LA NFL",
-      "fecha": "2026-11-10T03:22:10+00:00",
-      "vistas": 92,
       "corto": false
     }
   ]
