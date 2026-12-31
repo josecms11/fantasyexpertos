@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-31T23:12:24.553Z",
+  "actualizado": "2026-12-31T23:17:24.603Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "pI6Y5sBLV4k",
+      "titulo": "Banqueé a Rashee Rice y casi pierdo",
+      "fecha": "2026-12-31T23:00:16+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "vS5RAXNEzN0",
       "titulo": "La semifinal: Andrés contra Tomatín",
@@ -413,13 +420,6 @@
       "titulo": "🏈 ¡SEMANA 12 DE LA NFL: LOS DUELOS QUE NOS DEJÓ UNA LOCURA DE JORNADA!",
       "fecha": "2026-12-07T01:59:37+00:00",
       "vistas": 6,
-      "corto": false
-    },
-    {
-      "id": "LfYbx1OIeDM",
-      "titulo": "🇲🇽 ¡LA NFL REGRESA A MÉXICO Y TENEMOS MUCHO QUE HABLAR! | TODOS LOS MATCHUPS",
-      "fecha": "2026-11-21T04:01:04+00:00",
-      "vistas": 3,
       "corto": false
     }
   ]
