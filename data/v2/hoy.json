@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T05:16:27.940Z",
-  "ultimaIA": "2026-12-31T03:51:06.762Z",
+  "actualizado": "2026-12-31T05:21:28.042Z",
+  "ultimaIA": "2026-12-31T05:21:28.042Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,48 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261231035100",
-      "fecha": "2026-12-31T03:51:06.762Z",
+      "id": "n20261231052100",
+      "fecha": "2026-12-31T05:21:28.042Z",
       "semana": 17,
-      "titulo": "Caleb Williams logra su 1er llamado al Pro Bowl",
+      "titulo": "Ben Sinnott recibe elogios y destaca en ofensiva",
       "claves": [
-        "Caleb Williams es elegido al Pro Bowl por 1ra vez.",
-        "SF lidera la NFL con 10 jugadores seleccionados al juego.",
-        "El QB de CHI proyecta 20.8 pts en la semana 17."
+        "Ben Sinnott recibe elogios destacados en el programa",
+        "Análisis de línea ofensiva posiciona bien a Commanders",
+        "Impacto positivo en la ofensiva de Washington"
       ],
-      "contexto": "La NFL anunció las plantillas del Pro Bowl y Caleb Williams destaca entre las figuras seleccionadas por 1ra ocasión en su carrera. El QB de CHI comparte este honor con talentos jóvenes como Travis Hunter de JAX y David Bailey de NYJ. SF domina la lista de la liga al aportar 10 elementos al evento. La consolidación de Williams refleja su crecimiento en la recta final de la campaña.",
-      "fantasy": "El reconocimiento al Pro Bowl confirma el momento de Caleb Williams para la semana 17. Con una proyección de 20.8 pts en el modelo FX, el QB de CHI se consolida como una opción QB1 confiable en formatos Superflex y ligas de 12 equipos. Su techo se mantiene elevado frente a una defensiva rival permisiva. Es momento de mantenerlo en tu alineación titular sin dudar en las finales de fantasy.",
-      "equipo_impacto": "El ataque de CHI gana confianza con el nivel mostrado por Caleb Williams. Su capacidad para extender jugadas impulsa el valor de sus receptores en la semana 17. CHI busca cerrar el año con ritmo alto ante un calendario favorable.",
-      "accion": "Alinea a Caleb Williams como QB1 confiable en la semana 17.",
+      "contexto": "Durante el segmento semanal de análisis de la línea ofensiva en el programa de Pat McAfee, el especialista AJ Shipley colocó a la unidad de los Commanders en el 4 puesto tras la semana 16, aprovechando para destacar de forma muy positiva el desempeño del ala cerrada Ben Sinnott.",
+      "fantasy": "Para el fantasy football, este reconocimiento eleva ligeramente el perfil de Ben Sinnott como una opción profunda en ligas de formato TE-premium o de dynasty, aunque su impacto inmediato para la semana 17 sigue siendo limitado y de alto riesgo en ligas estándar.",
+      "equipo_impacto": "La consolidación de una línea sólida y el crecimiento de piezas secundarias como Ben Sinnott ayudan a dar mayor estabilidad al esquema ofensivo de Washington de cara al cierre de temporada.",
+      "accion": "Monitorea a Ben Sinnott solo en ligas profundas o dynasty.",
       "en": {
-        "titulo": "Caleb Williams Earns His 1st Pro Bowl Honor",
+        "titulo": "Ben Sinnott earns high praise and standout attention",
         "claves": [
-          "Caleb Williams earned his 1st Pro Bowl selection.",
-          "SF leads the NFL with 10 total Pro Bowlers.",
-          "The CHI QB projects for 20.8 pts in week 17."
+          "Ben Sinnott earns standout praise on show",
+          "Commanders offensive line ranked 4th by analyst",
+          "Positive momentum builds for Washington offense"
         ],
-        "contexto": "The NFL announced its Pro Bowl rosters, with Caleb Williams highlighting the list of 1st-time selections. The CHI QB shares the spotlight with rookie talents like Travis Hunter from JAX and David Bailey from NYJ. SF dominated the announcements by placing 10 players on the roster. Williams' inclusion caps off a strong second half of the season for the young signal-caller.",
-        "fantasy": "The Pro Bowl nod underscores Caleb Williams' strong fantasy momentum heading into week 17. With a projection of 20.8 pts, he ranks as a solid QB1 start in standard 12-team leagues and Superflex formats. His ability to produce with his arm and legs gives him a high ceiling in championship week. Lock him into your lineups with confidence.",
-        "equipo_impacto": "The CHI offense benefits directly from Williams' elite playmaking ability. His efficiency boosts the upside of his pass-catchers for week 17 as CHI aims to finish the regular season on a high note.",
-        "accion": "Start Caleb Williams as a confident QB1 in week 17."
+        "contexto": "During his weekly offensive line ranking segment on the Pat McAfee show, AJ Shipley ranked the Commanders' unit 4th following week 16, while taking the opportunity to shower tight end Ben Sinnott with significant praise.",
+        "fantasy": "For fantasy football, this recognition slightly raises Ben Sinnott's profile as a deep option in tight-end premium or dynasty formats, though his immediate impact for week 17 remains limited and risky in standard leagues.",
+        "equipo_impacto": "A solidifying line and the growth of secondary pieces like Ben Sinnott help bring more stability to Washington's offensive scheme as the season closes.",
+        "accion": "Monitor Ben Sinnott only in deep leagues or dynasty formats."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "CHI",
+      "impacto": "NEUTRO",
+      "equipo": "WAS",
       "equipos": [
-        "CHI",
-        "SF",
-        "JAX",
-        "NYJ"
+        "WAS"
       ],
       "jugadores": [
-        "11560"
+        "11596"
       ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/pro-bowl-rosters-announced-49ers-033821734.html",
-          "t": "Pro Bowl rosters announced: 49ers lead with 10 players"
+          "u": "https://sports.yahoo.com/nfl/articles/aj-shipley-ranks-commanders-ol-050000762.html",
+          "t": "AJ Shipley ranks Commanders OL 4th-best in Week 16 – All aTwitter"
         }
       ],
       "menciona": []
