@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-31T01:16:02.769Z",
+  "actualizado": "2026-12-31T01:21:03.722Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "JuAwAEzZlVg",
+      "titulo": "Davante Adams, la trampa de tu final",
+      "fecha": "2026-12-31T01:00:13+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "e43yu2ZDfMY",
       "titulo": "Perine, el héroe de la calle",
@@ -413,13 +420,6 @@
       "titulo": "¡QUÉ SEMANA NOS ACABA DE REGALAR LA NFL! 😳 | FANTASY FOOTBALL🤯 | LO MEJOR Y LO PEOR DE LA NFL",
       "fecha": "2026-11-10T03:22:10+00:00",
       "vistas": 92,
-      "corto": false
-    },
-    {
-      "id": "qmzq9kbC5I0",
-      "titulo": "¡ESTOS MATCHUPS PUEDEN SALVAR TU FANTASY! 🚨 | SEMANA 9 NFL",
-      "fecha": "2026-11-07T09:08:02+00:00",
-      "vistas": 79,
       "corto": false
     }
   ]
