@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T06:46:28.851Z",
-  "ultimaIA": "2026-12-31T05:21:28.042Z",
+  "actualizado": "2026-12-31T06:51:28.107Z",
+  "ultimaIA": "2026-12-31T06:51:28.107Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,47 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20261231052100",
-      "fecha": "2026-12-31T05:21:28.042Z",
+      "id": "n20261231065100",
+      "fecha": "2026-12-31T06:51:28.107Z",
       "semana": 17,
-      "titulo": "Ben Sinnott recibe elogios y destaca en ofensiva",
-      "claves": [
-        "Ben Sinnott recibe elogios destacados en el programa",
-        "Análisis de línea ofensiva posiciona bien a Commanders",
-        "Impacto positivo en la ofensiva de Washington"
-      ],
-      "contexto": "Durante el segmento semanal de análisis de la línea ofensiva en el programa de Pat McAfee, el especialista AJ Shipley colocó a la unidad de los Commanders en el 4 puesto tras la semana 16, aprovechando para destacar de forma muy positiva el desempeño del ala cerrada Ben Sinnott.",
-      "fantasy": "Para el fantasy football, este reconocimiento eleva ligeramente el perfil de Ben Sinnott como una opción profunda en ligas de formato TE-premium o de dynasty, aunque su impacto inmediato para la semana 17 sigue siendo limitado y de alto riesgo en ligas estándar.",
-      "equipo_impacto": "La consolidación de una línea sólida y el crecimiento de piezas secundarias como Ben Sinnott ayudan a dar mayor estabilidad al esquema ofensivo de Washington de cara al cierre de temporada.",
-      "accion": "Monitorea a Ben Sinnott solo en ligas profundas o dynasty.",
-      "en": {
-        "titulo": "Ben Sinnott earns high praise and standout attention",
-        "claves": [
-          "Ben Sinnott earns standout praise on show",
-          "Commanders offensive line ranked 4th by analyst",
-          "Positive momentum builds for Washington offense"
-        ],
-        "contexto": "During his weekly offensive line ranking segment on the Pat McAfee show, AJ Shipley ranked the Commanders' unit 4th following week 16, while taking the opportunity to shower tight end Ben Sinnott with significant praise.",
-        "fantasy": "For fantasy football, this recognition slightly raises Ben Sinnott's profile as a deep option in tight-end premium or dynasty formats, though his immediate impact for week 17 remains limited and risky in standard leagues.",
-        "equipo_impacto": "A solidifying line and the growth of secondary pieces like Ben Sinnott help bring more stability to Washington's offensive scheme as the season closes.",
-        "accion": "Monitor Ben Sinnott only in deep leagues or dynasty formats."
-      },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "WAS",
-      "equipos": [
-        "WAS"
-      ],
-      "jugadores": [
-        "11596"
-      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/aj-shipley-ranks-commanders-ol-050000762.html",
-          "t": "AJ Shipley ranks Commanders OL 4th-best in Week 16 – All aTwitter"
+          "u": "https://sports.yahoo.com/nfl/articles/vikes-views-vikings-pass-rush-061600048.html",
+          "t": "Vikes Views: Vikings’ Pass Rush vs Jets’ Beat-up OL"
         }
       ],
+      "titulo": "Defensa de Vikings amenaza a mermada línea de Jets",
+      "claves": [
+        "Línea ofensiva de Jets sufrirá bajas titulares la semana 17.",
+        "Brian Flores alista su ataque para presionar al mariscal rival.",
+        "Vikings D/ST proyecta 8.4 puntos según el modelo FX."
+      ],
+      "contexto": "La defensiva de Minnesota Vikings se prepara para enfrentar a una línea ofensiva de New York Jets que llega severamente mermada por lesiones. Con la posibilidad de que el equipo de New York pierda a varios titulares en la protección frontal para este domingo de la semana 17, el esquema agresivo del coordinador defensivo Brian Flores encuentra un panorama ideal para presionar y dominar la trinchera rival.",
+      "fantasy": "La unidad defensiva Vikings D/ST sube significativamente su atractivo en fantasy football para la semana 17, contando con una proyección de 8.4 puntos en el modelo FX. Enfrentar a una protección mermada incrementa las probabilidades de capturas y balones sueltos. Es una opción confiable en ligas de 10 y 12 equipos, perfecta si buscas un streamer con techo alto para las finales de tu liga.",
+      "equipo_impacto": "El ataque de New York Jets sufrirá un impacto negativo importante al perder a múltiples linieros titulares. Esta fragilidad compromete el tiempo de pase para su mariscal de campo y limita las vías terrestres, beneficiando directamente al frente defensivo de Minnesota.",
+      "accion": "Alinea a Vikings D/ST con confianza en tu alineación de semana 17.",
+      "en": {
+        "titulo": "Vikings defense targets beat-up Jets offensive line",
+        "claves": [
+          "Jets offensive line faces multiple starter injuries in Week 17.",
+          "Brian Flores prepares heavy pass rush against depleted front.",
+          "Vikings D/ST projects 8.4 points in FX fantasy rankings."
+        ],
+        "contexto": "The Minnesota Vikings defense is preparing to face a New York Jets offensive line dealing with significant injuries heading into Week 17. With New York potentially missing several starting offensive linemen on Sunday, defensive coordinator Brian Flores gets a favorable setup. Minnesota aims to replicate its aggressive pressure packages against a front line struggling to maintain pass protection.",
+        "fantasy": "Vikings D/ST gets a boost in fantasy football value for Week 17, projected at 8.4 points by the FX model. Facing a banged-up offensive line raises the floor for sacks and potential turnovers forced by Minnesota. This makes Vikings D/ST a top streaming candidate in 10-team and 12-team leagues playing for championship glory.",
+        "equipo_impacto": "The New York Jets offense faces severe disruption with multiple starting linemen sidelined. This breakdown in protection limits quarterback time in the pocket and stifles their rushing attack, giving Minnesota's defensive front a clear physical advantage.",
+        "accion": "Start Vikings D/ST with confidence in your Week 17 fantasy lineup."
+      },
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "MIN",
+      "equipos": [
+        "MIN",
+        "NYJ"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
