@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T18:52:06.113Z",
+  "actualizado": "2026-12-31T18:57:06.478Z",
   "ultimaIA": "2026-12-31T10:31:49.109Z",
   "semana": 17,
   "semanaStats": 17,
@@ -249,8 +249,8 @@
   "soltados": [
     "8154",
     "NO",
-    "TB",
     "HOU",
+    "TB",
     "DET",
     "11435",
     "12472",
