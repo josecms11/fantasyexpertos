@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T00:21:05.706Z",
-  "ultimaIA": "2026-12-31T00:01:08.468Z",
+  "actualizado": "2026-12-31T00:26:05.695Z",
+  "ultimaIA": "2026-12-31T00:26:05.695Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,90 +14,91 @@
   ],
   "noticias": [
     {
-      "id": "n20261231000100",
-      "fecha": "2026-12-31T00:01:08.468Z",
+      "id": "n20261231002600",
+      "fecha": "2026-12-31T00:26:05.695Z",
       "semana": 17,
-      "titulo": "Bijan Robinson confirma su regreso para la semana 17",
+      "titulo": "Incertidumbre en QB de Giants frena a Malik Nabers",
       "claves": [
-        "Regresa en la semana 17 tras superar molestia física",
-        "Confirmado por el propio jugador para retomar actividad",
-        "Opción estelar de RB1 en todos los formatos"
+        "Giants consideran todas las opciones de QB",
+        "Aaron Rodgers entre los nombres rumoreados",
+        "Malik Nabers afectado por la inestabilidad"
       ],
-      "contexto": "El estelar corredor de Falcons, Bijan Robinson, declaró que regresará al emparrillado en la semana 17 tras perderse el juego anterior por una molestia en la rodilla. Robinson confirmó que se siente listo para retomar la carga de trabajo principal. Su presencia le devuelve explosividad al ataque de Atlanta en un momento crítico del calendario de la NFL.",
-      "fantasy": "La vuelta de Bijan Robinson es una excelente noticia para las finales de fantasy. Proyectado con 18.2 pts PPR en el modelo FX para la semana 17, debe ir directo a tu alineación titular como un RB1 indiscutible en ligas PPR y estándar. Su volumen de acarreos y pases atrapados lo convierten en una pieza estelar que no puedes dejar en la banca.",
-      "equipo_impacto": "El regreso de Robinson reduce la carga para los corredores suplentes de Atlanta. Eleva el techo ofensivo del equipo y le quita presión al mariscal de campo al abrir espacios en el juego terrestre.",
-      "accion": "Arranca a Bijan Robinson como RB1 estelar en tu alineación de semana 17.",
+      "contexto": "Los Giants están abiertos a cualquier mariscal de campo disponible para reforzar su plantilla, según reportes de ESPN y NFL Network. Entre los nombres mencionados en los rumores se encuentra Aaron Rodgers. El equipo busca respuestas tras perder a Jaxson Dart por lesión en la rodilla, dejando el puesto con incertidumbre de cara a la semana 17.",
+      "fantasy": "La inestabilidad en la posición de QB en Nueva York impacta de forma directa a receptores como Malik Nabers con 16.4 pts proyectados. Sin Jaxson Dart en la alineación, el volumen de pases pierde mucha eficiencia. Si buscas titulares para la semana 17 en ligas de 12 equipos, considera a Nabers como un WR2 con un techo limitado debido a las dudas bajo el centro.",
+      "equipo_impacto": "La rotación en la posición de mariscal frena el ritmo ofensivo de los Giants, perjudicando el valor fantasy de sus receptores y alas cerradas en el cierre de la semana 17.",
+      "accion": "Alinea a Malik Nabers como WR2 y evita usar cualquier mariscal de los Giants en la semana 17.",
       "en": {
-        "titulo": "Bijan Robinson confirms Week 17 return from injury",
+        "titulo": "Giants open to QB options impacting Malik Nabers",
         "claves": [
-          "Returns in Week 17 after recovering from knee issue",
-          "Confirmed by the running back himself for key game",
-          "Must start elite RB1 across all fantasy formats"
+          "Giants considering all available QBs",
+          "Aaron Rodgers among potential targets",
+          "Malik Nabers impacted by QB turmoil"
         ],
-        "contexto": "Falcons star running back Bijan Robinson announced he will return to the field in Week 17 after missing last week with a knee injury. Robinson confirmed he feels fully ready to reclaim his feature workload. His presence restores explosive power to Atlanta's offense at a critical point in the NFL season.",
-        "fantasy": "Robinson's return is huge news for your fantasy football championship matchups. Projected for 18.2 PPR pts in the FX model for Week 17, he belongs straight in your starting lineup as a top tier RB1 in both PPR and standard formats. His heavy rushing and receiving volume makes him an indispensable high impact starter.",
-        "equipo_impacto": "Robinson's return significantly reduces touches for backup running backs in Atlanta. He raises the offense's overall ceiling and takes pressure off the quarterback by commanding defensive focus on the ground.",
-        "accion": "Lock Bijan Robinson into your lineup as a high-end RB1 for Week 17."
+        "contexto": "The Giants are open to adding any available quarterback to their roster, per reports from ESPN and NFL Network. Aaron Rodgers is among the names mentioned in speculation as New York navigates the loss of Jaxson Dart to a knee injury entering week 17.",
+        "fantasy": "QB uncertainty in New York directly affects wide receivers like Malik Nabers with 16.4 projected pts. Without Jaxson Dart, passing efficiency takes a hit. In 12-team leagues for week 17, treat Nabers as a volatile WR2 with a capped ceiling due to unstable play under center.",
+        "equipo_impacto": "Continuous QB changes limit the upside of all Giants pass-catchers, lowering overall offensive output during fantasy championship week 17.",
+        "accion": "Start Malik Nabers as a WR2 and avoid all Giants QBs in week 17."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "ATL",
+      "etiqueta": "TENDENCIA",
+      "impacto": "BAJA",
+      "equipo": "NYG",
       "equipos": [
-        "ATL"
+        "NYG"
       ],
       "jugadores": [
-        "9509"
+        "11632",
+        "12508"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
-          "t": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17"
+          "u": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+          "t": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available"
         }
       ],
       "menciona": []
     },
     {
-      "id": "n20261231000101",
-      "fecha": "2026-12-31T00:01:08.468Z",
+      "id": "n20261231002601",
+      "fecha": "2026-12-31T00:26:05.695Z",
       "semana": 17,
-      "titulo": "Chase Brown regresa sin restricciones para la semana 17",
+      "titulo": "Isaac TeSlaa aclara su baja con Lions tras sanción",
       "claves": [
-        "Sin estatus de lesión para el duelo ante Ravens",
-        "Totalmente disponible para el vital juego de semana 17",
-        "Aumenta su valor de fantasy como corredor principal"
+        "Isaac TeSlaa fue baja por regla interna",
+        "Receptor de Lions disculpa públicamente su falta",
+        "Aumenta en la lista de jugadores cortados"
       ],
-      "contexto": "El corredor de Bengals, Chase Brown, no tiene ningún estatus de lesión reportado para el partido del jueves por la noche frente a Ravens en la semana 17. Tras superar sus molestias físicas, Brown está totalmente habilitado para volver a la acción en un duelo crucial por la división AFC Norte en vísperas de Año Nuevo.",
-      "fantasy": "Brown regresa justo a tiempo para definir campeonatos de fantasy. Sin restricciones médicas, recupera su rol protagónico en el ataque terrestre de Cincinnati. Es una opción sólida de RB2 en formatos PPR y estándar gracias a su participación en el juego aéreo dentro de una ofensiva de Bengals con Joe Burrow proyectando 25.6 pts.",
-      "equipo_impacto": "Su regreso le da balance al ataque de Bengals, quitando carga a Joe Burrow y repartiendo mejor los acarreos. Su capacidad para atrapar pases extiende las series ofensivas de Cincinnati.",
-      "accion": "Alinea a Chase Brown como un RB2 seguro en tus finales de semana 17.",
+      "contexto": "El receptor de los Lions, Isaac TeSlaa, ofreció una explicación y disculpa por violar las reglas del equipo, motivo por el cual fue dejado fuera de la convocatoria frente a los Giants. TeSlaa rompió el silencio tras quedarse sin minutos en la jornada previa de la temporada regular en la semana 17.",
+      "fantasy": "TeSlaa no tiene valor sostenido en fantasy football y aparece entre los jugadores más soltados de la semana 17. En ligas profundas o formatos dynasty de 14 equipos, su falta de disciplina y sus pocos objetivos lo convierten en una opción totalmente descartable. No vale la pena mantenerlo en la banca para los playoffs.",
+      "equipo_impacto": "La ofensiva de Detroit mantiene su poderío aéreo enfocado en Amon-Ra St. Brown con 18 pts proyectados y Jameson Williams, sin resentir la ausencia de receptores de complemento en el esquema.",
+      "accion": "Corta a Isaac TeSlaa de inmediato en todas tus ligas fantasy de la semana 17.",
       "en": {
-        "titulo": "Chase Brown cleared without injury status for Week 17",
+        "titulo": "Isaac TeSlaa explains healthy scratch after team rule violation",
         "claves": [
-          "No injury designation for Thursday game against Ravens",
-          "Fully cleared for crucial Week 17 divisional clash",
-          "Boosts fantasy value as Bengals primary running back"
+          "Isaac TeSlaa sidelined for team rule breach",
+          "Lions WR publicly apologizes for mistake",
+          "Player heavily dropped on waivers this week"
         ],
-        "contexto": "Bengals running back Chase Brown carries no injury designation ahead of Thursday night's Week 17 matchup against the Ravens. After dealing with minor physical issues, Brown is fully cleared to return to action for a pivotal AFC North rivalry game on New Year's Eve.",
-        "fantasy": "Brown returns just in time for fantasy football championship games. Unrestricted by injuries, he reclaims his primary role in Cincinnati's backfield. He serves as a solid RB2 option in PPR and standard formats, benefiting from target share in a high-powered Bengals offense led by Joe Burrow projecting 25.6 pts.",
-        "equipo_impacto": "His return balances Cincinnati's offensive attack, relieving pressure on Joe Burrow while stabilizing the backfield rotation and extending drives with checkdown catches.",
-        "accion": "Start Chase Brown confidently as a high-floor RB2 in Week 17."
+        "contexto": "Lions WR Isaac TeSlaa offered an explanation and apology for a team violation that led to him being a healthy scratch against the Giants. The reserve receiver addressed his absence following Detroit's recent matchup entering week 17.",
+        "fantasy": "TeSlaa holds no fantasy value and ranks among the most dropped players heading into week 17. Even in deep 14-team or dynasty formats, his lack of target share and disciplinary issue make him a roster clogger. Drop him without hesitation before your championship games.",
+        "equipo_impacto": "Detroit's high-powered passing attack remains concentrated around Amon-Ra St. Brown with 18 projected pts and Jameson Williams, unaffected by depth receiver issues.",
+        "accion": "Drop Isaac TeSlaa immediately in all fantasy formats for week 17."
       },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CIN",
+      "etiqueta": "WAIVER",
+      "impacto": "BAJA",
+      "equipo": "DET",
       "equipos": [
-        "CIN",
-        "BAL"
+        "DET"
       ],
       "jugadores": [
-        "9224"
+        "12535",
+        "7547"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens",
-          "t": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/lions-wr-isaac-teslaa-explains-000451876.html",
+          "t": "Lions WR Isaac TeSlaa explains, apologizes for team violation"
         }
       ],
       "menciona": []
