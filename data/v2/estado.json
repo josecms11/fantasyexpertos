@@ -1,16 +1,17 @@
 {
-  "fecha": "2026-12-31T03:46:56.474Z",
+  "fecha": "2026-12-31T03:53:11.834Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.2s] YouTube: 0 nuevos, 60 en total",
-    "[1.1s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.8s] ESPN: lesiones 800 · noticias 50",
-    "[2.9s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[3.1s] Fuentes nuevas: 5 · horario pico · toca IA: true",
-    "[3.3s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[52.2s] IA OK con gemini-3.8-flash",
-    "[52.2s] Descartada: Trevor Lawrence afina ritmo ofensivo rumbo a semana 17 → duplicada",
-    "[52.2s] Noticias nuevas verificadas: 0",
-    "[53.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 18/40"
+    "[0.3s] YouTube: 0 nuevos, 60 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
+    "[3.5s] ESPN: lesiones 800 · noticias 50",
+    "[3.6s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[3.7s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[3.9s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[4.0s] Modelo sin cuota hoy gemini-3.8-flash 429",
+    "[79.0s] Gemini sin respuesta gemini-3.6-flash The operation was aborted due to timeout",
+    "[127.6s] IA OK con gemini-3.5-flash",
+    "[127.6s] Noticias nuevas verificadas: 1",
+    "[128.6s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 19/40"
   ]
 }
