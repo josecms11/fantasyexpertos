@@ -1,12 +1,17 @@
 {
-  "fecha": "2026-12-31T11:56:49.899Z",
+  "fecha": "2026-12-31T12:01:54.961Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 60 en total",
+    "[0.2s] YouTube: 15 nuevos, 60 en total",
     "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
     "[2.3s] ESPN: lesiones 800 · noticias 50",
-    "[2.3s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[2.7s] Fuentes nuevas: 6 · horario normal · toca IA: false",
-    "[3.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 26/40"
+    "[4.1s] Auto-ajuste FX: {\"hl\":6,\"mEf\":30,\"mTd\":120,\"aPrev\":0.2} error 4.763 → 4.739 · mezcla {\"QB\":0,\"RB\":0,\"WR\":0.05,\"TE\":0.65,\"K\":0.15,\"DEF\":0} {\"n\":1752,\"fx\":4.635,\"ref\":4.347,\"mix\":4.334}",
+    "[4.1s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[4.5s] Fuentes nuevas: 6 · horario normal · toca IA: true",
+    "[4.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[5.5s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[7.4s] Gemini respuesta inválida gemini-3.5-flash-lite STOP {\n  \"noticias\": [\n    {\n      \"titulo\": \"Matt Bowen define opciones clave para final fantasy\",\n      \"claves\": [\n        \"Analista revela jugadores de confianza",
+    "[7.4s] Noticias nuevas verificadas: 0",
+    "[8.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 27/40"
   ]
 }
