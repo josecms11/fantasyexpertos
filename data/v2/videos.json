@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-31T20:07:03.597Z",
+  "actualizado": "2026-12-31T20:12:03.786Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "9sKDeE2xP7w",
+      "titulo": "Anthony Richardson fuera de tu final",
+      "fecha": "2026-12-31T20:00:28+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "8PZmYzISCH4",
       "titulo": "El peor partido del año: Steelers",
@@ -413,13 +420,6 @@
       "titulo": "🚨 ¡SEMANA 11: OJO CON ESTAS NOTICIAS! | TODO LO QUE DEBES SABER",
       "fecha": "2026-11-19T18:04:05+00:00",
       "vistas": 6,
-      "corto": false
-    },
-    {
-      "id": "33J-gozQcto",
-      "titulo": "¡NO COMETAS ESTOS ERRORES EN FANTASY! 🚨 | FANTASY EXPERTOS",
-      "fecha": "2026-11-18T03:39:01+00:00",
-      "vistas": 24,
       "corto": false
     }
   ]
