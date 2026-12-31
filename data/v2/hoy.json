@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T01:21:06.475Z",
-  "ultimaIA": "2026-12-31T01:01:05.189Z",
+  "actualizado": "2026-12-31T01:26:04.877Z",
+  "ultimaIA": "2026-12-31T01:26:04.877Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,43 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20261231010100",
-      "fecha": "2026-12-31T01:01:05.189Z",
+      "id": "n20261231012600",
+      "fecha": "2026-12-31T01:26:04.877Z",
       "semana": 17,
-      "titulo": "Récord histórico de audiencia en la jornada de Navidad",
+      "titulo": "Drake London mantiene duda tras protocolo de conmoción",
       "claves": [
-        "Netflix rompió récord de audiencia de hace 37 años",
-        "La jornada triple del 25 de diciembre superó a TV",
-        "Nielsen confirmó cifras históricas para la liga en streaming"
+        "London figura como cuestionable por conmoción para la semana 17.",
+        "El receptor estrella busca su aprobación médica antes del partido.",
+        "Su presencia define el volumen aéreo en la final fantasy."
       ],
-      "contexto": "La transmisión de la jornada triple del 25 de diciembre a través de Netflix impuso marcas históricas. Según datos de Nielsen, el evento superó un récord de audiencia de hace 37 años en la televisión tradicional. Este movimiento consolida el dominio de la liga en fechas festivas, demostrando que la transición hacia plataformas de streaming no frena el consumo masivo de partidos clave en la recta final de la temporada regular.",
-      "fantasy": "Aunque el reporte se enfoca en métricas de transmisión, el éxito de estos duelos navideños asegura que la liga mantendrá ventanas exclusivas de juego en días festivos. Para los manejadores de fantasy, esto significa seguir adaptando alineaciones en calendarios atípicos durante las semanas 16 y 17. Tener claridad sobre horarios especiales evita dejar puntos en la banca durante rondas eliminatorias decisivas dentro de tu liga.",
-      "equipo_impacto": "Las franquicias involucradas en la triple cartelera navideña ganan mayor exposición estelar. Este formato obliga a los cuerpos técnicos a ajustar rotaciones con descansos cortos, afectando el volumen de toques y la carga de trabajo de los titulares para la semana 17.",
-      "accion": "Monitorea constantemente los calendarios con horarios especiales para asegurar que no se te pasen los cierres de alineación en fechas festivas.",
+      "contexto": "El reporte de lesiones previo a la semana 17 mantiene en zozobra a Falcons. Drake London continúa bajo supervisión tras ingresar al protocolo de conmoción cerebral. Su evolución durante los entrenamientos resulta crítica para determinar si recibe la alta médica a tiempo. Con el campeonato de fantasy en juego, la franquicia monitorea cada paso de su receptor principal antes de definir su disponibilidad oficial frente a su próximo rival.",
+      "fantasy": "Si London libra el protocolo, se mantiene como un WR2 sólido con potencial de WR1 en formatos PPR. En caso de quedar fuera, el volumen de pases se concentraría en Kyle Pitts Sr. siempre que juegue con su molestia en el pie. Quienes tengan a London deben asegurar un reemplazo de cobertura inmediata en la banca para no arriesgar la final si es descartado a última hora.",
+      "equipo_impacto": "La ausencia de London restaría un objetivo primario en la zona roja para la ofensiva de Atlanta. El esquema aéreo dependería más de pases cortos y del trabajo por tierra con Bijan Robinson, proyectado con 18.2 pts PPR esta semana 17.",
+      "accion": "Prepara un receptor sustituto en tu banca por si London no supera el protocolo de conmoción antes del domingo.",
       "en": {
-        "titulo": "Netflix Smashes Historic NFL Christmas Ratings Record",
+        "titulo": "Drake London Questionable Due to Concussion Protocol",
         "claves": [
-          "Netflix broke a 37-year-old viewership record on Christmas",
-          "Dec 25 tripleheader outperformed traditional network television",
-          "Nielsen Big Data confirms massive streaming audience growth"
+          "London is listed as questionable with a concussion for Week 17.",
+          "The star wide receiver is seeking final medical clearance.",
+          "His status impacts fantasy championship lineups significantly."
         ],
-        "contexto": "The Dec 25 Christmas Day tripleheader broadcast on Netflix set unprecedented viewership records. According to Nielsen Big Data, the event shattered a 37-year-old television rating benchmark. This milestone solidifies the league's dominance over holiday programming and highlights a major shift toward streaming platforms for high-stakes games during the final stretch of the regular season.",
-        "fantasy": "While this report focuses on broadcasting metrics, the massive success guarantees continued standalone holiday games. Fantasy managers must adapt to non-traditional scheduling during weeks 16 and 17. Staying alert to unique kickoff times prevents leaving points on your bench during crucial playoff rounds, making roster management and schedule tracking a top priority for championship contenders.",
-        "equipo_impacto": "Teams playing in holiday tripleheaders face short rest schedules, which impacts player recovery and practice time. Head coaches must manage workloads carefully, directly influencing snap counts and touch distribution heading into week 17 action.",
-        "accion": "Track holiday game schedules closely to ensure your fantasy lineup is locked before early kickoffs."
+        "contexto": "The Week 17 injury report keeps the Falcons on high alert. Drake London remains under evaluation after entering concussion protocol. His daily progress in practice is vital to determine if he gains clearance prior to kickoff. With fantasy football championships on the line, Atlanta continues monitoring their top receiver's status before locking in his game-day availability.",
+        "fantasy": "If London clears protocol, he sits as a firm WR2 with WR1 upside in PPR formats. Should he sit, targets will shift toward Kyle Pitts Sr. provided his foot injury allows him to play. Fantasy managers holding London must secure a reliable replacement option on their bench in case he is ruled out prior to game time.",
+        "equipo_impacto": "Missing London deprives Atlanta of their primary red-zone receiver. The offensive scheme would lean heavily on short passes and ground work via Bijan Robinson, who is projected for 18.2 PPR pts in Week 17.",
+        "accion": "Bench a backup wide receiver ready to step in if London is ruled out."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "LESIÓN",
       "impacto": "NEUTRO",
-      "equipo": "NFL",
+      "equipo": "ATL",
       "equipos": [
-        "NFL"
+        "ATL"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "8112"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/sports-business/articles/netflix-smashes-nfl-christmas-ratings-004354539.html",
-          "t": "Netflix Smashes NFL Christmas Ratings Record, Surpasses TV"
+          "u": "https://sports.yahoo.com/fantasy/articles/nfl-week-17-injury-report-191208315.html",
+          "t": "NFL Week 17 Injury Report: Updates on Bijan Robinson, Drake London, Davante Adams, Jahmyr Gibbs"
         }
       ],
       "menciona": []
