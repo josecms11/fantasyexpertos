@@ -1,12 +1,25 @@
 {
-  "fecha": "2026-12-31T15:01:49.610Z",
+  "fecha": "2026-12-31T15:08:29.283Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.3s] ESPN: lesiones 800 · noticias 50",
-    "[2.4s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[2.1s] ESPN: lesiones 800 · noticias 50",
+    "[2.2s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
     "[2.6s] Fuentes nuevas: 22 · horario pico · toca IA: false",
-    "[2.8s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 32/40"
+    "[3.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[3.7s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[8.2s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
+    "[13.2s] IA OK con gemini-3.1-flash-lite",
+    "[13.2s] Blog: ¿Arrancar o sentar a Shedeur Sanders en la semana 17? / Should you start Shedeur Sanders in Week 17?",
+    "[21.2s] Modelo saturado, pruebo otro gemini-3.1-flash-lite 503",
+    "[21.3s] Modelo sin cuota hoy gemini-2.5-flash 404",
+    "[21.4s] Modelo sin cuota hoy gemini-2.5-flash-lite 404",
+    "[96.4s] Gemini sin respuesta gemini-flash-latest The operation was aborted due to timeout",
+    "[96.5s] Modelo sin cuota hoy gemini-omni-1.1-flash 429",
+    "[96.5s] Modelo sin cuota hoy gemini-omni-1.2-flash 429",
+    "[102.2s] IA OK con gemini-flash-lite-latest",
+    "[102.2s] Blog: ¿Vale la pena agregar a Ryan Flournoy en la semana 17? / Should you pick up Ryan Flournoy in Week 17?",
+    "[102.2s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 34/40"
   ]
 }
