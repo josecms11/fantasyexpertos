@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T02:31:06.161Z",
-  "ultimaIA": "2026-12-31T02:11:06.512Z",
+  "actualizado": "2026-12-31T02:36:05.735Z",
+  "ultimaIA": "2026-12-31T02:36:05.735Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,45 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20261231021100",
-      "fecha": "2026-12-31T02:11:06.512Z",
+      "id": "n20261231023601",
+      "fecha": "2026-12-31T02:36:05.735Z",
       "semana": 17,
-      "titulo": "Rams parten como favoritos en apuestas de semana 17",
+      "titulo": "Dak Prescott reitera su compromiso total con Dallas Cowboys",
       "claves": [
-        "Las líneas de apuestas favorecen a Rams para cubrir en semana 17.",
-        "Un duelo favorable impulsa el valor fantasy del equipo angelino.",
-        "Analistas ven a Los Ángeles con ventaja clara en el spread."
+        "El pasador disipa rumores sobre su futuro profesional.",
+        "Declaró explícitamente ser un Cowboy al Dallas Morning News.",
+        "Proyección de 21.7 pts para la semana 17."
       ],
-      "contexto": "Los pronósticos de apuestas para la semana 17 colocan a Los Ángeles Rams como una opción sólida para cubrir la línea de puntos. Los analistas internacionales destacan que el equipo llega en un momento propicio para dominar su compromiso. Este panorama favorable en las casas de apuestas refleja una expectativa alta sobre el rendimiento colectivo del club en la penúltima jornada de la temporada regular de la NFL.",
-      "fantasy": "Cuando las apuestas respaldan de forma contundente a un equipo en la semana 17, el volumen ofensivo suele incrementarse considerablemente. En formatos PPR y estándar, este escenario favorece el flujo de puntos proyectados para las piezas principales del ataque angelino. La expectativa de un partido bajo control permite confiar en proyecciones elevadas para sus corredores y receptores en ligas de fantasía durante las finales de la temporada.",
-      "equipo_impacto": "El respaldo en los momios beneficia la dinámica ofensiva de Los Ángeles. Con un plan de juego que proyecta ventaja, el equipo mantendrá un equilibrio para mover las cadenas de forma constante frente a su rival en la semana 17.",
-      "accion": "Alinea a tus titulares clave de los Rams con total confianza en las finales de semana 17.",
-      "fuentes": [
-        {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/betting/article/early-week-17-nfl-betting-odds-grab-the-los-angeles-rams-to-cover-now-171020086.html",
-          "t": "Early Week 17 NFL betting, odds: Grab the Los Angeles Rams to cover now"
-        }
-      ],
+      "contexto": "Dak Prescott terminó con cualquier especulación sobre su futuro profesional al declarar tajantemente ante el Dallas Morning News que no tiene intención de salir de Dallas. El mariscal de campo dejó claro que se mantendrá como el líder de la franquicia tejana, brindando certidumbre a la organización de cara al cierre de temporada y los siguientes años.",
+      "fantasy": "La ratificación de Dak Prescott brinda tranquilidad a largo plazo en ligas Dynasty y mantiene su estatus de QB1 de élite para la semana 17, donde tiene una proyección de 21.7 pts. En redraft, esta declaración reafirma el valor de sus armas principales, asegurando que el volumen de pases de alta calidad continuará en Dallas.",
+      "equipo_impacto": "La continuidad declarada por Dak Prescott fortalece el entorno ofensivo de Dallas Cowboys, manteniendo altas las expectativas para sus receptores principales y la química con el cuerpo técnico en la semana 17.",
+      "accion": "Mantén a Dak Prescott como tu QB1 titular para la semana 17 de fantasy.",
       "en": {
-        "titulo": "Rams Favored to Cover Spread in Week 17",
+        "titulo": "Dak Prescott shuts down rumors regarding his Dallas future",
         "claves": [
-          "Betting lines favor the Rams to cover in Week 17.",
-          "A favorable matchup boosts the fantasy outlook for Los Angeles.",
-          "Analysts expect the Rams to dominate their upcoming matchup."
+          "Quarterback puts an end to speculation about leaving Dallas.",
+          "Explicitly stated 'I'm a Cowboy' to Dallas Morning News.",
+          "Projected for 21.7 pts in fantasy week 17."
         ],
-        "contexto": "Early betting odds for Week 17 identify the Los Angeles Rams as a strong pick to cover the point spread. National handicappers point out that the team enters this contest in a great position to control the tempo. This strong support in the betting market reflects high expectations for their overall performance during this critical matchup in the penultimate round of the regular season.",
-        "fantasy": "When oddsmakers strongly favor a team in Week 17, offensive volume and fantasy point production usually follow. Across PPR and standard scoring formats, a favorable game script boosts projected opportunities for key offensive weapons. Expecting a favorable outcome makes main offensive starters high-floor options for fantasy managers competing in championship matchups this week.",
-        "equipo_impacto": "Strong betting support positively impacts Los Angeles' offensive rhythm. Projected game script advantages allow the squad to maintain a balanced approach and sustain drives effectively throughout their Week 17 matchup.",
-        "accion": "Start your primary Rams fantasy assets with confidence in Week 17 championship games."
+        "contexto": "Dak Prescott put an end to any speculation surrounding his professional future by telling the Dallas Morning News that he is not leaving Dallas. The star quarterback made it clear that he remains committed as the franchise leader for the Texas team, providing total organizational stability heading into the end of the season and beyond.",
+        "fantasy": "Prescott's commitment brings long-term stability to Dynasty league managers while solidifying his status as a top QB1 option for week 17 with a projection of 21.7 pts. In redraft leagues, this statement reassures the fantasy outlook for his top target CeeDee Lamb, ensuring elite passing volume stays locked into the Cowboys offense.",
+        "equipo_impacto": "Prescott reaffirming his future strengthens the overall environment for the Dallas Cowboys, maintaining high fantasy ceilings for his pass catchers entering week 17.",
+        "accion": "Start Dak Prescott with full confidence as a top QB1 option in week 17."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "LAR",
+      "impacto": "NEUTRO",
+      "equipo": "DAL",
       "equipos": [
-        "LAR"
+        "DAL"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "3294"
+      ],
+      "fuentes": [
+        {
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50925593/cowboy",
+          "t": "Dak Prescott ends speculation about future: 'I'm a Cowboy'"
+        }
+      ],
       "menciona": []
     }
   ],
@@ -236,12 +238,12 @@
     "BUF",
     "12524",
     "2747",
-    "2306",
     "8134",
+    "2306",
     "JAX",
-    "13301",
     "7042",
     "6083",
+    "13301",
     "9480"
   ],
   "soltados": [
@@ -253,22 +255,23 @@
     "12472",
     "12502",
     "12499",
-    "12787",
     "9225",
-    "12535",
+    "12787",
     "7694",
+    "12535",
     "11435",
     "12534",
     "13337",
     "11539",
     "BAL",
     "1166",
-    "13414",
-    "9756",
     "9758",
+    "9756",
+    "13414",
     "9482",
     "SEA",
-    "11729"
+    "11729",
+    "WAS"
   ],
   "duelo": {
     "a": "Chuba Hubbard",

@@ -1,12 +1,22 @@
 {
-  "fecha": "2026-12-31T02:31:07.064Z",
+  "fecha": "2026-12-31T02:38:34.723Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.7s] ESPN: lesiones 800 · noticias 50",
-    "[2.8s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[3.1s] Fuentes nuevas: 1 · horario pico · toca IA: false",
-    "[3.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 12/40"
+    "[2.9s] ESPN: lesiones 800 · noticias 50",
+    "[3.0s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[3.3s] Fuentes nuevas: 2 · horario pico · toca IA: true",
+    "[3.4s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[8.8s] Modelo saturado, pruebo otro gemini-3.8-flash 503",
+    "[22.0s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
+    "[59.0s] IA OK con gemini-3.6-flash",
+    "[59.0s] Descartada: Matthew Stafford entrena al 100% para la semana 17 → duplicada",
+    "[59.0s] Noticias nuevas verificadas: 1",
+    "[111.4s] IA OK con gemini-3.6-flash",
+    "[111.4s] Blog: ¿Vale la pena agregar a Raiders D/ST en la Semana 17? / Should you pick up Raiders D/ST in Week 17?",
+    "[151.9s] IA OK con gemini-3.6-flash",
+    "[151.9s] Blog: Lesión de Trey McBride: ¿juega en la semana 17 en fantasy? / Trey McBride injury update: will he play in Week 17? Fantasy impact",
+    "[152.0s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 15/40"
   ]
 }
