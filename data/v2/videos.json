@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-31T15:57:02.487Z",
+  "actualizado": "2026-12-31T16:02:02.993Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "AS99z4Jzlgs",
+      "titulo": "Las lesiones que cambian tu final",
+      "fecha": "2026-12-31T16:00:06+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "r6euZiNMVyQ",
       "titulo": "De cortado a héroe: Audric Estimé",
@@ -413,13 +420,6 @@
       "titulo": "¿TU EQUIPO TODAVÍA PUEDE LLEGAR A PLAYOFFS? 👀 | TODO LO QUE VIENE EN LA SEMANA 10",
       "fecha": "2026-11-13T01:00:15+00:00",
       "vistas": 33,
-      "corto": false
-    },
-    {
-      "id": "PpLUjuUvcqY",
-      "titulo": "🚨 ¡ESTAS NOTICIAS PUEDEN CAMBIAR TU FANTASY! | NFL SEMANA 10",
-      "fecha": "2026-11-12T07:19:38+00:00",
-      "vistas": 29,
       "corto": false
     }
   ]
