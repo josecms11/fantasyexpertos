@@ -1,12 +1,18 @@
 {
-  "fecha": "2026-12-31T01:41:07.078Z",
+  "fecha": "2026-12-31T01:49:06.406Z",
   "log": [
     "[0.0s] Inicio",
-    "[0.1s] YouTube: 15 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.5s] ESPN: lesiones 800 · noticias 50",
-    "[2.5s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[3.1s] Fuentes nuevas: 1 · horario pico · toca IA: false",
-    "[3.7s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 9/40"
+    "[0.3s] YouTube: 15 nuevos, 60 en total",
+    "[1.2s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
+    "[3.2s] ESPN: lesiones 800 · noticias 50",
+    "[3.3s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[3.6s] Fuentes nuevas: 1 · horario pico · toca IA: true",
+    "[3.7s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[78.7s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
+    "[153.7s] Gemini sin respuesta gemini-3.7-flash The operation was aborted due to timeout",
+    "[182.5s] IA OK con gemini-3.6-flash",
+    "[182.5s] Descartada: Matthew Stafford y el futuro en Rams para 2026 → duplicada",
+    "[182.5s] Noticias nuevas verificadas: 0",
+    "[183.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 10/40"
   ]
 }
