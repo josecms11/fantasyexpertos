@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-31T21:07:04.342Z",
+  "actualizado": "2026-12-31T21:12:24.780Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "vS5RAXNEzN0",
+      "titulo": "La semifinal: Andrés contra Tomatín",
+      "fecha": "2026-12-31T21:00:32+00:00",
+      "vistas": 1,
+      "corto": true
+    },
     {
       "id": "9sKDeE2xP7w",
       "titulo": "Anthony Richardson fuera de tu final",
@@ -413,13 +420,6 @@
       "titulo": "🇲🇽 ¡LA NFL REGRESA A MÉXICO Y TENEMOS MUCHO QUE HABLAR! | TODOS LOS MATCHUPS",
       "fecha": "2026-11-21T04:01:04+00:00",
       "vistas": 3,
-      "corto": false
-    },
-    {
-      "id": "PYCeOBX_cfI",
-      "titulo": "🚨 ¡SEMANA 11: OJO CON ESTAS NOTICIAS! | TODO LO QUE DEBES SABER",
-      "fecha": "2026-11-19T18:04:05+00:00",
-      "vistas": 6,
       "corto": false
     }
   ]
