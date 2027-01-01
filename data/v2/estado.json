@@ -1,12 +1,12 @@
 {
-  "fecha": "2027-01-01T17:37:32.025Z",
+  "fecha": "2027-01-01T17:42:31.435Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.8s] ESPN: lesiones 800 · noticias 50",
-    "[2.9s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[3.2s] Fuentes nuevas: 2 · horario pico · toca IA: false",
-    "[4.0s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 35/40"
+    "[0.9s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
+    "[2.5s] ESPN: lesiones 800 · noticias 50",
+    "[2.5s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[2.8s] Fuentes nuevas: 2 · horario pico · toca IA: false",
+    "[3.3s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 35/40"
   ]
 }
