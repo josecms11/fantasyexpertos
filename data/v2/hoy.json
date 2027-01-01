@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2026-12-31T23:57:27.896Z",
-  "ultimaIA": "2026-12-31T10:31:49.109Z",
+  "actualizado": "2027-01-01T00:02:29.891Z",
+  "ultimaIA": "2027-01-01T00:02:29.891Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,45 +14,48 @@
   ],
   "noticias": [
     {
-      "id": "n20261231103100",
-      "fecha": "2026-12-31T10:31:49.109Z",
+      "id": "n20270101000201",
+      "fecha": "2027-01-01T00:02:29.891Z",
       "semana": 17,
-      "titulo": "Aaron Rodgers y el drama que marcó 2026",
+      "titulo": "Xavier Worthy queda descartado para la semana 17",
       "claves": [
-        "Jarrett Bell analiza los dramas mediáticos en 2026.",
-        "La reunión de Aaron Rodgers y Mike McCarthy generó controversia.",
-        "El ruido mediático afecta el entorno para la semana 17."
+        "Sufre lesión de hombro y no juega el sábado",
+        "Se pierde su 1er partido de toda la temporada",
+        "Libera rutas y volumen en ataque de Chiefs"
       ],
-      "contexto": "El columnista Jarrett Bell resumió los momentos de mayor drama en la NFL durante 2026. Entre los eventos destacados figuran la controversia en las transmisiones de Aikman y Buck, arrestos y la fallida reunión entre Aaron Rodgers y Mike McCarthy. Este recuento refleja cómo las distracciones mediáticas han rodeado a varias franquicias en la recta final de la temporada regular previo a la semana 17.",
-      "fantasy": "Aunque el drama mediático entre Aaron Rodgers y Mike McCarthy no altera directamente las proyecciones en el emparrillado, las distracciones extracancha reducen la estabilidad de los involucrados para la semana 17. En ligas fantasy redraft y dynasty, es preferible evitar activos expuestos a volatilidad extrema. Si buscas opciones en el waiver wire para la semana 17, prioriza jugadores con volumen constante y sin ruido a su alrededor.",
-      "equipo_impacto": "Las distracciones extracancha suelen impactar la concentración del vestidor en la recta final de la temporada. Para la semana 17, el entorno tenso limita el techo de producción ofensiva de la plantilla expuesta al ruido mediático.",
-      "accion": "Monitorea el ambiente de tu alineación antes de la semana 17 y busca opciones más estables en el waiver wire.",
+      "contexto": "Por 1ra vez en la temporada, Kansas City Chiefs no contará con Xavier Worthy. El receptor novato fue descartado oficialmente el jueves para el partido del sábado contra Los Angeles Chargers tras sufrir una lesión de hombro. Worthy no logró recuperarse a tiempo durante la semana corta, lo que deja a Patrick Mahomes sin su principal amenaza de velocidad profunda para este compromiso divisional clave en la AFC.",
+      "fantasy": "Worthy queda totalmente descartado para fantasy en la semana 17. Sácalo de inmediato de cualquier alineación titular o puesto de flex en ligas redraft y dinastía. Su baja abre oportunidades para Travis Kelce (12.8 pts proyectados), quien absorberá más volumen en el centro del campo, mientras que Mahomes (20.2 pts) pierde dinamismo vertical, reduciendo su techo explosivo ante la secundaria de Chargers en este cierre de año.",
+      "equipo_impacto": "Sin la velocidad estirando el campo, la ofensiva de Andy Reid dependerá del juego corto y pantallas. Travis Kelce se convierte en el objetivo primordial en 3er down y zona roja, mientras el juego terrestre busca controlar el ritmo.",
+      "accion": "Sienta a Xavier Worthy en todos tus formatos y búscate un receptor disponible en waivers.",
       "en": {
-        "titulo": "Aaron Rodgers and the drama defining 2026",
+        "titulo": "Xavier Worthy ruled out for Week 17",
         "claves": [
-          "Jarrett Bell recaps the biggest NFL off-field drama of 2026.",
-          "The reunion between Aaron Rodgers and Mike McCarthy sparked debate.",
-          "Off-field distractions impact team environments heading into week 17."
+          "Chiefs rule out wideout with shoulder injury",
+          "First missed contest of rookie campaign",
+          "Opens targets across Kansas City passing attack"
         ],
-        "contexto": "NFL columnist Jarrett Bell recapped the most dramatic moments of 2026 across the league. Key highlights include broadcasting story arcs with Aikman and Buck, high-profile arrests, and the terrible reunion between Aaron Rodgers and Mike McCarthy. These off-field storylines have dominated headlines as teams navigate the closing stretch of the regular season heading into week 17 action.",
-        "fantasy": "While media drama surrounding Aaron Rodgers and Mike McCarthy does not change immediate projection formulas, off-field noise often correlates with team instability in week 17. Fantasy managers in redraft and dynasty formats should be cautious with volatile assets. Look to the waiver wire for safer options with secure workloads to secure your fantasy championship in week 17.",
-        "equipo_impacto": "Extracurricular distractions can affect locker room focus down the stretch of the regular season. Heading into week 17, high-volume media noise tends to cap the fantasy ceiling of affected offensive units.",
-        "accion": "Check your starting lineup for week 17 and pivot to steady options on the waiver wire."
+        "contexto": "For the 1st time this season, the Kansas City Chiefs will be without wide receiver Xavier Worthy. The dynamic rookie was officially ruled out on Thursday for Saturday's matchup against the Los Angeles Chargers after suffering a shoulder injury. Worthy could not clear medical hurdles during the short week, depriving Patrick Mahomes of his premier deep-threat weapon in an important AFC West divisional contest.",
+        "fantasy": "Worthy is completely unplayable for Week 17 fantasy championship rosters. Remove him immediately from all starting wide receiver and flex slots in redraft and dynasty leagues. His absence funnels additional volume toward tight end Travis Kelce (12.8 projected pts) underneath, while Mahomes (20.2 pts) suffers a slight hit to his ceiling without elite field-stretching capability downfield.",
+        "equipo_impacto": "Kansas City's passing game loses its premier deep threat, forcing Andy Reid to lean heavily on intermediate concepts. Travis Kelce gains target share in critical downs and red zone trips against the Chargers.",
+        "accion": "Bench Xavier Worthy across all leagues and pivot to a high-upside waiver receiver."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NYJ",
+      "etiqueta": "LESIÓN",
+      "impacto": "BAJA",
+      "equipo": "KC",
       "equipos": [
-        "NYJ"
+        "KC",
+        "LAC"
       ],
       "jugadores": [
-        "96"
+        "11624",
+        "4046",
+        "1466"
       ],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/best-worst-nfl-drama-2026-101535804.html",
-          "t": "Best and worst NFL drama of 2026, from Aikman-Buck to Rodgers-McCarthy | Opinion"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+          "t": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season"
         }
       ],
       "menciona": []
@@ -275,11 +278,11 @@
     "9756"
   ],
   "duelo": {
-    "a": "Chuba Hubbard",
-    "b": "D'Andre Swift",
-    "veredicto": "Arranca a Chuba Hubbard sobre D'Andre Swift en la semana 17. Ambos proyectan 17.3 pts PPR, pero Hubbard mantiene un volumen de acarreos constante y mayor efectividad cerca de la zona de anotación."
+    "a": "Ja'Marr Chase",
+    "b": "Justin Jefferson",
+    "veredicto": "Arranca a Ja'Marr Chase sobre Justin Jefferson. Con 20.5 pts proyectados frente a los 16.7 pts de Jefferson, Chase tiene mayor volumen y techo explosivo en la semana 17 con Joe Burrow encendido en el juego aéreo."
   },
-  "dueloFecha": "2026-12-31T00:01:08.468Z",
+  "dueloFecha": "2027-01-01T00:02:29.891Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
