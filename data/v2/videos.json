@@ -1,12 +1,19 @@
 {
-  "actualizado": "2027-01-01T21:07:27.865Z",
+  "actualizado": "2027-01-01T21:12:28.042Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "pZRQChFoDPo",
+      "titulo": "Del sillón a 93 yardas: Spann-Ford",
+      "fecha": "2027-01-01T21:00:02+00:00",
+      "vistas": 15,
+      "corto": true
+    },
     {
       "id": "Ez5vpiwZaAw",
       "titulo": "A quién metes en Commanders-Jaguars",
       "fecha": "2027-01-01T20:00:31+00:00",
-      "vistas": 2,
+      "vistas": 0,
       "corto": true
     },
     {
@@ -27,7 +34,7 @@
       "id": "ijJP7GkhYaA",
       "titulo": "Cuidado con los Chiefs en playoffs",
       "fecha": "2027-01-01T16:00:16+00:00",
-      "vistas": 11,
+      "vistas": 12,
       "corto": true
     },
     {
@@ -413,13 +420,6 @@
       "titulo": "Falcons vs Browns: ¿Shedeur Sanders o Daniel Jones? 🏈 #Shorts",
       "fecha": "2026-12-11T17:43:01+00:00",
       "vistas": 1,
-      "corto": true
-    },
-    {
-      "id": "Uq7D51-PBe8",
-      "titulo": "Texans vs Commanders: ¿juega Jayden Daniels? 🤔 #Shorts",
-      "fecha": "2026-12-11T17:42:14+00:00",
-      "vistas": 20,
       "corto": true
     }
   ]
