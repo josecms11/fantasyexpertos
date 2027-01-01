@@ -1,20 +1,16 @@
 {
-  "fecha": "2027-01-01T00:31:05.045Z",
+  "fecha": "2027-01-01T00:35:57.125Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[1.0s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[2.1s] ESPN: lesiones 800 · noticias 50",
-    "[2.2s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[2.4s] Fuentes nuevas: 1 · horario pico · toca IA: true",
-    "[2.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[77.5s] Gemini sin respuesta gemini-3.8-flash The operation was aborted due to timeout",
-    "[78.9s] Modelo saturado, pruebo otro gemini-3.7-flash 503",
-    "[80.6s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[81.8s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[83.5s] IA OK con gemini-3.5-flash-lite",
-    "[83.5s] Descartada (sin fuente citada): Promoción especial para Bengals y Ravens en semana 17",
-    "[83.5s] Noticias nuevas verificadas: 0",
-    "[83.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 5/40"
+    "[2.4s] ESPN: lesiones 800 · noticias 50",
+    "[2.5s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[2.7s] Fuentes nuevas: 3 · horario pico · toca IA: true",
+    "[2.8s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[75.8s] IA OK con gemini-3.8-flash",
+    "[75.8s] Descartada: Joe Burrow lidera duelo divisional en semana 17 → duplicada",
+    "[75.8s] Noticias nuevas verificadas: 0",
+    "[76.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 6/40"
   ]
 }
