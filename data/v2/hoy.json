@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-01T04:54:59.324Z",
-  "ultimaIA": "2027-01-01T02:24:43.517Z",
+  "actualizado": "2027-01-01T05:00:00.215Z",
+  "ultimaIA": "2027-01-01T05:00:00.215Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,32 +14,32 @@
   ],
   "noticias": [
     {
-      "id": "n20270101022400",
-      "fecha": "2027-01-01T02:24:43.517Z",
+      "id": "n20270101050000",
+      "fecha": "2027-01-01T05:00:00.215Z",
       "semana": 17,
-      "titulo": "Bengals D/ST se crece con ambiente en Cincinnati",
+      "titulo": "Burrow conduce dramático triunfo de Bengals en tiempo extra",
       "claves": [
-        "Afición debuta mosaico blanco y negro en gradas ante Ravens.",
-        "Duelo clave de semana 17 programado para Nochevieja en Cincinnati.",
-        "Bengals D/ST proyecta 8.4 pts en defensas para semana 17."
+        "Joe Burrow lanzó para 410 yardas y 4 anotaciones.",
+        "Cincinnati venció 37 a 30 a Baltimore en tiempo extra.",
+        "El triunfo aseguró para los Bengals el título divisional."
       ],
-      "contexto": "ESPN reportó que la afición de Cincinnati estrenará un mosaico a rayas blancas y negras en las tribunas para recibir a Baltimore en Nochevieja. La franquicia busca generar una atmósfera hostil en este choque divisional de semana 17, impulsando el rendimiento de su escuadra en casa. Con el apoyo de su público y un ambiente eléctrico, Cincinnati intentará marcar condiciones desde el primer cuarto para inclinar la balanza en su territorio durante el cierre de temporada.",
-      "fantasy": "Bengals D/ST sube como opción de streaming para ligas de 12 o más equipos en semana 17. La unidad cuenta con una proyección de 8.4 pts en nuestro modelo FX. La combinación de localía con tribunas volcadas a su favor eleva el piso defensivo para generar capturas y forzar entregas. Si buscas asegurar puntos estables en la final de tu liga, esta defensiva representa una alternativa viable en formatos estándar y ligas con puntuación clásica.",
-      "equipo_impacto": "El respaldo total en las gradas brinda impulso anímico a Cincinnati para presionar la bolsa y dominar los tiempos del partido divisional. Mantener el control del reloj y limitar errores defensivos beneficiará el ritmo del equipo entero frente a Baltimore en esta semana 17.",
-      "accion": "Alinea a Bengals D/ST como una sólida opción de streaming defensivo en la semana 17.",
+      "contexto": "Joe Burrow tuvo una actuación estelar al lanzar para 410 yardas y 4 pases de anotación, coronando la remontada con un envío de 8 yardas a Andrei Iosivas en el tiempo extra, para vencer 37 a 30 a los Baltimore Ravens y asegurar el título del norte de la AFC en la jornada de jueves por la noche.",
+      "fantasy": "El impresionante nivel de Joe Burrow lo consolida como una opción de élite para los fantasy managers de cara a los playoffs de liga, respaldado por una proyección de 25.2 puntos para la semana 17 que confirma su estatus indiscutible como titular en cualquier formato.",
+      "equipo_impacto": "Esta victoria de Cincinnati fortalece la confianza de toda la ofensiva y potencia el valor de sus receptores principales para el cierre de temporada.",
+      "accion": "Asegura a Joe Burrow en tu alineación titular sin pensarlo.",
       "en": {
-        "titulo": "Bengals D/ST gets boost from Cincinnati crowd",
+        "titulo": "Burrow leads Bengals to overtime division title win",
         "claves": [
-          "Bengals debut stadium stripe pattern against Ravens on New Year's Eve.",
-          "Week 17 divisional showdown provides strong home field environment in Cincinnati.",
-          "FX model projects Bengals D/ST with 8.4 fantasy points."
+          "Joe Burrow threw for 410 yards and 4 touchdowns.",
+          "Cincinnati defeated Baltimore 37 to 30 in overtime.",
+          "The victory secured the AFC North title for the Bengals."
         ],
-        "contexto": "ESPN reported that Cincinnati fans will debut a black-and-white stadium stripe in the stands when hosting Baltimore on New Year's Eve. The Bengals organization is creating a hostile home environment for this Week 17 divisional showdown to energize their roster. Backed by an electric crowd in Cincinnati, the team aims to establish immediate control and set a physical tone at home as the regular season reaches its decisive final stretch.",
-        "fantasy": "Bengals D/ST gains appeal as a viable streaming starter for 12-team leagues in Week 17. The FX model projects the unit at 8.4 pts. A fired-up home crowd provides a favorable defensive setup to generate sacks and force costly turnovers. If you need a stable floor for your fantasy championship matchup, this defense offers dependable value across standard scoring formats and redraft leagues seeking late-season production.",
-        "equipo_impacto": "A buzzing home stadium gives Cincinnati extra momentum to disrupt plays and dictate tempo against Baltimore. Controlling field position and limiting defensive mistakes directly benefits the entire squad during this Week 17 divisional clash.",
-        "accion": "Stream Bengals D/ST with confidence as a top defensive target for Week 17."
+        "contexto": "Joe Burrow delivered a stellar performance throwing for 410 yards and 4 touchdowns, capped by an 8-yard game-winning score to Andrei Iosivas in overtime, as the Cincinnati Bengals clinched the AFC North division title with a 37-30 victory over the Baltimore Ravens on Thursday night.",
+        "fantasy": "Burrow's elite output elevates his fantasy stock significantly for league championships, backed by a week 17 projection of 25.2 points that locks him in as an absolute must-start option across all formats.",
+        "equipo_impacto": "This crucial win boosts the confidence of Cincinnati's entire offense and raises the weekly upside for all surrounding playmakers.",
+        "accion": "Lock Joe Burrow into your starting lineup with total confidence."
       },
-      "etiqueta": "START",
+      "etiqueta": "TENDENCIA",
       "impacto": "SUBE",
       "equipo": "CIN",
       "equipos": [
@@ -47,13 +47,19 @@
         "BAL"
       ],
       "jugadores": [
-        "CIN"
+        "6770",
+        "10226"
       ],
       "fuentes": [
         {
           "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50933758/bengals-black-white-paycor-stadium-stripe",
-          "t": "Bengals fans bring black-and-white tiger stripes to the stands against Ravens"
+          "u": "https://www.espn.com/video/clip/_/id/50935551/bengals-beat-ravens-ot-clinch-afc-north-title",
+          "t": "Bengals beat Ravens in OT to clinch AFC North title"
+        },
+        {
+          "m": "ESPN",
+          "u": "http://www.espn.com/nfl/recap?gameId=401873156",
+          "t": "Bengals clinch AFC North title with 37-30 victory over Ravens"
         }
       ],
       "menciona": []
