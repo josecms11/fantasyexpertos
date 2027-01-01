@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-01T00:54:43.867Z",
-  "ultimaIA": "2027-01-01T00:02:29.891Z",
+  "actualizado": "2027-01-01T00:59:43.145Z",
+  "ultimaIA": "2027-01-01T00:59:43.145Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,48 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20270101000201",
-      "fecha": "2027-01-01T00:02:29.891Z",
+      "id": "n20270101005900",
+      "fecha": "2027-01-01T00:59:43.145Z",
       "semana": 17,
-      "titulo": "Xavier Worthy queda descartado para la semana 17",
+      "titulo": "Jake Haener listo para asumir la titularidad en Giants",
       "claves": [
-        "Sufre lesión de hombro y no juega el sábado",
-        "Se pierde su 1er partido de toda la temporada",
-        "Libera rutas y volumen en ataque de Chiefs"
+        "Jake Haener está a 1 jugada de tomar la titularidad.",
+        "El QB suplente asegura tolerar la presión del cierre divisional.",
+        "Giants enfrentan un panorama incierto en el puesto de mariscal."
       ],
-      "contexto": "Por 1ra vez en la temporada, Kansas City Chiefs no contará con Xavier Worthy. El receptor novato fue descartado oficialmente el jueves para el partido del sábado contra Los Angeles Chargers tras sufrir una lesión de hombro. Worthy no logró recuperarse a tiempo durante la semana corta, lo que deja a Patrick Mahomes sin su principal amenaza de velocidad profunda para este compromiso divisional clave en la AFC.",
-      "fantasy": "Worthy queda totalmente descartado para fantasy en la semana 17. Sácalo de inmediato de cualquier alineación titular o puesto de flex en ligas redraft y dinastía. Su baja abre oportunidades para Travis Kelce (12.8 pts proyectados), quien absorberá más volumen en el centro del campo, mientras que Mahomes (20.2 pts) pierde dinamismo vertical, reduciendo su techo explosivo ante la secundaria de Chargers en este cierre de año.",
-      "equipo_impacto": "Sin la velocidad estirando el campo, la ofensiva de Andy Reid dependerá del juego corto y pantallas. Travis Kelce se convierte en el objetivo primordial en 3er down y zona roja, mientras el juego terrestre busca controlar el ritmo.",
-      "accion": "Sienta a Xavier Worthy en todos tus formatos y búscate un receptor disponible en waivers.",
+      "contexto": "El pasador suplente Jake Haener afirmó estar preparado para encarar la presión en la semana 17 con New York Giants si se le requiere en el emparrillado. Con la baja en la reserva de lesionados del novato Jaxson Dart por meniscos, Haener se encuentra a solo 1 jugada de tomar la ofensiva en este crucial duelo divisional de la NFC Este.",
+      "fantasy": "La presencia de Jake Haener como respaldo inmediato mantiene en alerta máxima a los dueños de Malik Nabers en ligas redraft y dynasty. Si Haener salta al campo en la semana 17, el volumen de pases profundos bajará drásticamente. En formatos Superflex o de 2 QB, Haener no debe ser alineado bajo ninguna circunstancia, ya que su techo fantasy resulta sumamente limitado frente a defensas agresivas.",
+      "equipo_impacto": "Un eventual ingreso de Jake Haener limitará el plan de juego a acarreos y pases cortos en New York. La ofensiva de Giants perdería explosividad, afectando el ritmo de sus receptores principales y aumentando la carga terrestre para controlar el reloj en la semana 17.",
+      "accion": "Evita alinear a Jake Haener en cualquier formato de fantasy durante la semana 17.",
       "en": {
-        "titulo": "Xavier Worthy ruled out for Week 17",
+        "titulo": "Jake Haener Ready for Backup Role With Giants",
         "claves": [
-          "Chiefs rule out wideout with shoulder injury",
-          "First missed contest of rookie campaign",
-          "Opens targets across Kansas City passing attack"
+          "Jake Haener is 1 snap away from stepping in.",
+          "Haener claims he can manage NFC East pressure.",
+          "Giants QB situation remains uncertain for Week 17."
         ],
-        "contexto": "For the 1st time this season, the Kansas City Chiefs will be without wide receiver Xavier Worthy. The dynamic rookie was officially ruled out on Thursday for Saturday's matchup against the Los Angeles Chargers after suffering a shoulder injury. Worthy could not clear medical hurdles during the short week, depriving Patrick Mahomes of his premier deep-threat weapon in an important AFC West divisional contest.",
-        "fantasy": "Worthy is completely unplayable for Week 17 fantasy championship rosters. Remove him immediately from all starting wide receiver and flex slots in redraft and dynasty leagues. His absence funnels additional volume toward tight end Travis Kelce (12.8 projected pts) underneath, while Mahomes (20.2 pts) suffers a slight hit to his ceiling without elite field-stretching capability downfield.",
-        "equipo_impacto": "Kansas City's passing game loses its premier deep threat, forcing Andy Reid to lean heavily on intermediate concepts. Travis Kelce gains target share in critical downs and red zone trips against the Chargers.",
-        "accion": "Bench Xavier Worthy across all leagues and pivot to a high-upside waiver receiver."
+        "contexto": "Backup quarterback Jake Haener expressed confidence in handling the pressure for New York Giants in Week 17 if called upon. With rookie Jaxson Dart on injured reserve due to a meniscus injury, Haener is just 1 snap away from taking over the offense in a vital NFC East matchup.",
+        "fantasy": "Jake Haener being the primary backup puts fantasy managers of Malik Nabers on high alert in redraft and dynasty formats. If Haener enters the game in Week 17, downfield passing targets will decrease significantly. In Superflex or 2 QB leagues, Haener should not be started under any circumstances, as his fantasy ceiling remains extremely low against aggressive defenses.",
+        "equipo_impacto": "If Jake Haener steps in, New York will simplify its game plan toward runs and short passes. The Giants offense would lose downfield explosiveness, disrupting receiver cadence and forcing a heavier rush workload to manage game flow in Week 17.",
+        "accion": "Avoid starting Jake Haener in any fantasy football format for Week 17."
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "SIT",
       "impacto": "BAJA",
-      "equipo": "KC",
+      "equipo": "NYG",
       "equipos": [
-        "KC",
-        "LAC"
+        "NYG"
       ],
       "jugadores": [
-        "11624",
-        "4046",
-        "1466"
+        "10215"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
-          "t": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/backup-qb-jake-haener-tells-004934900.html",
+          "t": "Backup QB Jake Haener tells The Post why he can handle pressure of Giants’ NFC East task if needed"
         }
       ],
       "menciona": []
@@ -274,8 +271,8 @@
     "BAL",
     "12482",
     "2133",
-    "9756",
-    "5995"
+    "5995",
+    "9756"
   ],
   "duelo": {
     "a": "Ja'Marr Chase",
