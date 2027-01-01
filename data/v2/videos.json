@@ -1,7 +1,14 @@
 {
-  "actualizado": "2027-01-01T18:02:27.736Z",
+  "actualizado": "2027-01-01T18:07:28.081Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "jyc4iDkmnYo",
+      "titulo": "Así mataron los Chiefs a los 49ers",
+      "fecha": "2027-01-01T18:00:18+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "h51OVttccd8",
       "titulo": "Spencer Rattler va en serio",
@@ -48,7 +55,7 @@
       "id": "8PZmYzISCH4",
       "titulo": "El peor partido del año: Steelers",
       "fecha": "2026-12-31T18:00:05+00:00",
-      "vistas": 24,
+      "vistas": 22,
       "corto": true
     },
     {
@@ -413,13 +420,6 @@
       "titulo": "Buccaneers vs Ravens: ¿Bucky Irving o Derrick Henry? 🏈 #Shorts",
       "fecha": "2026-12-11T17:41:07+00:00",
       "vistas": 7,
-      "corto": true
-    },
-    {
-      "id": "imaIs8CTyn4",
-      "titulo": "¿Gorra de luchadores Vikings vs 49ers? 🤼 Jueves de NFL #Shorts",
-      "fecha": "2026-12-11T17:40:01+00:00",
-      "vistas": 25,
       "corto": true
     }
   ]
