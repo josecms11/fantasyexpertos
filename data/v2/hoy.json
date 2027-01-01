@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-01T10:30:34.031Z",
-  "ultimaIA": "2027-01-01T07:45:01.910Z",
+  "actualizado": "2027-01-01T10:35:33.357Z",
+  "ultimaIA": "2027-01-01T10:35:33.357Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,47 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20270101074500",
-      "fecha": "2027-01-01T07:45:01.910Z",
+      "id": "n20270101103500",
+      "fecha": "2027-01-01T10:35:33.357Z",
       "semana": 17,
-      "titulo": "Jacoby Brissett y su costoso balón suelto",
+      "titulo": "Christian McCaffrey en duda severa por lesión",
       "claves": [
-        "Brissett soltó el ovoide en la recta final",
-        "Baltimore dejó ir otra ventaja en el cuarto periodo",
-        "Quinta derrota del año tras ir arriba por 7"
+        "Christian McCaffrey figura con estatus doubtful en abdomen",
+        "El modelo FX proyecta 21.8 pts para la semana 17",
+        "Las opciones de campeonato fantasy sufren un golpe durísimo"
       ],
-      "contexto": "La escuadra de Baltimore sufrió un doloroso revés en tiempo extra frente a Cincinnati luego de que Jacoby Brissett cometiera un costoso fumble en los momentos definitivos del encuentro. Con este tropiezo, los emplumados suman su quinta caída de la campaña en partidos donde llegaron al cuarto episodio con una ventaja de por lo menos 7 unidades.",
-      "fantasy": "Para efectos de fantasy football, este colapso colectivo castiga las aspiraciones ofensivas del equipo en la semana 17 de la temporada. Es un factor que limita la confianza en cualquier pieza secundaria de este ataque, obligándote a evaluar alternativas más estables en ligas de alta exigencia.",
-      "equipo_impacto": "La incapacidad de asegurar los partidos afecta la confianza general del roster y deja en evidencia la fragilidad del equipo bajo presión en el cierre de los duelos.",
-      "accion": "Mantén en la banca a los jugadores secundarios de Baltimore y busca mejores opciones para tu alineación titular.",
+      "contexto": "El reporte matutino de Yahoo Sports confirma que las plegarias están con Christian McCaffrey rumbo a la semana 17 de cara al cierre de temporada. Su presencia en el emparrillado luce prácticamente imposible tras confirmarse su estatus doubtful por un problema en el abdomen, encendiendo las alarmas en la recta final de la liga fantasy.",
+      "fantasy": "Su ausencia destruye las alineaciones de quienes llegaron a la pelea por el título en ligas estándar y PPR. El modelo FX lo tenía tasado con 21.8 pts, obligando a buscar alternativas urgentes de emergencia en la agencia libre o confiar en piezas secundarias del backfield.",
+      "equipo_impacto": "La ofensiva de San Francisco pierde a su motor principal y pilar terrestre, obligando al cuerpo técnico a modificar por completo el esquema táctico para la jornada dominical ante la falta de su estelar corredor.",
+      "accion": "Sácalo de tu alineación titular de inmediato y busca un reemplazo de emergencia en la agencia libre.",
       "en": {
-        "titulo": "Jacoby Brissett and his costly late fumble",
+        "titulo": "Christian McCaffrey doubtful with severe injury",
         "claves": [
-          "Brissett lost the ball late in regulation",
-          "Baltimore blew another fourth quarter lead",
-          "Fifth loss of the year after leading by 7"
+          "Christian McCaffrey listed as doubtful with abdomen injury",
+          "FX model projects 21.8 pts for week 17",
+          "Fantasy championship lineups take a massive hit"
         ],
-        "contexto": "Baltimore suffered a painful overtime loss against Cincinnati after Jacoby Brissett committed a costly fumble in the final moments. With this setback, the team dropped its fifth game of the season in contests where they led by at least 7 points heading into the fourth quarter.",
-        "fantasy": "For fantasy football purposes, this late collapse hurts the offensive outlook for week 17. It limits trust in secondary weapons from this offense, forcing you to explore safer alternatives in competitive leagues.",
-        "equipo_impacto": "The inability to close out games impacts team-wide confidence and exposes the roster's late-game fragility under pressure.",
-        "accion": "Keep Baltimore's secondary players on your bench and look for better options for your starting lineup.",
-        "en": "Keep Baltimore's secondary players on your bench and look for better options for your starting lineup."
+        "contexto": "The morning report from Yahoo Sports confirms that prayers are with Christian McCaffrey heading into week 17 of the fantasy season. His presence on the gridiron looks all but impossible after being tagged as doubtful with an abdomen issue, sounding alarms for the fantasy championship weekend.",
+        "fantasy": "His absence wrecks championship lineups in standard and PPR formats. The FX model projected him for 21.8 pts, forcing managers to scramble for emergency waiver wire options or pivot to secondary backfield pieces.",
+        "equipo_impacto": "The San Francisco offense loses its primary engine and rushing pillar, forcing the coaching staff to completely alter their game plan for Sunday's matchup.",
+        "accion": "Remove him from your starting lineup immediately and look for an emergency waiver wire replacement."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "LESIÓN",
       "impacto": "BAJA",
-      "equipo": "BAL",
+      "equipo": "SF",
       "equipos": [
-        "BAL",
-        "CIN"
+        "SF"
       ],
       "jugadores": [
-        "3257"
+        "4034"
       ],
       "fuentes": [
         {
-          "m": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over",
-          "t": "Ravens fumble away shot at upset, fall in OT to Bengals in latest collapse"
+          "m": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/golden-nuggets-prayers-christian-mccaffrey-101804408.html",
+          "t": "Golden Nuggets: Prayers up to Christian McCaffrey"
         }
       ],
       "menciona": []
