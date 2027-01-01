@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-01T01:59:43.383Z",
-  "ultimaIA": "2027-01-01T00:59:43.145Z",
+  "actualizado": "2027-01-01T02:04:43.035Z",
+  "ultimaIA": "2027-01-01T02:04:43.035Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,45 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20270101005900",
-      "fecha": "2027-01-01T00:59:43.145Z",
+      "id": "n20270101020400",
+      "fecha": "2027-01-01T02:04:43.035Z",
       "semana": 17,
-      "titulo": "Jake Haener listo para asumir la titularidad en Giants",
+      "titulo": "Byron Murphy II explota tras no ir al Pro Bowl",
       "claves": [
-        "Jake Haener está a 1 jugada de tomar la titularidad.",
-        "El QB suplente asegura tolerar la presión del cierre divisional.",
-        "Giants enfrentan un panorama incierto en el puesto de mariscal."
+        "Byron Murphy II registra 9 sacks en la temporada.",
+        "Quedó fuera de las selecciones del Pro Bowl.",
+        "Promete cobrar venganza en la semana 17."
       ],
-      "contexto": "El pasador suplente Jake Haener afirmó estar preparado para encarar la presión en la semana 17 con New York Giants si se le requiere en el emparrillado. Con la baja en la reserva de lesionados del novato Jaxson Dart por meniscos, Haener se encuentra a solo 1 jugada de tomar la ofensiva en este crucial duelo divisional de la NFC Este.",
-      "fantasy": "La presencia de Jake Haener como respaldo inmediato mantiene en alerta máxima a los dueños de Malik Nabers en ligas redraft y dynasty. Si Haener salta al campo en la semana 17, el volumen de pases profundos bajará drásticamente. En formatos Superflex o de 2 QB, Haener no debe ser alineado bajo ninguna circunstancia, ya que su techo fantasy resulta sumamente limitado frente a defensas agresivas.",
-      "equipo_impacto": "Un eventual ingreso de Jake Haener limitará el plan de juego a acarreos y pases cortos en New York. La ofensiva de Giants perdería explosividad, afectando el ritmo de sus receptores principales y aumentando la carga terrestre para controlar el reloj en la semana 17.",
-      "accion": "Evita alinear a Jake Haener en cualquier formato de fantasy durante la semana 17.",
+      "contexto": "El tackle defensivo de Seahawks, Byron Murphy II, declaró estar sumamente molesto tras quedar fuera de las votaciones del Pro Bowl. A pesar de registrar 9 sacks en la campaña, la cifra más alta en su carrera, el liniero no fue seleccionado. Murphy advirtió que utilizará esta desilusión como motivación adicional para castigar a sus rivales en el cierre de la temporada regular durante la semana 17.",
+      "fantasy": "En ligas IDP (jugadores defensivos individuales), el nivel de motivación de Byron Murphy II lo convierte en una opción muy atractiva para arrancar en la semana 17 en la posición de DT o DL. Su capacidad para generar presión al QB rival con sus 9 sacks proyecta un piso sólido con potencial de jugadas grandes. Además, este impulso extra beneficia a la unidad completa de Seahawks D/ST para buscar capturas y captar puntos clave.",
+      "equipo_impacto": "El empuje de Byron Murphy II impulsa la línea defensiva de Seattle, generando mayores oportunidades de capturas para sus compañeros. Esta agresividad adicional fortalece la defensiva de Seahawks D/ST de cara a su siguiente compromiso.",
+      "accion": "Alinea a Byron Murphy II en ligas IDP o considera a Seahawks D/ST si buscas capturas en la semana 17.",
       "en": {
-        "titulo": "Jake Haener Ready for Backup Role With Giants",
+        "titulo": "Byron Murphy II motivated after Pro Bowl snub",
         "claves": [
-          "Jake Haener is 1 snap away from stepping in.",
-          "Haener claims he can manage NFC East pressure.",
-          "Giants QB situation remains uncertain for Week 17."
+          "Byron Murphy II has 9 sacks this season.",
+          "He was snubbed from the Pro Bowl roster.",
+          "Vows to show out in week 17 matchup."
         ],
-        "contexto": "Backup quarterback Jake Haener expressed confidence in handling the pressure for New York Giants in Week 17 if called upon. With rookie Jaxson Dart on injured reserve due to a meniscus injury, Haener is just 1 snap away from taking over the offense in a vital NFC East matchup.",
-        "fantasy": "Jake Haener being the primary backup puts fantasy managers of Malik Nabers on high alert in redraft and dynasty formats. If Haener enters the game in Week 17, downfield passing targets will decrease significantly. In Superflex or 2 QB leagues, Haener should not be started under any circumstances, as his fantasy ceiling remains extremely low against aggressive defenses.",
-        "equipo_impacto": "If Jake Haener steps in, New York will simplify its game plan toward runs and short passes. The Giants offense would lose downfield explosiveness, disrupting receiver cadence and forcing a heavier rush workload to manage game flow in Week 17.",
-        "accion": "Avoid starting Jake Haener in any fantasy football format for Week 17."
+        "contexto": "Seahawks defensive tackle Byron Murphy II expressed extreme frustration after being left off the Pro Bowl roster. Despite recording a career-high 9 sacks this season, the defensive lineman was snubbed from the selection. Murphy stated he will channel this disappointment into extra motivation to dominate opposing offenses over the final stretch of the regular season, starting in week 17.",
+        "fantasy": "In IDP formats, Byron Murphy II becomes an intriguing start at DT or DL for week 17 given his extra motivation. His proven ability to get after the passer with 9 sacks offers a solid floor with big-play upside. Additionally, his aggressive mindset elevates the overall ceiling for the Seahawks D/ST unit, increasing their odds for sacks and forced turnovers in fantasy championship matchups.",
+        "equipo_impacto": "Byron Murphy II's intensity anchors the Seattle defensive line, creating more sack opportunities for neighboring pass rushers. His extra drive strengthens the overall outlook for the Seahawks D/ST heading into their upcoming contest.",
+        "accion": "Start Byron Murphy II in IDP formats or stream Seahawks D/ST for sack upside in week 17."
       },
-      "etiqueta": "SIT",
-      "impacto": "BAJA",
-      "equipo": "NYG",
+      "etiqueta": "TENDENCIA",
+      "impacto": "SUBE",
+      "equipo": "SEA",
       "equipos": [
-        "NYG"
+        "SEA"
       ],
-      "jugadores": [
-        "10215"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
-          "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/backup-qb-jake-haener-tells-004934900.html",
-          "t": "Backup QB Jake Haener tells The Post why he can handle pressure of Giants’ NFC East task if needed"
+          "m": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50934281/seahawks-dt-byron-murphy-mad-hell-pro-bowl-snub",
+          "t": "Seahawks' Byron Murphy 'mad as hell' over Pro Bowl snub, vows to make foes pay"
         }
       ],
       "menciona": []
