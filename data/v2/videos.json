@@ -1,7 +1,21 @@
 {
-  "actualizado": "2027-01-01T12:00:32.080Z",
+  "actualizado": "2027-01-01T17:22:28.751Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "h51OVttccd8",
+      "titulo": "Spencer Rattler va en serio",
+      "fecha": "2027-01-01T17:00:06+00:00",
+      "vistas": 0,
+      "corto": true
+    },
+    {
+      "id": "ijJP7GkhYaA",
+      "titulo": "Cuidado con los Chiefs en playoffs",
+      "fecha": "2027-01-01T16:00:16+00:00",
+      "vistas": 2,
+      "corto": true
+    },
     {
       "id": "ohV_-4ILixw",
       "titulo": "Los mejores de la semana 16",
@@ -34,7 +48,7 @@
       "id": "8PZmYzISCH4",
       "titulo": "El peor partido del año: Steelers",
       "fecha": "2026-12-31T18:00:05+00:00",
-      "vistas": 23,
+      "vistas": 24,
       "corto": true
     },
     {
@@ -407,20 +421,6 @@
       "fecha": "2026-12-11T17:40:01+00:00",
       "vistas": 25,
       "corto": true
-    },
-    {
-      "id": "XBge6noKCWE",
-      "titulo": "🚨 ¡TODO LO QUE DEBES SABER ANTES DE LOS PLAYOFFS! | SEMANA 13 NFL",
-      "fecha": "2026-12-07T02:17:26+00:00",
-      "vistas": 3,
-      "corto": false
-    },
-    {
-      "id": "4bUHjzMyf5I",
-      "titulo": "🏈 ¡LA SEMANA 13 DE LA NFL VIENE CON TODO! 🔥 | ANÁLISIS Y NOTICIAS",
-      "fecha": "2026-12-07T02:05:17+00:00",
-      "vistas": 5,
-      "corto": false
     }
   ]
 }
