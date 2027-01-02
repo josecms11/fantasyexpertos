@@ -1,12 +1,17 @@
 {
-  "fecha": "2027-01-02T02:32:46.953Z",
+  "fecha": "2027-01-02T02:39:30.889Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[0.9s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[3.2s] ESPN: lesiones 800 · noticias 50",
-    "[3.3s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[3.5s] Fuentes nuevas: 0 · horario pico · toca IA: false",
-    "[3.9s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 13/40"
+    "[2.2s] ESPN: lesiones 800 · noticias 50",
+    "[2.3s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[2.7s] Fuentes nuevas: 0 · horario pico · toca IA: false",
+    "[3.5s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[45.4s] IA OK con gemini-3.8-flash",
+    "[45.4s] Blog: ¿Arrancar o sentar a Spencer Rattler en la semana 17? / Should you start Spencer Rattler in Week 17?",
+    "[108.0s] IA OK con gemini-3.8-flash",
+    "[108.0s] Blog: ¿Vale la pena agregar a Demarcus Robinson en la semana 17? / Should you pick up Demarcus Robinson in Week 17?",
+    "[108.1s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 15/40"
   ]
 }
