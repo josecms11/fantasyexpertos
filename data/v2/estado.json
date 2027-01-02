@@ -1,12 +1,18 @@
 {
-  "fecha": "2027-01-02T17:18:44.731Z",
+  "fecha": "2027-01-02T17:23:50.451Z",
   "log": [
     "[0.0s] Inicio",
     "[0.2s] YouTube: 15 nuevos, 60 en total",
-    "[1.3s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[3.3s] ESPN: lesiones 800 · noticias 50",
-    "[3.4s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[4.1s] Fuentes nuevas: 15 · horario pico · toca IA: false",
-    "[4.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 34/40"
+    "[1.2s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
+    "[3.4s] ESPN: lesiones 800 · noticias 50",
+    "[5.7s] Auto-ajuste FX: {\"hl\":6,\"mEf\":30,\"mTd\":120,\"aPrev\":0.2} error 4.711 → 4.686 · mezcla {\"QB\":0,\"RB\":0,\"WR\":0.1,\"TE\":0.65,\"K\":0.15,\"DEF\":0} {\"n\":1751,\"fx\":4.604,\"ref\":4.314,\"mix\":4.301}",
+    "[5.7s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[6.4s] Fuentes nuevas: 16 · horario pico · toca IA: false",
+    "[7.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[7.6s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
+    "[7.8s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
+    "[10.5s] IA OK con gemini-3.5-flash-lite",
+    "[10.5s] Resumen semana 17",
+    "[10.5s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 35/40"
   ]
 }
