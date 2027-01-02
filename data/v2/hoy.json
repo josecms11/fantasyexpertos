@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T12:38:21.524Z",
-  "ultimaIA": "2027-01-02T10:58:23.000Z",
+  "actualizado": "2027-01-02T12:43:21.534Z",
+  "ultimaIA": "2027-01-02T12:43:21.534Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,43 +14,47 @@
   ],
   "noticias": [
     {
-      "id": "n20270102105800",
-      "fecha": "2027-01-02T10:58:23.000Z",
+      "id": "n20270102124300",
+      "fecha": "2027-01-02T12:43:21.534Z",
       "semana": 17,
-      "titulo": "Jornada de sábado en semana 17 exige ajustes fantasy",
+      "titulo": "Browns D/ST se juega la vida en semana 17",
       "claves": [
-        "La temporada regular entra en su recta final en semana 17.",
-        "Juegos en sábado obligan a revisar alineaciones con anticipación.",
-        "Ajusta tus sustitutos antes del arranque de los duelos sabatinos."
+        "Cleveland busca boleto de comodín en la AFC en semana 17.",
+        "Steelers y Patriots enfrentan duelos clave en la misma jornada.",
+        "Urge ganar los últimos 2 juegos para avanzar a postemporada."
       ],
-      "contexto": "La recta final de la temporada regular en la semana 17 trae consigo la actividad de los partidos programados en sábado. Con la fase regular llegando a su fin, la NFL presenta una cartelera especial que modifica la rutina habitual del fin de semana. Los aficionados y gerentes de fantasy deben estar atentos a las transmisiones y horarios para dar seguimiento a cada encuentro decisivo de la jornada [1].",
-      "fantasy": "En la semana 17 se disputan las finales de la mayoría de las ligas de fantasy football. El calendario con partidos en sábado significa que los cierres de alineación ocurren antes de lo acostumbrado. Debes revisar si tienes titulares jugando en el primer turno sabatino para no dejar puntos en la banca. Mantente atento a los reportes de estatus antes de que arranquen los duelos [1].",
-      "equipo_impacto": "La programación de sábado en semana 17 altera la preparación habitual de los equipos. Los planteles afrontan semanas cortas o calendarios ajustados, lo que fuerza a coordinar rotaciones rápidas y ajustar planes de juego en este cierre de campaña regular [1].",
-      "accion": "Revisa y asegura tus alineaciones titulares en fantasy antes del primer partido del sábado en la semana 17.",
+      "contexto": "Los Cleveland Browns afrontan la semana 17 fuera de la zona de clasificación a playoffs en la Conferencia Americana, pero mantienen vivas sus esperanzas de conseguir un boleto de comodín. Para lograrlo, necesitan ganar sus 2 compromisos restantes y esperar tropiezos de rivales directos como Steelers y Patriots, quienes también juegan partidos decisivos en esta recta final de la temporada 2026.",
+      "fantasy": "El panorama de vida o muerte para Cleveland incrementa el valor fantasy de su unidad defensiva en la semana 17. En ligas de formato estándar y PPR, Browns D/ST sube a opción titular de nivel 1 al proyectar 8.7 pts con urgencia de presionar al rival. Si buscas un streamer de waiver wire para la final, esta unidad ofrece gran potencial.",
+      "equipo_impacto": "La urgencia por clasificar obliga a Cleveland a jugar con máxima intensidad en la semana 17. Esto eleva el rendimiento general del grupo defensivo al no existir margen de error en la AFC.",
+      "accion": "Alinea a Browns D/ST en la semana 17 aprovechando su urgencia de victoria.",
       "en": {
-        "titulo": "Week 17 Saturday games force early fantasy lineup moves",
+        "titulo": "Browns D/ST fights for playoff survival in Week 17",
         "claves": [
-          "NFL regular season reaches its final stretch in Week 17.",
-          "Saturday games require setting fantasy lineups earlier than usual.",
-          "Check injury status before the first Saturday kickoff."
+          "Cleveland remains outside looking in for AFC Wild Card race.",
+          "Steelers and Patriots also face critical Week 17 matchups.",
+          "Must win final 2 games to stay alive for postseason."
         ],
-        "contexto": "The final stretch of the regular season in Week 17 includes special Saturday game action. As the NFL regular season winds down, this weekend schedule change shifts the traditional game day routine. Fantasy managers and fans need to monitor broadcast schedules and kickoffs closely to track key matchups throughout the day [1].",
-        "fantasy": "Week 17 marks championship weekend for most fantasy football leagues. With games taking place on Saturday, lineup lock times move up significantly. Fantasy managers cannot afford to leave key starters on the bench due to early kickoff times. Be sure to finalize roster decisions before the Saturday action gets underway [1].",
-        "equipo_impacto": "The Week 17 Saturday schedule forces teams into adjusted prep routines. Rosters operating on shorter rest must finalize game plans early, impacting player rotations during this crucial end-of-season stretch [1].",
-        "accion": "Finalize your starting fantasy lineups prior to Saturday's early kickoff in Week 17."
+        "contexto": "The Cleveland Browns enter Week 17 on the outside looking in of the AFC playoff picture, yet they remain in the hunt for a Wild Card spot. Cleveland must win out while monitoring results from the Steelers and Patriots in these final 2 weeks of the regular season.",
+        "fantasy": "This high-stakes scenario boosts the fantasy outlook for Browns D/ST in Week 17. Projected for 8.7 pts, Cleveland's defense becomes a top Tier 1 streaming option across standard and PPR formats for fantasy championship matchups.",
+        "equipo_impacto": "The urgency to secure a playoff berth ensures Cleveland plays with maximum intensity in Week 17, maximizing defensive volume and overall team effort in the AFC.",
+        "accion": "Start Browns D/ST in Week 17 due to their urgent playoff desperation."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NFL",
+      "etiqueta": "START",
+      "impacto": "SUBE",
+      "equipo": "CLE",
       "equipos": [
-        "NFL"
+        "CLE",
+        "PIT",
+        "NE"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "CLE"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-17-103031619.html",
-          "t": "What NFL games are on today? Week 17 TV channels, Saturday schedule, results"
+          "u": "https://sports.yahoo.com/nfl/articles/afc-wild-card-competitors-sizing-123202825.html",
+          "t": "AFC Wild Card competitors: Sizing up the Browns’ path to the AFC playoffs"
         }
       ],
       "menciona": []

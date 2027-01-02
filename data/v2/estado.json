@@ -1,20 +1,15 @@
 {
-  "fecha": "2027-01-02T12:38:38.395Z",
+  "fecha": "2027-01-02T12:43:47.771Z",
   "log": [
     "[0.0s] Inicio",
     "[0.1s] YouTube: 15 nuevos, 60 en total",
     "[0.7s] Sleeper: 3233 activos, semana 17 · proyecciones S17: 9420",
-    "[1.5s] ESPN: lesiones 800 · noticias 50",
-    "[1.5s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
-    "[1.9s] Fuentes nuevas: 0 · horario normal · toca IA: false",
-    "[2.2s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-    "[7.8s] Modelo saturado, pruebo otro gemini-3.6-flash 503",
-    "[8.1s] Modelo saturado, pruebo otro gemini-3.5-flash 503",
-    "[8.8s] Modelo saturado, pruebo otro gemini-3.5-flash-lite 503",
-    "[13.3s] IA OK con gemini-3.1-flash-lite",
-    "[13.3s] Blog: ¿Vender o aguantar a Gunnar Helm? Análisis para semana 17 / Should you sell or hold Gunnar Helm? Week 17 trade value",
-    "[18.4s] IA OK con gemini-3.1-flash-lite",
-    "[18.4s] Blog: ¿Arrancar o sentar a Pat Bryant en la semana 17? / Should you start Pat Bryant in Week 17?",
-    "[18.4s] Listo: 0 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 27/40"
+    "[1.6s] ESPN: lesiones 800 · noticias 50",
+    "[1.6s] Modelo FX v4 : 451 proyecciones propias para la semana 17",
+    "[1.9s] Fuentes nuevas: 1 · horario normal · toca IA: true",
+    "[2.0s] Modelos disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+    "[27.3s] IA OK con gemini-3.6-flash",
+    "[27.3s] Noticias nuevas verificadas: 1",
+    "[27.9s] Listo: 1 noticias nuevas (0 exclusivas) · 452 jugadores · archivo 800 · semana de juego 17 · IA usada hoy 28/40"
   ]
 }
