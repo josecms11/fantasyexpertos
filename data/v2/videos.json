@@ -1,7 +1,14 @@
 {
-  "actualizado": "2027-01-02T16:08:38.693Z",
+  "actualizado": "2027-01-02T16:13:39.491Z",
   "canal": "UCGrMAUWwTS5G8pguZF4mXTA",
   "videos": [
+    {
+      "id": "4nLT_E8dglA",
+      "titulo": "Seattle va a aplastar a las Panteras",
+      "fecha": "2027-01-02T16:00:10+00:00",
+      "vistas": 0,
+      "corto": true
+    },
     {
       "id": "8CzLt4fS6C0",
       "titulo": "¿Garrett Wilson o Jonah Coleman?",
@@ -413,13 +420,6 @@
       "titulo": "Bears vs Dolphins: ¿ganan por 40 puntos? 🐻 #Shorts",
       "fecha": "2026-12-11T17:47:50+00:00",
       "vistas": 5,
-      "corto": true
-    },
-    {
-      "id": "VL1-79xgo3I",
-      "titulo": "Broncos vs Jets: ¿van por el #1 seed? 🐴 #Shorts",
-      "fecha": "2026-12-11T17:46:49+00:00",
-      "vistas": 9,
       "corto": true
     }
   ]
