@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T10:53:21.671Z",
-  "ultimaIA": "2027-01-02T09:28:03.413Z",
+  "actualizado": "2027-01-02T10:58:23.000Z",
+  "ultimaIA": "2027-01-02T10:58:23.000Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,46 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20270102092800",
-      "fecha": "2027-01-02T09:28:03.413Z",
+      "id": "n20270102105800",
+      "fecha": "2027-01-02T10:58:23.000Z",
       "semana": 17,
-      "titulo": "Patrick Mahomes busca superar marca histórica de yardas",
+      "titulo": "Jornada de sábado en semana 17 exige ajustes fantasy",
       "claves": [
-        "Suma 45,499 yardas en su carrera",
-        "Peyton Manning logró 45,524 yardas",
-        "Rompería el récord en sus primeros 10 años"
+        "La temporada regular entra en su recta final en semana 17.",
+        "Juegos en sábado obligan a revisar alineaciones con anticipación.",
+        "Ajusta tus sustitutos antes del arranque de los duelos sabatinos."
       ],
-      "contexto": "Patrick Mahomes se encuentra a pocos pasos de alcanzar una marca legendaria en la NFL. Contando postemporada, el mariscal de campo registra 45,499 yardas aéreas en sus primeros 10 años de carrera, quedando muy cerca de superar la histórica marca de 45,524 yardas que estableció Peyton Manning en su respectivo lapso.",
-      "fantasy": "El modelo de Fantasy Expertos proyecta 19.8 pts para Patrick Mahomes en la semana 17. Este momento histórico confirma su jerarquía en ligas de fantasía, consolidándolo como una opción confiable para alinear en la parte crucial de los playoffs de tu liga.",
-      "equipo_impacto": "La ofensiva aérea de Kansas City mantiene su máxima potencia gracias al liderazgo de su mariscal, elevando el valor de sus receptores disponibles en el emparrillado.",
-      "accion": "Alinea a Patrick Mahomes sin titubeos en tu alineación titular esta semana.",
+      "contexto": "La recta final de la temporada regular en la semana 17 trae consigo la actividad de los partidos programados en sábado. Con la fase regular llegando a su fin, la NFL presenta una cartelera especial que modifica la rutina habitual del fin de semana. Los aficionados y gerentes de fantasy deben estar atentos a las transmisiones y horarios para dar seguimiento a cada encuentro decisivo de la jornada [1].",
+      "fantasy": "En la semana 17 se disputan las finales de la mayoría de las ligas de fantasy football. El calendario con partidos en sábado significa que los cierres de alineación ocurren antes de lo acostumbrado. Debes revisar si tienes titulares jugando en el primer turno sabatino para no dejar puntos en la banca. Mantente atento a los reportes de estatus antes de que arranquen los duelos [1].",
+      "equipo_impacto": "La programación de sábado en semana 17 altera la preparación habitual de los equipos. Los planteles afrontan semanas cortas o calendarios ajustados, lo que fuerza a coordinar rotaciones rápidas y ajustar planes de juego en este cierre de campaña regular [1].",
+      "accion": "Revisa y asegura tus alineaciones titulares en fantasy antes del primer partido del sábado en la semana 17.",
       "en": {
-        "titulo": "Patrick Mahomes chases historic passing yards record",
+        "titulo": "Week 17 Saturday games force early fantasy lineup moves",
         "claves": [
-          "Tallies 45,499 career passing yards",
-          "Peyton Manning recorded 45,524 yards",
-          "Chasing the 10-year milestone"
+          "NFL regular season reaches its final stretch in Week 17.",
+          "Saturday games require setting fantasy lineups earlier than usual.",
+          "Check injury status before the first Saturday kickoff."
         ],
-        "contexto": "Patrick Mahomes is closing in on a legendary NFL milestone. Including playoffs, the quarterback has totaled 45,499 passing yards through his 10-year career, sitting just shy of Peyton Manning's mark of 45,524 yards in the same span.",
-        "fantasy": "The Fantasy Expertos model projects 19.8 pts for Patrick Mahomes in week 17. This milestone highlights his elite status, cementing him as a trustworthy QB option for your fantasy championship matchups.",
-        "equipo_impacto": "Kansas City's passing attack continues to run through their star signal-caller, keeping the offense operating at peak efficiency.",
-        "accion": "Start Patrick Mahomes with absolute confidence in your lineup this week.",
-        "en": "Start Patrick Mahomes with absolute confidence in your lineup this week."
+        "contexto": "The final stretch of the regular season in Week 17 includes special Saturday game action. As the NFL regular season winds down, this weekend schedule change shifts the traditional game day routine. Fantasy managers and fans need to monitor broadcast schedules and kickoffs closely to track key matchups throughout the day [1].",
+        "fantasy": "Week 17 marks championship weekend for most fantasy football leagues. With games taking place on Saturday, lineup lock times move up significantly. Fantasy managers cannot afford to leave key starters on the bench due to early kickoff times. Be sure to finalize roster decisions before the Saturday action gets underway [1].",
+        "equipo_impacto": "The Week 17 Saturday schedule forces teams into adjusted prep routines. Rosters operating on shorter rest must finalize game plans early, impacting player rotations during this crucial end-of-season stretch [1].",
+        "accion": "Finalize your starting fantasy lineups prior to Saturday's early kickoff in Week 17."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "KC",
+      "impacto": "NEUTRO",
+      "equipo": "NFL",
       "equipos": [
-        "KC"
+        "NFL"
       ],
-      "jugadores": [
-        "4046"
-      ],
+      "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-set-surpass-peyton-091126854.html",
-          "t": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years"
+          "u": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-17-103031619.html",
+          "t": "What NFL games are on today? Week 17 TV channels, Saturday schedule, results"
         }
       ],
       "menciona": []
