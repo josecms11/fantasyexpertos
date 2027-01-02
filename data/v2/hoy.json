@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T04:28:01.078Z",
-  "ultimaIA": "2027-01-02T03:02:45.331Z",
+  "actualizado": "2027-01-02T04:33:00.865Z",
+  "ultimaIA": "2027-01-02T04:33:00.865Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,43 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20270102030201",
-      "fecha": "2027-01-02T03:02:45.331Z",
+      "id": "n20270102043300",
+      "fecha": "2027-01-02T04:33:00.865Z",
       "semana": 17,
-      "titulo": "Josh Hines-Allen encendió motores en semana 17",
+      "titulo": "David Bailey busca romper récord de sacks",
       "claves": [
-        "Dominio en pass rush",
-        "Gran momento individual",
-        "Impulso para Jaguars DST"
+        "Suma 13 sacks en su temporada de novato",
+        "Necesita 2 sacks más en los dos partidos finales",
+        "Enfrentará a los Vikings este domingo"
       ],
-      "contexto": "El apoyador de los Jacksonville Jaguars, Josh Hines-Allen, atraviesa por una racha dominante aterrorizando mariscales de campo rivales en las últimas jornadas. Su nivel actual al presionar al pasador lo consolida como un elemento defensivo diferencial en esta recta final de la temporada regular, influyendo directamente en el rendimiento colectivo de la unidad.",
-      "fantasy": "Para ligas con formato IDP, su nivel actual lo convierte en una opción sólida para arrancar en la semana 17. Además, su rendimiento individual eleva el potencial fantasy de la defensiva colectiva Jaguars D/ST, la cual se encuentra proyectada con 8.1 pts en el modelo FX para esta jornada clave del campeonato.",
-      "equipo_impacto": "Su capacidad para generar captura constante beneficia a toda la defensiva de Jacksonville en la semana 17, provocando apresuramientos, balones sueltos e intercepciones para el resto de sus compañeros.",
-      "accion": "Alinea a Josh Hines-Allen en tu formato IDP para la semana 17.",
+      "contexto": "David Bailey celebra su reciente selección al Pro Bowl tras destacar en su año de novato. El pass rusher acumula 13 sacks y se encuentra a solo 2 capturas de establecer un nuevo récord histórico para novatos en la NFL, una marca que buscará alcanzar este domingo cuando su equipo enfrente a los Minnesota Vikings en la semana 17.",
+      "fantasy": "Para los managers de fantasy en ligas IDP, el impacto de David Bailey es gigante para cerrar el campeonato. Con un duelo divisional clave frente a los Vikings, su techo de puntos se eleva debido a su agresividad buscando el récord, convirtiéndolo en una opción titular obligatoria en formatos de defensas individuales.",
+      "equipo_impacto": "La defensiva de los Vikings tendrá que extremar precauciones para proteger a su quarterback ante la inercia ganadora y la persecución de récords por parte de la estrella defensiva novata.",
+      "accion": "Asegúrate de colocar a David Bailey en tu alineación titular de IDP para la semana 17.",
       "en": {
-        "titulo": "Josh Hines-Allen on a hot streak",
+        "titulo": "David Bailey chases rookie sack record",
         "claves": [
-          "Pass rush dominance",
-          "Peak individual play",
-          "Boost for Jaguars DST"
+          "Tallies 13 sacks in rookie campaign",
+          "Needs 2 more sacks in final two games",
+          "Faces the Vikings this Sunday"
         ],
-        "contexto": "Jacksonville Jaguars linebacker Josh Hines-Allen is currently on a dominant roll, consistently terrorizing opposing quarterbacks down the stretch of the regular season. His elite pass-rushing performance makes him an impactful defensive force in Week 17, elevating both his individual fantasy value and the overall effectiveness of his team's defensive unit during championship week.",
-        "fantasy": "In IDP fantasy formats, his high-level play turns him into a quality starting option for Week 17. Furthermore, his individual dominance boosts the overall ceiling of Jaguars D/ST, which is currently projected at 8.1 pts in the FX model for this week's crucial fantasy slate of games.",
-        "equipo_impacto": "His constant pressure on opposing quarterbacks elevates the entire Jacksonville defense in Week 17, forcing rushed throws, incomplete passes, and creating valuable turnover opportunities for all of his teammates.",
-        "accion": "Start Josh Hines-Allen in your IDP lineup for Week 17."
+        "contexto": "David Bailey celebrates his Pro Bowl selection after a stellar rookie year. The pass rusher has 13 sacks and sits just 2 takedowns away from setting a new NFL rookie record, a milestone he aims for this Sunday against the Minnesota Vikings in week 17.",
+        "fantasy": "For IDP fantasy managers, David Bailey's upside is massive for championship week. Facing a crucial matchup against the Vikings, his ceiling rises due to his relentless pursuit of the record, making him a must-start option in individual defensive player formats.",
+        "equipo_impacto": "The Vikings' offense must take extra precautions to protect their quarterback against the rookie pass rusher's momentum.",
+        "accion": "Make sure to lock David Bailey into your IDP starting lineup for week 17."
       },
-      "etiqueta": "TENDENCIA",
+      "etiqueta": "START",
       "impacto": "SUBE",
-      "equipo": "JAX",
+      "equipo": "MIN",
       "equipos": [
-        "JAX"
+        "MIN"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/josh-hines-allen-roll-024529011.html",
-          "t": "Josh Hines-Allen on a roll"
+          "u": "https://sports.yahoo.com/nfl/articles/david-bailey-thrilled-pro-bowl-034913464.html",
+          "t": "David Bailey thrilled to get Pro Bowl ‘honor’ during rookie season"
         }
       ],
       "menciona": []
@@ -226,8 +226,8 @@
     "12482",
     "8205",
     "12718",
-    "11729",
     "11562",
+    "11729",
     "CLE",
     "1479",
     "8134",
