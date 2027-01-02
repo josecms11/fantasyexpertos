@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T01:07:44.023Z",
-  "ultimaIA": "2027-01-02T00:47:43.659Z",
+  "actualizado": "2027-01-02T01:12:43.783Z",
+  "ultimaIA": "2027-01-02T01:12:43.783Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,43 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20270102004700",
-      "fecha": "2027-01-02T00:47:43.659Z",
+      "id": "n20270102011200",
+      "fecha": "2027-01-02T01:12:43.783Z",
       "semana": 17,
-      "titulo": "Demond Williams Jr. se luce con 275 yardas",
+      "titulo": "Jack Campbell muestra avances positivos en su recuperación",
       "claves": [
-        "Completo 24 de 34 pases para 275 yardas por aire.",
-        "Recibio una calificacion de 8 de 10 por su actuacion.",
-        "Mantiene un perfil ascendente para ligas Dynasty Devy."
+        "Jack Campbell recuperó la movilidad total en sus extremidades.",
+        "El defensivo de Detroit presenta un reporte médico muy favorable.",
+        "Su evolución genera optimismo en el entorno de los Lions."
       ],
-      "contexto": "El mariscal de campo Demond Williams Jr. firmo una actuacion muy solida al completar 24 de 34 pases para 275 yardas por aire. Aunque no mostro la misma agudeza que contra Oregon, su nivel fue mas que suficiente para dominar la ejecucion ofensiva. La evaluacion del juego le otorgo 8 de 10 puntos en la posicion de QB, destacando su capacidad de distribucion frente al rival en este cierre de campaña.",
-      "fantasy": "Para los mánagers involucrados en ligas C2C (Campus to Canton) y formatos Dynasty Devy, la constante produccion de Demond Williams Jr. consolida su valor a futuro. Sus 275 yardas reflejan eficiencia constante tras cerrar con 8 de 10 de calificacion. Si juegas en formatos de colegio o Dynasty profundo, Williams se posiciona como una pieza de alto valor proyectada a dar el salto profesional en los proximos años, subiendo en rankings.",
-      "equipo_impacto": "La ofensiva aerea recibio 8 de 10 puntos en la evaluacion general, impulsando a sus receptores principales. La linea ofensiva registro 6.5 de 10, pero el ataque aereo mantuvo el ritmo para sostener el plan de juego en la recta final.",
-      "accion": "Mantén a Demond Williams Jr. en tu roster Dynasty Devy de cara a la semana 17.",
+      "contexto": "El apoyador de Detroit Lions, Jack Campbell, recibió noticias muy alentadoras al iniciar el año. Los reportes médicos confirman que el defensivo cuenta con movilidad completa y movimiento total en todas sus extremidades. Este informe representa un paso gigante en su proceso de rehabilitación tras el susto sufrido recientemente, manteniendo a toda la organización con una perspectiva optimista respecto a su salud física a largo plazo.",
+      "fantasy": "En ligas tradicionales de fantasy football este reporte no altera de inmediato el tablero ofensivo de la semana 17, pero en formatos con capturadores de tacleadas (IDP) representa una señal excelente hacia el futuro. La presencia y salud de Campbell resulta clave para sostener la solidez de la defensiva de Lions D/ST, unidad que mantiene su valor competitivo estándar en enfrentamientos favorables de cara al cierre de la temporada.",
+      "equipo_impacto": "La plantilla de Detroit recupera tranquilidad anímica con este reporte. Mantener a su apoyador central con movilidad completa refuerza el esquema de la unidad defensiva, aliviando la presión sobre la profundidad de sus suplentes en el centro del campo.",
+      "accion": "Monitorea su disponibilidad en ligas IDP pensando en la siguiente campaña.",
       "en": {
-        "titulo": "Demond Williams Jr. Shines With 275 Passing Yards",
+        "titulo": "Jack Campbell shows positive progress in injury recovery",
         "claves": [
-          "Completed 24 of 34 passes for 275 yards overall.",
-          "Earned an 8 out of 10 quarterback performance rating.",
-          "Solidifies long-term value in Dynasty Devy and C2C formats."
+          "Jack Campbell regained full movement and mobility in extremities.",
+          "Detroit linebacker received an encouraging medical report this week.",
+          "His health update brings relief to the Lions organization."
         ],
-        "contexto": "Quarterback Demond Williams Jr. delivered a solid performance by completing 24 of 34 passes for 275 yards through the air. Although he was not quite as sharp as he was against Oregon, his execution was more than enough to control the game. The postgame evaluation awarded him an 8 out of 10 rating at quarterback, highlighting his efficiency and distribution in this late-season matchup.",
-        "fantasy": "For fantasy managers competing in C2C (Campus to Canton) and Dynasty Devy leagues, the steady output from Demond Williams Jr. boosts his long-term value. Finishing with 275 yards and an 8 out of 10 grade reinforces his trajectory as a high-upside asset. In deep devy formats, Williams continues to climb prospect rankings as a promising quarterback talent to hold heading into week 17.",
-        "equipo_impacto": "The passing offense received an 8 out of 10 overall grade, benefiting all secondary pass catchers. Despite the offensive line grading out at 6.5 out of 10, the aerial attack maintained strong consistency to keep the offense moving smoothly.",
-        "accion": "Hold Demond Williams Jr. tightly on your Dynasty Devy rosters for week 17."
+        "contexto": "Detroit Lions linebacker Jack Campbell received encouraging news to start the new year. Medical reports confirmed that the defensive player has full movement and mobility in all extremities. This update marks a significant milestone in his recovery process following a concerning situation, providing the franchise and fanbase with much needed optimism regarding his long-term physical health.",
+        "fantasy": "In standard fantasy football leagues, this update does not immediately alter Week 17 offensive lineups, but in Individual Defensive Player (IDP) formats, it is a positive indicator. Campbell's overall health remains critical for sustaining the stability of the Lions D/ST unit, which maintains its regular fantasy starter appeal depending on specific weekly match-ups down the stretch.",
+        "equipo_impacto": "The Lions defense gains emotional relief with this positive health update. Having their starting linebacker recovering full mobility solidifies unit morale and stabilizes depth at the inside linebacker position for Detroit.",
+        "accion": "Monitor his status for IDP leagues ahead of the upcoming season."
       },
-      "etiqueta": "TENDENCIA",
-      "impacto": "SUBE",
-      "equipo": "ARI",
+      "etiqueta": "LESIÓN",
+      "impacto": "NEUTRO",
+      "equipo": "DET",
       "equipos": [
-        "ARI"
+        "DET"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/college-football/articles/grading-game-arizona-state-002024364.html",
-          "t": "Grading the Game: Arizona State"
+          "u": "https://sports.yahoo.com/nfl/articles/lions-jack-campbell-full-movement-005839175.html",
+          "t": "Lions’ Jack Campbell has ‘full movement and mobility in all extremities’ in positive update"
         }
       ],
       "menciona": []
