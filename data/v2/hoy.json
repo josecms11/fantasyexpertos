@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T09:23:03.560Z",
-  "ultimaIA": "2027-01-02T06:03:02.927Z",
+  "actualizado": "2027-01-02T09:28:03.413Z",
+  "ultimaIA": "2027-01-02T09:28:03.413Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,43 +14,46 @@
   ],
   "noticias": [
     {
-      "id": "n20270102060300",
-      "fecha": "2027-01-02T06:03:02.927Z",
+      "id": "n20270102092800",
+      "fecha": "2027-01-02T09:28:03.413Z",
       "semana": 17,
-      "titulo": "Falcons cortan a James Pearce Jr. tras altercado",
+      "titulo": "Patrick Mahomes busca superar marca histórica de yardas",
       "claves": [
-        "James Pearce Jr. fue despedido por Atlanta tras altercado interno.",
-        "El coach de Falcons prefirió reservarse comentarios sobre el despido.",
-        "La defensiva de Falcons pierde peso para la semana 17."
+        "Suma 45,499 yardas en su carrera",
+        "Peyton Manning logró 45,524 yardas",
+        "Rompería el récord en sus primeros 10 años"
       ],
-      "contexto": "Atlanta Falcons cortó al novato defensivo James Pearce Jr. tras un altercado reportado en las instalaciones del equipo. El entrenador en jefe de Atlanta prefirió mantener la cautela al ser cuestionado sobre la liberación del jugador en la semana 17. Con esto concluye la etapa del ala defensivo en la franquicia, tras varios episodios polémicos durante la campaña. La decisión de la directiva fue drástica e inmediata antes del cierre del torneo.",
-      "fantasy": "El despido de James Pearce Jr. no altera los formatos ofensivos de fantasy football, pero sí afecta a la unidad Falcons D/ST y a las ligas IDP. Al perder profundidad en el pass rush para la semana 17, Atlanta se vuelve una opción menos atractiva para alinear frente a rivales con buen volumen aéreo. Si tenías a esta defensa reservada para la final, conviene buscar mejores alternativas dentro del alambre de waivers hoy mismo.",
-      "equipo_impacto": "La salida del cazador de cabezas deja rotaciones mermadas en la línea defensiva de Atlanta. El esquema de la defensiva pierde agresividad sin su presión exterior habitual, obligando a los apoyadores a asumir más responsabilidades en la semana 17 para suplir la baja en la rotación frontal.",
-      "accion": "Evita utilizar a Falcons D/ST en la semana 17 y busca mejores opciones defensivas en waivers.",
+      "contexto": "Patrick Mahomes se encuentra a pocos pasos de alcanzar una marca legendaria en la NFL. Contando postemporada, el mariscal de campo registra 45,499 yardas aéreas en sus primeros 10 años de carrera, quedando muy cerca de superar la histórica marca de 45,524 yardas que estableció Peyton Manning en su respectivo lapso.",
+      "fantasy": "El modelo de Fantasy Expertos proyecta 19.8 pts para Patrick Mahomes en la semana 17. Este momento histórico confirma su jerarquía en ligas de fantasía, consolidándolo como una opción confiable para alinear en la parte crucial de los playoffs de tu liga.",
+      "equipo_impacto": "La ofensiva aérea de Kansas City mantiene su máxima potencia gracias al liderazgo de su mariscal, elevando el valor de sus receptores disponibles en el emparrillado.",
+      "accion": "Alinea a Patrick Mahomes sin titubeos en tu alineación titular esta semana.",
       "en": {
-        "titulo": "Falcons release James Pearce Jr. following reported fight",
+        "titulo": "Patrick Mahomes chases historic passing yards record",
         "claves": [
-          "James Pearce Jr. was released by Atlanta after internal fight.",
-          "Falcons head coach remained cagey about the sudden move.",
-          "Atlanta D/ST loses pass rush depth for Week 17."
+          "Tallies 45,499 career passing yards",
+          "Peyton Manning recorded 45,524 yards",
+          "Chasing the 10-year milestone"
         ],
-        "contexto": "The Atlanta Falcons released rookie pass rusher James Pearce Jr. following a reported fight at the team facility. Atlanta head coach remained cagey when asked by reporters about cutting the player in Week 17. This decision officially ends the defensive end's turbulent tenure with the franchise after several off-field distractions. The front office acted swiftly to remove him from the roster ahead of the upcoming matchup.",
-        "fantasy": "Cutting James Pearce Jr. has no direct impact on skill position players, but it hurts Falcons D/ST and individual defensive player IDP leagues. Without his presence in the pass rush rotation for Week 17, Atlanta becomes a much less dependable streaming option against high-volume passing offenses. Fantasy managers who were planning to start this defense in championship matchups should immediately pivot to safer alternatives available on the waiver wire.",
-        "equipo_impacto": "The release leaves Atlanta with diminished depth along the defensive front. The defensive scheme loses edge pressure, forcing linebackers and interior linemen to take on heavier snaps in Week 17 to compensate for the sudden roster vacancy.",
-        "accion": "Avoid starting Falcons D/ST in Week 17 and look for streaming defense options on waivers."
+        "contexto": "Patrick Mahomes is closing in on a legendary NFL milestone. Including playoffs, the quarterback has totaled 45,499 passing yards through his 10-year career, sitting just shy of Peyton Manning's mark of 45,524 yards in the same span.",
+        "fantasy": "The Fantasy Expertos model projects 19.8 pts for Patrick Mahomes in week 17. This milestone highlights his elite status, cementing him as a trustworthy QB option for your fantasy championship matchups.",
+        "equipo_impacto": "Kansas City's passing attack continues to run through their star signal-caller, keeping the offense operating at peak efficiency.",
+        "accion": "Start Patrick Mahomes with absolute confidence in your lineup this week.",
+        "en": "Start Patrick Mahomes with absolute confidence in your lineup this week."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "BAJA",
-      "equipo": "ATL",
+      "impacto": "SUBE",
+      "equipo": "KC",
       "equipos": [
-        "ATL"
+        "KC"
       ],
-      "jugadores": [],
+      "jugadores": [
+        "4046"
+      ],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/falcons-coach-remains-cagey-release-042352748.html",
-          "t": "Falcons coach remains cagey about release of James Pearce Jr. after reported fight"
+          "u": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-set-surpass-peyton-091126854.html",
+          "t": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years"
         }
       ],
       "menciona": []
