@@ -1,6 +1,6 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T00:02:43.342Z",
+  "actualizado": "2027-01-02T00:07:43.838Z",
   "ultimaIA": "2027-01-01T10:35:33.357Z",
   "semana": 17,
   "semanaStats": 17,
@@ -251,8 +251,8 @@
     "8154",
     "11435",
     "NO",
-    "9225",
     "12472",
+    "9225",
     "13337",
     "TB",
     "HOU",
@@ -275,11 +275,11 @@
     "11539"
   ],
   "duelo": {
-    "a": "Ja'Marr Chase",
-    "b": "Justin Jefferson",
-    "veredicto": "Arranca a Ja'Marr Chase sobre Justin Jefferson. Con 20.5 pts proyectados frente a los 16.7 pts de Jefferson, Chase tiene mayor volumen y techo explosivo en la semana 17 con Joe Burrow encendido en el juego aéreo."
+    "a": "Josh Allen",
+    "b": "Joe Burrow",
+    "veredicto": "Arranca a Josh Allen por su mayor proyección de 25.6 pts y su enorme potencial de producción terrestre en la semana 17."
   },
-  "dueloFecha": "2027-01-01T00:02:29.891Z",
+  "dueloFecha": "2027-01-02T00:07:43.838Z",
   "fuentes": [
     "Sleeper",
     "ESPN",
