@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T02:57:44.665Z",
-  "ultimaIA": "2027-01-02T01:57:43.939Z",
+  "actualizado": "2027-01-02T03:02:45.331Z",
+  "ultimaIA": "2027-01-02T03:02:45.331Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,43 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20270102015700",
-      "fecha": "2027-01-02T01:57:43.939Z",
+      "id": "n20270102030201",
+      "fecha": "2027-01-02T03:02:45.331Z",
       "semana": 17,
-      "titulo": "Propuesta de flex scheduling busca revolucionar la semana 18",
+      "titulo": "Josh Hines-Allen encendió motores en semana 17",
       "claves": [
-        "Yahoo Sports propone cambios al flex scheduling en semana 18.",
-        "Busca mantener el interés competitivo en el cierre de temporada.",
-        "Las ligas de fantasy deben anticipar rotaciones de titulares."
+        "Dominio en pass rush",
+        "Gran momento individual",
+        "Impulso para Jaguars DST"
       ],
-      "contexto": "Yahoo Sports reportó una nueva propuesta centrada en ajustar la programación flexible de partidos en la semana 18 de la NFL. La iniciativa busca elevar el interés competitivo y mediático en la última jornada de la temporada regular, reorganizando los horarios para que los duelos con implicaciones directas de playoffs o descanso de titulares se disputen de forma estratégica y simultánea para todos los equipos involucrados.",
-      "fantasy": "Este ajuste en el calendario influye directamente en las ligas que disputan su final en la semana 18. Al modificar horarios, los entrenadores reales no sabrán los resultados previos de sus rivales directos, lo que evitará la banca prematura de estrellas en el 1er medio. Para comisionados de fantasy, esto refuerza la recomendación de terminar el campeonato en la semana 17 para evitar sorpresas o ausencias inesperadas.",
-      "equipo_impacto": "La flexibilidad de horarios obliga a las franquicias de la NFL a mantener la máxima intensidad competitiva en la semana 18. Al no depender de resultados ajenos jugados temprano en la jornada, los equipos tendrán que alinear a sus titulares en la semana 18 para asegurar su sembrado de playoffs.",
-      "accion": "Procura cerrar la final de tu liga en la semana 17 para evitar la volatilidad de la semana 18.",
+      "contexto": "El apoyador de los Jacksonville Jaguars, Josh Hines-Allen, atraviesa por una racha dominante aterrorizando mariscales de campo rivales en las últimas jornadas. Su nivel actual al presionar al pasador lo consolida como un elemento defensivo diferencial en esta recta final de la temporada regular, influyendo directamente en el rendimiento colectivo de la unidad.",
+      "fantasy": "Para ligas con formato IDP, su nivel actual lo convierte en una opción sólida para arrancar en la semana 17. Además, su rendimiento individual eleva el potencial fantasy de la defensiva colectiva Jaguars D/ST, la cual se encuentra proyectada con 8.1 pts en el modelo FX para esta jornada clave del campeonato.",
+      "equipo_impacto": "Su capacidad para generar captura constante beneficia a toda la defensiva de Jacksonville en la semana 17, provocando apresuramientos, balones sueltos e intercepciones para el resto de sus compañeros.",
+      "accion": "Alinea a Josh Hines-Allen en tu formato IDP para la semana 17.",
       "en": {
-        "titulo": "Flex scheduling proposal aims to revolutionize Week 18",
+        "titulo": "Josh Hines-Allen on a hot streak",
         "claves": [
-          "Yahoo Sports proposes flex scheduling changes for Week 18.",
-          "Proposal aims to maximize competitive stakes in season finale.",
-          "Fantasy leagues should take note for late season planning."
+          "Pass rush dominance",
+          "Peak individual play",
+          "Boost for Jaguars DST"
         ],
-        "contexto": "Yahoo Sports reported a new proposal focusing on adjusting flexible scheduling for Week 18 in the NFL. The initiative seeks to elevate competitive and media interest during the final week of the regular season by reorganizing game slots. This ensures matchups with playoff seeding implications or starter rest considerations take place simultaneously across the league, maintaining competitive integrity for all teams involved.",
-        "fantasy": "This potential schedule adjustment impacts fantasy leagues holding championship matchups in Week 18. By flexing game times, NFL head coaches will not know rival results in advance, reducing the likelihood of resting starters early in games. For fantasy commissioners, this trend reinforces the best practice of concluding fantasy playoffs in Week 17 to protect managers from unexpected benchings and unpredictable player usage.",
-        "equipo_impacto": "Enhanced flex scheduling forces NFL franchises to maintain high intensity in Week 18. Without early kickoffs determining playoff fates beforehand, organizations must treat Week 18 games with urgency, keeping key starters on the field longer to secure postseason seeding rather than resting players prematurely.",
-        "accion": "Ensure your fantasy championship concludes in Week 17 to avoid Week 18 scheduling chaos."
+        "contexto": "Jacksonville Jaguars linebacker Josh Hines-Allen is currently on a dominant roll, consistently terrorizing opposing quarterbacks down the stretch of the regular season. His elite pass-rushing performance makes him an impactful defensive force in Week 17, elevating both his individual fantasy value and the overall effectiveness of his team's defensive unit during championship week.",
+        "fantasy": "In IDP fantasy formats, his high-level play turns him into a quality starting option for Week 17. Furthermore, his individual dominance boosts the overall ceiling of Jaguars D/ST, which is currently projected at 8.1 pts in the FX model for this week's crucial fantasy slate of games.",
+        "equipo_impacto": "His constant pressure on opposing quarterbacks elevates the entire Jacksonville defense in Week 17, forcing rushed throws, incomplete passes, and creating valuable turnover opportunities for all of his teammates.",
+        "accion": "Start Josh Hines-Allen in your IDP lineup for Week 17."
       },
       "etiqueta": "TENDENCIA",
-      "impacto": "NEUTRO",
-      "equipo": "NFL",
+      "impacto": "SUBE",
+      "equipo": "JAX",
       "equipos": [
-        "NFL"
+        "JAX"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/heres-idea-making-week-18-014423725.html",
-          "t": "Here&#39;s an idea for making Week 18 more relevant"
+          "u": "https://sports.yahoo.com/nfl/articles/josh-hines-allen-roll-024529011.html",
+          "t": "Josh Hines-Allen on a roll"
         }
       ],
       "menciona": []
