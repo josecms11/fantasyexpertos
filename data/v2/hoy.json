@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T01:52:44.027Z",
-  "ultimaIA": "2027-01-02T01:12:43.783Z",
+  "actualizado": "2027-01-02T01:57:43.939Z",
+  "ultimaIA": "2027-01-02T01:57:43.939Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,43 +14,43 @@
   ],
   "noticias": [
     {
-      "id": "n20270102011200",
-      "fecha": "2027-01-02T01:12:43.783Z",
+      "id": "n20270102015700",
+      "fecha": "2027-01-02T01:57:43.939Z",
       "semana": 17,
-      "titulo": "Jack Campbell muestra avances positivos en su recuperación",
+      "titulo": "Propuesta de flex scheduling busca revolucionar la semana 18",
       "claves": [
-        "Jack Campbell recuperó la movilidad total en sus extremidades.",
-        "El defensivo de Detroit presenta un reporte médico muy favorable.",
-        "Su evolución genera optimismo en el entorno de los Lions."
+        "Yahoo Sports propone cambios al flex scheduling en semana 18.",
+        "Busca mantener el interés competitivo en el cierre de temporada.",
+        "Las ligas de fantasy deben anticipar rotaciones de titulares."
       ],
-      "contexto": "El apoyador de Detroit Lions, Jack Campbell, recibió noticias muy alentadoras al iniciar el año. Los reportes médicos confirman que el defensivo cuenta con movilidad completa y movimiento total en todas sus extremidades. Este informe representa un paso gigante en su proceso de rehabilitación tras el susto sufrido recientemente, manteniendo a toda la organización con una perspectiva optimista respecto a su salud física a largo plazo.",
-      "fantasy": "En ligas tradicionales de fantasy football este reporte no altera de inmediato el tablero ofensivo de la semana 17, pero en formatos con capturadores de tacleadas (IDP) representa una señal excelente hacia el futuro. La presencia y salud de Campbell resulta clave para sostener la solidez de la defensiva de Lions D/ST, unidad que mantiene su valor competitivo estándar en enfrentamientos favorables de cara al cierre de la temporada.",
-      "equipo_impacto": "La plantilla de Detroit recupera tranquilidad anímica con este reporte. Mantener a su apoyador central con movilidad completa refuerza el esquema de la unidad defensiva, aliviando la presión sobre la profundidad de sus suplentes en el centro del campo.",
-      "accion": "Monitorea su disponibilidad en ligas IDP pensando en la siguiente campaña.",
+      "contexto": "Yahoo Sports reportó una nueva propuesta centrada en ajustar la programación flexible de partidos en la semana 18 de la NFL. La iniciativa busca elevar el interés competitivo y mediático en la última jornada de la temporada regular, reorganizando los horarios para que los duelos con implicaciones directas de playoffs o descanso de titulares se disputen de forma estratégica y simultánea para todos los equipos involucrados.",
+      "fantasy": "Este ajuste en el calendario influye directamente en las ligas que disputan su final en la semana 18. Al modificar horarios, los entrenadores reales no sabrán los resultados previos de sus rivales directos, lo que evitará la banca prematura de estrellas en el 1er medio. Para comisionados de fantasy, esto refuerza la recomendación de terminar el campeonato en la semana 17 para evitar sorpresas o ausencias inesperadas.",
+      "equipo_impacto": "La flexibilidad de horarios obliga a las franquicias de la NFL a mantener la máxima intensidad competitiva en la semana 18. Al no depender de resultados ajenos jugados temprano en la jornada, los equipos tendrán que alinear a sus titulares en la semana 18 para asegurar su sembrado de playoffs.",
+      "accion": "Procura cerrar la final de tu liga en la semana 17 para evitar la volatilidad de la semana 18.",
       "en": {
-        "titulo": "Jack Campbell shows positive progress in injury recovery",
+        "titulo": "Flex scheduling proposal aims to revolutionize Week 18",
         "claves": [
-          "Jack Campbell regained full movement and mobility in extremities.",
-          "Detroit linebacker received an encouraging medical report this week.",
-          "His health update brings relief to the Lions organization."
+          "Yahoo Sports proposes flex scheduling changes for Week 18.",
+          "Proposal aims to maximize competitive stakes in season finale.",
+          "Fantasy leagues should take note for late season planning."
         ],
-        "contexto": "Detroit Lions linebacker Jack Campbell received encouraging news to start the new year. Medical reports confirmed that the defensive player has full movement and mobility in all extremities. This update marks a significant milestone in his recovery process following a concerning situation, providing the franchise and fanbase with much needed optimism regarding his long-term physical health.",
-        "fantasy": "In standard fantasy football leagues, this update does not immediately alter Week 17 offensive lineups, but in Individual Defensive Player (IDP) formats, it is a positive indicator. Campbell's overall health remains critical for sustaining the stability of the Lions D/ST unit, which maintains its regular fantasy starter appeal depending on specific weekly match-ups down the stretch.",
-        "equipo_impacto": "The Lions defense gains emotional relief with this positive health update. Having their starting linebacker recovering full mobility solidifies unit morale and stabilizes depth at the inside linebacker position for Detroit.",
-        "accion": "Monitor his status for IDP leagues ahead of the upcoming season."
+        "contexto": "Yahoo Sports reported a new proposal focusing on adjusting flexible scheduling for Week 18 in the NFL. The initiative seeks to elevate competitive and media interest during the final week of the regular season by reorganizing game slots. This ensures matchups with playoff seeding implications or starter rest considerations take place simultaneously across the league, maintaining competitive integrity for all teams involved.",
+        "fantasy": "This potential schedule adjustment impacts fantasy leagues holding championship matchups in Week 18. By flexing game times, NFL head coaches will not know rival results in advance, reducing the likelihood of resting starters early in games. For fantasy commissioners, this trend reinforces the best practice of concluding fantasy playoffs in Week 17 to protect managers from unexpected benchings and unpredictable player usage.",
+        "equipo_impacto": "Enhanced flex scheduling forces NFL franchises to maintain high intensity in Week 18. Without early kickoffs determining playoff fates beforehand, organizations must treat Week 18 games with urgency, keeping key starters on the field longer to secure postseason seeding rather than resting players prematurely.",
+        "accion": "Ensure your fantasy championship concludes in Week 17 to avoid Week 18 scheduling chaos."
       },
-      "etiqueta": "LESIÓN",
+      "etiqueta": "TENDENCIA",
       "impacto": "NEUTRO",
-      "equipo": "DET",
+      "equipo": "NFL",
       "equipos": [
-        "DET"
+        "NFL"
       ],
       "jugadores": [],
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/lions-jack-campbell-full-movement-005839175.html",
-          "t": "Lions’ Jack Campbell has ‘full movement and mobility in all extremities’ in positive update"
+          "u": "https://sports.yahoo.com/nfl/articles/heres-idea-making-week-18-014423725.html",
+          "t": "Here&#39;s an idea for making Week 18 more relevant"
         }
       ],
       "menciona": []
