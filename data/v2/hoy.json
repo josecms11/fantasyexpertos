@@ -1,7 +1,7 @@
 {
   "modelo": "FX v4",
-  "actualizado": "2027-01-02T14:03:23.949Z",
-  "ultimaIA": "2027-01-02T12:43:21.534Z",
+  "actualizado": "2027-01-02T14:08:23.744Z",
+  "ultimaIA": "2027-01-02T14:08:23.744Z",
   "semana": 17,
   "semanaStats": 17,
   "temporada": "2026",
@@ -14,49 +14,45 @@
   ],
   "noticias": [
     {
-      "id": "n20270102124300",
-      "fecha": "2027-01-02T12:43:21.534Z",
+      "id": "n20270102140800",
+      "fecha": "2027-01-02T14:08:23.744Z",
       "semana": 17,
-      "titulo": "Browns D/ST se juega la vida en semana 17",
+      "titulo": "Dolphins sin Pro Bowl ahorran $8.6 millones",
       "claves": [
-        "Cleveland busca boleto de comodín en la AFC en semana 17.",
-        "Steelers y Patriots enfrentan duelos clave en la misma jornada.",
-        "Urge ganar los últimos 2 juegos para avanzar a postemporada."
+        "Miami Dolphins sufrió un blanqueo total sin seleccionados al Pro Bowl.",
+        "La ausencia clave ahorraría $8.6 millones en decisiones contractuales futuras.",
+        "El impacto económico no altera los activos fantasy en semana 17."
       ],
-      "contexto": "Los Cleveland Browns afrontan la semana 17 fuera de la zona de clasificación a playoffs en la Conferencia Americana, pero mantienen vivas sus esperanzas de conseguir un boleto de comodín. Para lograrlo, necesitan ganar sus 2 compromisos restantes y esperar tropiezos de rivales directos como Steelers y Patriots, quienes también juegan partidos decisivos en esta recta final de la temporada 2026.",
-      "fantasy": "El panorama de vida o muerte para Cleveland incrementa el valor fantasy de su unidad defensiva en la semana 17. En ligas de formato estándar y PPR, Browns D/ST sube a opción titular de nivel 1 al proyectar 8.7 pts con urgencia de presionar al rival. Si buscas un streamer de waiver wire para la final, esta unidad ofrece gran potencial.",
-      "equipo_impacto": "La urgencia por clasificar obliga a Cleveland a jugar con máxima intensidad en la semana 17. Esto eleva el rendimiento general del grupo defensivo al no existir margen de error en la AFC.",
-      "accion": "Alinea a Browns D/ST en la semana 17 aprovechando su urgencia de victoria.",
-      "en": {
-        "titulo": "Browns D/ST fights for playoff survival in Week 17",
-        "claves": [
-          "Cleveland remains outside looking in for AFC Wild Card race.",
-          "Steelers and Patriots also face critical Week 17 matchups.",
-          "Must win final 2 games to stay alive for postseason."
-        ],
-        "contexto": "The Cleveland Browns enter Week 17 on the outside looking in of the AFC playoff picture, yet they remain in the hunt for a Wild Card spot. Cleveland must win out while monitoring results from the Steelers and Patriots in these final 2 weeks of the regular season.",
-        "fantasy": "This high-stakes scenario boosts the fantasy outlook for Browns D/ST in Week 17. Projected for 8.7 pts, Cleveland's defense becomes a top Tier 1 streaming option across standard and PPR formats for fantasy championship matchups.",
-        "equipo_impacto": "The urgency to secure a playoff berth ensures Cleveland plays with maximum intensity in Week 17, maximizing defensive volume and overall team effort in the AFC.",
-        "accion": "Start Browns D/ST in Week 17 due to their urgent playoff desperation."
-      },
-      "etiqueta": "START",
-      "impacto": "SUBE",
-      "equipo": "CLE",
-      "equipos": [
-        "CLE",
-        "PIT",
-        "NE"
-      ],
-      "jugadores": [
-        "CLE"
-      ],
+      "contexto": "Según reportes de Yahoo Sports [1], Miami Dolphins no obtuvo nominaciones al Pro Bowl en esta temporada. A pesar de ser un golpe al orgullo de la franquicia, el blanqueo trae consigo un beneficio financiero directo de $8.6 millones de dólares. Esta cifra representa un ahorro crítico para la gerencia de Miami al tomar decisiones sobre reestructuraciones y contratos de cara a la próxima campaña de la NFL.",
+      "fantasy": "El impacto directo en fantasy football para la semana 17 es neutro en términos de producción en el campo. Sin embargo, las implicaciones salariales de $8.6 millones de dólares reflejan la baja de rendimiento general del equipo esta campaña. Mantén la precaución con los activos de Miami Dolphins en ligas Dynasty y Redraft, ya que la incertidumbre contractual y los cambios de personal afectarán el valor proyectado de sus piezas ofensivas para 2026.",
+      "equipo_impacto": "El ahorro de $8.6 millones le otorga flexibilidad a la directiva para reestructurar la plantilla en 2026. La falta de reconocimientos estelares evidencia el declive colectivo de Miami Dolphins, lo que obligará a ajustar el esquema y buscar nuevos talentos en la temporada baja.",
+      "accion": "Evalúa el valor a largo plazo de tus piezas de Miami Dolphins en ligas Dynasty antes de la semana 17.",
       "fuentes": [
         {
           "m": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/afc-wild-card-competitors-sizing-123202825.html",
-          "t": "AFC Wild Card competitors: Sizing up the Browns’ path to the AFC playoffs"
+          "u": "https://sports.yahoo.com/nfl/articles/miami-dolphins-pro-bowl-shutout-140138389.html",
+          "t": "The Miami Dolphins’ Pro Bowl Shutout – and an $8.6 Million Silver Lining"
         }
       ],
+      "en": {
+        "titulo": "Dolphins Pro Bowl Shutout Saves $8.6 Million",
+        "claves": [
+          "Miami Dolphins received 0 Pro Bowl selections this season.",
+          "Key omission could save the franchise $8.6 million in cap.",
+          "Economic silver lining does not alter Week 17 fantasy lineups."
+        ],
+        "contexto": "According to Yahoo Sports [1], the Miami Dolphins suffered a complete shutout in Pro Bowl selections this year. Although it represents a disappointing outcome for the franchise, the lack of selections creates a silver lining by saving the team $8.6 million on a crucial upcoming contract decision. This cap relief provides Miami with financial flexibility as the front office evaluates roster changes and contract extensions moving into the offseason.",
+        "fantasy": "From a Week 17 fantasy perspective, this report carries a neutral immediate impact for redraft leagues. However, saving $8.6 million underscores the team's overall regression this year. Fantasy managers in Dynasty formats should monitor Miami Dolphins assets closely, as pending contract decisions and potential offseason turnover could significantly alter the projected fantasy value of key offensive components heading into the next campaign.",
+        "equipo_impacto": "The $8.6 million financial savings provides the front office with crucial leverage during upcoming roster negotiations. Lacking Pro Bowl talent highlights structural issues across the squad, forcing Miami Dolphins to rethink their roster construction and cap management strategy for the upcoming season.",
+        "accion": "Hold your Miami Dolphins assets in Dynasty leagues until offseason contract moves become clear."
+      },
+      "etiqueta": "TENDENCIA",
+      "impacto": "NEUTRO",
+      "equipo": "MIA",
+      "equipos": [
+        "MIA"
+      ],
+      "jugadores": [],
       "menciona": []
     }
   ],
